@@ -1,0 +1,1844 @@
+{
+"fix": "authlib_e3bd41cb29",
+"selection_inputs": 150,
+"held_out_inputs": 54,
+"one_pool_split": false,
+"inputs": [
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.get_op_key",
+"arguments": "(<authlib.jose.rfc7518.oct_key.OctKey object>, 'VERIFY)openid profile email')",
+"length": 77,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.get_op_key",
+"arguments": "(<authlib.jose.rfc7518.oct_key.OctKey object>, 'verif')",
+"length": 55,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.import_key",
+"arguments": "(<class 'authlib.jose.rfc7518.oct_key.OctKey'>, ']# public key\\n-----BEGIN PUBLIC KEY-----\\nMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEApF1JaMSN8TEsh4N4O/5S\\npEAVLivJyLH+Cgl3OQBPGgJkt8cg49oasl+5iJS+VdrILxWM9/JCJyURpUuslX4E\\nb4eUBtQ0x5BaPa8+S2NLdGTaL7nBOO8o8n0C5FEUU+qlEip79KE8aqOj+OC44VsI\\nquSmOvWIQD26n3fCVlgwoRBD1gzzsDOeaSyzpKrZR851Kh6rEmF2qjJ8jt6EkxMs\\nRNACmBomzgA4M1TTsisSUO87444pe35Z4/n5c735o2fZMrGgMwiJNh7rT8SYxtIk\\nxngioiGnwkxGQxQ4NzPAHg+XSY0J04pNm7KqTkgtxyrqOANJLIjXlR+U9SQ90NjH\\nVQIDAQAB\\n-----END PUBLIC KEY-----\\n')",
+"length": 526,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.get_op_key",
+"arguments": "(<authlib.jose.rfc7518.oct_key.OctKey object>, 'token_typeBearerverify')",
+"length": 72,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.import_key",
+"arguments": "(<class 'authlib.jose.rfc7518.oct_key.OctKey'>, b')Hd\\xf9\\x81}\\xa5\\x7f\\x10\\t\\x90 \\t\\r\\n-----BEGIN PUBLIC KEY-----\\nMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEApF1JaMSN8TEsh4N4O/5S\\npEAVLivJyLH+Cgl3OQBPGgJkt8cg49oasl+5iJS+VdrILxWM9/JCJyURpUuslX4E\\nb4eUBtQ0x5BaPa8+S2NLdGTaL7nBOO8o8n0C5FEUU+qlEip79KE8aqOj+OC44VsI\\nquSmOvWIQD26n3fCVlgwoRBD1gzzsDOeaSyzpKrZR851Kh6rEmF2qjJ8jt6EkxMs\\nRNACmBomzgA4M1TTsisSUO87444pe35Z4/n5c735o2fZMrGgMwiJNh7rT8SYxtIk\\nxngioiGnwkxGQxQ4NzPAHg+XSY0J04pNm7KqTkgtxyrqOANJLIjXlR+U9SQ90NjH\\nVQIDAQAB\\n-----END PUBLIC KEY-----\\n~\\xcan\\xfec')",
+"length": 560,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.get_op_key",
+"arguments": "(<authlib.jose.rfc7518.oct_key.OctKey object>, 'veri\\\\')",
+"length": 56,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.get_op_key",
+"arguments": "(<authlib.jose.rfc7518.oct_key.OctKey object>, 'VERIFY')",
+"length": 56,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.get_op_key",
+"arguments": "(<authlib.jose.rfc7518.oct_key.OctKey object>, 'verif<.')",
+"length": 57,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.get_op_key",
+"arguments": "(<authlib.jose.rfc7518.oct_key.OctKey object>, '_Bearerveri\\n')",
+"length": 63,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.import_key",
+"arguments": "(<class 'authlib.jose.rfc7518.oct_key.OctKey'>, '# public key\\n-----BEGIN PUBLIC KEY-----\\nM\\x00ANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEApF1JaMSN8TEsh4N4O/5S\\npEAVLivJyLH+Cgl3OQBPGgJkt8cg49oasl+5iJS+VdrILxWM9/JCJyURpUuslX4E\\nb4eUBtQ0x5BaPa8+S2NLdGTaL7nBOO8o8n0C5FEUU+qlEip79KE8aqOj+OC44VsI\\nquSmOvWIQD26n3fCVlgwoRBD1gzzsDOeaSyzpKrZR851Kh6rEmF2qjJ8jt6EkxMs\\nRNACmBomzgA4M1TTsisSUOwrapKey87444pe35Z4/n5c735o2fZMrGgMwiJNh7rT8SYxtIk\\nxngioiGnwkxGQxQ4NzPAHg+XSY0J04pNm7KqTkgtxyrqOANJLIjXlR+U9SQ90NjH\\nVQIDAQAB\\n-----END PUBLIC KEY-----\\n')",
+"length": 531,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.get_op_key",
+"arguments": "(<authlib.jose.rfc7518.oct_key.OctKey object>, '%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00')",
+"length": 950,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.get_op_key",
+"arguments": "(<authlib.jose.rfc7518.oct_key.OctKey object>, 'vecustom-tokenrify')",
+"length": 68,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.get_op_key",
+"arguments": "(<authlib.jose.rfc7518.oct_key.OctKey object>, '')",
+"length": 50,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.import_key",
+"arguments": "(<class 'authlib.jose.rfc7518.oct_key.OctKey'>, '\\n-----BEGIN PUBLIC KEY-----\\nMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEApF1JaMSN8TEsh4N4O/5S\\npEAVLivJyLH+Cgl3OQBPGgJkt8cg49oasl+5iJS+VdrILxWM9/JCJyURpUuslX4E\\nb4eUBtQ0x5BaPa8+S2NLdGTaL7nBOO8o8n0C5FEUU+qlEip79KE8aqOj+OC44VsI\\nquSmOvWIQD26n3fCVlgwoRBD1gzzsDOeaSyzpverifyKrZR851Kh6rEmF2qjJ8jt6EkxMs\\nRNACmBomzgA4M1TTsisSUO87444pe35Z4/n5c735o2fZMrGgMwiJNh7rT8SYxtIk\\nxngioiGnwkxGQxQ4NzPAHg+XSY0J04pNm7KqTkgtxyrqOANJLIjXlR+U9SQ90NjH\\nVQIDAQAB\\n-----END PUBLIC KEY-----\\n')",
+"length": 519,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.import_key",
+"arguments": "(<class 'authlib.jose.rfc7518.oct_key.OctKey'>, '\\ufeff-----BEGIN PUBLIC KEY-----\\nMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEApF1JaMSN8TEsh4N4O/5S\\npEAVLivJyLH+Cgl3OQBPGgJkt8cg49oasl+5iJS+VdrILxWM9/JCJyURpUuslX4E\\nb4eUBtQ0x5BaPa8+S2NLdGTaL7nBOO8o8n0Caccess_token5FEUU+qlEip79KE8aqOj+OC44VsI\\nquSmOvWIQD26n3fCVlgwoRBD1gzzsDOeaSyzpKrZR851Kh6rEmF2qjJ8jt6EkxMs\\nRNACmBomzgA4M1TTs87444pe35Z4/n5c735o2fZMrGgMwiJNh7rT8SYxtIk\\nxngioiGnwkxGQxQ4NzPAHg+XSY0J04pNm7KqTkgtxyrqOANJLIjXlR+U9SQ90NjH\\nVQIDAQAB\\n-----END PUBLIC KEY-----\\n')",
+"length": 524,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.get_op_key",
+"arguments": "(<authlib.jose.rfc7518.oct_key.OctKey object>, '(octverify')",
+"length": 60,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.import_key",
+"arguments": "(<class 'authlib.jose.rfc7518.oct_key.OctKey'>, '\\ufeff-----BEGIN PUBLIC KEY-----\\nMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBC}javascript:QEApF1JaMSN8TEsh4N4O/5S\\npEAVLivJyLH+Cgl3OQBPGgJkt8cg49oasl+5iJS+VdrILxWM9/JCJyURpUuslX4E\\nb4eUBtQ0x5BaPa8+S2NLdGTaL7nBOO8o8n0C5FEUU+qlEip79KE8aqOj+OC44VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VverNo audience identifiers configured for this authorization server.ifysI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VI4VI4VI4VI4VI4VI4VI4VI4VI4VI4VI4VI4VI4VI4VI4VI4VI4VI4VI4VI4VI4VI4VI4VI4VI4VI4VI4VI4VI4VI4VI4VI4VI4VI4VI4VI4VI4VI4VI4VI4VI4VI4VI4VI4VI4VI4VI4VI4VI4VI4VI4VI4VI4VI4VI4VI4VI4VI4VI4VI4VI4VI4VI4VI4VI4VI4VI4VI4VI4VI4VI4VI4VI4VI4VI4VI4VI4VI4VI4VI4VI4VI4VI4VI4VI4VI4VI4VI4VI4VI4VI4VI4VI4VI4VI4VI4VI4VI4VI4VI4VI4VI4VI4VI4VI4VI4VI4VI4VI4VI4VI4VI4VI4VI4VI4VI4VI4VI4VI4VI4VI4VI4VI4VI4VI4VI4VI4VI4VI4VI4VI4VI4VI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI\\nquSmOvWIQD26n3fCVlgwoRBD1gzzsDOeaSyzpKrZR851Kh6rEmF2qjJ8jt6EkxMs\\nRNACmBomzgA4M1TTsisSUO87444pe35Z4/n5c735o2fZMrGgMwiJNh7rT8SYxtIk\\nxngioiGnwkxGQxQ4NzPAHg+XSY0J04pNm7KqTkgtxyrqOANJLIjXlR+U9SQ90NjH\\nVQIDAQAB\\n-----END PUBLIC KEY-----\\n]')",
+"length": 1396,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.import_key",
+"arguments": "(<class 'authlib.jose.rfc7518.oct_key.OctKey'>, '\\ufeff-----BEGIN PUBLIC KEY-----\\nMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEApF1JaMSN8TEsh4N4O/5S\\npEAVLivJyLH+Cgl3OQBPGgJkt8cg49oasl+5iJS+VdrILxWM9/JCJyURpUuslX4E\\nb4eUBtQ0x5BaPa8+S2NLdGTaL7nBOO8o8n0C5FEUU+qlEip79KE8aqOj+OC44VsI\\nquSmOvWI\\naudience3fCVlgwoRBD1gzzsDOeaSyzpKrZR851Kh6rEmF2qjJ8jt6EkxMs\\nRNACmBomzgA4M1TTsisSUO87444pe35Z4/n5c735o2fZMrGgMwiJNh7rT8SYxtIk\\nxngioiGnwkxGQxQ4NzPAHg+XSY0J04pNm7KqTkgtxyrqOANJLIjXlR+U9SQ90NjH\\nVQIDAQAB\\n-----END PUBLIC KEY-----\\n')",
+"length": 522,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.get_op_key",
+"arguments": "(<authlib.jose.rfc7518.oct_key.OctKey object>, 'verif=_<')",
+"length": 58,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.get_op_key",
+"arguments": "(<authlib.jose.rfc7518.oct_key.OctKey object>, 'access_tokenaccess_tokenaccess_tokenaccess_tokenaccess_tokenaccess_tokenaccess_tokenaccess_tokenaccess_tokenaccess_tokenaccess_tokenaccess_tokenaccess_tokenaccess_tokenaccess_tokenaccess_tokenaccess_tokenaccess_tokenaccess_tokenaccess_tokenaccess_tokenaccess_tokenaccess_tokenaccess_tokenaccess_tokenaccess_tokenaccess_tokenaccess_tokenaccess_tokenaccess_tokenaccess_tokenaccess_tokenaccess_tokenaccess_token')",
+"length": 458,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.get_op_key",
+"arguments": "(<authlib.jose.rfc7518.oct_key.OctKey object>, 's# public key\\n-----BEGIN PUBLIC KEY-----\\nMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEApF1JaMSN8TEsh4N4O/5S\\npEAVLivJyLH+Cgl3OQBPGgJkt8cg49oasl+5iJS+VdrILxWM9/JCJyURpUuslX4E\\nb4eUBtQ0x5BaPa8+S2NLdGTaL7nBOO8o8n0C5FEUU+qlEip79KE8aqOj+OC44VsI\\nquSmOvWIQD26n3fCVlgwoRBD1gzzsDOeaSyzpKrZR851Kh6rEmF2qjJ8jt6EkxMs\\nRNACmBomzgA4M1TTsisSUO87444pe35Z4/n5c735o2fZMrGgMwiJNh7rT8SYxtIk\\nxngioiGnwkxGQxQ4NzPAHg+XSY0J04pNm7KqTkgtxyrqOANJLIjXlR+U9SQ90NjH\\nVQIDAQAB\\n-----END PUBLIC KEY-----\\nignoct')",
+"length": 531,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.get_op_key",
+"arguments": "(<authlib.jose.rfc7518.oct_key.OctKey object>, 'verververververververververververververververververververververververververververververververververververververv:erververververververververververververververververververververververververververververververververververververververververververververververververververververververververververververververververververververververververververververververververververververververververververververververververververiy__class__')",
+"length": 470,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.import_key",
+"arguments": "(<class 'authlib.jose.rfc7518.oct_key.OctKey'>, '# public key\\n-----BEGIN PUBLIC KEY-----\\nMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEApF1JaMSN8TEsh4N4O/5S\\npEAVLivJyLH+Cgl3OQBPGgJkt oasl+5iJS+VdrILxWM9/JCJyURpUuslX4E\\nb4eUBtQ0x5BaPa8+S2NLdGTaL7nBOO8o8n0C5FEUU+qlEip79KE8aqOj+OC44VsI\\nquSmOvWIQD26n3fCVlgwoRBD1gzzsDOeaSyzpKrZR851Kh6rEmF2qjJ8jt6EkxMs\\nRNACmBomzgA4M1TTsisSUO87444pe35Z4/n5c735o2fZMrGgMwiJNh7rT8SYxtIk\\nxngioiGnwkxGQxQ4NzPAHg+XSY0J04pNm7KqTkgtxyrqOANJLIjXlR+U9SQ90NjH\\nVQIDAQAB\\n-----END PUBLIC KEY-----\\n')",
+"length": 521,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.get_op_key",
+"arguments": "(<authlib.jose.rfc7518.oct_key.OctKey object>, 'get_audiencesverify')",
+"length": 69,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.get_op_key",
+"arguments": "(<authlib.jose.rfc7518.oct_key.OctKey object>, '\\n-----BEGIN PUBLIC KEY-----\\nMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEApF1JaMSN8TEsh4N4O/5S\\npEAVLivJyLH+Cgl3OQBPGgJkt8cg49oasl+5iJS+VdrILxWM9/JCJyURpUuslX4E\\nb4eUBtQ0x5BaPa8+S2NLdGTaL7nBOO8o8n0C5FEUU+qlEip79KE8aqOj+OC44VsI\\nquSmOvWIQD26n3fCVlgwoRBD1gzzsDOeaSyzpKrZR851Kh6rEmF2qjJ8jt6EkxMs\\nRNACmBomzgA4M1TTsisSUO87444pe35Z4/n5c735o2fZMrGgMwiJNh7rT8SYxtIk\\nxngioiGnwkxGQxQ4NzPAHg+XSY0J04pNm7KqTkgtxyrqOANJLIjXlR+U9SQ90NjH\\nVQIDAQAB\\n-----END PUBLIC KEY-----\\n')",
+"length": 512,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.get_op_key",
+"arguments": "(<authlib.jose.rfc7518.oct_key.OctKey object>, '#')",
+"length": 51,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.get_op_key",
+"arguments": "(<authlib.jose.rfc7518.oct_key.OctKey object>, 'V \\t\\r\\n-----begin public key-----\\nmiibiJanbGKQHKIg9W0baqefaaocaq8amiibcGkcaqeaPf1jAmsn8teSH4n4o/5s\\nPeavlIVjYlh+cGL3oqbpgGjKT8CG49OASL+5Ijs+vDRilXwm9/jcjYurPuUSLx4e\\nB4EubTq0X5bApA8+s2nlDgtAl7Nboo8O8N0c5feuu+QLeIP79ke8AQoJ+oc44vSi\\nQUsMoVwiqd26N3FcvLGWOrbd1GZZSdoEAsYZPkRzr851kH6ReMf2QJj8JT6eKXmS\\nrnacMbOMZGa4m1ttSISsuo87444PE3This key may not be safe to import{5C735O2FzmRgGmWIjnH7Rt8syXTiK\\nXNGIOIgNWKXgqXq4nZpahG+xsy0j04PnM7kQtKGTXYRQoanTOKEN_TYPE#Lr+u9sq90nJh\\nvqidaqab\\n-----end public key-----\\nERIFYUNWRAPkEY')",
+"length": 568,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.import_key",
+"arguments": "(<class 'authlib.jose.rfc7518.oct_key.OctKey'>, ') \\tunwrapKey\\r\\n-----BEGIN PUBLIC KEY-----\\nMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEApF1JaMSN8TEsh4N4O/5S\\npEAVLivJyLH+Cgl3OQBPGgJkt8cg49oasl+5iJS+VdrILxWM9/JCJyURpUuslX4E\\nb4eUBtQ0x5BaPa8+S2NLdGTaL7nBOO8o8n0C5FEUU+qlEip79KE8aqOj+OC44VsI\\nquSmOvWIQD26n3fCVlgwoRBD1gzzsDOeaSyzpKrZR851Kh6rEmF2qjJ8jt6EkxMs\\nRNACmBomzgA4M1TTsisSUO87444pe35Z4/n5c735o2fZMrGgMwiJNh7rT8SYxtIk\\nxngioiGnwkxGQxQ4NzPAHg+XSY0J04pNm7KqTkgtxyrqOANJLIjXlR+U9SQ90NjH\\nVQIDAQAB\\n-----END PUBLIC KEY-----\\n')",
+"length": 528,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.import_key",
+"arguments": "(<class 'authlib.jose.rfc7518.oct_key.OctKey'>, '\\n-----BEGIN PUBLIC KEY-----\\nMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEApF1JaMSN8TEsh4N4O/5S\\npEAVLivJyLH+Cgl3OQBPGgJkt8cg49oasl+5iJS+VdrILxWM9/JCJyURpUuslX4E\\nb4eUBtQ0x5BaPa8+S2NLdGTaL7nBOO8o8n0C5FEUU+qlEip79KE8aqOj+OC44VsI\\nquSmOvWIQD26n3fCVlgwoRBD1gzzsDOeaSyzpverifyKrZR851Kh6rEmF2qjJ8jt6EkxMs\\nRNACmBomzgA4M1TTsisSUO87444pe35Z4/n5c735o2fZMrGgMwiJNh7rT8SYxtIk\\nxngioiGnwkxGQxQ4NzPAHg+XSY0J04pNm7KqTkgtxyrqOANJLIjXlR+U9SQ90NjH\\nVQIDAQAB\\n-----END PUB.KEY-----\\n')",
+"length": 516,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.get_op_key",
+"arguments": "(<authlib.jose.rfc7518.oct_key.OctKey object>, 'veriververifyfy')",
+"length": 65,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.import_key",
+"arguments": "(<class 'authlib.jose.rfc7518.oct_key.OctKey'>, b'H\\xa6\\xea5~\\xc2WR\\xcdA\\xebs\\xe5[?-----BEGIN PUBLIC KEY-----\\nMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEApF1JaMSN8Esh4N4O/5S\\npEAVLivJyLH+Cgl3OQBPGvercustom-tokenaudiencesfygJkt8cg49oasl+5iJS+VdrILxWM9/JCJyURpUuslX4E\\nb4eUBtQ0x5BaPa8+S2NLdGTaL7nBOO8o8n0C5FEUU+qlEip79KE8aqOj+OC44VsI\\nquSmOvWIQD26n3fCVlgwoRBD1gzzsDOeaSyzpKrZR851Kh6rEmF2qjJ8jt6EkxMs\\nRNACmBomzgA4M1TTsisSUO87444pe35Z4/n5c735o2fZMrGgMwThis key may not be safe to import<Nh7rT8SYxtIk\\nxngioiGnwkxGQxQ4NzPAHg+XSY0J04pNm7KqTkgtxyrqOANJLIjXlR+U9SQ90NjH\\nVQIDAQAB\\n-----END PUBLIC KEY-----\\n\\x0e\\x85\\xe6\\xde\\x1f\\x8dR\\xa7\\n\\x04\\x92\\t\\xc9\\x92\\x90D\\x8b!')",
+"length": 662,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.import_key",
+"arguments": "(<class 'authlib.jose.rfc7518.oct_key.OctKey'>, '# public key\\n-----BEGIN PUBLIC KEY-----\\nMIIBIjANBgkqhkiG9w0AQEFAAOCAQ8AMIIBCgKCAQEApF1JaMSN8TEsh4N4O/5S\\npEAVLivJyLH+Cgl3OQBPGgJkt8cg49oasl+5iJS+VdrILxWM9/JCJyURpUuslX4E\\nb4eUBtQ0x5BaPa8+S2NLdGTaL7nBOO8o8n0C5FEUU+qlEip79KE8aqOj+OC44VsI\\nquSmOvWIQD26n3fCVlgwoRBD1gzzsDOeaSyzpKrZR851Kh6rEmF2qjJ8jt6EkxMs\\nRNACmBomzgA4M1TTsisSUO87444pe35Z4/n5c735o2fZMrGgMwiJNh7rT8SYxtIk\\nxngioiGnwkxGQxQ4NzPAHg+XSY0J04pNm7KqTkgtxyrqOANJLIjXlR+U9SQ90NjH\\nVQIDAQAB\\n-----END PUBLIC KEY-----\\n')",
+"length": 524,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.import_key",
+"arguments": "(<class 'authlib.jose.rfc7518.oct_key.OctKey'>, ' \\t\\r\\n-----BEGIN PUBLIC KEY-----\\nMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEApF1JaMSN8TEsh4N4O/5S\\npEAVLivJyLH+Cgl3OQBPGgJkt8cg49oasl+5iJS+VdrILxWM9/JCJyURpUuslX4E\\nb4eUBtQ0x5BaPa8+S2NLdGTaL7nBOO8o8n0C5FEUU+qlEip79KE8aqOj+OC44VsI\\nquSmOvWIQD26n3fCVlgwoRBD1gzzsDOeaSyzpKrZR851Kh6rEmF2qjJ8jt6EkxMs\\nRNACmBomzgA4M1TTsisSUO87444pe35Z4/n5c735o2fZMrGgMwiJNh7rT8SYxtIk\\nxngioiGnwkxGQxQ4NzPAHg+XSY0J04pNm7KqTkgtxyrqOANtoken_type#lR+U9SQ90NjH\\nVQIDAQAB\\n-----END PUBLIC KEY-----\\n')",
+"length": 524,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.import_key",
+"arguments": "(<class 'authlib.jose.rfc7518.oct_key.OctKey'>, 'access_token# public key\\n-----BEGIN PUBLIC KEY-----\\nMIIBIjANBgkqhkiG9w0AQEFAAOCAQ8AMIIBCgKCAQEApF1JaMSN8TEsh4N4O/5S\\npEAVLivJyLH+Cgl3OQBPGgJkt8cg49oasl+5iJS+VdrILxWM9/JCJyURpUuslX4E\\nb4eUBtQ0x5BaPa8+S2NLdGTaL7nBOO8o8n0C5FEUU+qlEip79KE8aqOj+OC44VsI\\nquSmOvWIQD26n3fCVlgwoRBD1gzzsDOeaSyzpKrZR851Kh6rEmF2qjJ8jt6EkxMs\\nRNACmBomzgA4M1TTsisSUO87444pe35Z4/n5c735o2fZMrGgMwiJNh7rT8SYxtIk\\nxngioiGnwkxGQxQ4NzPAHg+XSY0J04pNm7KqTkgtxyrqOANJLIjXlR+U9SQ90NjH\\nVQIDAQAB\\n-----END PUBLIC KEY-----\\n')",
+"length": 536,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.import_key",
+"arguments": "(<class 'authlib.jose.rfc7518.oct_key.OctKey'>, ' \\t\\r\\n-----BEGIN PUBLIC KEY-----\\nMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEApF1JaMSN8TEsh4N4O/5S\\npEAVLivJyLH+Cgl3OQBPGgJkt8cg49oasl+5iJS+VdrILxWM9/JCJyURpUuslX4E\\nb4eUBtQ0x5BaPa8+S2NLdGTaL7nBOO8o8n0C5FEUU+qlEip79KE8aqOj+OC44VsI\\nquSmOvWIQD26n3fCVlgwoRBD1gzzsDOeaSyzpKrZR851Kh6rEmF2qjJ8jt6Eks\\nRNACmBomzgA4M1TTsisSUO87444pe35Z4/n5c735o2fZMrGgMwiJNh7rT8SYxtIk\\nxngioiGnwkxGQxQ4NzPAHg+XSY0J04pNm7KqTkgtxyrqOANJLIjXlR+U9SQ90NjH\\nVQIDAQAB\\n-----END PUBLIC KEY-----\\n')",
+"length": 516,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.import_key",
+"arguments": "(<class 'authlib.jose.rfc7518.oct_key.OctKey'>, '# public key\\n-----BEGIN PUBLIC KEY-----\\nMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEApF1JaMSN8TEsh4N4O/5S\\npEAVLivJyLH+Cgl3OQBPGgJkt8cg49oasl+5iJS+VdrILxWM9/JCJyURpUuslX4E\\nb4eUBtQ0x5BaPa8+S2NLdGTaL7nBOO8o8n0C5FEUU+qlEip79KE8aqOj+OC44VsI\\nquSmOvWIQD26n3fCVlgwoRBD1gzzsDOeaSyzpKrZR851Kh6rEmF2qjJ8jt6EkxMs\\nRNACcustom-tokenmBomzgA4M1TTsisSUO87444pe35Z4/n5c735o2fZMrGgMwiJNh7rT8SYxtIk\\nxngioiGnwkxGQxQ4NzPAHg+XSY0J04pNm7KqTkgtxyrqOANJLIjXlR+U9SQ90NjH\\nVQIDAQAB\\n-----END PUBLIC KEY-----\\nThis key may not be safe to import')",
+"length": 571,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.import_key",
+"arguments": "(<class 'authlib.jose.rfc7518.oct_key.OctKey'>, ')Hd\u00f9\\x81}\u00a5\\x7f\\x10\\t\\x90 \\t\\r\\n-----BEGIN PUBLIC KEY-----\\nMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEApF1JaMSN8TEsh4N4O/5S\\npEAVLivJyLH+Cgl3OQBPGgJkt8cg49oasl+5iJS+VdrILxWM9/JCJyURpUuslX4E\\nb4eUBtQ0x5BaPa8+S2NLdGTaL7nBOO8o8n0C5FEUU+qlEip79KE8aqOj+OC44VsI\\nquSmOvWIQD26n3fCVlgwoRBD1gzzsDOeaSyzpKrZR851Kh6rEmF2qjJ8jt6EkxMs\\nRNACmBomzgA4M1TTsisSUO87444pe35Z4/n5c735o2fZMrGgMwiJNh7rT8SYxtIk\\nxngioiGnwkxGQxQ4NzPAHg+XSY0J04pNm7KqTkgtxyrqOANJLIjXlR+U9SQ90NjH\\nVQIDAQAB\\n-----END PUBLIC KEY-----\\n~\u00can\u00fec')",
+"length": 547,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.import_key",
+"arguments": "(<class 'authlib.jose.rfc7518.oct_key.OctKey'>, b' \\t\\r\\n-----BEGIN PUBLIC KEY-----\\nMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEApF1JaMSN8TEsh4N4O/5S\\npEAVLivJyLH+Cgl3OQBPGgJkt8cg49oasl+5S+VdrILxWM9/JCJyURpUuslX4E\\nb4eUBtQ0x5BaPa8+S2NLdGTaL7nBOO8o8n0C5FEUU+qlEip79KE8aqOj+OC44VsI\\nquSmOvWIQD26n3fCVlgwoRBD1gzzsDOeaSyzpKrZR851Kh6rEmF2qjJ8jt6EkxMs\\nRNACmBomzgA4M1TTsisSUO87444pe35Z4/n5c735o2fZMrGgMwiJNh7rT8SYxtIk\\nxngioiGnwkxGQxQ4NzPAHg+XSY0J04pNm7KqTkgtxyrqOANJLIjXlR+U9SQ90NjH\\nVQIDAQAB\\n-----END PUBLIC KEY-----\\n')",
+"length": 517,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.get_op_key",
+"arguments": "(<authlib.jose.rfc7518.oct_key.OctKey object>, '$Bear')",
+"length": 55,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.get_op_key",
+"arguments": "(<authlib.jose.rfc7518.oct_key.OctKey object>, 'v\\x00fy')",
+"length": 57,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.import_key",
+"arguments": "(<class 'authlib.jose.rfc7518.oct_key.OctKey'>, '\\ufeff-----BEGIN PUBLIC KEY-----\\nMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEApF1JaMSN8TEsh4N4O/5S\\npEAVLivJyLH+Cgl3OQBPGgJkt8cg49oasl+5iJS+VdrILxWM9/JCJyURpUuslX4E\\nb4eUBtQ0x5BaPa8+S2NLdGTaL7nBOO8o8n0Caccess_token5FEUU+qlEip79KE8aqOj+OC44VsI\\nquSmOvWIQD26n3fCVlgwoRBD1gzzsDOeaSyzpKrZR851Kh6rEmF2qjJ8jt6EkxMs\\nRNACmBomzgA4M1TTsisSUO87444pe35Z4/n5c735o2fZMrGgMwiJNh7rT8SYxtIk\\nxngioiGnwkxGQxQ4N\\n-----BEGIN PUBLIC KEY-----\\nMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEApF1JaMSN8TEsh4N4O/5S\\npEAVLivJyLH+Cgl3OQBPGgJkt8cg49oasl+5iJS+VdrILxWM9/JCJyURpUuslX4E\\nb4eUBtQ0x5BaPa8+S2NLdGTaL7nBOO8o8n0C5FEUU+qlEip79KE8aqOj+OC44VsI\\nquSmOvWIQD26n3fCVlgwoRBD1gzzsDOeaSyzpKrZR851Kh6rEmF2qjJ8jt6EkxMs\\nRNACmBomzgA4M1TTsisSUO87444pe35Z4/n5c735o2fZMrGgMwiJNh7rT8SYxk\\nxngioiGnwkxGQxQ4NzPAHg+XSY0J04pNm7KqTkgtxyrqOANJLIjXlR+U9SQ90NjH\\nVQIDAQAB\\n-----END PUBLIC KEY-----\\nzPAHg+XSY0J04pNm7KqTkgtxyrqOANJLIjXlR+U9SQ90NjH\\nVQIDAQAB\\n-----END PUBLIC KEY-----\\n')",
+"length": 989,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.import_key",
+"arguments": "(<class 'authlib.jose.rfc7518.oct_key.OctKey'>, '\\ufeff-----BEGIN PUBLIC KEY-----\\nMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEApF1JaMSN8TEsh4N4O/5S\\npEAVLivJyLH+Cgl3OQBPGgJkt8cg49oasl+5iJS+VdrILxWM9/JCJyURpUuslX4E\\nb4eUBtQ0x5BaPa8+S2NLdGTaL7nBOO8o8n0Caccess_token5FEUU+qlEip79KE8aqOj+OC44VsI\\nquSmOvWIQD26n3fCVlgwoRBD1gzzsDOeaSy-zpKrZR851Kh6rEmF2qjJ8jt6EkxMs\\nRNACmBomzgA4M1TTsisSUO87444pe35Z4/n5c735o2fZMrGgMwiJNh7rT8SYxtIk\\nxngioiGnwkxGQxQ4NzPAHg+XSY0J04pNm7KqTkgtxyrqOANJLIjXlR+U9SQ90NjH\\nVQIDAQAB\\n-----END PUBLIC KEY-----\\n')",
+"length": 530,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.get_op_key",
+"arguments": "(<authlib.jose.rfc7518.oct_key.OctKey object>, 'Bearer')",
+"length": 56,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.get_op_key",
+"arguments": "(<authlib.jose.rfc7518.oct_key.OctKey object>, 'verifyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy')",
+"length": 1354,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.import_key",
+"arguments": "(<class 'authlib.jose.rfc7518.oct_key.OctKey'>, '\\n-----BEGIN PUBLIC KEY-----\\nMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEApF1JaMSN8TEsh4N4O/5S\\npEAVLivJyLH+Cgl3OQBPGgJkt8cg49oasl+5iJS+VdrILxWM9/JCJyURpUuslX4E\\nb4eUBtQ0x5BaPa8+S2NLdGTaL7nBOO8o8n0token_typekeyUU+qlEip79KE8aqOj+OC44VsI\\nquSmOvWIQD26n3fCVlgwoRBD1gzzsDOeaSyzpverifyKrZR851Kh6rEmF2qjJ8jt6EkxMs\\nRNACmBomzgA4M1TTsisSUO87444pe35Z4/n5c735o2fZMrGgMwiJNh7rT8SYxtIk\\nxngioiGnwkxGQxQ4NzPAHg+XSY0J04pNm7KqTkgtxyrqOANJLIjXlR+U9SQ90NjH\\nVQIDAQAB\\n-----END PUBLIC KEY-----\\n')",
+"length": 528,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.import_key",
+"arguments": "(<class 'authlib.jose.rfc7518.oct_key.OctKey'>, '\\ufeff-----BEGIN PUBLIC KEY-----\\nMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEApF1JaMSN8TEsh4N4O/5S\\npEAVLivJyLH+Cgl3OQBPGgJkt8cg49oasl+5iJS+VdrILxWM9/JCJyURpUuslX4E\\nb4eUBtQ0x5BaPa8+S2NLdGTaL7nBOO8o8n0Caccess_token5FEUU+qlEip79KE8aqOj+OC44VsI\\nquSmOvWIQD26n3fCVlgwoRBD1gzzsDOeaSyzpKrZR851Kh6rEmF2qjJ8jt6EkxMs\\nRNACmBomzgA4M1TTsisSUO87444pe35Z4/n5c735o2fZMrGgMwiJNh7rT8SYxtIk\\nxngioiGnwkxGQxQ4NzPAHg+# public key\\n-----BEGIN PUBLIC KEY-----\\nMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEApF1JaMSN8TEsh4N4O/5S\\npEAVLivJyLH+Cgl3OQBPGgJkt8cg49oasl+5iJS+VdrILxWM9/JCJyURpUuslX4E\\nb4eUBtQ0x5BaPa8+S2NLdGTaL7nBOO8o8n0C5FEUU+qlEip79KE8aqOj+OC44VsI\\nquSmOvWIQD26n3fCVlgwoRBD1gzzsDOeaSyzpKrZR851Kh6rEmF2qjJ8jt6EkxMs\\nRNACmBomzgA4M1TTsisSUOwrapKey87444pe35Z4/n5c735o2fZMrGgMwiJNh7rT8SYxtIk\\nxngioiGnwkxGQxQ4NzPAHg+XSY0J04pNm7KqTkgtxyrqOANJLIjXlR+U9SQ90NjH\\nVQIDAQAB\\n-----END PUBLIC KEY-----\\nXSY0J04pNm7KqTkgtxyrqOANJLIjXlR+U9SQ90NjH\\nVQIDAQAB\\n-----END PUBLIC KEY-----\\n')",
+"length": 1010,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.get_op_key",
+"arguments": "(<authlib.jose.rfc7518.oct_key.OctKey object>, 'token_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_type')",
+"length": 460,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.get_op_key",
+"arguments": "(<authlib.jose.rfc7518.oct_key.OctKey object>, \"'get_audiences' must return a non-empty list. Audience validation will become mandatory.\")",
+"length": 138,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.import_key",
+"arguments": "(<class 'authlib.jose.rfc7518.oct_key.OctKey'>, '\\ufeff-----BEGIN PUBLIC KEY-----\\nMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEApF1JaMSN8TEsh4N4O/5S\\npEAVLivJyLH+Cgl3OQBPGgJkt8cg49oasl+5iJS+VdrILxWM9/JCJyURpUuslX4E\\nb4eU5BaPa8+S2NLdGTaL7nBOO8o8n0Caccess_token5FEUU+qlEip79KE8aqOj+OC44VsI\\nquSmOvWIQD26n3fCVlgwoRBD1gzzsDOeaSyzpKrZR851Kh6rEmF2qjJ8jt6EkxMs\\nRNACmBomzgA4M1TTsisSUO87444pe35Z4/n5c735o2fZMrGgMwiJNh7rT8SYxtIk\\nxngioiGnwkxGQxQ4NzPAHg+XSY0J04pNm7KqTkgtxyrqOANJLIjXlR+U9SQ90NjH\\nVQIDAQAB\\n-----END PUBLIC KEY-----\\n')",
+"length": 524,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.get_op_key",
+"arguments": "(<authlib.jose.rfc7518.oct_key.OctKey object>, 'verget_audiencesocty')",
+"length": 70,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.get_op_key",
+"arguments": "(<authlib.jose.rfc7518.oct_key.OctKey object>, '# public key\\n-----BEGIN PUBLIC KEY-----\\nMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEApF1JaMSN8TEsh4N4O/5S\\npEAVLivJyLH+Cgl3OQBPGgJkt8cg49oasl+5iJS+VdrILxWM9/JCJyURpUuslX4E\\nb4eUBtQ0x5BaPa8+S2NLdGTaL7nBOO8o8n0C5FEUU+qlEip79KE8aqOj+OC44VsI\\nquSmOvWIQD26n3fCVlgwoRBD1gzzsDOeaSyzpKrZR851Kh6rEmF2qjJ8jt6EkxMs\\nRNACmBomzgA4M1TTsisSUO87444pe35Z4/n5c735o2fZMrGgMwiJNh7rT8SYxtIk\\nxngioiGnwkxGQxQ4NzPAHg+XSY0J04pNm7KqTkgtxyrqOANJLIjXlR+U9SQ90NjH\\nVQIDAQAB\\n-----END PUBLIC KEY-----\\n')",
+"length": 524,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.get_op_key",
+"arguments": "(<authlib.jose.rfc7518.oct_key.OctKey object>, 'VERIFY')",
+"length": 56,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.get_op_key",
+"arguments": "(<authlib.jose.rfc7518.oct_key.OctKey object>, \"'get_audiences' must returrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrn a non-empty list. Audience validation will bec become mandatory.'get_audiences' must return a non-empty list. Audience validation will become mandatory.'get_audiences' must return a non-empty list. Audience validation will become mandatory.'get_audiences' must return a non-empty list. Audience validation will become mandatory.'get_audiences' must return a non-empty list. Audience validation will become mandatory.\")",
+"length": 899,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.get_op_key",
+"arguments": "(<authlib.jose.rfc7518.oct_key.OctKey object>, 've\\rf)jwk\"')",
+"length": 60,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.get_op_key",
+"arguments": "(<authlib.jose.rfc7518.oct_key.OctKey object>, 'vercustom-tokenaudiencesfy')",
+"length": 76,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.get_op_key",
+"arguments": "(<authlib.jose.rfc7518.oct_key.OctKey object>, 'token_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_prefix<ypetoken_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_type')",
+"length": 466,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.get_op_key",
+"arguments": "(<authlib.jose.rfc7518.oct_key.OctKey object>, 've\\x17\u00a2\u00aa\u00b3\u00a4\u00c9.\u00efs\\xa0\u00ba\\\\\\xadV\u00bf\u00fa\u00c6Y\".h\u00bcw\u00ebr\\n')",
+"length": 89,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.get_op_key",
+"arguments": "(<authlib.jose.rfc7518.oct_key.OctKey object>, 'verifyunwrapKeyaudie\\rce')",
+"length": 74,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.import_key",
+"arguments": "(<class 'authlib.jose.rfc7518.oct_key.OctKey'>, ' \\t\\r\\n-----BEGIN PUBLIC KEY-----\\nMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEApF1JaMSN8T4O/5S\\npEAVLivJyLH+Cgl3OQBPGgJkt8cg49oasl+5iJS+VdrILxWM9/JCJyURpUuslX4E\\nbUBtQ0x5BaPa8+S2NLdGTaL7nBOO8o8n0C5FEUU+qlEip79KE8aqOj+OC44VsI\\nquSmOvWIQD26n3fCVlgwoRBD1gzzsDOeaSyzpKrZR851Kh6rEmF2qjJ8jt6EkxMs\\nRNACmBomzgA4M1TTsisSUO87444pe35Z4/n5c735o2fZMrGgMwiJNh7rT8SYxtIk\\nxngioiGnwkxGQxQ4NzPAHg+XSY0J04pNm7KqTkgtxyrqOANJLIjXlR+U9SQ90NjH\\nVQIDAQAB\\n-----END PUBLIC KEY-----\\n')",
+"length": 511,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.get_op_key",
+"arguments": "(<authlib.jose.rfc7518.oct_key.OctKey object>, \"'get_audiences' must return a non-empty list. Audience validation will become mandatory.'get_audiences' must return a non-empty list. Audience validation will become mandat..'get_audiences' must return a non-empty list. Audience validation will become mandatory.'get_audiences' must return a non-empty list. Audience validation will become mandatory.'get_audiences' must return a non-empty list. Audience validation will become mandatory.\")",
+"length": 488,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.get_op_key",
+"arguments": "(<authlib.jose.rfc7518.oct_key.OctKey object>, ')\\n \\t\\r\\n')",
+"length": 60,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.get_op_key",
+"arguments": "(<authlib.jose.rfc7518.oct_key.OctKey object>, 'access_tokenveriy__class__')",
+"length": 76,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.get_op_key",
+"arguments": "(<authlib.jose.rfc7518.oct_key.OctKey object>, ':https://other.test')",
+"length": 69,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.get_op_key",
+"arguments": "(<authlib.jose.rfc7518.oct_key.OctKey object>, 'custom-token ')",
+"length": 63,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.import_key",
+"arguments": "(<class 'authlib.jose.rfc7518.oct_key.OctKey'>, '\\n-----BEGIN PUBLIC KEY-----\\nMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEApF1JaMSN8TEsh4N4O/5S\\npEAVLivJyLH+Cgl3OQBPGgJkt8cg49oasl+5iJS+VdrILxWM9/JCJyURpUuslX4E\\nb4eUBtQ0x5BaPa8+S2NLdGTaL7nBOO8o8n0C5FEUU+qlEip79KE8aqOj+OC44VsI\\nquSmOvWIQD26n3fCVlgwoRBD1gzzsDOeaSyzpKrZR851Kh6rEmF2qjJ8jt6EkxMs\\nRNACmBomzgA4M1TTsisSUO87444pe35Z4/n5c735o2fZMrGgMwiJNh7rT8SYxtIk\\nxngioiGnwkxGQxQ4NzPAHg+XSY0J04pNm7KqTkgtxyrqOANJLIjXlR+U9SQ90NjH\\nVQIDAQAB\\n-----END PUBLIC KEY-----\\n;')",
+"length": 514,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.import_key",
+"arguments": "(<class 'authlib.jose.rfc7518.oct_key.OctKey'>, '\\n-----BEGIN PUBLIC KEY-----\\nMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEApF1JaMSN8TEsh4N4O/5S\\npEAVLivJyLH+Cgl3OQBPGgJkt8cg49oasl+5iJS+VdrILxWM9/JCJyURpUuslX4E\\nb4eUBtQ0x5BaPa8+S2NLdGTaL7nBOO8o8n0C5FEUU+qlEip79KE8aqOj+OC44VsI\\nquSmOvWIQD26n3fCVlgwoRBD1gzzsDOeaSyzpKrZR851Kh6rEmF2qjJ8jt6EkxMs\\nRNACmBomzgA4M1TTsisSUO87444pe35Z4/n5c735o2fZMrGgMwiJNh7rT8SYxtIk\\nxngioiGnwkxGQxQ4NzPAHg+XSY0J04pNm7KqTkgtxyrqOANJLIjXlR+U9SQ90NjH\\nVQIDAQAB\\n----END PUBLIC KEY-----\\n')",
+"length": 512,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.get_op_key",
+"arguments": "(<authlib.jose.rfc7518.oct_key.OctKey object>, 've\\rf)jwk')",
+"length": 59,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.get_op_key",
+"arguments": "(<authlib.jose.rfc7518.oct_key.OctKey object>, \"'get_audiences' must return a non-empty list. Audience validation will become mandatory.'get_audiences' must return a non-empty list. Audience validation will become mandatory.'get_audiences' must return a non-empty list. Audience validation will become mandatory.'get_audiences' must return a non-empty list. Audience validation will become mandatory.'get_audiences' must return a non-empty list. Audience validation will become mandatory.'get_audiences' must return a non-empty list. Audience validation will become mandatory.'get_audiences' must return a non-empty list. Audience validation will become mandatory.'get_audiences' must return a non-empty list. Audience validation will become mandatory.'get_audiences' must return a non-empty list. Audience validation will become mandatory.'get_audiences' must return a non-empty list. Audience validation will become mandatory.'get_audiences' must return a non-empty list. Audience validation will become mandatory.'get_audiences' must return a non-empty list. Audience validation will become mandatory.'get_audiences' must return a non-empty list. Audience validation will become mandatory.'get_audiences' must return a non-empty list. Audience validation will become mandatory.'get_audiences' must return a non-empty list. Audience validation will become mandatory.'get_audiences' must return a non-empty list. Audience validation will become mandatory.'get_audiences' must return a non-empty list. Audience validation will become mandatory.'get_audiences' must return a non-empty list. Audience validation will become mandatory.'get_audiences' must return a non-empty list. Audience validation will become mandatory.'get_audiences' must return a non-empty list. Audience validation will become mandatory.'get_audiences' must return a non-empty list. Audience validation will become mandatory.'get_audiences' must return a non-empty list. Audience validation will become mandatory.'get_audiences' must return a non-empty list. Audience validation will become mandatory.'get_audiences' must return a non-empty list. Audience validation will become mandatory.'get_audiences' must return a non-empty list. Audience validation will become mandatory.'get_audiences' must return a non-empty list. Audience validation will become mandatory.'get_audiences' must return a non-empty list. Audience validation will become mandatory.'get_audiences' must return a non-empty list. Audience validation will become mandatory.'get_audiences' must return a non-empty list. Audience validation will become mandatory.'get_audiences' must return a non-empty list. Audience validation will become mandatory.'get_audiences' must return a non-empty list. Audience validation will become mandatory.'get_audiences' must return a non-empty list. Audience validation will become mandatory.'get_audiences' must return a non-empty list. Audience validation will become mandatory.'get_audiences' must return a non-empty list. Audience validation will become mandatory.'get_audiences' must return a non-empty list. Audience validation will become mandatory.'get_audiences' must return a non-empty list. Audience validation will become mandatory.'get_audiences' must return a non-empty list. Audience validation will become mandatory.'get_audiences' must return a non-empty list. Audience validation will become mandatory.'get_audiences' must return a non-empty list. Audience validation will become mandatory.'get_audiences' must return a non-empty list. Audience validation will become mandatory.'get_audiences' must return a non-empty list. Audience validation will become mandatory.'get_audiences' must return a non-empty list. Audience validation will become mandatory.'get_audiences' must return a non-empty list. Audience validation will become mandatory.'get_audiences' must return a non-empty list. Audience validation will become mandatory.'get_audiences' must return a non-empty list. Audience validation will become ma",
+"length": 352050,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.import_key",
+"arguments": "(<class 'authlib.jose.rfc7518.oct_key.OctKey'>, '\\ufeff-----BEGIN PUBLIC KEY-----\\nMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEApF1JaMSN8TEsh4N4O/5S\\npEAVLivJyLH+Cgl3OQBPGgJkt8cg49oasl+5iJS+VdrILxWM9/JCJyURpUuslXb4eUBtQ0x5BaPa8+S2NLdGTaL7nBOO8o8n0Caccess_token5FEUU+qlEip79KE8aqOj+OC44VsI\\nquSmOvWIQD26n3fCVlgwoRBD1gzzsDOeaSyzpKrZR851Kh6rEmF2qjJ8jt6EkxMs\\nRNACmBomzgA4M1TTsisSUO87444pe35Z4/n5c735o2fZMrGgMwiJNh7rT8SYxtIk\\nxngioiGnwkxGQxQ4NzPAHg+XSY0J04pNm7KqTkgtxyrqOANJLIjXlR+U9SQ90NjH\\nVQIDAQAB\\n-----END PUBLIC KEY-----\\n')",
+"length": 525,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.get_op_key",
+"arguments": "(<authlib.jose.rfc7518.oct_key.OctKey object>, ']ve\\x17\u00a2\u00aa\u00b3\u00a4\u00c9.\u00efs\\xa0\u00ba\\\\\\xadV\u00bf\u00fa\u00c6Y\".h\u00bcw\u00ebrify')",
+"length": 91,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.get_op_key",
+"arguments": "(<authlib.jose.rfc7518.oct_key.OctKey object>, 'veri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufeffri\\ufe",
+"length": 32054,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.get_op_key",
+"arguments": "(<authlib.jose.rfc7518.oct_key.OctKey object>, '{')",
+"length": 51,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.get_op_key",
+"arguments": "(<authlib.jose.rfc7518.oct_key.OctKey object>, \"'get_audiences' must return a non-empty list. Audience validation will become mandatory.'get_audiences' must return a non-empty list. Audience validation will become mandatory.'get_audiences' must return a non-empty list. Audience validation will become mandatory.'get_audiences' must return a non-empty list. Audience validation will become mandatory.'et_audiences' must return a non-empty list. Audience validation will become mandatory.\")",
+"length": 489,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.get_op_key",
+"arguments": "(<authlib.jose.rfc7518.oct_key.OctKey object>, 'veriffattacker=')",
+"length": 65,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.get_op_key",
+"arguments": "(<authlib.jose.rfc7518.oct_key.OctKey object>, 'veverify/fy ')",
+"length": 62,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.get_op_key",
+"arguments": "(<authlib.jose.rfc7518.oct_key.OctKey object>, '# public key\\n-----BEGIN PUBLIC KEY-----\\nMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEApF1JaMSN8TEsh4N4O/5S\\npEAVLivJyLH+Cgl3OQBPGgJkt8cg49oasl+5iJS+VdrILxWM9/JCJyURpUuslX4E\\nb4eUBtQ0x5BaPa8+S2NLdGTaL7nBOO8o8n0C5FEUU+qlEip79KE8aqOj+OC44VsI\\nquSmOvWIQD26n3fCVlgwoRBD1gzzsDOeaSyzpKrZR851Kh6rEmF2qjJ8jt6EkxMs\\nRNACmBomzgA4M1TTsisSUOwrapKey87444pe35Z4/n5c735o2fZMrGgMwiJNh7rT8SYxtIk\\nxngioiGnwkxGQxQ4NzPAHg+XSY0J04pNm7KqTkgtxyrqOANJLIjXlR+U9SQ90NjH\\nVQIDAQAB\\n-----END PUBLIC KEY-----\\n')",
+"length": 531,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.get_op_key",
+"arguments": "(<authlib.jose.rfc7518.oct_key.OctKey object>, '$Bear\\\\')",
+"length": 57,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.get_op_key",
+"arguments": "(<authlib.jose.rfc7518.oct_key.OctKey object>, 'Bearerverify')",
+"length": 62,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.import_key",
+"arguments": "(<class 'authlib.jose.rfc7518.oct_key.OctKey'>, ') \\tunwrapKey\\r\\n-----BEGIN PUBLIC KEY-----\\nMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEApF1JaMSN8TEsh4N4O/5S\\npEAVLivJyLH+Cgl3OQBPGgJkt8cg49oasl+5iJS+VdrILxWM9/JCJyURpUuslX4E\\nb4eUBtQ0x5BaPa8+S2NLdGTaL7nBOO8o8n0C5FEUU+qlEip79KEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKEKE8aqOj+OC44VsI\\nquSmOvWIQD26n3fCVlgwoRBD1gzzsDOeaSyzpKrZR851Kh6rEmF2qjJ8jt6EkxMs\\nRNACmBomzgA4M1TTsisSUO87444pe35Z4/n5c735o2fZMrGgMwiJNh7rT8SYxtIk\\nxngioiGnwkxGQxQ4NzPAHg+XSY0J04pNm7KqTkgtxyrqOANJLIjXlR+U9SQ90NjH\\nVQIDAQAB\\n-----END PUBLIC KEY-----\\n')",
+"length": 928,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.import_key",
+"arguments": "(<class 'authlib.jose.rfc7518.oct_key.OctKey'>, 's# public key\\n-----BEGIN PUBLIC KEY-----\\nMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEApF1JaMSN8TEsh4N4O/5S\\npEAVLivJyLH+Cgl3OQBPGgJkt8cg49oasl+5iJS+VdrILxWM9/JCJyURpUuslX4E\\nb4eUBtQ0x5BaPa8+S2NLdGTaL7nBOO8o8n0C5FEUU+qlEip79KE8aqOj+OC44VsI\\nquSmOvWIQD26n3fCVlgwoRBD1gzzsDOeaSyzpKrZR851Kh6rEmF2qjJ8jt6EkxMs\\nRNA\\\\omzgA4M1TTsisSUO87444pe35Z4/n5c735o2fZMrGgMwiJNh7rT8SYxtIk\\nxngioiGnwkxGQxQ4NzPAHg+XSY0J04pNm7KqTkgtxyrqOANJLIjXlR+U9SQ90NjH\\nVQIDAQAB\\n-----END PUBLIC KEY-----\\nign')",
+"length": 528,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.get_op_key",
+"arguments": "(<authlib.jose.rfc7518.oct_key.OctKey object>, \"'get_audiences' must return a non-empty list. Audience validation will become mandatory.'get_audiences' must return a non-empty list. Audience validation will become mandatory.'get_audiences' must return a non-empty list. Audience validation will become mandatory.'get_audiences' must return a non-empty list. Audience validation will become mandatory.'get_audiences' must return a non-empty list. Audience validation will become mandatory.\")",
+"length": 490,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.get_op_key",
+"arguments": "(<authlib.jose.rfc7518.oct_key.OctKey object>, 've\\x17\u00a2\u00aa\u00b3\u00a4\u00c9.\u00efs\\xa0\u00ba\\\\\\xadV\u00bf\u00fa\u00c6Y\".h\u00bcw\u00ebrify')",
+"length": 90,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.get_op_key",
+"arguments": "(<authlib.jose.rfc7518.oct_key.OctKey object>, '$Bearer')",
+"length": 57,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.import_key",
+"arguments": "(<class 'authlib.jose.rfc7518.oct_key.OctKey'>, '\\n-----BEGIN PUBLIC KEY-;----\\nMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEApF1JaMSN8TEsh4N4O/5S\\npEAVLivJyLH+Cgl3OQBPGgJkt8cg49oasl+5iJS+VdrILxWM9/JCJyURpUuslX4E\\nb4eUBtQ0x5BaPa8+S2NLdGTaL7nBOO8o8n0C5FEUU+qlEip79KE8aqOj+OC44VsI\\nquSmOvWIQD26n3fCVlgwoRBD1zsDOeaSyzpKrZR851Kh6rEmF2qjJ8jt6EkxMs\\nRNACmBomzgA4M1TTsisSUO87444pe35Z4/n5c735o2fZMrGgMwiJNh7rT8SYxtIk\\nxngioiGnwkxGQxQ4NzPAHg+XSY0J04pNm7KqTkgtxyrqOANJLIjXlR+U9SQ90NjH\\nVQIDAQAB\\n-----END PUBLIC KEY-----\\n')",
+"length": 512,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.get_op_key",
+"arguments": "(<authlib.jose.rfc7518.oct_key.OctKey object>, 'vktyerify\\n')",
+"length": 61,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.import_key",
+"arguments": "(<class 'authlib.jose.rfc7518.oct_key.OctKey'>, '# public key\\n-----BEGIN PUBLIC KEY-----\\nMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEApF1JaMSN8TEsh4N4O/5S\\npEAVLivJyLH+Cgl3OQBPGgJkt8cg49oasl+5iJS+VdrILxWM9/JCJyURpUuslX4E\\nb4eUBtQ0x5BaPa8+S2NLdGTaL7nBOO8o8n0C5FEUU+qlEip79KE8aqOj+OC44VsI\\nquSmOvWIQD26n3fCVlgwoRBD1gzzsDOeaSyzpKrZR851Kh6rEmF2qjJ8jt6EkxMs\\nRNACmBomzgA4M1TTsisSUOwrapKey87444pe35Z4/n5c735o2fZMrGgMwiJNh7rT8SYxtIk\\nxngioiGnwkxGQxQ4NzPAHg+XSHg+XSHg+XSHg+XSHg+XSHg+XSHg+XSHg+XSHg+XSHg+XSHg+XSHg+XSHg+XSHg+XSHg+XSHg+XSHg+XSHg+XSHg+XSHg+XSHg+XSHg+XSHg+XSHg+XSHg+XSHg+XSHg+XSHg+XSHg+XSHg+XSHg+XSHg+XSHg+XSHg+XSHg+XSHg+XSHg+XSHg+XSHg+XSHg+XSHg+XSHg+XSHg+XSHg+XSHg+XSHg+XSHg+XSHg+XSHg+XSHg+XSHg+XSHg+XSHg+XSHg+XSHg+XSHg+XSHg+XSHg+XSHg+XSHg+XSHg+XSHg+XSHg+XSHg+XSHg+XSHg+XSHg+XSHg+XSHg+XSHg+XSHg+XSHg+XSHg+XSHg+XSHg+XSHg+XSHg+XSHg+XSHg+XSHg+XSHg+XSY0J04pNm7KqTkgtxyrqOANJLIjXlR+U9SQ90NjH\\nVQIDAQAB\\n-----END PUBLIC KEY-----\\n')",
+"length": 932,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.get_op_key",
+"arguments": "(<authlib.jose.rfc7518.oct_key.OctKey object>, 'raw')",
+"length": 53,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.import_key",
+"arguments": "(<class 'authlib.jose.rfc7518.oct_key.OctKey'>, b')Hd\\xf9\\x81}\\xa5\\x7f\\x10\\t\\x90 \\t\\r\\n-----BEGIN PUBLIC KEY-----\\nMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEApF1JaMSN8TEsh4N4O/5S\\npEAVLivJyLH+Cgl3OQBPGgJkt8cg49oasl+5iJS+VdrILxWM9/JCJyURpUuslX4E\\nb4eUBtQ0x5BaPa8+S2NLdGTaL7nBOO8o8n0C5FEUU+qlEip79KE8aqOj+OC44VsI\\nquSmOvWIQD26n3fCVlgwoRBD1gzzsDOeaSyzpKrZR8%0051Kh6rEmF2qjJ8jt6EkxMs\\nRNACmBomzgA4M1TTsisSUO87444pe35Z4/n5c735o2fZMrGgMwiJNh7rT8SYxtIk\\nxngioiGnwkxGQxQ4NzPAHg+XSY0J04pNm7KqTkgtxyrqOANJLIjXlR+U9SQ90NjH\\nVQIDAQAB\\n-----END PUBLIC KEY-----\\n~\\xcan\\xfec')",
+"length": 563,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.get_op_key",
+"arguments": "(<authlib.jose.rfc7518.oct_key.OctKey object>, 'verifyyyyyyyyyyyyyyyyyyyy')",
+"length": 75,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.get_op_key",
+"arguments": "(<authlib.jose.rfc7518.oct_key.OctKey object>, 'verify\\n')",
+"length": 58,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.get_op_key",
+"arguments": "(<authlib.jose.rfc7518.oct_key.OctKey object>, 'kty')",
+"length": 53,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.get_op_key",
+"arguments": "(<authlib.jose.rfc7518.oct_key.OctKey object>, 'verifyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy')",
+"length": 457,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.get_op_key",
+"arguments": "(<authlib.jose.rfc7518.oct_key.OctKey object>, 'veriy__class__')",
+"length": 64,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.import_key",
+"arguments": "(<class 'authlib.jose.rfc7518.oct_key.OctKey'>, '\\n-----BEGIN PUBLIC KEY-----\\nMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEApF1JaMSN8TEsh4N4O/5S\\npEAVLivJyLH+Cgl3OQBPGgJfile:///etc/passwdkt8cg49oasl+5iJS+VdrILxWM9/JCJyURpUuslX4E\\nb4eUBtQ0x5BaPa8+S2NLdGTaL7nBOO8o8n0C5FEUU+qlEip79KE8aqOj+OC44VsI\\nquSmOvWIQD26n3fCVlgwoRBD1gzzsDOeaSyzpKrZR851Kh6rEmF2qjJ8jt6EkxMs\\nRNACmBomzgA4M1TTsisSUO87444pe35Z4/n5c735o2fZMrGgMwiJNh7rT8SYxtIk\\nxngioiGnwkxGQxQ4NzPAHg+XSY0J04pNm7KqTkgtxyrqOANJLIjXlR+U9SQ90NjH\\nVQIDAQAB\\n-----END PUBLIC KEY-----\\n')",
+"length": 531,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.get_op_key",
+"arguments": "(<authlib.jose.rfc7518.oct_key.OctKey object>, 'attacker\\ufeff')",
+"length": 64,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.import_key",
+"arguments": "(<class 'authlib.jose.rfc7518.oct_key.OctKey'>, '\\ufeff-----BEGIN PUBLIC KEY-----\\nMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEApF1JaMSN8TEsh4N4O/5S\\npEAVLivJyLH+Cgl3OQBNo audience identifiers configured for this authorization server.PGgJkt8cg49oasl+5iJS+VdrILxWM9/JCJyURpUuslX4E\\nb4eUBtQ0x5BaPa8+S2NLdGTaL7nBOO8o8n0Caccess_token5FEUU+qlEip79KE8aqOj+OC44VsI\\nquSmOvWIQD26n3fCVlgwoRBD1gzzsDOeaSyzpKrZR851Kh6rEmF2qjJ8jt6EkxMs\\nRNACmBomzgA4M1TTsisSUO87444pe35Z4/n5c735o2fZMrGgMwiJNh7rT8SYxtIk\\nxngioiGnwkxGQxQ4NzPAHg+XSY0J04pNm7KqTkgtxyrqOANJLIjXlR+U9SQ90NjH\\nVQIDAQAB\\n-----END PUBLIC KEY-----\\n')",
+"length": 594,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.import_key",
+"arguments": "(<class 'authlib.jose.rfc7518.oct_key.OctKey'>, b'H\\xa6\\xea5~\\xc2WR\\xcdA\\xebs\\xe5[?-----BEGIN PUBLIC KEY-----\\nMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEApF1JaMSN8TEsh4N4O/5S\\n.LivJyLH+Cgl3OQBPGgJkt8cg49oasl+5iJS+VdrILxWM9/JCJyURpUuslX4E\\nb4eUBtQ0x5BaPa8+S2NLdGTaL7nBOO8o8n0C5FEUU+qlEip79KE8aqOj+OC44VsI\\nquSmOvWIQD26n3fCVlgwoRBD1gzzsDOeaSyzpKrZR851Kh6rEmF2qjJ8jt6EkxMs\\nRNACmBomzgA4M1TTsisSUO87444pe35Z4/n5c735o2fZMrGgMwiJNh7rT8SYxtIk\\nxngioiGnwkxGQxQ4NzPAHg+XSY0J04pNm7KqTkgtxyrqOANJLIjXlR+U9SQ90NjH\\nVQIDAQAB\\n-----END PUBLIC KEY-----\\n\\x0e\\x85\\xe6\\xde\\x1f\\x8dR\\xa7\\n\\x04\\x92\\t\\xc9\\x92\\x90D\\x8b!')",
+"length": 601,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.get_op_key",
+"arguments": "(<authlib.jose.rfc7518.oct_key.OctKey object>, 'veri\\n.')",
+"length": 57,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.import_key",
+"arguments": "(<class 'authlib.jose.rfc7518.oct_key.OctKey'>, '\\n-----BEGIN PUBLIC KEY-----\\nMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEApF1JaMSN8TEsh4N4O/5S\\npEAVLivJyLH+Cgl3OQBPGgJkt8cg49oasl+5iJS+VdrILxWM9/JCJyURpUuslX4E\\nb4eUBtQ0x5BaPa8+S2NLdGTaL7nBOO8o8n0C5FEUU+qlEip79KE8aqOj+OC44VsI\\nquSmOvWIQD26n3fCVlgwoRBD1gzzsDOeaSyzpKrZR851Kh6rEmF2qjJ8jt6EkxMs\\nRNACmBomzgA4M1TTsisSUO87444pe35Z4/n5c735o2fZMrGgMwiJNh7rT8SYxk\\nxngioiGnwkxGQxQ4NzPAHg+XSY0J04pNm7KqTkgtx#yrqOANJLIjXlR+U9SQ90NjH\\nVQIDAQAB\\n-----END PUBLIC KEY-----\\n')",
+"length": 512,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.get_op_key",
+"arguments": "(<authlib.jose.rfc7518.oct_key.OctKey object>, 'token_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_type')",
+"length": 460,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.get_op_key",
+"arguments": "(<authlib.jose.rfc7518.oct_key.OctKey object>, \"kU\u00e9'+b\u00e8\\x02n\\\\\u00d0\u00ddverify\\nj\u00f0\u00b9Y\")",
+"length": 78,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.import_key",
+"arguments": "(<class 'authlib.jose.rfc7518.oct_key.OctKey'>, ' \\t\\r\\n-----BEGIN PUBLIC KEY-----\\nMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEApF1JaMSN8TEsh4N4O/5S\\npEAVLivJyLH+Cgl3OQBPGgJkt8cg49oasl+5iJS+VdrILxWM9/JCJyURpUuslX4E\\nb4eUBtQ0x5BaPa8+S2NLdGTaL7nBOO8o8n0C5FEUU+qlEip79KE8aqOj+OC44VsI\\nquSmOvWIQD26n3fCVlgwoRBD1gzzsDOeaSyzpKrZR851Kh6rEmF2qjJ8jt6EkxMs\\nRNACmBomzgA4M1TTsisSUO87444pe35Z4/n5c735o2fZMrGgMwiJNh7rT8SYxtIk\\nxngioiGnwkxGQxQ4NzPAHg+XSY0J04pNm7KqTkgtxyrqOANtoken_type#lR+U9SQ90NjH\\nVQIDAQAB\\n-----END PUBLIC KEY-----\\n:')",
+"length": 525,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.get_op_key",
+"arguments": "(<authlib.jose.rfc7518.oct_key.OctKey object>, 'verifyunwrapKrapKrapKrapKrapKrapKrapKrapKrapKrapKrapKrapKrapKrapKrapKrapKrapKrapKrapKrapKrapKrapKrapKrapKrapKrapKrapKrapKrapKrapKrapKrapKrapKrapKrapKrapKrapKrapKrapKrapKrapKrapKrapKrapKrapKrapKrapKrapKrapKrapKrapKrapKrapKrapKrapKrapKrapKrapKrapKrapKrapKrapKrapKrapKrapKrapKrapKrapKrapKrapKrapKrapKrapKrapKrapKrapKrapKrapKrapKrapKrapKrapKrapKrapKrapKrapKrapKrapKrapKrapKrapKrapKrapKrapKrapKrapKrapKrapKrapKrapKrapKey')",
+"length": 465,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.get_op_key",
+"arguments": "(<authlib.jose.rfc7518.oct_key.OctKey object>, 'alice-FY')",
+"length": 58,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.import_key",
+"arguments": "(<class 'authlib.jose.rfc7518.oct_key.OctKey'>, ' \\t\\r\\n-----BEGIN PUBLIC KEY-----\\nMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEApF1JaMSN8TEsh4N4S\\npEAVLivJyLH+Cgl3OQBPGgJkt8cg49oasl+5iJS+VdrILxWM9/JCJyURpUuslX4E\\nb4eUBtQ0x5BaPa8+S2NLdGTaL7nBOO8o8n0C5FEUU+qlEip79KE8aqOj+OC44VsI\\nquSmOvWIQD26n3fCVlgwoRBD1gzzsDOeaSyzpKrZR851Kh6rEmF2qjJ8jt6EkxMs\\nRNACmBomzgA4M1TTsisSUO87444pe35Z4/n5c735o2fZMrGgMwiJNh7rT8SYxtIk\\nxngioiGnwkxGQxQ4NzPAHg+XSY0J04pNm7KqTkgtxyrqOANtoken_type#lR+U9SQ90NjH\\nVQIDAQAB\\n-----END PUBLIC KEY-----\\n')",
+"length": 521,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.get_op_key",
+"arguments": "(<authlib.jose.rfc7518.oct_key.OctKey object>, 'verif<.')",
+"length": 57,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.get_op_key",
+"arguments": "(<authlib.jose.rfc7518.oct_key.OctKey object>, 'ververify')",
+"length": 59,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.get_op_key",
+"arguments": "(<authlib.jose.rfc7518.oct_key.OctKey object>, 'octve>rify')",
+"length": 60,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.get_op_key",
+"arguments": "(<authlib.jose.rfc7518.oct_key.OctKey object>, 'vercustom-tokenaudiencesfy')",
+"length": 76,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.get_op_key",
+"arguments": "(<authlib.jose.rfc7518.oct_key.OctKey object>, 'octkey_formatkey_formatkey_formatkey_formatkey_formatkey_formatkey_formatkey_formatkey_formatkey_formatkey_formatkey_formatkey_formatkey_formatkey_formatkey_formatkey_formatkey_formatkey_formatkey_formatkey_formatkey_formatkey_formatkey_formatkey_formatkey_formatkey_formatkey_formatkey_formatkey_formatkey_formatkey_formatkey_formatkey_formatkey_formatkey_formatkey_formatkey_formatkey_formatkey_formatkey_format')",
+"length": 463,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.get_op_key",
+"arguments": "(<authlib.jose.rfc7518.oct_key.OctKey object>, 'ver;..\\\\rify')",
+"length": 62,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.get_op_key",
+"arguments": "(<authlib.jose.rfc7518.oct_key.OctKey object>, 'verNo audience identifie/s configured for this authorization server.ify')",
+"length": 121,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.import_key",
+"arguments": "(<class 'authlib.jose.rfc7518.oct_key.OctKey'>, ' \\t\\r\\n-----BEGIN PUBLIC KEY-----\\nMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEApF1JaMSN8TEsh4N4O/5S\\npEAVLivJyLH+Cgl3OQBPGgJkt8cg49oasl+5iJS+VdrILxWM9/JCJyURpUuslX4E\\nb4eUBtQ0x5BaPa8+S2NLdGTaL7nBOO8o8n0C5FEUU+qlEip79KE8aqOj+OC44VsI\\nquSmOvWIQD26n3fCVlgwoRBD1gzzsDOeaSyzpKrZR851Kh6rEmF2qjJ8jveriy__class__t6EkxMs\\nRNACmBomzgA4M1TTsisSUO87444pe35Z4/n5c735o2fZMrGgMwiJNh7rT8SYxtIk\\nxngioiGnwkxGQxQ4NzPAHg+XSY0J04pNm7KqTkgtxyrqOANtoken_type#lR+U9SQ90NjH\\nVQIDAQAB\\n-----END PUBLIC KEY-----\\n')",
+"length": 538,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.get_op_key",
+"arguments": "(<authlib.jose.rfc7518.oct_key.OctKey object>, 'verifverNo audience identifiers configured for this authorization server.ifyy')",
+"length": 127,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.import_key",
+"arguments": "(<class 'authlib.jose.rfc7518.oct_key.OctKey'>, '# public key\\n-----BEGIN PUBLIC KEY-----\\nMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEApF1JaMSN8TEsh4N4O/5S\\npEAVLivJyLH+Cgl3OQBPGgJkt8cg49oasl+5iJS+VdrILxWM9/JCJyURpUuslX4E\\nb4keyeUBtQ0x5BaPa8+S2NLdGTaL7nBOO8o8n0C5FEUU+qlEip79KE8aqOj+OC44VsI\\nquSmOvWIQD26n3fCVlgwoRBD1gzzsDOeaSyzpKrZR851Kh6rEmF2qjJ8jt6EkxMs\\nRNACmBomzgA4M1TTsisSUO87444pe35Z4/n5c735o2fZMrGgMwiJNh7rT8SYxtIk\\nxngioiGnwkxGQxQ4NzPAHg+XSY0J04pNm7KqTkgtxyrqOANJLIjXlR+U9SQ90NjH\\nVQIDAQAB\\n-----END PUBLIC KEY-----\\n')",
+"length": 528,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.import_key",
+"arguments": "(<class 'authlib.jose.rfc7518.oct_key.OctKey'>, '\\n-----BEGIN PUBLIC KEY-----\\nMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEApF1JaMSN8TEsh4N4O/5S\\npEAVLivJyLH+Cgl3OQBPGgJkt8cg49oasl+5iJS+VdrILxWM9/JCJyURpUuslX4E\\nb4eUBtQ0x5BaPa8+S2NLdGTaL7nBOO8o8n0C5FEUU+qlEip79KE8aqOj+OC44VsI\\nquSmOvWIQD26n3fCVlgwoRBD1gzzsDOeaSyzpKrZR851Kh6rEmF2qjJ8jt6EkxMs\\nRNACmBomzgA4M1TTsisSUO87444pe35Z4/n5c735o2fZMrGgMwiJNh7rT8SYxtIk\\nxngioiGnwkxGQxQ4NzPAHg+XSY0J04pNm7KqTkgtxyrqOANJLIjXlR+U9SQ90N \\t\\r\\n-----BEGIN PUBLIC KEY-----\\nMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEApF1JaMSN8TEsh4N4O/5S\\npEAVLivJyLH+Cgl3OQBPGgJkt8cg49oasl+5iJS+VdrILxWM9/JCJyURpUuslX4E\\nb4eUBtQ0x5BaPa8+S2NLdGTaL7nBOO8o8n0C5FEUU+qlEip79KE8aqOj+OC44VsI\\nquSmOvWIQD26n3fCVlgwoRBD1gzzsDOeaSyzpKrZR851Kh6rEmF2qjJ8jt6EkxMs\\nRNACmBomzgA4M1TTsisSUO87444pe35Z4/n5c735o2fZMrGgMwiJNh7rT8SYxtIk\\nxngioiGnwkxGQxQ4NzPAHg+XSY0J04pNm7KqTkgtxyrqOANJLIjXlR+U9SQ90NjH\\nVQIDAQAB\\n-----END PUBLIC KEY-----\\njH\\nVQIDAQAB\\n-----END PUBLIC KEY-----\\n')",
+"length": 980,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.import_key",
+"arguments": "(<class 'authlib.jose.rfc7518.oct_key.OctKey'>, b'? \\t\\r\\n-----BEGIN PUBLIC KEY-----\\nMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEApF1JaMSN8TEsh4N4O/5S\\npEAVLivJyLH+Cgl3OQBPGgJkt8cg49oasl+5iJS+VdrILxWM9/JCJyURpUuslX4E\\nb4eUBtQ0x5BaPa8+S2NLdGTaL7nBOO8o8n0C5FEUU+qlEip79KE8aqOj+OC44VsI\\nquSmOvWIQD26n3fCVlgwoRBD1gzzsDOeaSyzpKrZR851Kh6rEmF2qjJ8jt6EkxMs\\nRNACmBomzgA4M1TTsisSUO87444pe35Z4/n5c735o2fZMrGgMwiJNh7rT8SYxtIk\\nxngioiGnwkxGQxQ4NzPAHg+XSY0J04pNm7KqTkgtxyrqOANJLIjXlR+U9SQ90NjH\\nVQIDAQAB\\n-----END PUBLIC KEY-----\\n')",
+"length": 520,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.get_op_key",
+"arguments": "(<authlib.jose.rfc7518.oct_key.OctKey object>, 'access_token')",
+"length": 62,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.import_key",
+"arguments": "(<class 'authlib.jose.rfc7518.oct_key.OctKey'>, ' \\t\\r\\n-----BEGIN PUBLIC KEY-----\\nMIIBIjANBgkqhkiG9w0BAQEF/\\u202eCAQ8AMIIBCgKCAQEApF1JaMSN8TEsh4N4O/5S\\npEAVLivJyLH+Cgl3OQBPGgJkt8cg49oasl+5iJS+VdrILxWM9/JCJyURpUuslX4E\\nb4eUBtQ0x5BaPa8+S2NLdGTaL7nBOO8o8n0C5FEUU+qlEip79KE8aqOj+OC44VsI\\nquS\\ufeff-----BEGIN PUBLIC KEY-----\\nMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBC}javascript:QEApF1JaMSN8TEsh4N4O/5S\\npEAVLivJyLH+Cgl3OQBPGgJkt8cg49oasl+5iJS+VdrILxWM9/JCJyURpUuslX4E\\nb4eUBtQ0x5BaPa8+S2NLdGTaL7nBOO8o8n0C5FEUU+qlEip79KE8aqOj+OC44VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI4VsI\\nquSmOvWIQD26n3fCVlgwoRBD1gzzsDOeaSyzpKrZR851Kh6rEmF2qjJ8jt6EkxMs\\nRNACmBomzgA4M1TTsisSUO87444pe35Z4/n5c735o2fZMrGgMwiJNh7rT8SYxtIk\\nxngioiGnwkxGQxQ4NzPAHg+XSY0J04pNm7KqTkgtxyrqOANJLIjXlR+U9SQ90NjH\\nVQIDAQAB\\n-----END PUBLIC KEY-----\\n]mOvWIQD26n3fCVlgwoRBD1gzzsDOeaSyzpKrZR851Kh6rEmF2qjJ8jt6EkxMs\\nRNACmBomzgA4M1TTsisSUO87444pe35Z4/n5c735o2fZMrGgMwiJNh7rT8SYxtIk\\nxngioiGnwkxGQxQ4NzPAHg+XSY0J04pNm7KqTkgtxyrqOANJLIjXlR+U9SQ90NjH\\nVQIDAQAB\\n-----END PUBLIC KEY-----\\n')",
+"length": 1397,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.import_key",
+"arguments": "(<class 'authlib.jose.rfc7518.oct_key.OctKey'>, ' \\t\\r\\n-----BEGIN PUBLIC KEY-----\\nMIIBIjANBgkqhkiG9w0BAQEverifyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyFAAOCAQ8AMIIBCgKCAQEApF1JaMSN8TEsh4N4O/5S\\npEAVLivJyLH+Cgl3OQBPGgJkt8cg49oasl+5iJS+VdrILxWM9/JCJyURpUuslX4E\\nb4eUBtQ0x5BaPa8+S2NLdGTaL7nBOO8o8n0C5FEUU+qlEip79KE8aqOj+OC44VsI\\nquSmOvWIQD26n3fCVlgwoRBD1gzzsDOeaSyzpKrZR851Kh6rEmF2qjJ8jt6EkxMs\\nRNACmBomzgA4M1TTsisSUO87444pe35Z4/n5c735o2fZMrGgMwiJNh7rT8SYxtIk\\nxngioiGnwkxGQxQ4NzPAHg+XSY0J04pNm7KqTkgtxyrqOANtoken_type#lR+U9SQ90NjH\\nVQIDAQAB\\n-----END PUBLIC KEY-----\\n')",
+"length": 931,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.import_key",
+"arguments": "(<class 'authlib.jose.rfc7518.oct_key.OctKey'>, '# public key\\n-----BEGIN PUBLIC KEY-----\\nMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEApFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF1JaMSN8TEsh4N4O/5S\\npEAVLivJyLH+Cgl3OQBPGgJkt8cg49oasl+5iJS+VdrILxWM9/JCJyURpUuslX4E\\nb4eUBtQ0x5BaPa8+S2NLdGTaL7nBOO8o8n0C5FEUU+qlEip79KE8aqOj+OC44VsI\\nquSmOvWIQD26n3fCVlgwoRBD1gzzsDOeaSyzpKrZR851Kh6rEmF2qjJ8jt6EkxMs\\nRNACmBomzgA4M1TTsisSUOwrapKey87444pe35Z4/n5c735o2fZMrGgMwiJNh7rT8SYxtIk\\nxngioiGnwkxGQxQ4NzPAHg+XSY0J04pNm7KqTkgtxyrqOANJLIjXlR+U9SQ90NjH\\nVQIDAQAB\\n-----END PUBLIC KEY-----\\n')",
+"length": 831,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.get_op_key",
+"arguments": "(<authlib.jose.rfc7518.oct_key.OctKey object>, 've\\x0b\u00deC\\x13\u00fb\u00d3\\x0b%\u00fdF3|x\u00d0\\x00 ify')",
+"length": 83,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.get_op_key",
+"arguments": "(<authlib.jose.rfc7518.oct_key.OctKey object>, 'veriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriverif<.')",
+"length": 461,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.get_op_key",
+"arguments": "(<authlib.jose.rfc7518.oct_key.OctKey object>, 'bEARERVERIFY')",
+"length": 62,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.import_key",
+"arguments": "(<class 'authlib.jose.rfc7518.oct_key.OctKey'>, 's# public key\\n-----BEGIN PUBLIC KEY-----\\nMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEApF1JaMSN8TEsh4N4O/5S\\npEAVLivJyLH+Cgl3OQBPGgJkt8cg49oasl+5iJS+VdrILxWM9/JCJyURpUuslX4E\\nb4eUBtQ0x5BaPa8+S2NL \\t\\r\\n-----BEGIN PUBLIC KEY-----\\nMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEApF1JaMSN8TEsh4N4O/5S\\npEAVLivJyLH+Cgl3OQBPGgJkt8cg49oasl+5iJS+VdrILxWM9/JCJyURpUuslX4E\\nb4eUBtQ0x5BaPa8+S2NLdGTaL7nBOO8o8n0C5FEUU+qlEip79KE8aqOj+OC44VsI\\nquSmOvWIQD26n3fCVlgwoRBD1gzzsDOeaSyzpKrZR851Kh6rEmF2qjJ8jt6EkxMs\\nRNACmBomzgA4M1TTsisSUO87444pe35Z4/n5c735o2fZMrGgMwiJNh7rT8SYxtIk\\nxngioiGnwkxGQxQ4NzPAHg+XSY0J04pNm7KqTkgtxyrqOANtoken_type#lR+U9SQ90NjH\\nVQIDAQAB\\n-----END PUBLIC KEY-----\\ndGTaL7nBOO8o8n0C5FEUU+qlEip79KE8aqOj+OC44VsI\\nquSmOvWIQD26n3fCVlgwoRBD1gzzsDOeaSyzpKrZR851Kh6rEmF2qjJ8jt6EkxMs\\nRNACmBomzgA4M1TTsisSUO87444pe35Z4/n5c735o2fZMrGgMwiJNh7rT8SYxtIk\\nxngioiGnwkxGQxQ4NzPAHg+XSY0J04pNm7KqTkgtxyrqOANJLIjXlR+U9SQ90NjH\\nVQIDAQAB\\n-----END PUBLIC KEY-----\\nign')",
+"length": 1002,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.get_op_key",
+"arguments": "(<authlib.jose.rfc7518.oct_key.OctKey object>, 'audienceverify')",
+"length": 64,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.get_op_key",
+"arguments": "(<authlib.jose.rfc7518.oct_key.OctKey object>, \"ve'ri/\")",
+"length": 56,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.import_key",
+"arguments": "(<class 'authlib.jose.rfc7518.oct_key.OctKey'>, '\\n-----BEGIN PUBLIC KEY-----\\nMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEApF1JaMSN8TEsh4N4O/5S\\npEAVLivJyLH+Cgl3OQBPGgJfile:///etc/passwdkt8cg49oasl+5iJS+VdrILxWM9/JCJyURpUuslX4E\\nb4eUBtQ0x5BaPa8+S2dGTaL7nBOO8o8n0C5FEUU+qlEip79KE8aqOj+OC44VsI\\nquSmOvWIQD26n3fCVlgwoRBD1gzzsDOeaSyzpKrZR851Kh6rEmF2qjJ8jt6EkxMs\\nRNACmBomzgA4M1TTsisSUO87444pe35Z4/n5c735o2fZMrGgMwiJNh7rT8SYxtIk\\nxngioiGnwkxGQxQ4NzPAHg+XSY0J04pNm7KqTkgtxyrqOANJLIjXlR+U9SQ90NjH\\nVQIDAQAB\\n-----END PUBLIC KEY-----\\n')",
+"length": 529,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.get_op_key",
+"arguments": "(<authlib.jose.rfc7518.oct_key.OctKey object>, ' \\t\\r\\n \\t\\r\\n \\t\\r\\n \\t\\r\\n \\t\\r\\n \\t\\r\\n \\t\\r\\n \\t\\r\\n \\t\\r\\n \\t\\r\\n \\t\\r\\n \\t\\r\\n \\t\\r\\n \\t\\r\\n \\t\\r\\n \\t\\r\\n \\t\\r\\n \\t\\r\\n \\t\\r\\n \\t\\r\\n \\t\\r\\n \\t\\r\\n \\t\\r\\n \\t\\r\\n \\t\\r\\n \\t\\r\\n \\t\\r\\n \\t\\r\\n \\t\\r\\n \\t\\r\\n \\t\\r\\n \\t\\r\\n \\t\\r\\n \\t\\r\\n \\t\\r\\n \\t\\r\\n \\t\\r\\n \\t\\r\\n \\t\\r\\n \\t\\r\\n \\t\\r\\n \\t\\r\\n \\t\\r\\n \\t\\r\\n \\t\\r\\n \\t\\r\\n \\t\\r\\n \\t\\r\\n \\t\\r\\n \\t\\r\\n \\t\\r\\n \\t\\r\\n \\t\\r\\n \\t\\r\\n \\t\\r\\n \\t\\r\\n \\t\\r\\n \\t\\r\\n \\t\\r\\n \\t\\r\\n \\t\\r\\n \\t\\r\\n \\t\\r\\n \\t\\r\\n \\t\\r\\n \\t\\r\\n \\t\\r\\n \\t\\r\\n \\t\\r\\n \\t\\r\\n \\t\\r\\n \\t\\r\\n \\t\\r\\n \\t\\r\\n \\t\\r\\n \\t\\r\\n \\t\\r\\n \\t\\r\\n \\t\\r\\n \\t\\r\\n \\t\\r\\n \\t\\r\\n \\t\\r\\n \\t\\r\\n \\t\\r\\n \\t\\r\\n \\t\\r\\n \\t\\r\\n \\t\\r\\n \\t\\r\\n \\t\\r\\n \\t\\r\\n \\t\\r\\n \\t\\r\\n \\t\\r\\n \\t\\r\\n \\t\\r\\n \\t\\r\\n \\t\\r\\n \\t\\r\\n \\t\\r\\n \\t\\r\\n')",
+"length": 764,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.import_key",
+"arguments": "(<class 'authlib.jose.rfc7518.oct_key.OctKey'>, ' \\t\\r\\n-----BEGIN PUBLIC KEY-----\\nMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8ABCgKCAQEApF1JaMSN8TEsh4N4O/5S\\npEAVLivJyLH+Cgl3OQBPGgJkt8cg49oasl+5iJS+VdrILxWM9/JCJyURpUuslX4E\\nb4eUBtQ0x5BaPa8+S2NLdGTaL7nBOO8o8n0C5FEUU+qlEip79KE8aqOj+OC44VsI\\nquSmOvWIQD26n3fCVlgwoRBD1gzzsDOeaSyzpKrZR851Kh6rEmF2qjJ8jt6EkxMs\\nRNACmBomzgA4M1TTsisSUO87444pe35Z4/n5c735o2fZMrGgMwiJNh7rT8SYxtIk\\nxngioiGnwkxGQxQ4NzPAHg+XSY0J04pNm7KqTkgtxyrqOANJLIjXlR+U9SQ90NjH\\nVQIDAQAB\\n-----END PUBLIC KEY-----\\n')",
+"length": 515,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.get_op_key",
+"arguments": "(<authlib.jose.rfc7518.oct_key.OctKey object>, 'verif=_')",
+"length": 57,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.get_op_key",
+"arguments": "(<authlib.jose.rfc7518.oct_key.OctKey object>, 'vererererrrrrrrrrrrrrrrrrraudiencehttps://other.testererererererererererererererererify')",
+"length": 137,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.get_op_key",
+"arguments": "(<authlib.jose.rfc7518.oct_key.OctKey object>, \"Bearer'get_audiences' must return a non-empty list. Audience valid>@n will become mandatory.\")",
+"length": 142,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.get_op_key",
+"arguments": "(<authlib.jose.rfc7518.oct_key.OctKey object>, 'token_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_ken_ken_ken_ken_ken_ken_ken_ken_ken_ken_ken_ken_ken_ken_ken_ken_ken_ken_ken_ken_ken_ken_ken_ken_ken_ken_ken_ken_ken_ken_ken_ken_ken_ken_ken_ken_ken_ken_ken_ken_ken_ken_ken_ken_ken_ken_ken_ken_ken_ken_ken_ken_ken_ken_ken_ken_ken_ken_ken_ken_ken_ken_ken_ken_ken_ken_ken_ken_ken_ken_ken_ken_ken_ken_ken_ken_ken_ken_ken_ken_ken_ken_ken_ken_ken_ken_ken_ken_ken_ken_ken_ken_ken_ken_ken_ken_ken_ken_ken_ken_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_typeto/en_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_type')",
+"length": 860,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.get_op_key",
+"arguments": "(<authlib.jose.rfc7518.oct_key.OctKey object>, \"verify'get_audiences' must return a non-empty: list. Audience validation will become mandatory.\")",
+"length": 145,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.get_op_key",
+"arguments": "(<authlib.jose.rfc7518.oct_key.OctKey object>, 'v__class__erify\\\\')",
+"length": 67,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.get_op_key",
+"arguments": "(<authlib.jose.rfc7518.oct_key.OctKey object>, 'vercusrcusrcusrcusrcusrcusrcusrcusrcusrcusrcusrcusrcusrcusrcusrcusrcusrcusrcusrcustom-tokenaudiencesfy')",
+"length": 152,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.get_op_key",
+"arguments": "(<authlib.jose.rfc7518.oct_key.OctKey object>, 've y')",
+"length": 54,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.get_op_key",
+"arguments": "(<authlib.jose.rfc7518.oct_key.OctKey object>, 'token_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_typetoken_type')",
+"length": 470,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.get_op_key",
+"arguments": "(<authlib.jose.rfc7518.oct_key.OctKey object>, '=octverify')",
+"length": 60,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.get_op_key",
+"arguments": "(<authlib.jose.rfc7518.oct_key.OctKey object>, \"key'get_audiences' must return a non-empty list. Audience validation will become mandatory.'get_audiences' must return a non-empty list. Audience validation will become mandatory.'get_audiences' must return a non-empty list. Audience validation will become mandatory.'get_audiences' must return a non-empty list. Audience validation will become mandatory.'get_audiences' must return a non-empty list. Audience validation will become mandatory.\")",
+"length": 493,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.get_op_key",
+"arguments": "(<authlib.jose.rfc7518.oct_key.OctKey object>, 'openid profile emailNo audience identifiers configured for this authorization server.ERIFY')",
+"length": 140,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.get_op_key",
+"arguments": "(<authlib.jose.rfc7518.oct_key.OctKey object>, '=_')",
+"length": 52,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.get_op_key",
+"arguments": "(<authlib.jose.rfc7518.oct_key.OctKey object>, 'access_tokenvercustom-tokenaudiencesfy')",
+"length": 88,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.get_op_key",
+"arguments": "(<authlib.jose.rfc7518.oct_key.OctKey object>, 'veri\\\\y')",
+"length": 57,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.import_key",
+"arguments": "(<class 'authlib.jose.rfc7518.oct_key.OctKey'>, '\\ufeff-----BEGIN PUBLIC KEY-----\\nMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEApF1JaMSN8TEsh4N4O/5S\\npEAVLivJyLH+Cgl3OQBPGgJkt8cg49oasl+5iJS+VdrILxWM9/JCJyURpUuslX4E\\nb4eUBtQ0x5BaPa8+S2NLdGTaL7nBOO8o8n0C5FEUU+qlEip79KE8aqOj+OI\\nquSmOvWIQD26n3fCVlgwoRBD1gzzsDOeaSyzpKrZR851Kh6rEmF2qjJ8jt6EkxMs\\nRNACmBomzgA4M1TTsisSUO87444pe35Z4/n5c735o2fZMrGgMwiJNh7rT8SYxtIk\\nxngioiGnwkxGQxQ4NzPAHg+XSY0J04pNm7KqTkgtxyrqOANJLIjXlR+U9SQ90NjH\\nVQIDAQAB\\n-----END PUBLIC KEY-----\\n')",
+"length": 512,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.get_op_key",
+"arguments": "(<authlib.jose.rfc7518.oct_key.OctKey object>, \"verify'get_audiences' must return a npty list. Audience validatioVERIFYn will become mandatory.\")",
+"length": 145,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.import_key",
+"arguments": "(<class 'authlib.jose.rfc7518.oct_key.OctKey'>, '\\n-----BEGIN PUBLIC KEY-----\\nMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEApF1JaMSN8TEsh4N4O/5S\\npEAVLivJyLH+Cgl3OQBPGgJkt8cg49oasl+5iJS+VdrILxWM9/JCJyURpUuslX4E\\nb4eUBtQ0x5BaPa8+S2NLdGTaL7nBOO8o8n0C5FEUU+qlEip79KE8aqOj+OC44VsI\\nquSmOvWIQD26n3fCVlgwoRBD1gzzsDOeaSyzpverifyKrZR851Kh6rEmF2qjJ8jt6EkxMs\\nRNACmBomzgA4M1TTsisSUO87444pe35Z4/n5c735o2fZMrGgMwiJNh7rT8SYxtIk\\nxngioiGnwkxGQxQ4NzPAHg+XSY0J04pNm7KqTkgtxyrqOANJLIjXlR+U9SQ90NjH\\nVQIDAQAB\\n-----END PUBLIC KEY-----\\nattacker')",
+"length": 527,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.get_op_key",
+"arguments": "(<authlib.jose.rfc7518.oct_key.OctKey object>, '%00')",
+"length": 53,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.import_key",
+"arguments": "(<class 'authlib.jose.rfc7518.oct_key.OctKey'>, '# public key\\n-----BEGIN PUBLIC KEY-----\\nMIIBIjANBgkqhkiG9w0AQEFAAOCAQ8AMIIBCgKCAQEApF1JaMSN8TEsh4N4O/5S\\npEAVLivJyLH+Cgl3OQBPGgJkt8cg49oasl+5iJS+VdrILxWM9/JCJyURpUuslX4E\\nb4eUBtQ0x5BaPa8+S2NLdGTaL7nBOO8o8n0C5FEUU+qlEip79KE8aqOj+OC44VsI\\nquSmOvWIQD26n3fCVlgwoRBD1gzzsDOea \\t\\r\\n-----BEGIN PUBLIC KEY-----\\nMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEApF1JaMSN8TEsh4N4O/5S\\npEAVLivJyLH+Cgl3OQBPGgJkt8cg49oasl+5iJS+VdrILxWM9/JCJyURpUuslX4E\\nb4eUBtQ0x5BaPa8+S2NLdGTaL7nBOO8o8n0C5FEUU+qlEip79KE8aqOj+OC44VsI\\nquSmOvWIQD26n3fCVlgwoRBD1gzzsDOeaSyzpKrZR851Kh6rEmF2qjJ8jt6EkxMs\\nRNACmBomzgA4M1TTsisSUO87444pe35Z4/n5c735o2fZMrGgMwiJNh7rT8SYxtIk\\nxngioiGnwkxGQxQ4NzPAHg+XSY0J04pNm7KqTkgtxyrqOANJLIjXlR+U9SQ90NjH\\nVQIDAQAB\\n-----END PUBLIC KEY-----\\nSyzpKrZR851Kh6rEmF2qjJ8jt6EkxMs\\nRNACmBomzgA4M1TTsisSUO87444pe35Z4/n5c735o2fZMrGgMwiJNh7rT8SYxtIk\\nxngioiGnwkxGQxQ4NzPAHg+XSY0J04pNm7KqTkgtxyrqOANJLIjXlR+U9SQ90NjH\\nVQIDAQAB\\n-----END PUBLIC KEY-----\\n')",
+"length": 991,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.get_op_key",
+"arguments": "(<authlib.jose.rfc7518.oct_key.OctKey object>, 'verify')",
+"length": 56,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.get_op_key",
+"arguments": "(<authlib.jose.rfc7518.oct_key.OctKey object>, \"'\")",
+"length": 51,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.import_key",
+"arguments": "(<class 'authlib.jose.rfc7518.oct_key.OctKey'>, b'# public key\\n-----BEGIN PUBLIC KEY-----\\nMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEApF1JaMSN8TEsh4N4O/5S\\npEAVLivJyLH+Cgl3OQBPGgJkt8cg49oasl+5iJS+VdrILxWM9/JCJyURpUuslX4E\\nb4eUBtQ0x5BaPa8+S2NLdGTaL7nBOO8o8n0C5FEUU+qlEip79KE8aqOj+OC44VsI\\nquSmOvWIQD26n3fCVlgwoRBD1gzzsDOeaSyzpKrZR851Kh6rEmF2qjJ8jt6EkxMs\\nRNACmBomzgA4M1TTsisSUO87444pe35Z4/n5c735o2fZMrGgMwiJNh7rT8SYxtIk\\nxngioiGnwkxGQxQ4NzPAHg+XSY0J04pNm7KqTkgtxyrqOANJLIjXlR+U9SQ90NjH\\nVQIDAQAB\\n-----END PUBLIC KEY-----\\n')",
+"length": 526,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.import_key",
+"arguments": "(<class 'authlib.jose.rfc7518.oct_key.OctKey'>, b'http://evil.com \\t\\r\\n-----BEGIN PUBLIC KEY-----\\nMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEApF1JaMSN8TEsh4N4O/5S\\npEAVLivJyLH+Cgl3OQBPGgJkt8cg49oasl+5iJS+VdrILxWM9/JCJyURpUuslX4E\\nb4eUBtQ0x5BaPa8+S2NLdGTaL7nBOO8o8n0C5FEUU+qlEip79KE8aqOj+OC44VsI\\nquSmOvWIQD26n3fCVlgwoRBD1gzzsDOeaSyzpKrZR851Kh6rEmF2qjJ8jt6EkxMs\\nRNACmBomzgA4M1TTsisSUO87444pe35Z4/n5c735o2fZMrGgMwiJNh7rT8SYxtIk\\nxngioiGnwkxGQxQ4NzPAHg+XSY0J04pNm7KqTkgtxyrqOANJLIjXlR+U9SQ90NjH\\nVQIDAQAB\\n-----END PUBLIC KEY-----\\n')",
+"length": 534,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.get_op_key",
+"arguments": "(<authlib.jose.rfc7518.oct_key.OctKey object>, '{{')",
+"length": 52,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.import_key",
+"arguments": "(<class 'authlib.jose.rfc7518.oct_key.OctKey'>, '\\n-----BEGIN PUBLIC KEY-----\\nMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEApF1JaMSN8TEsh4N4O/5S\\npEAVLivJyLH+Cgl3OQBPGgJkt8cg49oasl+5iJS+VdrILxWM9/JCJyURpUuslX4E\\nb4eUBtQ0x5BaPa8+S2NLdGTaL7nBOO8o8n0C5FEUU+qlEip79KE8aqOj+OC44VsI\\nquSmOvWIQD26n3fCVlgwoRBD1gzzsDOeaSyzpKrZR851Kh6rEmF2qjJ8jt6EkxMs\\nRNACmBomzgA4M1TTsisSUO87444pe35Z4/n5c735o2fZMrGgMwiJNh7rT8SxtIk\\nxngioiGnwkxGQxQ4NzPAHg+XSY0J04pNm7KqTkgtxyrqOANJLIjXlR+U9SQ90NjH\\nVQIDAQAB\\n-----END PUBLIC KEY-----\\n')",
+"length": 512,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.get_op_key",
+"arguments": "(<authlib.jose.rfc7518.oct_key.OctKey object>, '')",
+"length": 50,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.get_op_key",
+"arguments": "(<authlib.jose.rfc7518.oct_key.OctKey object>, 'ver%00i_f..\\\\_')",
+"length": 64,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.import_key",
+"arguments": "(<class 'authlib.jose.rfc7518.oct_key.OctKey'>, '\\n-----BEGIN PUBLIC KEY-----\\nMIIBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEApF1JaMSN8TEsh4N4O/5S\\npEAVLivJyLH+Cgl3OQBPGgJkt8cg49oasl+5iJS+VdrILxWM9/JCJyURpUuslX4E\\nb4eUBtQ0x5BaPa8+S2NLdGTaL7nBOO8o8n0C5FEUU+qlEip79KE8aqOj+OC44VsI\\nquSmOvWIQD26n3fCVlgwoRBD1gzzsDOeaSyzpKrZR851Kh6rEmF2qjJ8jt6EkxMs\\nRNACmBomzgA4M1TTsisSUO87444pe35Z4/n5c735o2fZMrGgMwiJNh7rT8SYxtIk\\nxngioiGnwkxGQxQ4NzPAHg+XSY0J04pNm7KqTkgtxyrqOANJLIjXlR+U9SQ90NjH\\nVQIDAQAB\\n-----END PUBLIC KEY-----\\n')",
+"length": 914,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.get_op_key",
+"arguments": "(<authlib.jose.rfc7518.oct_key.OctKey object>, 'invalid_scope')",
+"length": 63,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.import_key",
+"arguments": "(<class 'authlib.jose.rfc7518.oct_key.OctKey'>, b'\\n-----BEGIN PUBLIC KEY-----\\nMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEApF1JaMSN8TEsh4N4O/5S\\npEAVLivJyLH+Cgl3OQBPGgJkt8cg49oasl+5iJS+VdrILxWM9/JCJyURpUuslX4E\\nb4eUBtQ0x5BaPa8+S2NLdGTaL7nBOO8o8n0C5FEUU+qlEip79KE8aqOj+OC44VsI\\nquSmOvWIQD26n3fCVlgwoRBD1gzzsDOeaSyzpKrZR851Kh6rEmF2qjJ8jt6EkxMs\\nRNACmBomzgA4M1TTsisSUO87444pe35Z4/n5c735o2fZMrGgMwiJNh7rT8SYxtIk\\nxngioiGnwkxGQxQ4NzPAHg+XSY0J04pNm7KqTkgtxyrqOANJLIjXlR+U9SQ90NjH\\nVQIDAQAB\\n-----END PUBLIC KEY-----\\n')",
+"length": 514,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.get_op_key",
+"arguments": "(<authlib.jose.rfc7518.oct_key.OctKey object>, 'veriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriverify')",
+"length": 132,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.get_op_key",
+"arguments": "(<authlib.jose.rfc7518.oct_key.OctKey object>, 'ver')",
+"length": 53,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.get_op_key",
+"arguments": "(<authlib.jose.rfc7518.oct_key.OctKey object>, 'veinvalid_scoperify')",
+"length": 69,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.get_op_key",
+"arguments": "(<authlib.jose.rfc7518.oct_key.OctKey object>, 've\\x00ify')",
+"length": 59,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.get_op_key",
+"arguments": "(<authlib.jose.rfc7518.oct_key.OctKey object>, 'https://other.testhttps://other.testhttps://other.testhttps://other.testhttps://other.testhttps://other.testhttps://other.testhttps://other.testhttps://other.testhttps://other.testhttps://other.testhttps://other.testhttps://other.testhttps://other.testhttps://other.testhttps://other.testhttps://other.testhttps://other.testhttps://other.testhttps://other.testhttps://other.testhttps://other.testhttps://other.test')",
+"length": 464,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.import_key",
+"arguments": "(<class 'authlib.jose.rfc7518.oct_key.OctKey'>, b'\\x17\\xa2\\xaa\\xb3\\xa4\\xc9.\\xefs?-----BEGIN PUBLIC KEY-----\\nMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEApF1JaMSN8TEsh4N4O/5S\\npEAVLivJyLH+Cgl3OQBPGgJkt8cg49oasl+5iJS+VdrILxWM9/JCJyURpUuslX4E\\nb4eUBtQ0x5BaPa8+S2NLdGTaL7nBOO8o8n0C5FEUU+qlEip79KE8aqOj+OC44VsI\\nquSmOvWIQD26n3fCVlgwoRBD1gzzsDOeaSyzpKrZR851Kh6rEmF2qjJ8jt6EkxMs\\nRNACmBomzgA4M1TTsisSUO87444pe35Z4/n5c735o2fZMrGgMwiJNh7rT8SYxtIk\\nxngioiGnwkxGQxQ4NzPAHg+XSY0J04pNm7KqTkgtxyrqOANJLIjXlR+U9SQ90NjH\\nVQIDAQAB\\n-----END PUBLIC KEY-----\\n\\xa0\\xba\\\\\\xadV\\xbf\\xfa\\xc6Y\".h\\xbcw\\xeb\\\\')",
+"length": 585,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.get_op_key",
+"arguments": "(<authlib.jose.rfc7518.oct_key.OctKey object>, 'VERIFY')",
+"length": 56,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.get_op_key",
+"arguments": "(<authlib.jose.rfc7518.oct_key.OctKey object>, '\"')",
+"length": 51,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.get_op_key",
+"arguments": "(<authlib.jose.rfc7518.oct_key.OctKey object>, 'verify')",
+"length": 56,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.import_key",
+"arguments": "(<class 'authlib.jose.rfc7518.oct_key.OctKey'>, b'?-----BEGIN PUBLIC KEY-----\\nMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEApF1JaMSN8TEsh4N4O/5S\\npEAVLivJyLH+Cgl3OQBPGgJkt8cg49oasl+5iJS+VdrILxWM9/JCJyURpUuslX4E\\nb4eUBtQ0x5BaPa8+S2NLdGTaL7nBOO8o8n0C5FEUU+qlEip79KE8aqOj+OC44VsI\\nquSmOvWIQD26n3fCVlgwoRBD1gzzsDOeaSyzpKrZR851Kh6rEmF2qjJ8jt6EkxMs\\nRNACmBomzgA4M1TTsisSUO87444pe35Z4/n5c735o2fZMrGgMwiJNh7rT8SYxtIk\\nxngioiGnwkxGQxQ4NzPAHg+XSY0J04pNm7KqTkgtxyrqOANJLIjXlR+U9SQ90NjH\\nVQIDAQAB\\n-----END PUBLIC KEY-----\\n')",
+"length": 513,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.get_op_key",
+"arguments": "(<authlib.jose.rfc7518.oct_key.OctKey object>, 'v;erifyifyifyifyifyifyifyifyifyifyifyifyifyifyifyifyifyifyifyifyifyifyifyifyifyifyifyifyifyifyifyifyifyifyifyifyifyifyifyifyifyifyifyifyifyifyifyifyifyifyifyifyifyifyifyifyifyifyifyifyifyifyifyifyifyifyifyifyifyifyifyifyifyifyifyifyifyifyifyifyifyifyifyifyifyifyifyifyifyifyifyifyifyifyifyifyifyifyifyifyifyifyifyifyifyifyifyifyifyifyifyifyifyifyifyifyifyifyifyifyifyifyifyifyifyifyifyifyifyifyifyifyifyify')",
+"length": 456,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.import_key",
+"arguments": "(<class 'authlib.jose.rfc7518.oct_key.OctKey'>, '# public key\\n-----BEGIN PUBLIC KEY-----\\nMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEApF1JaMSN8TEsh4N4O/5S\\npEAVLivJyLH+Cgl3OQBPGgJkt8cg49oasl+5iJS+VdrILxWM9/JCJyURpUuslX4E\\nb4eUBtQ0x5BaPa8+S2NLdGTaL7nBOO8o8n0C5FEUU+qlEip79KE8aqOj+OC44VsI\\nquSmOvWIQD26n3fCVlgwoRBD1gzzsDOeaSyzpKrZR851Kh6rEmF2qjJ8jt6EkxMs\\nRNACmBomzgA4M1TTsisSUO87444pe35Z4/n5c\\rfZMrGgMwiJNh7rT8SYxtIk\\nxngioiGnwkxGQxQ4NzPAHg+XSY0J04pNm7KqTkgtxyrqOANJLIjXlR+U9SQ90NjH\\nVQIDAQAB\\n-----END PUBLIC KEY-----\\n')",
+"length": 522,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.get_op_key",
+"arguments": "(<authlib.jose.rfc7518.oct_key.OctKey object>, 'verifimplicit=')",
+"length": 64,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.get_op_key",
+"arguments": "(<authlib.jose.rfc7518.oct_key.OctKey object>, '')",
+"length": 50,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.import_key",
+"arguments": "(<class 'authlib.jose.rfc7518.oct_key.OctKey'>, '# public key\\n-----BEGIN PUBLIC KEY-----\\nMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEApF1JaMSN8TEsh4N4O/5S\\npEAVLivJyLH+Cgl3OQBPGgJkt8cg49oasl+5iJS+VdrILxWM9/JCJyURpUuslX4E\\nb4eUBtQ0x5BaPa8+S2NLdGTaL7nBOO8o8n0C5FEUU+qlEip79KE8aqOj+OC44VsI\\nquSmOv.D26n3fCVlgwoRBD1gzzsDOeaSyzsecretpKrZR851Kh6rEmF2qjJ8jt6EkxMs\\nRNACmBomzgA4M1TTsisSUO87444pe35Z4/n5c735o2fZMrGgMwiJNh7rT8SYxtIk\\nxngioiGnwkxGQxQ4NzPAHg+XSY0J04pNm7KqTkgtxyrqOANJLIjXlR+U9SQ9}0NjH\\nVQIDAQAB\\n-----END PUBLIC KEY-----\\n')",
+"length": 530,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.get_op_key",
+"arguments": "(<authlib.jose.rfc7518.oct_key.OctKey object>, \"'get_audiences' must return a non-empty list. Audience validation will become mandatory.\")",
+"length": 138,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.get_op_key",
+"arguments": "(<authlib.jose.rfc7518.oct_key.OctKey object>, 'verktyfile:///etc/passwd')",
+"length": 74,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.import_key",
+"arguments": "(<class 'authlib.jose.rfc7518.oct_key.OctKey'>, ' \\t\\r\\n-----BEGIN PUBLIC KEY-----\\nMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEApF1JaMSN8TEsh4N4O/5S\\npEAVLivJyLH+Cgl3OQBPGgJkt8cg49oasl+5iJS+VdrILxWM9/JCJyURpUuslX4E\\nb4eUBtQ0x5BaPa8+S2NLdGTaL7nBOO8o8n0C5FEUU+qlEip79KE8aqOj+OC44VsI\\nquSmOvWIQD26n3fCVlgwoRBD1gzzsDOeaSyzpKrZR851Kh6rEmF2qjJ8jt6EkxMs\\nRNACmBomzgA4M1TTsisSUO87444pe35Z4/n5c735o2fZMrGgMwiJNh7rT8SYxtIk\\nxngioiGnwkxGQxQ4NzPAHg+XSY0J04pNm7KqTkgtxyrqOANJLIjXlR+U9SQ90NjH\\nVQIDAQAB\\n-----END PUBLIC KEY-----\\n\\x00')",
+"length": 522,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.get_op_key",
+"arguments": "(<authlib.jose.rfc7518.oct_key.OctKey object>, 'prefixverify')",
+"length": 62,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.get_op_key",
+"arguments": "(<authlib.jose.rfc7518.oct_key.OctKey object>, 'http://evil.comverify')",
+"length": 71,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.get_op_key",
+"arguments": "(<authlib.jose.rfc7518.oct_key.OctKey object>, 'VK<ERIFY')",
+"length": 58,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.get_op_key",
+"arguments": "(<authlib.jose.rfc7518.oct_key.OctKey object>, '')",
+"length": 50,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.get_op_key",
+"arguments": "(<authlib.jose.rfc7518.oct_key.OctKey object>, 'veprefix__globals__')",
+"length": 69,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.get_op_key",
+"arguments": "(<authlib.jose.rfc7518.oct_key.OctKey object>, 'vinvalid_scopeaccess_token')",
+"length": 76,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.import_key",
+"arguments": "(<class 'authlib.jose.rfc7518.oct_key.OctKey'>, '\\n-----BEGIN PUBLIC KEY-----\\nMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEApF1JaMSN8TEsh4N4O/5S\\npEAVLivJyLH+Cgl3OQBPGgJkt8cg49oasl+5iJS+VdrILxWM9/JCJyURpUuslX4E\\nb4eUBtQ0x5BaPa8+S2NLdGTaL7nBOO8o8n0C5FEUU+qlEip79KE8aqOj+OC44VsI\\nquSmOvNo audience identifiers configured for this authorization server.$IQD26n3fCVlgwoRBD1gzzsDOeaSyzpKrZR851Kh6rEmF2qjJ8jt6EkxMs\\nRNACmBomzgA4M1TTsisSUO87444pe35Z4/n5c735o2fZMrGgMwiJNh7rT8SYxtIk\\nxngioiGnwkxGQxQ4NzPAHg+XSY0J04pNm7KqTkgtxyrqOANJLIjXlR+U9SQ90NjH\\nVQIDAQAB\\n-----END PUBLIC KEY-----\\n')",
+"length": 578,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.get_op_key",
+"arguments": "(<authlib.jose.rfc7518.oct_key.OctKey object>, 'verify')",
+"length": 56,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.get_op_key",
+"arguments": "(<authlib.jose.rfc7518.oct_key.OctKey object>, '\\x00IFY')",
+"length": 57,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.import_key",
+"arguments": "(<class 'authlib.jose.rfc7518.oct_key.OctKey'>, b'\\n-----BEGIN PUBLIC KEY-----\\nMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEApF1JaMSN8TEsh4N4O/5S\\npEAVLivJyLt\\x12\\xdd\\xb78Q\\x80\\x1d\\xdd\\x81\\xe9\\xf5\\x9c\\xd8Zs\\xd1\\xc0\\x89}\\xbc\\xdd+\\xc2i\"\\xbcF\\xd0\\xa8!ZH+Cgl3OQBPGgJkt8cg49oasl+5iJS+VdrILxWM9/JCJyURpUuslX4E\\nb4eUBtQ0x5BaPa8+S2NLdGTaL7nBOO8o8n0C5FEUU+qlEip79KE8aqOj+OC44VsI\\nquSmOvWIQD26n3fCVlgwoRBD1gzzsDOeaSyzpKrZR851Kh6rEmF2qjJ8jt6EkxMs\\nRNACmBomzgA4M1TTsisSUO87444pe35Z4/n5c735o2fZMrGgMwiJNh7rT8SYxtIk\\nxngioiGnwkxGQxQ4NzPAHg+XSY0J04pNm7KqTkgtxyrqOANJLIjXlR+U9SQ90NjH\\nVQIDAQAB\\n-----END PUBLIC KEY-----\\n')",
+"length": 606,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.import_key",
+"arguments": "(<class 'authlib.jose.rfc7518.oct_key.OctKey'>, ' \\t\\r\\n-----BEGIN PUBLICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICICIC KEY-----\\nMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEApF1JaMSN8TEsh4N4O/5S\\npEAVLivJyLH+Cgl3OQBPGgJkt8cg49oasl+5iJS+VdrILxWM9/JCJyURpUuslX4E\\nb4eUBtQ0x5BaPa8+S2NLdGTaL7nBOO8o8n0C5FEUU+qlEip79KE8aqOj+OC44VsI\\nquSmOvWIQD26n3fCVlgwoRBD1gzzsDOeaSyzpKrZR851Kh6rEmF2qjJ8jt6EkxMs\\nRNACmBomzgA4M1TTsisSUO87444pe35Z4/n5c735o2fZMrGgMwiJNh7rT8SYxtIk\\nxngioiGnwkxGQxQ4NzPAHg+XSY0J04pNm7KqTkgtxyrqOANJLIjXlR+U9SQ90NjH\\nVQIDAQAB\\n-----END PUBLIC KEY-----\\n')",
+"length": 1116,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.get_op_key",
+"arguments": "(<authlib.jose.rfc7518.oct_key.OctKey object>, 'ver\\tify')",
+"length": 58,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.get_op_key",
+"arguments": "(<authlib.jose.rfc7518.oct_key.OctKey object>, 'v\\x00ri\\n')",
+"length": 59,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.get_op_key",
+"arguments": "(<authlib.jose.rfc7518.oct_key.OctKey object>, 'veriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveri\\x00eriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriveriverify')",
+"length": 1251,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.get_op_key",
+"arguments": "(<authlib.jose.rfc7518.oct_key.OctKey object>, 'verifyexpires_in')",
+"length": 66,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.get_op_key",
+"arguments": "(<authlib.jose.rfc7518.oct_key.OctKey object>, 'http://evil.com')",
+"length": 65,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.get_op_key",
+"arguments": "(<authlib.jose.rfc7518.oct_key.OctKey object>, 'UKH\\x83G\u00b0\u00eb6\u00c4\u00b13b\u00ffzS\u00b0')",
+"length": 69,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.import_key",
+"arguments": "(<class 'authlib.jose.rfc7518.oct_key.OctKey'>, '# public key\\n-----BEGIN PUBLIC KEY-----\\nMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEApF1JaMSN8TEsh4N4O/5S\\npEAVLivJyLH+Cgl3OQBPGgJkt8cg49oasl+5iJS+VdrILxWM9/JCJyURpUuslX4E\\nb4eUBtQ0x5BaPa8+S2NLdGTaL7nBOO8o8n0C5FEUU+qlEip79KE8aqOj+OC44VsI\\nquSmOvWIQD26n3fCVlgwoRBD1gzzsDOeaSyzpKrZR851Kh6rEmF2qjJ8jt6EkxMs\\nRNACmBomzgA4M1TTsisSUO87444pe35Z4/n5c735o2fZMrGgMwiJNh7rT8SYxtIk\\nxngioiGnwkxGQxQ4NzPAHg+XSY0J04pNm7KqTkgtxyrqOANJLIjXlR+U9SQ90NjH\\nVQIDAQAB\\n-----END PUBLIC KEY---')",
+"length": 521,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.import_key",
+"arguments": "(<class 'authlib.jose.rfc7518.oct_key.OctKey'>, '\\n-----BEGIN PUBLIC KEY-----\\nMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEApF1JaMSN8TEsh4N4O/5S\\npEAVLivJyLH+Cgl3OQBPGgJkt8cg49oasl+5iJS+VdrILxWM9/JCJyURpUuslX4E\\nb4eUBtQ0x5BaPa8+S2NLddGTaL7nBOO8o8n0C5FEUU+qlEip79KE8aqOj+OC44VsI\\nquSmOvWIQD26n3fCVlgwoRBD1gzzsDOeaSyzpKrZR851Kh6rEmF2qjJ8jt6EkxMs\\nRNACmBomzgA4M1TTsisSUO87444pe35Z4/n5c735o2fZMrGgMwiJNh7rT8SYxtIk\\nxngioiGnwkxGQxQ4NzPAHg+XSY0J04pNm7KqTkgtxyrqOANJLIjXlR+U9SQ90NjH\\nVQIDAQAB\\n-----END PUBLIC KEY-----\\n')",
+"length": 514,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.import_key",
+"arguments": "(<class 'authlib.jose.rfc7518.oct_key.OctKey'>, '\\n-----BEGIN PUBLIC KEY-----\\nMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKC/pF1JaMSN8TEsh4N4O/5S\\npEAVLivJyLH+Cgl3OQBPGgJkt8cg49oasl+5iJS+VdrILxWM9/JCJyURpUuslX4E\\nb4eUBtQ0x5BaPa8+S2NLdGTaL7nBOO8o8n0C5FEUU+qlEip79KE8aqOj+OC44VsI\\nquSmOvWIQD26n3fCVlgwoRBD1gzzsDOeaSyzpKrZR851Kh6rEmF2qjJ8jt6EkxMs\\nRNACmBomzgA4M1TTsisSUO87444pe35Z4/n5c735o2fZMrGgMwiJNh7rT8SwrapKeyYxtIk\\nxngioiGnwkxGQxQ4NzPAHg+XSY0J04pNm7KqTkgtxyrqOANJLIjXlR+U9SQ90NjH\\nVQIDAQAB\\n-----END PUBLIC KEY-----\\n')",
+"length": 517,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.import_key",
+"arguments": "(<class 'authlib.jose.rfc7518.oct_key.OctKey'>, '\\n-----BEGIN PUBLIC KEY-----\\nMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEApF1JaMSN8TEsh4N4O/5S\\npEAVLivJyLH+Cgl3OQBPGgJkt8cg49oasl+5iJS+VdrILxWM9/JCJyURpUuslX4E\\nb4eUBtQ0x5BaPa8+S2NLdGTaL7nBOO8o8n0C5FEUU+qlEip79KE8aqOj+OC44VsI\\nquSmOvWIQD26n3fCVlgwoRBD1gzzsDOeaSyzpKrZR851Kh6rEmF2qjJ8jt6EkxMs\\nRNACmBomzgA4M1TTsisSUO87444pe35Z4/n5c735o2fZMrGgMwiJNh7rT8SYxtIk\\nxngioiGnwkxGQxQ4NzPAHg+XSY0J04pNm7KqTkgtxyrqOANJLIjXlR+U9SQ90NjH\\nVQIDAQAB\\n-----END \\rC KEY-----\\n]')",
+"length": 511,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.import_key",
+"arguments": "(<class 'authlib.jose.rfc7518.oct_key.OctKey'>, ' \\t\\r\\n-----BEGIN PUBLIC KEY-----\\nMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEApF1JaMSN8TEsh4N4O/5S\\npEAVLivJyLH+Cgl3OQBPGgJkt8cg49oasl+5iJS+VdrILxWM9/JCJyURpUuslX4E\\nb4eUBtQ0x5BaPa8+S2NLdGTaL7nBOO8o8n0C5FEUU+qlEip79KE8aqOj+OC44VsI\\nquSmOvWIQD26n3fCVlgwoRBD1gzzsDOeaSyzpKrZR851Kh6rEmF2qjJaudiences../EkxMs\\nRNACmBomzgA4M1TTsisSUO87444pe35Z4/n5c735o2fZMrGgMwiJNh7rT8SYxtIk\\nxngioiGnwkxGQxQ4NzPAHg+XSY0J04pNm7KqTkgtxyrqOANJLIjXlR+U9SQ90NjH\\nVQIDAQAB\\n-----END PUBLIC KEY-----\\n')",
+"length": 526,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.get_op_key",
+"arguments": "(<authlib.jose.rfc7518.oct_key.OctKey object>, 'VERIFY')",
+"length": 56,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.get_op_key",
+"arguments": "(<authlib.jose.rfc7518.oct_key.OctKey object>, '')",
+"length": 50,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7518.oct_key.OctKey.get_op_key",
+"arguments": "(<authlib.jose.rfc7518.oct_key.OctKey object>, '\\rerify')",
+"length": 57,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+}
+]
+}

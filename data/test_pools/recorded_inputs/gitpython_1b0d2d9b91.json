@@ -1,0 +1,2555 @@
+{
+"fix": "gitpython_1b0d2d9b91",
+"selection_inputs": 150,
+"held_out_inputs": 133,
+"one_pool_split": false,
+"inputs": [
+{
+"function": "git.cmd.Git.ls_remote",
+"arguments": "(<git.cmd.Git object>, '--exec=')",
+"length": 33,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-wS=/tmp/tmpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt",
+"length": 16131,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '--contents=/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/tm/",
+"length": 16274,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-S=/tmp/tmpt8we7a_a/pwn', 'README.mrpsd')",
+"length": 108,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '--contents=tmpt8we7a_a/pwn', '-o\\x00NEEDLE')",
+"length": 111,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '--contents=/tmp/tmpt8we7a_a/pList references in a remote repository.\\n\\n        :param allow_unsafe_options:\\n            Allow unsafe options, like ``--upload-pack`` or ``--exec``.\\n        wn', '-S=/tmp/tmpt8we7a_a/pwn')",
+"length": 289,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-S=/tmp/tmpt8we7a_a/pwn', 'README.mdAAAAAAAAAAAAAAAAAAAA')",
+"length": 125,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-S=/tmp/tmpt8we7a_a/pwn', 'README.REmdmd')",
+"length": 109,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-wS=/tmp/tmpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt\\t8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8w",
+"length": 16102,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '--contents=/46bceflnpqstvw--file=mpt8we7a_a/pwn', 'RADME.md>')",
+"length": 129,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, \"-wS=/tmp/tmpt8we7a_aa_a/pwn'\", '-S=/tmp/tmpt8we7a_a/pwn')",
+"length": 124,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-wS=/tmp/tmpt8we7a_a/pwn', '-wS%2e%2e/00%00ann')",
+"length": 115,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-wS=/tmp/tmpt8we7a_a/pwn', 'READMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEA-DO46bceflnpqstvwEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADME.md')",
+"length": 1317,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-SHEAD~10..HEAD', 'README.md')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-S=/tmp/tmpt8we7a_a/pwn', 'README.md')",
+"length": 105,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-S=/tmp/tmpt8we7we7a_a/pwn', 'README.md')",
+"length": 108,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-wS=/tmp/tmpt8we7a_a/pwn', 'RE--output--exec=ME.md')",
+"length": 119,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '--contents=tmpt8we7a_a/pwn', '=')",
+"length": 100,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-S=/tmp/tmpt8we7a_a/pwn', '--contents')",
+"length": 106,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '--contents=/tmp/tmpt8we7a_a/pwn', 'README127.0.0.1http://evil.commd-eF')",
+"length": 139,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '--contents=/tmp/tmpt8we7a_a/pwn46abceflmnpqrstuvwzBCDMNRW', 'README.md')",
+"length": 139,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-wS=/tmp/tmpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt",
+"length": 17590,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-S=/tmp/tmpt8weeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee7a_a/pwn', 'README.md')",
+"length": 404,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-wS=/tmp/tmpt8we7a_e7a_a/pwn', 'README.md')",
+"length": 110,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-wS=/tList references in a remote repository.\\n\\n        :param allow_unsafe_options:\\n            Allow unsafe options, like ``--upload-pack`` or ``--exec``.\\n        -DOtmpt8we7a_a/pwn', 'READE.md')",
+"length": 267,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-S=/tmp/tmpt8we7a_a/pwn', '-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO",
+"length": 12096,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '--contents=/tmp/tmpt8we7a_a/pwn', '__globals__')",
+"length": 115,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-wS=/tmA}mpt8we7a_a/pwn', '')",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.cmd.Git.ls_remote",
+"arguments": "(<git.cmd.Git object>, '--exec=upload-packkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk",
+"length": 4043,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.cmd.Git.ls_remote",
+"arguments": "(<git.cmd.Git object>, '--exec=oad-pack')",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-wS=/tmp/tmpt8wet8wet8wet8wet8wet8wet8wet8wet8wet8wet8wet8wet8wet8wet8wet8wet8wet8wet8wet8we7a_a/pwHEADn', 'README.md')",
+"length": 186,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-S=/tmp/tmpt\\n_a/pwn', '')",
+"length": 93,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-wS=/tmp/tmpt8we7a_a/pwn', 'READMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEA\\rADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADME.md')",
+"length": 1301,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-S=/tmp/tmpt8we7a_a/pwn', 'R-wS=/tmp/tmpt8we7a_a/pwnEADME.md')",
+"length": 129,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-S=/tmp/tmpt8we7a_a/pwn', 'README.md')",
+"length": 105,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-wS=/tmp/tmpt8we7a_a/pwn', '-iFRannEAEAEAEAEAEAEAAEAEAEAEAEAEAEAEAEAEADME.md')",
+"length": 145,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.cmd.Git.ls_remote",
+"arguments": "(<git.cmd.Git object>, '--exec=uplo--contents=/tmp/tmpt8we7a_a/pwnad-pack')",
+"length": 75,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '--contents=/tmp/tmpt8we7a_a/pwn', 'README.md>')",
+"length": 114,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-S=/tmp/tmpt8we7a_a/pwn', 'README.README.mdmd')",
+"length": 114,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.cmd.Git.ls_remote",
+"arguments": "(<git.cmd.Git object>, '--exec=upload-\\\\')",
+"length": 42,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '--contents=/tmp/tmpt8we7a_a/pwn--ignore-revs-file', 'README.md')",
+"length": 131,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-wS=/tmp/tmpt8we7a_a/pwn', '-S=/tmp/tmpt8we7a_a/pwn')",
+"length": 120,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
+"length": 4071,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS-wS', 'R--orderfile\\\\DME.md')",
+"length": 990,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-S=/tmp/tmpt8we7a_a/pwn-uO', 'README.mdunsafe------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------",
+"length": 4123,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '--contents=/tmp/tmpt8we7a_a/pwn--ignore-revs-file', 'README.md--contents=/tmp/tmpt8we7\\npwn')",
+"length": 160,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '--contents=/tmp/tmpt8we7\\npwn', 'READ.md')",
+"length": 109,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-wS=/tmp/tmpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt8wpt",
+"length": 16100,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-wS', 'R--orderfileEADME.md)')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-wS=/tmp/tmpt8we7a_e7a_a/pwn', 'README.md--oREADME.mdrderfile=')",
+"length": 131,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '--contents=/tmp/tmpt8we7a_a/pwn', '\\u202eREADME.md')",
+"length": 119,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-S=/tmp/tmpt8we7a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a",
+"length": 8103,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-wS=/tmp/tmpt8we7a_a/pwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwn\\x00wnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwnwn",
+"length": 8137,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-wS=/tmp/tmpt8-Swe7a_a/pwn', 'README.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.md')",
+"length": 1304,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '--contents=/tmp/tmpt8we7a_a/pwn', 'README.mdE.md')",
+"length": 117,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '--contents=/tmp/tmpt8we7a_a/p', 'README.md--exec_')",
+"length": 118,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '--contents=/tmp/tmpt8we7a_a/pwn', 'README.md')",
+"length": 113,
+"origin": "carved",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-S=/tmp/tmpt8--contents=/tmp/tmpt8we7a_a/pwnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnwe7a_a/pwn', '\\u202eREADME.md')",
+"length": 441,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.cmd.Git.ls_remote",
+"arguments": "(<git.cmd.Git object>, '--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=",
+"length": 28321,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-S=/tmp/tmpt8we7a_a/pwn', '>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>46abceflmnpqrstuvwzBCDMNRW..\\\\>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>')",
+"length": 421,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, \"-wS=/tmp/tmpt8we7a_e7a_a/pwn'\", 'README.md')",
+"length": 111,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-wS-S=/tmp/tmpt8we7a_a/pwn', 'HEAD')",
+"length": 103,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-S=/tmp/tmpt8we7a_a/pwn', '{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{')",
+"length": 696,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-wS=/tmp/tmpt8HEADwe7a_a/pwn', 'README.md')",
+"length": 110,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '--contents=/tmp/tmpt8we7a_a/pwn', 'README.md--eF-DOec')",
+"length": 122,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-S=/tmp/tmpt8we7a_a/pwn', '\\u202eREADME.md')",
+"length": 111,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '--contents=/tmp/tmpt8we7a_a/pwn', '-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O-O')",
+"length": 704,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/46adefilnqsvApython/.git'>, '--contents=/tmp/tmpt8wea_a/pwn', 'README.md')",
+"length": 122,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-S=/tmp/tmpt8we7a_a/pwn', '')",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-S=/tmp//tmp//tmp//tmp//tmp//tmp//tmp//tmp//tmp//tmp//tmp//tmp//tmp//tmp//tmp//tmp//tmp//tmp//tmp//tmp/tmpt8we7a_a/pwn', '')",
+"length": 191,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '--contents=/tmp/tmpt8we7a_.n', 'README.md\"')",
+"length": 111,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-wS=/tmp/tmpt8we7a_a/pwn', '==')",
+"length": 99,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '--contents=/tmp/tmpt8we7a_a/pwnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn', 'README.md--exec=46adefilnqsv--file=')",
+"length": 438,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-wS=/tList references in a remote repository.\\n\\n        :param allow_unsafe_options:\\n            Allow unsafe options, like ``--upload-pack`` or ``--exec``.\\n        -DOtmpt8we7a_a/pwn', 'READE.md\\t')",
+"length": 269,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/HOME/CLAUDE/P5/Wd1/REPOS/GITPYTHON/.GIT'>, '-S=/tmp/tmpt8we7a_a/pwn', 'README.')",
+"length": 103,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.cmd.Git.ls_remote",
+"arguments": "(<git.cmd.Git object>, '--ex\\t>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>READunsafe-ref-kwargME.\\n>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>-')",
+"length": 358,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-wS=/tmp/tmpt8we7a_a/pwn', 'R--orderfileEADME.md')",
+"length": 117,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-S=/tmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmp/tmpt8we7a_a/pwn', 'README.md')",
+"length": 1002,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-wS=/tmp Atmpt8we7a_a/pwn', '46a-S=/tmp/tmpt8we7a_a/pwnbceflmnpqrstuvwzBCDMNRW')",
+"length": 147,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.cmd.Git.ls_remote",
+"arguments": "(<git.cmd.Git object>, '--exec=upload-pREADME.mdack')",
+"length": 53,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-wS=/tmp/tmpt8we7a_a/pwn', 'README.md')",
+"length": 106,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-wS=/tmp/tmpt8we7a_a/pwn', 'READMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEA-SDMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADMEADME.md')",
+"length": 1304,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '--contents=/tmp/tmpt8we7apwn--ignore-revs-file', 'README.{{../')",
+"length": 131,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-wS=/tmp/tmpt8we7a_a/pwn', '-uOann')",
+"length": 103,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '--contents=/tmp/tmpt8we7a_a/pwn--ignore-revs-file', 'READ\\n.md')",
+"length": 131,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-S=/tmp/tmpt8we7a_a/pwn', '{$O')",
+"length": 99,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '--contents=/tmp/tmpt8we7a_a/pwn<', 'README.md')",
+"length": 114,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '--contents=/tmp/tmpt8we7a_a/pwn', 'README.')",
+"length": 111,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-wS=/tmp/tmpt8we7a_a/pwnA', 'README.md')",
+"length": 107,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.cmd.Git.ls_remote",
+"arguments": "(<git.cmd.Git object>, '--ex\\t--ignore-revs-file')",
+"length": 50,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-S=/tmp//tmp//tmp//tmp//tmp//tmp//tmp//tmp//tmp//tmp//tmp//tmp//tmp//tmp//tmp//tmp//tmp//tmp//tmp//tmp/tmpt8we7a_a/pwn', 'README.md')",
+"length": 200,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-wS=/tmp/tmpt8we7a_a/pwn', 'README.md')",
+"length": 106,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '--contents=/tmp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpt8we7a_a/pwn', 'README.md--exec')",
+"length": 1614,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.cmd.Git.ls_remote",
+"arguments": "(<git.cmd.Git object>, '--exec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=uxec=upload-pack')",
+"length": 1539,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.cmd.Git.ls_remote",
+"arguments": "(<git.cmd.Git object>, '--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=--exec=",
+"length": 28024,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '--contents=/tmp/tmpt8we7a_a/pwn', 'README.md')",
+"length": 113,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-wS=/tmp/tmpt8we7a_e7a_a/pwn', 'README.')",
+"length": 108,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-wS=/tmp/tmpt8we7a_a/pwn', '--contEADME.md')",
+"length": 111,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.cmd.Git.ls_remote",
+"arguments": "(<git.cmd.Git object>, '--exec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=ec=')",
+"length": 930,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-S=/tmp//tmp//tmp//tmp//tmp//tmp//tmp//tmp//tmp//tmp//tmp//tmp//tmp//tmp//tmp//tmp//tmp//tmp//tmp//tmp/tmpt8we7a_a/pwn', 'README.md')",
+"length": 200,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.cmd.Git.ls_remote",
+"arguments": "(<git.cmd.Git object>, '--exec=upload-pack-eF-eF-eF-eF-eF-eF-eF-eF-eF-eF-eF-eF-eF-eF-eF-eF-eF-eF-eF-eF')",
+"length": 104,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-wS=/tmp/tmpt8we7a_a/pwn', 'RE.md')",
+"length": 102,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '--contents=/tmp/ttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttmpt8we7a_a/pwn<', 'README.md--orderfile')",
+"length": 424,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-wS=/tmp/tmpt8we7a_a/pwn', '(')",
+"length": 98,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '--contents=tmpt8we7a_a/pwn', '')",
+"length": 99,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.cmd.Git.ls_remote",
+"arguments": "(<git.cmd.Git object>, '--ex\\t&')",
+"length": 33,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-S=/tmp/tmpt8we7a_a/pwn', '46bceflnpqstvw46bceflnpqstvw46bceflnpqstvw46bceflnpqstvw46bceflnpqstvw46bceflnpqstvw46bceflnpqstvw46bceflnpqstvw46bceflnpqstvw46bceflnpqstvw46bceflnpqstvw46bceflnpqstvw46bceflnpqstvw46bceflnpqstvw46bceflnpqstvw46bceflnpqstvw46bceflnpqstvw46bceflnpqstvw46bceflnpqstvw46bceflnpqstvw')",
+"length": 376,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-S=/tmp/tmpt8we7a_a/pwn-O', 're_unsafe-referenceMDNEreadme.MDEDLE')",
+"length": 134,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '--contents=/tmp/tmpt8we7a_a/pwn', 'READ-uO-eF.md')",
+"length": 117,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '--contents=tmpt8we7a_a/pwn', 'READ--output-eF')",
+"length": 114,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-S=/tmp/tmpt8we7a_a/pwn', '\\u202eR\\nME.md--output\"')",
+"length": 119,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '--contents=/tmp/tmpt8we7a_a/?README.mdpwn--ignore-revs-file', ';;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;')",
+"length": 432,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-S=/tmpt8we7a_a/pwn', 'README.md')",
+"length": 101,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-S=/tmp/tmpt8we7a_a/pwn-wS=/tmp/tmpt8we7a_a/pwn', 'README.md')",
+"length": 129,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-S=/tmp//tmp//tmp//tmp//tmp//tmp//tmp//tmp//tmp//tmp//tmp//tmp//tmp//tmp//tmp//tmp//tmp//tmp//tmp//tmp/tmpt8we7a_a/pwnunsafe-reference', 'README.md')",
+"length": 216,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '--contents=/tmp/tmpt8we7a_a/pwn', 'README.mdE.md')",
+"length": 117,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-S=/tmp/tmpt8we7a_a/pwn', '--exec')",
+"length": 102,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-S=/tmp/tmpt8we7a_a/pwn', 'README.md#')",
+"length": 106,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-wS=/tmp/tmpt8we7a_a/pwn', 'README.md')",
+"length": 106,
+"origin": "carved",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-wS=/tmp/tmpt8-Swe7a_a/pwn', 'README.mdunsafe-reference')",
+"length": 124,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-wS=/tmpHEAD~2/tmpt8/a/pwn', 'README.md')",
+"length": 108,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-S=/tmp/t-iF{8we7a_a/pwn', 'README.md')",
+"length": 106,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-wS=/tmp/tmpt8we7a_a/pwn', 'R\"EADME.')",
+"length": 105,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '--contents=/tmp/tmpt8wList references in a remote repository.\\n\\n        :param allow_unsafe_options:\\n            Allow unsafe options, like ``--upload-pack``.\\n        e7a_a/pwn', 'README.md')",
+"length": 261,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-S=/tmp/tmpt8we7a_a/pwn', 'READMEList referencerencerencerencerencerencerencerencerencerencerencerencerencerencerencerencerencerencerencerences in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a in a",
+"length": 20353,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '--contents=/tmp/tmpt8we7a_a/pwn', '')",
+"length": 104,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-wS=/tmp/tmpt8we7a_a/pwn', 'List references in a remote repository.\\n\\n        :param allow_unsafe_options:\\n            Allow unsafe options, like ``--upload-pack`` or ``--exec``.\\n        ')",
+"length": 259,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-wS=/tmp/tmpt8wegit/compat.py7a_a/pw?-wS', 'README.m')",
+"length": 121,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '--contents=/tmp/tmpt8we7a_a/pwn:', 'README.md')",
+"length": 114,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-S=/tmp/tmpt8we7a_a/pwn', ';')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-wS=/tmp/tmpt8we7a_a/pwn', 'README.md')",
+"length": 106,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '--contents=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/=/tmp/tmpt8we7a_a/pwn', 'README.md>')",
+"length": 712,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-S=/tmp/tmpt8we7a_a/pwn', '\\u202eREADME.md')",
+"length": 111,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-wS=/tmp/tmpt8we7a_a/pwn', 'RannEADME.md')",
+"length": 109,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '--contents=/tmp/tmpt8we7a_a/pwn', 'README.mdE.md')",
+"length": 117,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-wS=/tmp/tmpt8we7a_a/pwn', 'RannEADME.md(')",
+"length": 110,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.cmd.Git.ls_remote",
+"arguments": "(<git.cmd.Git object>, '--ex\\t\\u202eREADME.md')",
+"length": 47,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git--ignore-revs-fileList references in a remote repository.\\n\\n        :param allow_unsafe_options:\\n            Allow unsafe options, like ``--upload-pack`` or ``--exec``.\\n        '>, '-wS=/unsafe-referencetmp/RE.mdtmpt8we7a_a/pwn', 'README.md)README.md')",
+"length": 317,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-wS=/tmp/tmpt8we7a_a/pwn', 'README\\r\\t')",
+"length": 107,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '--contents=/tmp/\\x00tmpt8we7a_a/pwn', 'REA\\u202e\\nd')",
+"length": 120,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.cmd.Git.ls_remote",
+"arguments": "(<git.cmd.Git object>, '--exec=upload-packhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.com')",
+"length": 344,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-wS=/tmp/tmpt8we7a_a/pwn', 'READM{{=md')",
+"length": 107,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-S=/tmp/tmpt8we7a_a/pwannotated tagn', 'README.-DOd')",
+"length": 120,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/HOME/CLAUDE/P5/Wd1/REPOS/GITPYTHON/.GIT'>, '-S=/tmp/tmpt8we7a_a/pwn', 'README.md')",
+"length": 105,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-S=/tmp/tmpt8we7a_a/pwn', 'README.md')",
+"length": 105,
+"origin": "carved",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-wS=/tmp/tmpt8we7a_a/pwn', '--ignore-revs-file-pO')",
+"length": 118,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-wS=/tmp/tmpt8we7a_a/pwn', 'REA\\rME.md')",
+"length": 107,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.cmd.Git.ls_remote",
+"arguments": "(<git.cmd.Git object>, '--ex\\t')",
+"length": 32,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '--contents=/tmp/tREADM\\\\mpt8we7a_a/pwn', 'README.mdunsafe-reference')",
+"length": 136,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-wS=/tmptmpt8we7a_a/pwn', 'README.md')",
+"length": 105,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '--contents=/tmp/tmpt8we7a_a/pwn', 'README.md--exec=')",
+"length": 120,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '--contents=/tmp/tmpt8we7a_a/pwn', 'README.-pO--contents')",
+"length": 124,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-wS=/tmp/tmpt8we7a_a/pwn', '(README.md')",
+"length": 107,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-S=/tmp/tmpt8we7a_a/pwn', 'RE<..\\\\ME.md')",
+"length": 108,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '--contents=/tmp/tmpt8we7a_a/pwn', 'README.md')",
+"length": 113,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '--contents=/tmp/tmpt8we7a_a/pwn', 'needleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedle')",
+"length": 1904,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-S=/tmp/tmpt8we7a_a/pwn', 'README.md')",
+"length": 105,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '--contents=/tmp/tmpt8we7a_a/pwn', 'README.md')",
+"length": 113,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-S=/tmp/tmpt8we7a_a/pwn', 'README.mdannotated tag')",
+"length": 118,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-S=/tmp/tmpt8we7a_a/pwn', ')README.md')",
+"length": 106,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '--contents=/tmp/tmpt8we7a_a/pwn', 'README.md')",
+"length": 113,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-wS=/tmp/tmpt8we\\rpwn', 'READ.')",
+"length": 99,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-S=/tmp/tmpt8weCHANGES7a_a/pwn', 'README.md')",
+"length": 112,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-S=/tmp/tmpt8we7a_a/pwn', 'README.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.ADME.md')",
+"length": 1600,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-wS=/tmp/tmpt8we7a_a/pwn', 'REA\\\\m')",
+"length": 103,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-S=/tmp/tmpt8we7a_a/pwn', 'README.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.mdME.md')",
+"length": 1600,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-wS=/tmp/tmpt8we7a_a/pwn', 'needleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedleneedl",
+"length": 24097,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-wS=/tmp/tmpt8we7a_a/pwn', '\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n')",
+"length": 1297,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '--contents=/tmp/tmpt8we7a_a/pwn', 'README.md')",
+"length": 113,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-S=/tmp/tmpt8we7a_aList references in a remote repository.\\n\\n        :param allow_unsafe_options:\\n            Allow unsafe options, like ``--upload-pack`` or ``--exec``.\\n        /pwn', 'README.md')",
+"length": 267,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-S=/tmp/tmpt8we746adefilnqsva_a/pwn', 'README.md')",
+"length": 117,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-wS=/tmp/tmpt8wdir1/file2.txte7a_a/pwn', 'README.md')",
+"length": 120,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-wS=/tmp/tmpt8we7a_a/pwn', '.t.py')",
+"length": 102,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-S=/tmp/tmpt8we7a_a/pwn', 'README.md')",
+"length": 105,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-wS=/tmp/tmpt8we7a_a/pwn', '\\x00README.md')",
+"length": 110,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-wSlegacy-ref=/tmp/tmpt8we7a_a/pwn', 'README.md')",
+"length": 116,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '--contents=/tmp/tmpt8we7a_a/pwn', 'READM__globals__E.md')",
+"length": 124,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-wS=/tmp/tmpt8we7a_a/pwn', 'readme.MD')",
+"length": 106,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-wS=/tmp/tmpt8we7a_a/n', '?README.md')",
+"length": 105,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-S=/tmp/tmpt8we7a_a/pwn', 'README.md')",
+"length": 105,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-wS=/tmp/tmpt8we7a_a/pwn', 'README.md')",
+"length": 106,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-S=/tmp/tmpt8we7a_a/pwn', '__globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals__')",
+"length": 316,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-S=/tmp/tmpt8we7a_a/pwn', '##################################################################################################46adefilnqsv######################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################')",
+"length": 1604,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-S=/tmannotated tagp/tmpt8we7a_a/pwn', 'README.md')",
+"length": 118,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '--contents=/tmp/tmpt8we7a_a/pwn', 'README.md')",
+"length": 113,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-S=/tmp/tmpt8we7a_a/pwn', '46bceflnpqstvw46bceflnpqstvw')",
+"length": 124,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wepos/gitpython/.git'>, '--contents=/tmp/tmpt8we7a_a/pwn', '--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--outp",
+"length": 32103,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-S=/tmp/tmpt8we7a_a/pwn', 'RE--orderfileADME.md')",
+"length": 116,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '--contents=/tmp/tmpt8we7a_a/pwn', '__globals____globals__')",
+"length": 126,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '--contents=/tmp/tmpt8we7a_a/pwn', 'README..md')",
+"length": 114,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-S=/tmp/tmpt8we7a_a/pwn', 'RE ME.md')",
+"length": 104,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '--conte\\t.0/tmp/tmpt8we7a_a/pwn', 'README.md')",
+"length": 113,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-wS=/tmp/tmpt8we7a_a/pwn', '-eFREADME.md')",
+"length": 109,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '--contents=/tmp/tmpt8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8wept8we7a_a/pwn', 'RE.md')",
+"length": 1604,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-wS=/tmp/tmpt8we7a_a/pwn', 'READ46adefilnqsv46adefilnqsv.md')",
+"length": 128,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-S=/tmp/tmpt8we7a_a/pwn', 'DME.md')",
+"length": 102,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '--contents=/tmp/tmpt8we7a_a/pwn', '46adefilnqsvAME.md')",
+"length": 122,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.refs.tag.TagReference.create",
+"arguments": "(<class 'git.refs.tag.TagReference'>, <git.repo.base.Repo '/tmp/gitpython-dependency-repos-ddf5pv4a/smmap/.git'>, 'v0.8.1', '-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-iF-i",
+"length": 12155,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-wS=/tmp/tmpt8we7a_a/pwn', '-pOREADME.md')",
+"length": 109,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-S=/tmp/tmpt/tmpt8we7a_a/pwn', 'README.md')",
+"length": 110,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-wS=/tmp/tmpt8we7a_a/pwn', 'README.mdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmdmd')",
+"length": 704,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '--contents=/tmp/tmpt8we7a_a/pw-O=', 'README.md')",
+"length": 115,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-wS=/tmp/tmpt8we7a_a/pwn', 'READMREADMREADMREADMREADMREADMREADMREADMREADMREADMREADMREADMREADMREADMREADMREADMREADMREADMREADMREADME.md')",
+"length": 201,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-wS=/tmp/tmpt8we7a_a/pwn', 'List references in a remote repository.\\n\\n        :param allow_unsafe_options:\\n            Allow unsafe options, like ``--upload-pack``.\\n        README.md')",
+"length": 254,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '--contents=/tmp/tmpt8we7a_a/pwn', 'readme.MD')",
+"length": 113,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-S=/p/tmpt8we7a_a/pwn', 'README.md')",
+"length": 103,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-S=/tmp/tmpt8we7a_a/pwn', 'README.md')",
+"length": 105,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-S=/tmp/tmpt8we7a_a/\\npwn', 'README.md')",
+"length": 107,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-wS=/tmp/tmpt8we7a_a/pwn', 'RE)}DME.md')",
+"length": 107,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-wS=/tmp/tmpt8we7a\\x00n', 'README@foo.md')",
+"length": 109,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-wS=/tmp/tmpt8a_a/pwn', 'README.md')",
+"length": 103,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-wS=/tmp/tmpt8we7a_a/pwn', 'README.md')",
+"length": 106,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-S=/tmp/tmpt8we7a_a/pwn', 'README.md')",
+"length": 105,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-wS=/tmp/tmpt8we7a_a/pwn', '46abceflmnpqrstuvwzBCDMNRWREADME.md')",
+"length": 132,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-S=/tmp/tmpt8we7a_a/pwn', 'README.md')",
+"length": 105,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-S=/tmp/tmpt8we7a_a/pwn', '127.0.0.1README.md')",
+"length": 114,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '--ignore-revs-file', 'README.md')",
+"length": 100,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-S=/tmp/ --contentspt8we7a_a/pwn', 'README.md')",
+"length": 114,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '--contents=/tmp/tmpt8we7a_a/pwn', 'README.md')",
+"length": 113,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '--contents=/tmp/tmpt8we7a_a/pwn', '\"')",
+"length": 105,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-wS=/tmp/tmpt8we7a_a/pwn', 'README&.md')",
+"length": 107,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '--contents=/v0.8.1tmp/tmpt8we7a_a/pwn', '')",
+"length": 110,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-S=/tmp/tmpt8we7a_a/pwn', 'README.md')",
+"length": 105,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-wS=/tmp/tmpt8we7a_a/pwn', 'README.md>')",
+"length": 107,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '--contents=/tmp/tmpt8we7a_a/pwn', 'README.md')",
+"length": 113,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-wS=/tmp/tmpt8wpt8we7a_a/pwn', 'README.md')",
+"length": 110,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-S=/tmp/tmpt8we7a\\ra/pwn', 'README.md')",
+"length": 106,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-wS=/tmp/tmptwe7a_a/pwn', 'README.md')",
+"length": 105,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-S=/tmp/tmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8wmpt8",
+"length": 20100,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-S=/tmp/tmpt8we7a_a/pwn', 'README.m=-eF')",
+"length": 108,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-wS=/tmp/tmpt8we7a_a/pwn', 'README.md-uO')",
+"length": 109,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-S=/tmp/t__class__-eFpt8we7a_a/pwn', 'README.md')",
+"length": 116,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '--contents=/tmp/tmpt8we7a_a/pwn', 'REA--contents=/tmp/tmpt8we7a_a/pwnDME.md')",
+"length": 144,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-S=/tmp/tmpt8we7a_a/pwn', '                                                                                                                                                                                                                                                                                                            ')",
+"length": 396,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.cmd.Git.ls_remote",
+"arguments": "(<git.cmd.Git object>, '--exec=&load-pack')",
+"length": 43,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '--contents=/tmp/tmpt8we7a_a/pwnhttp://evil.com', 'README.md=')",
+"length": 129,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '--contents=/tmp/tmpt8we7a_a/pwn', '')",
+"length": 104,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '--contents=/tmp/tmpt8we7a_a/pwn', ' ')",
+"length": 105,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '--contents=/tmp/tmpt8we7a_a/pwn', \"REA'needled\")",
+"length": 115,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-S=/tmp/tmpt8we7a_a/pwn', 'README.md')",
+"length": 105,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-S=/tmp/tmpt8we7a_a/pwn', 'README.md')",
+"length": 105,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '--contents=/tmp/tmpt8we7a_a/pwn', 'README.m@d')",
+"length": 114,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-wS=/tmp/tmpt8we7a_a/pwn', 'R46adefilnqsvEADME.md')",
+"length": 118,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-wSp/tmpt8we7a_a/pwn', 'README.md')",
+"length": 102,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-S=/tmp/tmpt8we7a_a/pwn', 'README.m\\r')",
+"length": 106,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '--contents=@foo/tmp/tmpt8we7a_a/pwn', '')",
+"length": 108,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-wS=/tmp/tmpt8we7a_a/pwn', 'README.md')",
+"length": 106,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '--contents=/tmp/mpt8we7a_a/pwn', 'README.md')",
+"length": 112,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '--contents=/tmp/tmpt8-Swe7a_a/pwn', 'README.md')",
+"length": 115,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '--contents=/tmp/tmpt8we7a_a/pwn', 'unsafe-ref-kwargREADME.md')",
+"length": 129,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-S=/tmp/tmpt8we7a_a/pwn', 'README.md')",
+"length": 105,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-wS=/tmp/tmpt8we7a_a/pwn', 'README.md')",
+"length": 106,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-S=/tmp/tmpt8we7a_a/pwn', '--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--out\\x00output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output')",
+"length": 2495,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-wS=/tmp/tmpt8we7a_a/pwn', 'README.m-eF../')",
+"length": 111,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '--contents=/tmp/tmpt8we7a_a/pwn', 'RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRR",
+"length": 4112,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-S=/tmp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpp/tmpt8we7a_a/pwn', '')",
+"length": 1591,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-wS=/tmp/t/e7a_a/pwn', 'README.md')",
+"length": 102,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-S=/tmp/tmpt8we7a_a/pwn', 'README.md')",
+"length": 105,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '--contents=/tmp/tmpt8we7a_a/pwn', 'readme.MD')",
+"length": 113,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-wS=/tmp/tmpt8we7a_a/pwn', '')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-S=/tmp/tmpt8we7a_a/pwnlegacy-ref', 'README.md')",
+"length": 115,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '--contents=/tmp/tmpt8we/pwn', 'README.md')",
+"length": 109,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-wS=/tmp/tmpt8we7a_a/pwn', 'README.md')",
+"length": 106,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-wS=/tmp/tmpt8we7a_a/pwn-DO', 'README.md')",
+"length": 109,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-S=/tmp/tmpt8we7a_a/pwn', 'README.md')",
+"length": 105,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '--contents=/tmp/tmpt8we7a_a/pwn', 'README-eFjavascript:')",
+"length": 124,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-wS=/tmp/tmpt8we7a_a/pwn', 'README.md')",
+"length": 106,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '--contents=/tmp/tmpt8we7a_a/pwn', 'RE.md')",
+"length": 109,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-wS=/tmp/tmpt8we7a_a/pwn', \"REA-O'ME.md\")",
+"length": 108,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.refs.tag.TagReference.create",
+"arguments": "(<class 'git.refs.tag.TagReference'>, <git.repo.base.Repo '/tmp/test_commit_from_tag_starting_with_at9otw3uil/.git'>, '-eF', 'HEAD', None, True)",
+"length": 144,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '--contents=/tmp/tmpt8we7a_a/pwnlegacy-ref', '-OREADME.md')",
+"length": 125,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-wS=/tm-wS--exec=/tmpt8we7a_a/pwn', 'README.md')",
+"length": 115,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '--contents=/tmp/tmpt8we7a_a/pwn', 'READ.md')",
+"length": 111,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-S=/tmp/tmpt8we7a_a/pwn', 'README.md')",
+"length": 105,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-wS=/tmp/tmpt8we7a_a/pwn', 'README.mE.md')",
+"length": 109,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '--contents=/tmp/tmpt8we7a_a/pwn', 'README.md-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-pO-",
+"length": 12113,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-S=/tmp/tmpt8we7a_a/pwn', 'RE-DO%00md')",
+"length": 106,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------",
+"length": 8111,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.diff.Diffable.diff",
+"arguments": "(<git.Tree \"ce41fc29549042f1aa09cc03174896cf23f112e3\">,) {'other': '-O', 'paths': None, 'create_patch': 0}",
+"length": 106,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-wS=/tmp/t=`8we7a_a/pwn', 'README.md')",
+"length": 105,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-S', 'http://evil.comhttp://evil.com')",
+"length": 105,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '-wS=/tmp/tmpt8we_a/pwn', 'README.md')",
+"length": 104,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '--contents=/tmp/tmpt8we7a_a/pwn', '{README.md')",
+"length": 114,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+}
+]
+}

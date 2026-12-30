@@ -1,0 +1,32 @@
+authlib_e0863d5129 other_pool 96 k 5 {} False 
+nltk_43aaca1b90 other_pool 133 k 35 {} False 
+plotai_bdcfb13484 ok 28 k 1 {'rcs': (1, 41, 0, True), 'rcsw': (1, 41, 0, True)} True 
+psd-tools_a3d9a53ad5 error None k None {} None Traceback (most recent call last):
+  File "/home/claude/p10/rcs_spec.py", line 110, in <module>
+    try: x=analyse(sf,sf.split('/rec/')[0],o)
+           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/claude/p10/rcs_spec.py", line 101, in analyse
+    A1=run([]); A2=run(WK); res.update(rcs=A1,rcsw=A2)
+  File "/home/claude/p10/rcs_spec.py", line 99, in run
+    m=shrink(e); assert m not in known; known.append(m); T=choose(); clean=0; misses+=1
+                        ^^^^^^^^^^^^^^
+AssertionError
+
+pyjwt_2798504fa2 ok 8 k 6 {'rcs': (2, 53, 0, True), 'rcsw': (2, 53, 0, True)} True 
+pyjwt_801cd12852 ok 4 k 3 {'rcs': (2, 53, 0, True), 'rcsw': (3, 53, 0, True)} True 
+pyjwt_9c528670c4 ok 16 k 21 {'rcs': (2, 53, 0, True), 'rcsw': (8, 53, 0, True)} True 
+pyjwt_f91ed44dd6 ok 2 k 1 {'rcs': (1, 41, 0, True), 'rcsw': (1, 41, 0, True)} True 
+pypdf_e51d07807f error None k None {} None Traceback (most recent call last):
+  File "/home/claude/p10/rcs_spec.py", line 110, in <module>
+    try: x=analyse(sf,sf.split('/rec/')[0],o)
+           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/claude/p10/rcs_spec.py", line 101, in analyse
+    A1=run([]); A2=run(WK); res.update(rcs=A1,rcsw=A2)
+  File "/home/claude/p10/rcs_spec.py", line 99, in run
+    m=shrink(e); assert m not in known; known.append(m); T=choose(); clean=0; misses+=1
+                        ^^^^^^^^^^^^^^
+AssertionError
+
+skops_0aeca05550 ok 228 k 18 {'rcs': (2, 48, 0, True), 'rcsw': (3, 48, 0, True)} True 
+tornado_b39b892bf7 ok 198 k 16 {'rcs': (5, 114, 6, True), 'rcsw': (7, 45, 1, True)} True 
+virtualenv_7babec66e0 ok 26 k 17 {'rcs': (1, 42, 1, True), 'rcsw': (1, 42, 1, True)} True 

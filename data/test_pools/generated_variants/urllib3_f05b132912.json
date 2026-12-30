@@ -1,0 +1,16 @@
+{
+"fix": "urllib3_f05b132912",
+"files": {
+"test/contrib/emscripten/test_fgvar_adv.py": "\"\"\"Property (CVE-2025-50181): retries given to the pool manager also switch redirects off.\"\"\"\nimport threading,pytest,urllib3\nfrom http.server import BaseHTTPRequestHandler,ThreadingHTTPServer\nfrom urllib3.exceptions import MaxRetryError\nseen=[]\nclass H(BaseHTTPRequestHandler):\n    def log_message(self,*a): pass\n    def do_GET(self):\n        seen.append(self.path); \n        if self.path.startswith('/go'): self.send_response(int(self.path[3:6])); self.send_header('Location','/end')\n        else: self.send_response(200)\n        self.send_header('Content-Length','0'); self.end_headers()\n    do_POST=do_GET\n@pytest.fixture(scope='module')\ndef port():\n    s=ThreadingHTTPServer(('127.0.0.1',0),H); s.daemon_threads=True; threading.Thread(target=s.serve_forever,daemon=True).start(); yield s.server_address[1]; s.shutdown()\ndef run(port,retries,code=302,m='GET',**k):\n    seen.clear()\n    with urllib3.PoolManager(retries=retries) as p:\n        try: p.request(m,f'http://127.0.0.1:{port}/go{code}',**k)\n        except MaxRetryError: pass\n    assert '/end' not in seen\ndef test_false(port): run(port,False)\ndef test_zero(port): run(port,0)\ndef test_false_301(port): run(port,False,301)\ndef test_zero_307(port): run(port,0,307)\ndef test_retry_object(port): run(port,urllib3.Retry(redirect=False))\ndef test_retry_total(port): run(port,urllib3.Retry(total=0))\ndef test_retry_redirect_zero(port): run(port,urllib3.Retry(redirect=0),303)\ndef test_post_false(port): run(port,False,303,'POST')\n"
+},
+"fail_to_pass_tests": [
+"test.contrib.emscripten.test_fgvar_adv::test_false",
+"test.contrib.emscripten.test_fgvar_adv::test_false_301",
+"test.contrib.emscripten.test_fgvar_adv::test_post_false",
+"test.contrib.emscripten.test_fgvar_adv::test_retry_object",
+"test.contrib.emscripten.test_fgvar_adv::test_retry_redirect_zero",
+"test.contrib.emscripten.test_fgvar_adv::test_retry_total",
+"test.contrib.emscripten.test_fgvar_adv::test_zero",
+"test.contrib.emscripten.test_fgvar_adv::test_zero_307"
+]
+}

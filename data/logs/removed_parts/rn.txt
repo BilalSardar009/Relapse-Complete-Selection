@@ -1,0 +1,7 @@
+banks CVE-2026-71492 too_few_inputs 6 k 10 refusal f2p None min None | one None None None | cov None None size None None / None | RCS None size None runs None | random None | pool None
+scitokens CVE-2026-32716 too_few_inputs 4 k 6 refusal f2p None min None | one None None None | cov None None size None None / None | RCS None size None runs None | random None | pool None
+banks CVE-2026-107716 ok 61 k 20 refusal f2p 37 min [[2]] | one 1.0 1.0 0 | cov 1.0 1.0 size 1 11 / 58 | RCS 1.0 size 1 runs 29 | random 1.0 | pool 1.0
+social-auth-core CVE-2026-57176 ok 34 k 17 refusal f2p 150 min [[8], [14], [13]] | one 0.99 0.88 10 | cov 1.0 1.0 size 2.93 9 / 32 | RCS 1.0 size 2 runs 15 | random 1.0 | pool 1.0
+social-auth-core CVE-2026-57178 ok 5 k 2 refusal f2p 150 min [[2]] | one 1.0 1.0 0 | cov 1.0 1.0 size 1 2 / 5 | RCS 1.0 size 1 runs 2 | random 1.0 | pool 1.0
+scitokens CVE-2026-32727 ok 10 k 10 refusal f2p 150 min [[3]] | one 1.0 1.0 0 | cov 1.0 1.0 size 1 9 / 16 | RCS 1.0 size 1 runs 6 | random 1.0 | pool 1.0
+tornado CVE-2025-47287 ok 184 k 16 refusal f2p 150 min [[1, 12], [1, 11], [1, 13], [1, 10], [1, 14]] | one 0.52 0.33 150 | cov 1.0 0.97 size 6 8 / 16 | RCS 1.0 size 4 runs 80 | random 0.74 | pool 1.0

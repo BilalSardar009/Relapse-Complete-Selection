@@ -1,0 +1,1412 @@
+{
+"fix": "markdown-it-py_ae03c6107d",
+"selection_inputs": 150,
+"held_out_inputs": 6,
+"one_pool_split": false,
+"inputs": [
+{
+"function": "markdown_it.renderer.RendererHTML.render",
+"arguments": "(<markdown_it.renderer.RendererHTML object>, [Token(type='paragraph_open', tag='p', nesting=1, attrs={}, map=[0, 2], level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), Token(type='inline', tag='', nesting=0, attrs={}, map=[0, 2], level=1, children=[Token(type='image', tag='img', nesting=0, attrs={'src': '%5B', 'alt': ''}, map=None, level=0, children=[Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='softbreak', tag='br', nesting=0, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False)], content='![]()\\n', markup='', info='', meta={}, block=False, hidden=False)], content='![![]()\\n]([)', markup='', info='', meta={}, block=True, hidden=False), Token(type='paragraph_close', tag='p', nesting=-1, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), '{{'], {'maxNesting': 20, 'html': False, 'linkify': False, 'typographer': False, 'quotes': '-', 'xhtmlOut': True, 'breaks': False, 'langPrefix': 'language-', 'highlight': None}, {})",
+"length": 1230,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "markdown_it.renderer.RendererHTML.renderInlineAsText",
+"arguments": "(<markdown_it.renderer.RendererHTML object>, [Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='softbreak', tag='br', nesting=0, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), '__globals__'], {'maxNesting': 20, 'html': True, 'linkify': False, 'typographer': False, 'quotes': '\u201c\u201d\u2018\u2019', 'xhtmlOut': True, 'breaks': False, 'langPrefix': 'language-', 'highlight': True}, {})",
+"length": 571,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "markdown_it.renderer.RendererHTML.renderInlineAsText",
+"arguments": "(<markdown_it.renderer.RendererHTML object>, [Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='softbreak', tag='br', nesting=0, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), '>'], {'maxNesting': 20, 'html': True, 'linkify': False, 'typographer': False, 'quotes': '\u201c\u201d\u2018\u2019', 'xhtmlOut': False, 'breaks': False, 'langPrefix': 'language-', 'highlight': None}, {'}': '<'})",
+"length": 570,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "markdown_it.renderer.RendererHTML.renderInlineAsText",
+"arguments": "(<markdown_it.renderer.RendererHTML object>, [Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='softbreak', tag='br', nesting=0, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), '>'], {'maxNesting': 20, 'html': True, 'linkify': False, 'typographer': False, 'quotes': '\u201c\u201d\u2018\u2019', 'xhtmlOut': False, 'breaks': False, 'langPrefix': 'language-', 'highlight': None}, {'../': 'file:///etc/passwd'})",
+"length": 589,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "markdown_it.renderer.RendererHTML.render",
+"arguments": "(<markdown_it.renderer.RendererHTML object>, [Token(type='paragraph_open', tag='p', nesting=1, attrs={}, map=[0, 2], level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), Token(type='inline', tag='', nesting=0, attrs={}, map=[0, 2], level=1, children=[Token(type='image', tag='img', nesting=0, attrs={'src': '%5B', 'alt': ''}, map=None, level=0, children=[Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='softbreak', tag='br', nesting=0, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False)], content='![]()\\n', markup='', info='', meta={}, block=False, hidden=False)], content='![![]()\\n]([)', markup='', info='', meta={}, block=True, hidden=False), Token(type='paragraph_close', tag='p', nesting=-1, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), '{{'], {'maxNesting': 20, 'html': True, 'linkify': False, 'typographer': False, 'quotes': '\u201c\u201d\u2018\u2019', 'xhtmlOut': True, 'breaks': False, 'langPrefix': 'language-', 'highlight': None}, {'%2e%2e/': '\"'})",
+"length": 1246,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "markdown_it.renderer.RendererHTML.renderInlineAsText",
+"arguments": "(<markdown_it.renderer.RendererHTML object>, [Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='softbreak', tag='br', nesting=0, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), '..\\\\', Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False)], {'maxNesting': 20, 'html': True, 'linkify': False, 'typographer': False, 'quotes': '\u201c\u201d\u2018\u2019', 'xhtmlOut': True, 'br",
+"length": 4064,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "markdown_it.renderer.RendererHTML.renderInlineAsText",
+"arguments": "(<markdown_it.renderer.RendererHTML object>, [Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='softbreak', tag='br', nesting=0, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), '?'], {'maxNesting': 20, 'html': True, 'linkify': True, 'typographer': False, 'quotes': '\u201c\u201d\u2018\u2019', 'xhtmlOut': True, 'breaks': False, 'langPrefix': 'language-', 'highlight': None}, {})",
+"length": 560,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "markdown_it.renderer.RendererHTML.renderInlineAsText",
+"arguments": "(<markdown_it.renderer.RendererHTML object>, [Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='softbreak', tag='br', nesting=0, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), '?'], {'maxNesting': 20, 'html': True, 'linkify': False, 'typographer': False, 'quotes': '\u201c\u201d\u2018\u2019', 'xhtmlOut': True, 'breaks': False, 'langPrefix': 'language-', 'highlight': None}, {'-': '\\t'})",
+"length": 570,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "markdown_it.renderer.RendererHTML.renderInlineAsText",
+"arguments": "(<markdown_it.renderer.RendererHTML object>, [Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='softbreak', tag='br', nesting=0, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), '_'], {'maxNesting': 20, 'html': True, 'linkify': False, 'typographer': False, 'quotes': '\u201c\u201d\u2018\u2019', 'xhtmlOut': True, 'breaks': False, 'langPrefix': '\\r\\n', 'highlight': None}, {})",
+"length": 556,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "markdown_it.renderer.RendererHTML.render",
+"arguments": "(<markdown_it.renderer.RendererHTML object>, [Token(type='paragraph_open', tag='p', nesting=1, attrs={}, map=[0, 2], level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), Token(type='inline', tag='', nesting=0, attrs={}, map=[0, 2], level=1, children=[Token(type='image', tag='img', nesting=0, attrs={'src': '%5B', 'alt': ''}, map=None, level=0, children=[Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='softbreak', tag='br', nesting=0, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False)], content='![]()\\n', markup='', info='', meta={}, block=False, hidden=False)], content='![![]()\\n]([)', markup='', info='', meta={}, block=True, hidden=False), Token(type='paragraph_close', tag='p', nesting=-1, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), '{{'], {'maxNesting': 20, 'html': True, 'linkify': False, 'typographer': True, 'quotes': '\u201c\u201d\u2018\u2019', 'xhtmlOut': True, 'breaks': False, 'langPrefix': 'language-', 'highlight': True}, {})",
+"length": 1231,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "markdown_it.renderer.RendererHTML.render",
+"arguments": "(<markdown_it.renderer.RendererHTML object>, [Token(type='paragraph_open', tag='p', nesting=1, attrs={}, map=[0, 2], level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), Token(type='inline', tag='', nesting=0, attrs={}, map=[0, 2], level=1, children=[Token(type='image', tag='img', nesting=0, attrs={'src': '%5B', 'alt': ''}, map=None, level=0, children=[Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='softbreak', tag='br', nesting=0, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False)], content='![]()\\n', markup='', info='', meta={}, block=False, hidden=False)], content='![![]()\\n]([)', markup='', info='', meta={}, block=True, hidden=False), Token(type='paragraph_close', tag='p', nesting=-1, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), '{{'], {'maxNesting': 20, 'html': True, 'linkify': False, 'typographer': False, 'quotes': '\u201c\u201d\u2018\u2019', 'xhtmlOut': True, 'breaks': False, 'langPrefix': 'language-', 'highlight': None}, {'\\\\': '$'})",
+"length": 1241,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "markdown_it.renderer.RendererHTML.renderInlineAsText",
+"arguments": "(<markdown_it.renderer.RendererHTML object>, [Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='softbreak', tag='br', nesting=0, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), '='], {'maxNesting': 20, 'html': True, 'linkify': False, 'typographer': False, 'quotes': '\u201c\u201d\u2018\u2019', 'xhtmlOut': True, 'breaks': False, 'langPrefix': 'language-', 'highlight': None}, {'{': ' '})",
+"length": 569,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "markdown_it.renderer.RendererHTML.renderInlineAsText",
+"arguments": "(<markdown_it.renderer.RendererHTML object>, [Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='softbreak', tag='br', nesting=0, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), '>'], {'maxNesting': 20, 'html': True, 'linkify': False, 'typographer': False, 'quotes': '\u201c\u201d\u2018\u2019', 'xhtmlOut': False, 'breaks': False, 'langPrefix': 'language-', 'highlight': None}, {})",
+"length": 562,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "markdown_it.renderer.RendererHTML.renderInlineAsText",
+"arguments": "(<markdown_it.renderer.RendererHTML object>, [Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='softbreak', tag='br', nesting=0, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), '_'], {'maxNesting': 20, 'html': True, 'linkify': False, 'typographer': False, 'quotes': '\u201c\u201d\u2018\u2019', 'xhtmlOut': True, 'breaks': False, 'langPrefix': 'language-', 'highlight': None}, {'&': '$'})",
+"length": 569,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "markdown_it.renderer.RendererHTML.renderInlineAsText",
+"arguments": "(<markdown_it.renderer.RendererHTML object>, [Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='softbreak', tag='br', nesting=0, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), '=__globals__'], {'maxNesting': 20, 'html': True, 'linkify': False, 'typographer': False, 'quotes': '\u201c\u201d\u2018\u2019', 'xhtmlOut': True, 'breaks': False, 'langPrefix': 'language-', 'highlight': None}, {'&': '127.0.0.1'})",
+"length": 588,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "markdown_it.renderer.RendererHTML.renderInlineAsText",
+"arguments": "(<markdown_it.renderer.RendererHTML object>, [Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='softbreak', tag='br', nesting=0, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), ' .0.1'], {'maxNesting': 20, 'html': True, 'linkify': False, 'typographer': False, 'quotes': '\u201c\u201d\u2018\u2019', 'xhtmlOut': True, 'breaks': False, 'langPrefix': 'language-', 'highlight': None}, {})",
+"length": 565,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "markdown_it.renderer.RendererHTML.renderInlineAsText",
+"arguments": "(<markdown_it.renderer.RendererHTML object>, [Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='softbreak', tag='br', nesting=0, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), '>'], {'maxNesting': 20, 'html': False, 'linkify': False, 'typographer': False, 'quotes': '\u201c\u201d\u2018\u2019', 'xhtmlOut': False, 'breaks': False, 'langPrefix': 'anguage-', 'highlight': None}, {})",
+"length": 562,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "markdown_it.renderer.RendererHTML.renderInlineAsText",
+"arguments": "(<markdown_it.renderer.RendererHTML object>, [Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='softbreak', tag='br', nesting=0, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), '>'], {'maxNesting': 20, 'html': True, 'typographer': False, 'quotes': '\u201c\u201d\u2018\u2019', 'xhtmlOut': False, 'breaks': False, 'langPrefix': 'language-', 'highlight': None}, {})",
+"length": 544,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "markdown_it.renderer.RendererHTML.render",
+"arguments": "(<markdown_it.renderer.RendererHTML object>, [Token(type='paragraph_open', tag='p', nesting=1, attrs={}, map=[0, 2], level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), Token(type='inline', tag='', nesting=0, attrs={}, map=[0, 2], level=1, children=[Token(type='image', tag='img', nesting=0, attrs={'src': '%5B', 'alt': ''}, map=None, level=0, children=[Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='softbreak', tag='br', nesting=0, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False)], content='![]()\\n', markup='', info='', meta={}, block=False, hidden=False)], content='![![]()\\n]([)', markup='', info='', meta={}, block=True, hidden=False), Token(type='paragraph_close', tag='p', nesting=-1, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), '{{', '\"', 'javascript:'], {'maxNesting': 20, 'html': True, 'linkify': False, 'typographer': False, 'quotes': '\u201c\u201d\u2018\u2019', 'xhtmlOut': True, 'breaks': False, 'langPrefix': 'language-', 'highlight': None}, {})",
+"length": 1252,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "markdown_it.renderer.RendererHTML.render",
+"arguments": "(<markdown_it.renderer.RendererHTML object>, [Token(type='paragraph_open', tag='p', nesting=1, attrs={}, map=[0, 2], level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), Token(type='inline', tag='', nesting=0, attrs={}, map=[0, 2], level=1, children=[Token(type='image', tag='img', nesting=0, attrs={'src': '%5B', 'alt': ''}, map=None, level=0, children=[Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='softbreak', tag='br', nesting=0, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False)], content='![]()\\n', markup='', info='', meta={}, block=False, hidden=False)], content='![![]()\\n]([)', markup='', info='', meta={}, block=True, hidden=False), '{{'], {'maxNesting': 20, 'html': True, 'linkify': False, 'typographer': False, 'quotes': '\u201c\u201d\u2018\u2019', 'xhtmlOut': True, 'breaks': '-', 'langPrefix': 'language-', 'highlight': None}, {'A': '../'})",
+"length": 1077,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "markdown_it.renderer.RendererHTML.renderInlineAsText",
+"arguments": "(<markdown_it.renderer.RendererHTML object>, [Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='softbreak', tag='br', nesting=0, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), '?'], {'maxNesting': 20, 'html': True, 'linkify': False, 'typographer': False, 'quotes': '\u201c\u201d\u2018\u2019', 'xhtmlOut': True, 'breaks': False, 'langPrefix': 'LANGUAGE-', 'highlight': None}, {'{{': '\\t'})",
+"length": 571,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "markdown_it.renderer.RendererHTML.renderInlineAsText",
+"arguments": "(<markdown_it.renderer.RendererHTML object>, [Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='softbreak', tag='br', nesting=0, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), '='], {'maxNesting': 20, 'html': True, 'linkify': False, 'typographer': False, 'quotes': '\u201c\u201d\u2018\u2019', 'xhtmlOut': True, 'breaks': False, 'langPrefix': 'language-', 'highlight': None}, {})",
+"length": 561,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "markdown_it.renderer.RendererHTML.renderInlineAsText",
+"arguments": "(<markdown_it.renderer.RendererHTML object>, [Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='softbreak', tag='br', nesting=0, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), '='], {'maxNesting': 20, 'html': True, 'linkify': True, 'typographer': False, 'quotes': '\u201c\u201d\u2018\u2019', 'xhtmlOut': True, 'breaks': False, 'langPrefix': 'language-', 'highlight': None}, {})",
+"length": 560,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "markdown_it.renderer.RendererHTML.renderInlineAsText",
+"arguments": "(<markdown_it.renderer.RendererHTML object>, [Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='softbreak', tag='br', nesting=0, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), '>'], {'maxNesting': 20, 'html': True, 'linkify': False, 'typographer': False, 'quotes': '\u201c\u201d\u2018\u2019', 'xhtmlOut': False, 'breaks': False, 'langPrefix': 'language-', 'highlight': None}, {'javascript:': ']'})",
+"length": 580,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "markdown_it.renderer.RendererHTML.render",
+"arguments": "(<markdown_it.renderer.RendererHTML object>, [Token(type='paragraph_open', tag='p', nesting=1, attrs={}, map=[0, 2], level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), Token(type='inline', tag='', nesting=0, attrs={}, map=[0, 2], level=1, children=[Token(type='image', tag='img', nesting=0, attrs={'src': '%5B', 'alt': ''}, map=None, level=0, children=[Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='softbreak', tag='br', nesting=0, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False)], content='![]()\\n', markup='', info='', meta={}, block=False, hidden=False)], content='![![]()\\n]([)', markup='', info='', meta={}, block=True, hidden=False), Token(type='paragraph_close', tag='p', nesting=-1, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), '{{'], {'maxNesting': 20, 'html': True, 'linkify': False, 'typographer': False, 'quotes': ']\u201c\u201d\u2018\u2019', 'xhtmlOut': True, 'breaks': False, 'langPrefix': 'language-', 'highlight': None}, {'http://evil.com': ';'})",
+"length": 1255,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "markdown_it.renderer.RendererHTML.render",
+"arguments": "(<markdown_it.renderer.RendererHTML object>, [Token(type='paragraph_open', tag='p', nesting=1, attrs={}, map=[0, 2], level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), Token(type='inline', tag='', nesting=0, attrs={}, map=[0, 2], level=1, children=[Token(type='image', tag='img', nesting=0, attrs={'src': '%5B', 'alt': ''}, map=None, level=0, children=[Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='softbreak', tag='br', nesting=0, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False)], content='![]()\\n', markup='', info='', meta={}, block=False, hidden=False)], content='![![]()\\n]([)', markup='', info='', meta={}, block=True, hidden=False), '{{'], {'maxNesting': 20, 'html': False, 'linkify': False, 'typographer': False, 'quotes': '\u201c\u201d\u2018\u2019', 'xhtmlOut': True, 'breaks': False, 'langPrefix': 'language-', 'highlight': None}, {})",
+"length": 1070,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "markdown_it.renderer.RendererHTML.render",
+"arguments": "(<markdown_it.renderer.RendererHTML object>, [Token(type='paragraph_open', tag='p', nesting=1, attrs={}, map=[0, 2], level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), Token(type='inline', tag='', nesting=0, attrs={}, map=[0, 2], level=1, children=[Token(type='image', tag='img', nesting=0, attrs={'src': '%5B', 'alt': ''}, map=None, level=0, children=[Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='softbreak', tag='br', nesting=0, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False)], content='![]()\\n', markup='', info='', meta={}, block=False, hidden=False)], content='![![]()\\n]([)', markup='', info='', meta={}, block=True, hidden=False), Token(type='paragraph_close', tag='p', nesting=-1, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), '{{'], {'maxNesting': 20, 'html': True, 'linkify': False, 'typographer': False, 'quotes': '\u201c\u201d\u2018\u2019', 'xhtmlOut': True, 'breaks': False, 'langPrefix': 'language-', 'highlight': None}, {})",
+"length": 1232,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "markdown_it.renderer.RendererHTML.renderInlineAsText",
+"arguments": "(<markdown_it.renderer.RendererHTML object>, [Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='softbreak', tag='br', nesting=0, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), '>'], {'maxNesting': 20, 'html': True, 'linkify': False, 'typographer': False, 'quotes': '\u201c\u201d\u2018\u2019', 'xhtmlOut': False, 'breaks': False, 'langPrefix': 'languag;e', 'highlight': None}, {})",
+"length": 562,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "markdown_it.renderer.RendererHTML.render",
+"arguments": "(<markdown_it.renderer.RendererHTML object>, [Token(type='paragraph_open', tag='p', nesting=1, attrs={}, map=[0, 2], level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), Token(type='inline', tag='', nesting=0, attrs={}, map=[0, 2], level=1, children=[Token(type='image', tag='img', nesting=0, attrs={'src': '%5B', 'alt': ''}, map=None, level=0, children=[Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='softbreak', tag='br', nesting=0, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False)], content='![]()\\n', markup='', info='', meta={}, block=False, hidden=False)], content='![![]()\\n]([)', markup='', info='', meta={}, block=True, hidden=False), Token(type='paragraph_close', tag='p', nesting=-1, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), '{{'], {'maxNesting': 20, 'html': True, 'linkify': False, 'typographer': False, 'quotes': '\u201c\u201d\u2018\u2019', 'xhtmlOut': True, 'breaks': False, 'langPrefix': 'language-', 'highlight': None}, {'\\x00': '__globals__'})",
+"length": 1253,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "markdown_it.renderer.RendererHTML.render",
+"arguments": "(<markdown_it.renderer.RendererHTML object>, [Token(type='paragraph_open', tag='p', nesting=1, attrs={}, map=[0, 2], level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), Token(type='inline', tag='', nesting=0, attrs={}, map=[0, 2], level=1, children=[Token(type='image', tag='img', nesting=0, attrs={'src': '%5B', 'alt': ''}, map=None, level=0, children=[Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='softbreak', tag='br', nesting=0, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False)], content='![]()\\n', markup='', info='', meta={}, block=False, hidden=False)], content='![![]()\\n]([)', markup='', info='', meta={}, block=True, hidden=False), Token(type='paragraph_close', tag='p', nesting=-1, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), '{{'], {'maxNesting': 20, 'html': True, 'linkify': False, 'typographer': False, 'quotes': '\u201c\u201d\u2018\u2019', 'xhtmlOut': True, 'breaks': False, 'langPrefix': 'language-', 'highlight': None}, {'..\\\\': '\\u202e'})",
+"length": 1248,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "markdown_it.renderer.RendererHTML.render",
+"arguments": "(<markdown_it.renderer.RendererHTML object>, [Token(type='paragraph_open', tag='p', nesting=1, attrs={}, map=[0, 2], level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), Token(type='inline', tag='', nesting=0, attrs={}, map=[0, 2], level=1, children=[Token(type='image', tag='img', nesting=0, attrs={'src': '%5B', 'alt': ''}, map=None, level=0, children=[Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='softbreak', tag='br', nesting=0, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False)], content='![]()\\n', markup='', info='', meta={}, block=False, hidden=False)], content='![![]()\\n]([)', markup='', info='', meta={}, block=True, hidden=False), Token(type='paragraph_close', tag='p', nesting=-1, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), '{{'], {'maxNesting': 20, 'html': False, 'linkify': False, 'typographer': False, 'quotes': '\u201c\u201d\u2018\u2019', 'xhtmlOut': True, 'breaks': False, 'langPrefix': 'language-', 'highlight': None}, {'\\u202e': 'javascript:'})",
+"length": 1256,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "markdown_it.renderer.RendererHTML.renderInlineAsText",
+"arguments": "(<markdown_it.renderer.RendererHTML object>, [Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='softbreak', tag='br', nesting=0, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), '127.0.0.1'], {'maxNesting': 20, 'html': True, 'linkify': False, 'typographer': False, 'quotes': '\u201c\u201d\u2018\u2019', 'xhtmlOut': True, 'breaks': False, 'langPrefix': 'language-', 'highlight': None}, {})",
+"length": 569,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "markdown_it.renderer.RendererHTML.render",
+"arguments": "(<markdown_it.renderer.RendererHTML object>, [Token(type='paragraph_open', tag='p', nesting=1, attrs={}, map=[0, 2], level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), Token(type='inline', tag='', nesting=0, attrs={}, map=[0, 2], level=1, children=[Token(type='image', tag='img', nesting=0, attrs={'src': '%5B', 'alt': ''}, map=None, level=0, children=[Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='softbreak', tag='br', nesting=0, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False)], content='![]()\\n', markup='', info='', meta={}, block=False, hidden=False)], content='![![]()\\n]([)', markup='', info='', meta={}, block=True, hidden=False), Token(type='paragraph_close', tag='p', nesting=-1, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), '{{'], {'maxNesting': 20, 'html': True, 'linkify': False, 'typographer': False, 'quotes': '\u201c\u201d\u2018\u2019', 'xhtmlOut': True, 'breaks': False, 'langPrefix': 'language-', 'highlight': None}, {'javascript:': '`'})",
+"length": 1250,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "markdown_it.renderer.RendererHTML.render",
+"arguments": "(<markdown_it.renderer.RendererHTML object>, [Token(type='paragraph_open', tag='p', nesting=1, attrs={}, map=[0, 2], level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), Token(type='inline', tag='', nesting=0, attrs={}, map=[0, 2], level=1, children=[Token(type='image', tag='img', nesting=0, attrs={'src': '%5B', 'alt': ''}, map=None, level=0, children=[Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='softbreak', tag='br', nesting=0, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False)], content='![]()\\n', markup='', info='', meta={}, block=False, hidden=False)], content='![![]()\\n]([)', markup='', info='', meta={}, block=True, hidden=False), Token(type='paragraph_close', tag='p', nesting=-1, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), '{{:', '\\n\"'], {'maxNesting': 20, 'html': True, 'linkify': False, 'typographer': False, 'quotes': '\u201c\u201d\u2018\u2019', 'xhtmlOut': True, 'breaks': False, 'langPrefix': 'language-', 'highlight': None}, {})",
+"length": 1240,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "markdown_it.renderer.RendererHTML.renderInlineAsText",
+"arguments": "(<markdown_it.renderer.RendererHTML object>, [Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='softbreak', tag='br', nesting=0, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), '>'], {'maxNesting': 20, 'html': True, 'linkify': False, 'typographer': False, 'quotes': '\u201c\u201d\u2018\u2019', 'xhtmlOut': False, 'breaks': False, 'langPrefix': 'language-', 'highlight': None}, {'//': '.'})",
+"length": 571,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "markdown_it.renderer.RendererHTML.renderInlineAsText",
+"arguments": "(<markdown_it.renderer.RendererHTML object>, [Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='softbreak', tag='br', nesting=0, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), '_', '\\x00'], {'maxNesting': 20, 'html': True, 'linkify': False, 'typographer': False, 'quotes': '\u201c\u201d\u2018\u2019', 'xhtmlOut': True, 'breaks': False, 'langPrefix': 'language-', 'highlight': None}, {})",
+"length": 569,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "markdown_it.renderer.RendererHTML.renderInlineAsText",
+"arguments": "(<markdown_it.renderer.RendererHTML object>, [Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='softbreak', tag='br', nesting=0, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), '127.0.0.1'], {'maxNesting': 20, 'html': True, 'linkify': False, 'typographer': False, 'quotes': '\u201c\u201d\u2018\u2019', 'xhtmlOut': False, 'breaks': False, 'langPrefix': 'language-', 'highlight': None}, {'{': '\\r\\n'})",
+"length": 581,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "markdown_it.renderer.RendererHTML.renderInlineAsText",
+"arguments": "(<markdown_it.renderer.RendererHTML object>, [Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='softbreak', tag='br', nesting=0, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), '_'], {'maxNesting': 20, 'html': True, 'linkify': False, 'typographer': False, 'quotes': '\u201c\u201d\u2018\u2019', 'xhtmlOut': True, 'breaks': False, 'langPrefix': 'language-', 'highlight': None}, {'/': '.'})",
+"length": 569,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "markdown_it.renderer.RendererHTML.render",
+"arguments": "(<markdown_it.renderer.RendererHTML object>, [Token(type='paragraph_open', tag='p', nesting=1, attrs={}, map=[0, 2], level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), Token(type='inline', tag='', nesting=0, attrs={}, map=[0, 2], level=1, children=[Token(type='image', tag='img', nesting=0, attrs={'src': '%5B', 'alt': ''}, map=None, level=0, children=[Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='softbreak', tag='br', nesting=0, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False)], content='![]()\\n', markup='', info='', meta={}, block=False, hidden=False)], content='![![]()\\n]([)', markup='', info='', meta={}, block=True, hidden=False), Token(type='paragraph_close', tag='p', nesting=-1, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), '{.'], {'maxNesting': -20, 'html': True, 'linkify': False, 'typographer': False, 'quotes': '\u201c\u201d\u2018\u2019', 'xhtmlOut': True, 'breaks': False, 'langPrefix': 'language-', 'highlight': None}, {})",
+"length": 1233,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "markdown_it.renderer.RendererHTML.render",
+"arguments": "(<markdown_it.renderer.RendererHTML object>, [Token(type='paragraph_open', tag='p', nesting=1, attrs={}, map=[0, 2], level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), Token(type='inline', tag='', nesting=0, attrs={}, map=[0, 2], level=1, children=[Token(type='image', tag='img', nesting=0, attrs={'src': '%5B', 'alt': ''}, map=None, level=0, children=[Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='softbreak', tag='br', nesting=0, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False)], content='![]()\\n', markup='', info='', meta={}, block=False, hidden=False)], content='![![]()\\n]([)', markup='', info='', meta={}, block=True, hidden=False), Token(type='paragraph_close', tag='p', nesting=-1, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), '{{'], {'maxNesting': 20, 'html': True, 'linkify': False, 'typographer': False, 'quotes': '\u201c\u201d\u2018\u2019', 'xhtmlOut': True, 'breaks': False, 'langPrefix': 'language-', 'highlight': None}, {'[': '//'})",
+"length": 1241,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "markdown_it.renderer.RendererHTML.render",
+"arguments": "(<markdown_it.renderer.RendererHTML object>, [Token(type='paragraph_open', tag='p', nesting=1, attrs={}, map=[0, 2], level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), Token(type='inline', tag='', nesting=0, attrs={}, map=[0, 2], level=1, children=[Token(type='image', tag='img', nesting=0, attrs={'src': '%5B', 'alt': ''}, map=None, level=0, children=[Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='softbreak', tag='br', nesting=0, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False)], content='![]()\\n', markup='', info='', meta={}, block=False, hidden=False)], content='![![]()\\n]([)', markup='', info='', meta={}, block=True, hidden=False), Token(type='paragraph_close', tag='p', nesting=-1, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), '{'], {'maxNesting': 20, 'html': True, 'linkify': False, 'typographer': False, 'quotes': '\u201c\u201d\u2018#../', 'xhtmlOut': True, 'breaks': False, 'langPrefix': 'language-', 'highlight': None}, {})",
+"length": 1234,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "markdown_it.renderer.RendererHTML.renderInlineAsText",
+"arguments": "(<markdown_it.renderer.RendererHTML object>, [Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='softbreak', tag='br', nesting=0, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), '>'], {'maxNesting': 20, 'html': True, 'linkify': False, 'typographer': False, 'quotes': '\u201c\u201d\u2018\u2019', 'xhtmlOut': False, 'breaks': False, 'langPrefix': 'language-', 'highlight': None}, {})",
+"length": 562,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "markdown_it.renderer.RendererHTML.renderInlineAsText",
+"arguments": "(<markdown_it.renderer.RendererHTML object>, [Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='softbreak', tag='br', nesting=0, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), '?'], {'maxNesting': 20, 'html': True, 'linkify': False, 'typographer': False, 'quotes': '\u201c\u201d\u2018\u2019', 'xhtmlOut': True, 'breaks': True, 'langPrefix': 'language-', 'highlight': None}, {})",
+"length": 560,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "markdown_it.renderer.RendererHTML.render",
+"arguments": "(<markdown_it.renderer.RendererHTML object>, [Token(type='paragraph_open', tag='p', nesting=1, attrs={}, map=[0, 2], level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), Token(type='inline', tag='', nesting=0, attrs={}, map=[0, 2], level=1, children=[Token(type='image', tag='img', nesting=0, attrs={'src': '%5B', 'alt': ''}, map=None, level=0, children=[Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='softbreak', tag='br', nesting=0, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False)], content='![]()\\n', markup='', info='', meta={}, block=False, hidden=False)], content='![![]()\\n]([)', markup='', info='', meta={}, block=True, hidden=False), Token(type='paragraph_close', tag='p', nesting=-1, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), '{{'], {'maxNesting': 20, 'html': True, 'linkify': False, 'typographer': True, 'quotes': '\u201c\u201d\u2018\u2019', 'xhtmlOut': True, 'breaks': False, 'langPrefix': 'language-', 'highlight': None}, {'..\\\\': '['})",
+"length": 1242,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "markdown_it.renderer.RendererHTML.render",
+"arguments": "(<markdown_it.renderer.RendererHTML object>, [Token(type='paragraph_open', tag='p', nesting=1, attrs={}, map=[0, 2], level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), Token(type='inline', tag='', nesting=0, attrs={}, map=[0, 2], level=1, children=[Token(type='image', tag='img', nesting=0, attrs={'src': '%5B', 'alt': ''}, map=None, level=0, children=[Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='softbreak', tag='br', nesting=0, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False)], content='![]()\\n', markup='', info='', meta={}, block=False, hidden=False)], content='![![]()\\n]([)', markup='', info='', meta={}, block=True, hidden=False), Token(type='paragraph_close', tag='p', nesting=-1, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), '{{', '='], {'maxNesting': 20, 'html': True, 'linkify': False, 'typographer': False, 'quotes': '\u201c\u201d\u2018\u2019', 'xhtmlOut': True, 'breaks': False, 'langPrefix': 'language-', 'highlight': None}, {})",
+"length": 1237,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "markdown_it.renderer.RendererHTML.render",
+"arguments": "(<markdown_it.renderer.RendererHTML object>, [Token(type='paragraph_open', tag='p', nesting=1, attrs={}, map=[0, 2], level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), Token(type='inline', tag='', nesting=0, attrs={}, map=[0, 2], level=1, children=[Token(type='image', tag='img', nesting=0, attrs={'src': '%5B', 'alt': ''}, map=None, level=0, children=[Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='softbreak', tag='br', nesting=0, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False)], content='![]()\\n', markup='', info='', meta={}, block=False, hidden=False)], content='![![]()\\n]([)', markup='', info='', meta={}, block=True, hidden=False), Token(type='paragraph_close', tag='p', nesting=-1, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), '{{'], {'maxNesting': 20, 'html': True, 'linkify': False, 'typographer': True, 'quotes': '\u201c\u201d\u2018\u2019', 'xhtmlOut': True, 'breaks': False, 'langPrefix': 'language-', 'highlight': None}, {'javascript:': \"'\"})",
+"length": 1249,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "markdown_it.renderer.RendererHTML.renderInlineAsText",
+"arguments": "(<markdown_it.renderer.RendererHTML object>, [Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='softbreak', tag='br', nesting=0, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), '>'], {'maxNesting': 20, 'html': True, 'linkify': False, 'typographer': False, 'quotes': '\u201c\u201d\u2018\u2019', 'xhtmlOut': False, 'breaks': False, 'langPrefix': 'language-', 'highlight': None}, {'#': ']'})",
+"length": 570,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "markdown_it.renderer.RendererHTML.renderInlineAsText",
+"arguments": "(<markdown_it.renderer.RendererHTML object>, [Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='softbreak', tag='br', nesting=0, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), '127.0.0.\\t'], {'maxNesting': 20, 'html': True, 'linkify': False, 'typographer': False, 'quotes': \"\u201c\u201d\u2018\u2019'\", 'xhtmlOut': True, 'breaks': False, 'langPrefix': 'language-', 'highlight': None}, {']': ';'})",
+"length": 579,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "markdown_it.renderer.RendererHTML.renderInlineAsText",
+"arguments": "(<markdown_it.renderer.RendererHTML object>, [Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='softbreak', tag='br', nesting=0, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), '127.0.0.1'], {'maxNesting': 20, 'html': True, 'linkify': False, 'typographer': False, 'quotes': '\u201c\u201d\u2018\u2019', 'xhtmlOut': True, 'breaks': False, 'langPrefix': 'language-', 'highlight': None}, {']': '\\r\\n'})",
+"length": 580,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "markdown_it.renderer.RendererHTML.renderInlineAsText",
+"arguments": "(<markdown_it.renderer.RendererHTML object>, [Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='softbreak', tag='br', nesting=0, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), ']='], {'maxNesting': 20, 'html': True, 'linkify': False, 'typographer': False, 'quotes': '\u201c\u201d\u2018\u2019', 'xhtmlOut': True, 'breaks': False, 'langPrefix': 'language-', 'highlight': None}, {})",
+"length": 562,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "markdown_it.renderer.RendererHTML.renderInlineAsText",
+"arguments": "(<markdown_it.renderer.RendererHTML object>, [Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='softbreak', tag='br', nesting=0, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), '=', '_'], {'maxNesting': 20, 'html': True, 'linkify': False, 'typographer': False, 'quotes': '\u201c\u201d\u2018\u2019', 'xhtmlOut': True, 'breaks': False, 'langPrefix': 'language-', 'highlight': None}, {})",
+"length": 566,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "markdown_it.renderer.RendererHTML.renderInlineAsText",
+"arguments": "(<markdown_it.renderer.RendererHTML object>, [Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='softbreak', tag='br', nesting=0, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), '127.0.0-\\r\\n'], {'maxNesting': 20, 'html': True, 'linkify': False, 'typographer': False, 'quotes': '\u201c\u201d\u2018\u2019', 'xhtmlOut': True, 'breaks': False, 'langPrefix': 'language-', 'highlight': None}, {})",
+"length": 572,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "markdown_it.renderer.RendererHTML.render",
+"arguments": "(<markdown_it.renderer.RendererHTML object>, [Token(type='paragraph_open', tag='p', nesting=1, attrs={}, map=[0, 2], level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), Token(type='inline', tag='', nesting=0, attrs={}, map=[0, 2], level=1, children=[Token(type='image', tag='img', nesting=0, attrs={'src': '%5B', 'alt': ''}, map=None, level=0, children=[Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='softbreak', tag='br', nesting=0, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False)], content='![]()\\n', markup='', info='', meta={}, block=False, hidden=False)], content='![![]()\\n]([)', markup='', info='', meta={}, block=True, hidden=False), Token(type='paragraph_close', tag='p', nesting=-1, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), '{{'], {'maxNesting': 21, 'html': True, 'linkify': False, 'typographer': False, 'quotes': '\u201c\u201d\u2018\u2019', 'xhtmlOut': True, 'breaks': False, 'langPrefix': 'language-', 'highlight': None}, {})",
+"length": 1232,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "markdown_it.renderer.RendererHTML.render",
+"arguments": "(<markdown_it.renderer.RendererHTML object>, [Token(type='paragraph_open', tag='p', nesting=1, attrs={}, map=[0, 2], level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), Token(type='inline', tag='', nesting=0, attrs={}, map=[0, 2], level=1, children=[Token(type='image', tag='img', nesting=0, attrs={'src': '%5B', 'alt': ''}, map=None, level=0, children=[Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='softbreak', tag='br', nesting=0, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False)], content='![]()\\n', markup='', info='', meta={}, block=False, hidden=False)], content='![![]()\\n]([)', markup='', info='', meta={}, block=True, hidden=False), Token(type='paragraph_close', tag='p', nesting=-1, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), '{{', Token(type='paragraph_close', tag='p', nesting=-1, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False)], {'maxNesting': 20, 'html': False, 'linkify': False, 'typographer': False, 'quotes': '\u201c\u201d\u2018\u2019', 'xhtmlOut': True, 'breaks': False, 'langPrefix': 'language-', 'highlight': None}, {'_': '\"image\" token\\'s attrs must contain `alt`'})",
+"length": 1444,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "markdown_it.renderer.RendererHTML.render",
+"arguments": "(<markdown_it.renderer.RendererHTML object>, [Token(type='paragraph_open', tag='p', nesting=1, attrs={}, map=[0, 2], level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), Token(type='inline', tag='', nesting=0, attrs={}, map=[0, 2], level=1, children=[Token(type='image', tag='img', nesting=0, attrs={'src': '%5B', 'alt': ''}, map=None, level=0, children=[Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='softbreak', tag='br', nesting=0, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False)], content='![]()\\n', markup='', info='', meta={}, block=False, hidden=False)], content='![![]()\\n]([)', markup='', info='', meta={}, block=True, hidden=False), Token(type='paragraph_close', tag='p', nesting=-1, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), '{{'], {'maxNesting': 20, 'html': True, 'linkify': False, 'typographer': False, 'quotes': '\u201c\u201d\u2018\u2019', 'xhtmlOut': True, 'breaks': False, 'langPrefix': 'language-', 'highlight': True}, {})",
+"length": 1232,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "markdown_it.renderer.RendererHTML.renderInlineAsText",
+"arguments": "(<markdown_it.renderer.RendererHTML object>, [Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='softbreak', tag='br', nesting=0, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), '_'], {'maxNesting': 20, 'html': True, 'linkify': False, 'typographer': False, 'quotes': '\u201c\u201d\u2018\u2019', 'xhtmlOut': True, 'breaks': False, 'langPrefix': 'language-', 'highlight': None}, {})",
+"length": 561,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "markdown_it.renderer.RendererHTML.renderInlineAsText",
+"arguments": "(<markdown_it.renderer.RendererHTML object>, [Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='softbreak', tag='br', nesting=0, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), '='], {'maxNesting': 20, 'html': True, 'linkify': False, 'typographer': False, 'quotes': '\u201c\u201d\u2018\u2019', 'xhtmlOut': True, 'breaks': False, 'langPrefix': 'language-', 'highlight': None}, {'//': '{'})",
+"length": 570,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "markdown_it.renderer.RendererHTML.renderInlineAsText",
+"arguments": "(<markdown_it.renderer.RendererHTML object>, [Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='softbreak', tag='br', nesting=0, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), '_'], {'maxNesting': 20, 'html': True, 'linkify': False, 'typographer': False, 'quotes': '\u201c\u201d\u2018\u2019', 'xhtmlOut': True, 'breaks': False, 'langPrefix': 'language-\"image\" token\\'s attrs must contain `alt`', 'highlight': None}, {})",
+"length": 602,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "markdown_it.renderer.RendererHTML.render",
+"arguments": "(<markdown_it.renderer.RendererHTML object>, [Token(type='paragraph_open', tag='p', nesting=1, attrs={}, map=[0, 2], level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), Token(type='inline', tag='', nesting=0, attrs={}, map=[0, 2], level=1, children=[Token(type='image', tag='img', nesting=0, attrs={'src': '%5B', 'alt': ''}, map=None, level=0, children=[Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='softbreak', tag='br', nesting=0, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False)], content='![]()\\n', markup='', info='', meta={}, block=False, hidden=False)], content='![![]()\\n]([)', markup='', info='', meta={}, block=True, hidden=False), Token(type='paragraph_close', tag='p', nesting=-1, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), '{{'], {'maxNesting': 20, 'html': True, 'linkify': False, 'typographer': False, 'quotes': '\u201c\u201d\u2018\u2019', 'xhtmlOut': True, 'breaks': False, 'langPrefix': 'language-', 'highlight': None}, {'<': '__globals__'})",
+"length": 1250,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "markdown_it.renderer.RendererHTML.render",
+"arguments": "(<markdown_it.renderer.RendererHTML object>, [Token(type='paragraph_open', tag='p', nesting=1, attrs={}, map=[0, 2], level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), Token(type='inline', tag='', nesting=0, attrs={}, map=[0, 2], level=1, children=[Token(type='image', tag='img', nesting=0, attrs={'src': '%5B', 'alt': ''}, map=None, level=0, children=[Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='softbreak', tag='br', nesting=0, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False)], content='![]()\\n', markup='', info='', meta={}, block=False, hidden=False)], content='![![]()\\n]([)', markup='', info='', meta={}, block=True, hidden=False), Token(type='paragraph_close', tag='p', nesting=-1, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), '{{'], {'maxNesting': 20, 'html': True, 'linkify': False, 'typographer': False, 'quotes': '\u201c\u201d\u2018\u2019', 'xhtmlOut': True, 'breaks': True, 'langPrefix': 'language-', 'highlight': None}, {'=': '%2e%2e/'})",
+"length": 1245,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "markdown_it.renderer.RendererHTML.renderInlineAsText",
+"arguments": "(<markdown_it.renderer.RendererHTML object>, [Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='softbreak', tag='br', nesting=0, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), '=', Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content=''",
+"length": 88061,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "markdown_it.renderer.RendererHTML.render",
+"arguments": "(<markdown_it.renderer.RendererHTML object>, [Token(type='paragraph_open', tag='p', nesting=1, attrs={}, map=[0, 2], level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), Token(type='inline', tag='', nesting=0, attrs={}, map=[0, 2], level=1, children=[Token(type='image', tag='img', nesting=0, attrs={'src': '%5B', 'alt': ''}, map=None, level=0, children=[Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='softbreak', tag='br', nesting=0, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False)], content='![]()\\n', markup='', info='', meta={}, block=False, hidden=False)], content='![![]()\\n]([)', markup='', info='', meta={}, block=True, hidden=False), Token(type='paragraph_close', tag='p', nesting=-1, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), ''], {'maxNesting': 20, 'html': True, 'linkify': False, 'typographer': False, 'quotes': '\u201c\u201d\u2018\u2019', 'xhtmlOut': False, 'breaks': False, 'langPrefix': 'language-', 'highlight': None}, {})",
+"length": 1231,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "markdown_it.renderer.RendererHTML.render",
+"arguments": "(<markdown_it.renderer.RendererHTML object>, [Token(type='paragraph_open', tag='p', nesting=1, attrs={}, map=[0, 2], level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), Token(type='inline', tag='', nesting=0, attrs={}, map=[0, 2], level=1, children=[Token(type='image', tag='img', nesting=0, attrs={'src': '%5B', 'alt': ''}, map=None, level=0, children=[Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='softbreak', tag='br', nesting=0, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False)], content='![]()\\n', markup='', info='', meta={}, block=False, hidden=False)], content='![![]()\\n]([)', markup='', info='', meta={}, block=True, hidden=False), Token(type='paragraph_close', tag='p', nesting=-1, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), '#{{'], {'maxNesting': 20, 'html': True, 'linkify': False, 'typographer': False, 'quotes': '\u201c\u201d\u2018\u2019', 'xhtmlOut': True, 'breaks': False, 'langPrefix': 'language-', 'highlight': None}, {})",
+"length": 1233,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "markdown_it.renderer.RendererHTML.renderInlineAsText",
+"arguments": "(<markdown_it.renderer.RendererHTML object>, [Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='softbreak', tag='br', nesting=0, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), '_'], {'maxNesting': 20, 'html': True, 'linkify': False, 'typographer': False, 'quotes': '\u201c\u201d\u2018\u2019', 'xhtmlOut': True, 'breaks': False, 'langPrefix': 'language-', 'highlight': None}, {'\\x00': '/'})",
+"length": 572,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "markdown_it.renderer.RendererHTML.render",
+"arguments": "(<markdown_it.renderer.RendererHTML object>, [Token(type='paragraph_open', tag='p', nesting=1, attrs={}, map=[0, 2], level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), Token(type='inline', tag='', nesting=0, attrs={}, map=[0, 2], level=1, children=[Token(type='image', tag='img', nesting=0, attrs={'src': '%5B', 'alt': ''}, map=None, level=0, children=[Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='softbreak', tag='br', nesting=0, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False)], content='![]()\\n', markup='', info='', meta={}, block=False, hidden=False)], content='![![]()\\n]([)', markup='', info='', meta={}, block=True, hidden=False), Token(type='paragraph_close', tag='p', nesting=-1, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), '{{'], {'maxNesting': 20, 'html': True, 'linkify': False, 'typographer': True, 'quotes': '\u201c\u201d\u2018\u2019', 'xhtmlOut': True, 'breaks': False, 'langPrefix': 'language-', 'highlight': None}, {})",
+"length": 1231,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "markdown_it.renderer.RendererHTML.render",
+"arguments": "(<markdown_it.renderer.RendererHTML object>, [Token(type='paragraph_open', tag='p', nesting=1, attrs={}, map=[0, 2], level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), Token(type='inline', tag='', nesting=0, attrs={}, map=[0, 2], level=1, children=[Token(type='image', tag='img', nesting=0, attrs={'src': '%5B', 'alt': ''}, map=None, level=0, children=[Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='softbreak', tag='br', nesting=0, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False)], content='![]()\\n', markup='', info='', meta={}, block=False, hidden=False)], content='![![]()\\n]([)', markup='', info='', meta={}, block=True, hidden=False), Token(type='paragraph_close', tag='p', nesting=-1, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), '{{'], {'maxNesting': 20, 'html': True, 'linkify': False, 'typographer': False, 'quotes': '$', 'xhtmlOut': True, 'breaks': False, 'langPrefix': 'language-', 'highlight': None}, {})",
+"length": 1229,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "markdown_it.renderer.RendererHTML.render",
+"arguments": "(<markdown_it.renderer.RendererHTML object>, [Token(type='paragraph_open', tag='p', nesting=1, attrs={}, map=[0, 2], level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), Token(type='inline', tag='', nesting=0, attrs={}, map=[0, 2], level=1, children=[Token(type='image', tag='img', nesting=0, attrs={'src': '%5B', 'alt': ''}, map=None, level=0, children=[Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='softbreak', tag='br', nesting=0, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False)], content='![]()\\n', markup='', info='', meta={}, block=False, hidden=False)], content='![![]()\\n]([)', markup='', info='', meta={}, block=True, hidden=False), Token(type='paragraph_close', tag='p', nesting=-1, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), '{{'], {'maxNesting': 20, 'html': True, 'linkify': False, 'typographer': False, 'quotes': '\u201c\u201d\u2018\u2019', 'xhtmlOut': True, 'breaks': False, 'langPrefix': '>language-', 'highlight': None}, {'\\r\\n': ':'})",
+"length": 1244,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "markdown_it.renderer.RendererHTML.renderInlineAsText",
+"arguments": "(<markdown_it.renderer.RendererHTML object>, [Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='softbreak', tag='br', nesting=0, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), '?'], {'maxNesting': 20, 'html': True, 'linkify': False, 'typographer': False, 'quotes': '\u201c\u201d\u2018\u2019', 'xhtmlOut': True, 'breaks': False, 'langPrefix': 'language-', 'highlight': None}, {'\\t': '\\\\'})",
+"length": 571,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "markdown_it.renderer.RendererHTML.renderInlineAsText",
+"arguments": "(<markdown_it.renderer.RendererHTML object>, [Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='softbreak', tag='br', nesting=0, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), '?'], {'maxNesting': 20, 'html': True, 'linkify': False, 'typographer': False, 'quotes': '\u201c\u201d\u2018\u2019', 'xhtmlOut': True, 'breaks': False, 'langPrefix': 'language-', 'highlight': None}, {})",
+"length": 561,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "markdown_it.renderer.RendererHTML.renderInlineAsText",
+"arguments": "(<markdown_it.renderer.RendererHTML object>, [Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='softbreak', tag='br', nesting=0, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), '>'], {'maxNesting': 20, 'html': True, 'linkify': False, 'typographer': False, 'quotes': '\u201c\u201d\u2018\u2019', 'xhtmlOut': False, 'breaks': True, 'langPrefix': 'language-', 'highlight': None}, {})",
+"length": 561,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "markdown_it.renderer.RendererHTML.render",
+"arguments": "(<markdown_it.renderer.RendererHTML object>, [Token(type='paragraph_open', tag='p', nesting=1, attrs={}, map=[0, 2], level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), Token(type='inline', tag='', nesting=0, attrs={}, map=[0, 2], level=1, children=[Token(type='image', tag='img', nesting=0, attrs={'src': '%5B', 'alt': ''}, map=None, level=0, children=[Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='softbreak', tag='br', nesting=0, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False)], content='![]()\\n', markup='', info='', meta={}, block=False, hidden=False)], content='![![]()\\n]([)', markup='', info='', meta={}, block=True, hidden=False), Token(type='paragraph_close', tag='p', nesting=-1, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), '{{````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````",
+"length": 5232,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "markdown_it.renderer.RendererHTML.render",
+"arguments": "(<markdown_it.renderer.RendererHTML object>, [Token(type='paragraph_open', tag='p', nesting=1, attrs={}, map=[0, 2], level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), Token(type='inline', tag='', nesting=0, attrs={}, map=[0, 2], level=1, children=[Token(type='image', tag='img', nesting=0, attrs={'src': '%5B', 'alt': ''}, map=None, level=0, children=[Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='softbreak', tag='br', nesting=0, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False)], content='![]()\\n', markup='', info='', meta={}, block=False, hidden=False)], content='![![]()\\n]([)', markup='', info='', meta={}, block=True, hidden=False), Token(type='paragraph_close', tag='p', nesting=-1, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), '{{'], {'maxNesting': 20, 'html': True, 'linkify': False, 'typographer': False, 'quotes': '__globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals__",
+"length": 4528,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "markdown_it.renderer.RendererHTML.renderInlineAsText",
+"arguments": "(<markdown_it.renderer.RendererHTML object>, [Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='softbreak', tag='br', nesting=0, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), '>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>'], {'maxNesting': 20, 'html': True, 'linkify': False, 'typographer': False, 'quotes': '\u201c\u201d\u2018\u2019', 'xhtmlOut': False, 'breaks': False, 'langPrefix': 'language-', 'highlight': None}, {})",
+"length": 861,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "markdown_it.renderer.RendererHTML.render",
+"arguments": "(<markdown_it.renderer.RendererHTML object>, [Token(type='paragraph_open', tag='p', nesting=1, attrs={}, map=[0, 2], level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), Token(type='inline', tag='', nesting=0, attrs={}, map=[0, 2], level=1, children=[Token(type='image', tag='img', nesting=0, attrs={'src': '%5B', 'alt': ''}, map=None, level=0, children=[Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='softbreak', tag='br', nesting=0, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False)], content='![]()\\n', markup='', info='', meta={}, block=False, hidden=False)], content='![![]()\\n]([)', markup='', info='', meta={}, block=True, hidden=False), '{{'], {'maxNesting': 20, 'html': True, 'linkify': True, 'typographer': False, 'quotes': '\u201c\u201d\u2018\u2019', 'xhtmlOut': True, 'breaks': False, 'langPrefix': 'language-', 'highlight': None}, {'../': '\"image\" token\\'s attrs must contain `alt`'})",
+"length": 1118,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "markdown_it.renderer.RendererHTML.render",
+"arguments": "(<markdown_it.renderer.RendererHTML object>, [Token(type='paragraph_open', tag='p', nesting=1, attrs={}, map=[0, 2], level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), Token(type='inline', tag='', nesting=0, attrs={}, map=[0, 2], level=1, children=[Token(type='image', tag='img', nesting=0, attrs={'src': '%5B', 'alt': ''}, map=None, level=0, children=[Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='softbreak', tag='br', nesting=0, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False)], content='![]()\\n', markup='', info='', meta={}, block=False, hidden=False)], content='![![]()\\n]([)', markup='', info='', meta={}, block=True, hidden=False), Token(type='paragraph_close', tag='p', nesting=-1, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), '{{'], {'maxNesting': 20, 'html': True, 'linkify': True, 'typographer': False, 'quotes': '\u201c\u201d\u2018\u2019', 'xhtmlOut': True, 'breaks': False, 'langPrefix': 'language-', 'highlight': None}, {'-': '%2e%2e/'})",
+"length": 1245,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "markdown_it.renderer.RendererHTML.renderInlineAsText",
+"arguments": "(<markdown_it.renderer.RendererHTML object>, [Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='softbreak', tag='br', nesting=0, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), '=', '}'], {'maxNesting': 20, 'html': True, 'linkify': False, 'typographer': False, 'quotes': '\u201c\u201d\u2018\u2019', 'xhtmlOut': True, 'breaks': False, 'langPrefix': 'language-', 'highlight': None}, {'\\\\': '\\n'})",
+"length": 576,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "markdown_it.renderer.RendererHTML.render",
+"arguments": "(<markdown_it.renderer.RendererHTML object>, [Token(type='inline', tag='', nesting=0, attrs={}, map=[0, 2], level=1, children=[Token(type='image', tag='img', nesting=0, attrs={'src': '%5B', 'alt': ''}, map=None, level=0, children=[Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='softbreak', tag='br', nesting=0, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False)], content='![]()\\n', markup='', info='', meta={}, block=False, hidden=False)], content='![![]()\\n]([)', markup='', info='', meta={}, block=True, hidden=False), '[[[[[[[[[[[[[[[[[[[['], {'maxNesting': 20, 'html': True, 'linkify': False, 'typographer': False, 'quotes': '\u201c\u201d\u2018\u2019', 'xhtmlOut': True, 'breaks': False, 'langPrefix': 'language-', 'highlight': None}, {})",
+"length": 924,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "markdown_it.renderer.RendererHTML.renderInlineAsText",
+"arguments": "(<markdown_it.renderer.RendererHTML object>, [Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='softbreak', tag='br', nesting=0, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), '127.0.0.1'], {'maxNesting': 20, 'html': True, 'linkify': False, 'typographer': False, 'quotes': '\u201c\u201d\u2018\u2019', 'xhtmlOut': True, 'breaks': False, 'langPrefix': 'language-', 'highlight': None}, {})",
+"length": 569,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "markdown_it.renderer.RendererHTML.render",
+"arguments": "(<markdown_it.renderer.RendererHTML object>, [Token(type='paragraph_open', tag='p', nesting=1, attrs={}, map=[0, 2], level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), Token(type='inline', tag='', nesting=0, attrs={}, map=[0, 2], level=1, children=[Token(type='image', tag='img', nesting=0, attrs={'src': '%5B', 'alt': ''}, map=None, level=0, children=[Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='softbreak', tag='br', nesting=0, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False)], content='![]()\\n', markup='', info='', meta={}, block=False, hidden=False)], content='![![]()\\n]([)', markup='', info='', meta={}, block=True, hidden=False), Token(type='paragraph_close', tag='p', nesting=-1, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), ''], {'maxNesting': 20, 'html': True, 'linkify': False, 'typographer': False, 'quotes': '\u201c\u201d\u2018\u2019', 'xhtmlOut': True, 'breaks': False, 'langPrefix': 'language-', 'highlight': None}, {})",
+"length": 1230,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "markdown_it.renderer.RendererHTML.render",
+"arguments": "(<markdown_it.renderer.RendererHTML object>, [Token(type='paragraph_open', tag='p', nesting=1, attrs={}, map=[0, 2], level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), Token(type='inline', tag='', nesting=0, attrs={}, map=[0, 2], level=1, children=[Token(type='image', tag='img', nesting=0, attrs={'src': '%5B', 'alt': ''}, map=None, level=0, children=[Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='softbreak', tag='br', nesting=0, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False)], content='![]()\\n', markup='', info='', meta={}, block=False, hidden=False)], content='![![]()\\n]([)', markup='', info='', meta={}, block=True, hidden=False), Token(type='paragraph_close', tag='p', nesting=-1, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), '{{;'], {'maxNesting': 20, 'html': True, 'linkify': False, 'typographer': False, 'quotes': '\u201c\u201d\u2018\u2019', 'xhtmlOut': True, 'breaks': False, 'langPrefix': 'language-', 'highlight': None}, {})",
+"length": 1233,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "markdown_it.renderer.RendererHTML.render",
+"arguments": "(<markdown_it.renderer.RendererHTML object>, [Token(type='paragraph_open', tag='p', nesting=1, attrs={}, map=[0, 2], level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), Token(type='inline', tag='', nesting=0, attrs={}, map=[0, 2], level=1, children=[Token(type='image', tag='img', nesting=0, attrs={'src': '%5B', 'alt': ''}, map=None, level=0, children=[Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='softbreak', tag='br', nesting=0, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False)], content='![]()\\n', markup='', info='', meta={}, block=False, hidden=False)], content='![![]()\\n]([)', markup='', info='', meta={}, block=True, hidden=False), Token(type='paragraph_close', tag='p', nesting=-1, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), '{{{{{{{{{{{{{{{{{{{{{'], {'maxNesting': 20, 'html': True, 'linkify': False, 'typographer': False, 'quotes': '\u201c\u201d\u2018\u2019', 'xhtmlOut': True, 'breaks': False, 'langPrefix': 'language-', 'highlight': None}, {})",
+"length": 1251,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "markdown_it.renderer.RendererHTML.render",
+"arguments": "(<markdown_it.renderer.RendererHTML object>, [Token(type='paragraph_open', tag='p', nesting=1, attrs={}, map=[0, 2], level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), Token(type='inline', tag='', nesting=0, attrs={}, map=[0, 2], level=1, children=[Token(type='image', tag='img', nesting=0, attrs={'src': '%5B', 'alt': ''}, map=None, level=0, children=[Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='softbreak', tag='br', nesting=0, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False)], content='![]()\\n', markup='', info='', meta={}, block=False, hidden=False)], content='![![]()\\n]([)', markup='', info='', meta={}, block=True, hidden=False), Token(type='paragraph_close', tag='p', nesting=-1, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), '{{'], {'maxNesting': 20, 'html': True, 'linkify': False, 'typographer': False, 'quotes': '\u201c\u201d\u2018\u2019', 'xhtmlOut': True, 'breaks': False, 'langPrefix': 'language-', 'highlight': None}, {})",
+"length": 1232,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "markdown_it.renderer.RendererHTML.renderInlineAsText",
+"arguments": "(<markdown_it.renderer.RendererHTML object>, [Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='softbreak', tag='br', nesting=0, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), 'file:///etc/passwd?'], {'maxNesting': 20, 'html': True, 'linkify': False, 'typographer': False, 'quotes': '\u201c\u201d\u2018\u2019', 'xhtmlOut': True, 'breaks': False, 'langPrefix': 'language-', 'highlight': None}, {'}': '\\\\'})",
+"length": 588,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "markdown_it.renderer.RendererHTML.render",
+"arguments": "(<markdown_it.renderer.RendererHTML object>, [Token(type='paragraph_open', tag='p', nesting=1, attrs={}, map=[0, 2], level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), Token(type='inline', tag='', nesting=0, attrs={}, map=[0, 2], level=1, children=[Token(type='image', tag='img', nesting=0, attrs={'src': '%5B', 'alt': ''}, map=None, level=0, children=[Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='softbreak', tag='br', nesting=0, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False)], content='![]()\\n', markup='', info='', meta={}, block=False, hidden=False)], content='![![]()\\n]([)', markup='', info='', meta={}, block=True, hidden=False), Token(type='paragraph_close', tag='p', nesting=-1, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), '{{'], {'maxNesting': 20, 'html': True, 'linkify': True, 'typographer': False, 'quotes': '\u201c\u201d\u2018\u2019', 'xhtmlOut': True, 'breaks': False, 'langPrefix': 'language-', 'highlight': None}, {\"'\": '\\x00'})",
+"length": 1242,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "markdown_it.renderer.RendererHTML.render",
+"arguments": "(<markdown_it.renderer.RendererHTML object>, [Token(type='paragraph_open', tag='p', nesting=1, attrs={}, map=[0, 2], level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), Token(type='inline', tag='', nesting=0, attrs={}, map=[0, 2], level=1, children=[Token(type='image', tag='img', nesting=0, attrs={'src': '%5B', 'alt': ''}, map=None, level=0, children=[Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='softbreak', tag='br', nesting=0, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False)], content='![]()\\n', markup='', info='', meta={}, block=False, hidden=False)], content='![![]()\\n]([)', markup='', info='', meta={}, block=True, hidden=False), Token(type='paragraph_close', tag='p', nesting=-1, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), '{{'], {'maxNesting': 20, 'html': True, 'linkify': False, 'typographer': False, 'quotes': '\u201c\u201d\u2018\u2019', 'xhtmlOut': True, 'breaks': False, 'langPrefix': 'lang\\rge-', 'highlight': None}, {})",
+"length": 1232,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "markdown_it.renderer.RendererHTML.render",
+"arguments": "(<markdown_it.renderer.RendererHTML object>, [Token(type='paragraph_open', tag='p', nesting=1, attrs={}, map=[0, 2], level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), Token(type='inline', tag='', nesting=0, attrs={}, map=[0, 2], level=1, children=[Token(type='image', tag='img', nesting=0, attrs={'src': '%5B', 'alt': ''}, map=None, level=0, children=[Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='softbreak', tag='br', nesting=0, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False)], content='![]()\\n', markup='', info='', meta={}, block=False, hidden=False)], content='![![]()\\n]([)', markup='', info='', meta={}, block=True, hidden=False), Token(type='paragraph_close', tag='p', nesting=-1, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), '{{'], {'maxNesting': 20, 'html': True, 'linkify': False, 'typographer': False, 'quotes': '\u201c\u201d\u2018\u2019', 'xhtmlOut': True, 'breaks': False, 'langPrefix': 'language-', 'highlight': '%00'}, {})",
+"length": 1233,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "markdown_it.renderer.RendererHTML.render",
+"arguments": "(<markdown_it.renderer.RendererHTML object>, [Token(type='paragraph_open', tag='p', nesting=1, attrs={}, map=[0, 2], level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), Token(type='inline', tag='', nesting=0, attrs={}, map=[0, 2], level=1, children=[Token(type='image', tag='img', nesting=0, attrs={'src': '%5B', 'alt': ''}, map=None, level=0, children=[Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='softbreak', tag='br', nesting=0, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False)], content='![]()\\n', markup='', info='', meta={}, block=False, hidden=False)], content='![![]()\\n]([)', markup='', info='', meta={}, block=True, hidden=False), Token(type='paragraph_close', tag='p', nesting=-1, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), '&'], {'maxNesting': 20, 'html': True, 'linkify': False, 'typographer': False, 'quotes': '\u201c\u201d\u2018\u2019', 'xhtmlOut': True, 'breaks': False, 'langPrefix': 'language-', 'highlight': None}, {})",
+"length": 1231,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "markdown_it.renderer.RendererHTML.renderInlineAsText",
+"arguments": "(<markdown_it.renderer.RendererHTML object>, [Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='softbreak', tag='br', nesting=0, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), '_'], {'maxNesting': 20, 'html': True, 'linkify': False, 'typographer': False, 'quotes': '\u201c\u201d\u2018\u2019', 'xhtmlOut': True, 'breaks': False, 'langPrefix': 'language-', 'highlight': None}, {'\"': '\\n'})",
+"length": 570,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "markdown_it.renderer.RendererHTML.render",
+"arguments": "(<markdown_it.renderer.RendererHTML object>, [Token(type='paragraph_open', tag='p', nesting=1, attrs={}, map=[0, 2], level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), Token(type='inline', tag='', nesting=0, attrs={}, map=[0, 2], level=1, children=[Token(type='image', tag='img', nesting=0, attrs={'src': '%5B', 'alt': ''}, map=None, level=0, children=[Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='softbreak', tag='br', nesting=0, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False)], content='![]()\\n', markup='', info='', meta={}, block=False, hidden=False)], content='![![]()\\n]([)', markup='', info='', meta={}, block=True, hidden=False), Token(type='paragraph_close', tag='p', nesting=-1, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), '{{'], {'maxNesting': 20, 'html': True, 'linkify': False, 'typographer': False, 'quotes': '\u201c\u201d\u2018\u2019', 'xhtmlOut': True, 'breaks': False, 'langPrefix': 'language-', 'highlight': None}, {})",
+"length": 1232,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "markdown_it.renderer.RendererHTML.renderInlineAsText",
+"arguments": "(<markdown_it.renderer.RendererHTML object>, [Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='softbreak', tag='br', nesting=0, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), '?'], {'maxNesting': 20, 'html': True, 'linkify': False, 'typographer': False, 'quotes': '\u201c\u201d\u2018\u2019', 'xhtmlOut': True, 'breaks': False, 'langPrefix': 'language-', 'highlight': None}, {})",
+"length": 561,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "markdown_it.renderer.RendererHTML.render",
+"arguments": "(<markdown_it.renderer.RendererHTML object>, [Token(type='paragraph_open', tag='p', nesting=1, attrs={}, map=[0, 2], level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), Token(type='inline', tag='', nesting=0, attrs={}, map=[0, 2], level=1, children=[Token(type='image', tag='img', nesting=0, attrs={'src': '%5B', 'alt': ''}, map=None, level=0, children=[Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='softbreak', tag='br', nesting=0, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False)], content='![]()\\n', markup='', info='', meta={}, block=False, hidden=False)], content='![![]()\\n]([)', markup='', info='', meta={}, block=True, hidden=False), Token(type='paragraph_close', tag='p', nesting=-1, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), '{{'], {'maxNesting': 20, 'html': True, 'linkify': False, 'typographer': False, 'quotes': '\u201c\u201d\u2018\u2019', 'xhtmlOut': True, 'breaks': False, 'langPrefix': 'language-', 'highlight': None}, {'\\x00': '/'})",
+"length": 1243,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "markdown_it.renderer.RendererHTML.renderInlineAsText",
+"arguments": "(<markdown_it.renderer.RendererHTML object>, [Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='softbreak', tag='br', nesting=0, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), '>'], {'maxNesting': 20, 'html': True, 'linkify': False, 'typographer': False, 'quotes': '\u201c\u201d\u2018\u2019', 'xhtmlOut': False, 'breaks': False, 'langPrefix': 'language-', 'highlight': b'x'}, {})",
+"length": 562,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "markdown_it.renderer.RendererHTML.render",
+"arguments": "(<markdown_it.renderer.RendererHTML object>, [Token(type='paragraph_open', tag='p', nesting=1, attrs={}, map=[0, 2], level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), Token(type='inline', tag='', nesting=0, attrs={}, map=[0, 2], level=1, children=[Token(type='image', tag='img', nesting=0, attrs={'src': '%5B', 'alt': ''}, map=None, level=0, children=[Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='softbreak', tag='br', nesting=0, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False)], content='![]()\\n', markup='', info='', meta={}, block=False, hidden=False)], content='![![]()\\n]([)', markup='', info='', meta={}, block=True, hidden=False), Token(type='paragraph_close', tag='p', nesting=-1, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), '{{'], {'maxNesting': 20, 'html': True, 'linkify': False, 'typographer': False, 'quotes': '\u201c\u201d\u2018\u2019', 'xhtmlOut': True, 'breaks': False, 'langPrefix': '', 'highlight': None}, {'A': '('})",
+"length": 1231,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "markdown_it.renderer.RendererHTML.renderInlineAsText",
+"arguments": "(<markdown_it.renderer.RendererHTML object>, [Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='softbreak', tag='br', nesting=0, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), '__GLOBALS__'], {'maxNesting': 20, 'html': True, 'linkify': False, 'typographer': False, 'quotes': '\u201c\u201d\u2018\u2019', 'xhtmlOut': True, 'breaks': False, 'langPrefix': 'language-', 'highlight': True}, {})",
+"length": 571,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "markdown_it.renderer.RendererHTML.render",
+"arguments": "(<markdown_it.renderer.RendererHTML object>, [Token(type='paragraph_open', tag='p', nesting=1, attrs={}, map=[0, 2], level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), Token(type='inline', tag='', nesting=0, attrs={}, map=[0, 2], level=1, children=[Token(type='image', tag='img', nesting=0, attrs={'src': '%5B', 'alt': ''}, map=None, level=0, children=[Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='softbreak', tag='br', nesting=0, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False)], content='![]()\\n', markup='', info='', meta={}, block=False, hidden=False)], content='![![]()\\n]([)', markup='', info='', meta={}, block=True, hidden=False), Token(type='paragraph_close', tag='p', nesting=-1, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), '{{', Token(type='paragraph_open', tag='p', nesting=1, attrs={}, map=[0, 2], level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), Token(type='paragraph_open', tag='p', nesting=1, attrs={}, map=[0, 2], level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), Token(type='paragraph_open', tag='p', nesting=1, attrs={}, map=[0, 2], level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), Token(type='paragraph_open', tag='p', nesting=1, attrs={}, map=[0, 2], level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), Token(type='paragraph_open', tag='p', nesting=1, attrs={}, map=[0, 2], level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), Token(type='paragraph_open', tag='p', nesting=1, attrs={}, map=[0, 2], level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), Token(type='paragraph_open', tag='p', nesting=1, attrs={}, map=[0, 2], level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), Token(type='paragraph_open', tag='p', nesting=1, attrs={}, map=[0, 2], level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), Token(type='paragraph_open', tag='p', nesting=1, attrs={}, map=[0, 2], level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), Token(type='paragraph_open', tag='p', nesting=1, attrs={}, map=[0, 2], level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), Token(type='paragraph_open', tag='p', nesting=1, attrs={}, map=[0, 2], level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), Token(type='paragraph_open', tag='p', nesting=1, attrs={}, map=[0, 2], level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), Token(type='paragraph_open', tag='p', nesting=1, attrs={}, map=[0, 2], level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), Token(type='paragraph_open', tag='p', nesting=1, attrs={}, map=[0, 2], level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), Token(type='paragraph_open', tag='p', nesting=1, attrs={}, map=[0, 2], level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), Token(type='paragraph_open', tag='p', nesting=1, attrs={}, map=[0, 2], level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), Token(type='paragraph_open', tag='p', nesting=1, attrs={}, map=[0, 2], level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), Token(type='paragraph_open', tag='p', nesting=1, attrs={}, map=[0, 2], level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), Token(type=",
+"length": 4501,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "markdown_it.renderer.RendererHTML.renderInlineAsText",
+"arguments": "(<markdown_it.renderer.RendererHTML object>, [Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='softbreak', tag='br', nesting=0, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), '&&&&&&&&&&&&&&&&&&&&'], {'maxNesting': 20, 'html': True, 'linkify': False, 'typographer': False, 'quotes': '\u201c\u201d\u2018\u2019', 'xhtmlOut': False, 'breaks': False, 'langPrefix': 'language-', 'highlight': None}, {'__class__': '127.0.0.1'})",
+"length": 605,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "markdown_it.renderer.RendererHTML.render",
+"arguments": "(<markdown_it.renderer.RendererHTML object>, [Token(type='paragraph_open', tag='p', nesting=1, attrs={}, map=[0, 2], level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), Token(type='inline', tag='', nesting=0, attrs={}, map=[0, 2], level=1, children=[Token(type='image', tag='img', nesting=0, attrs={'src': '%5B', 'alt': ''}, map=None, level=0, children=[Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='softbreak', tag='br', nesting=0, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False)], content='![]()\\n', markup='', info='', meta={}, block=False, hidden=False)], content='![![]()\\n]([)', markup='', info='', meta={}, block=True, hidden=False), Token(type='paragraph_close', tag='p', nesting=-1, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), '{{', '\\x00'], {'maxNesting': 20, 'html': True, 'linkify': False, 'typographer': False, 'quotes': '\u201c\u201d\u2018\u2019', 'xhtmlOut': True, 'breaks': False, 'langPrefix': 'language-', 'highlight': None}, {})",
+"length": 1240,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "markdown_it.renderer.RendererHTML.render",
+"arguments": "(<markdown_it.renderer.RendererHTML object>, [Token(type='paragraph_open', tag='p', nesting=1, attrs={}, map=[0, 2], level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), Token(type='inline', tag='', nesting=0, attrs={}, map=[0, 2], level=1, children=[Token(type='image', tag='img', nesting=0, attrs={'src': '%5B', 'alt': ''}, map=None, level=0, children=[Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='softbreak', tag='br', nesting=0, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False)], content='![]()\\n', markup='', info='', meta={}, block=False, hidden=False)], content='![![]()\\n]([)', markup='', info='', meta={}, block=True, hidden=False), Token(type='paragraph_close', tag='p', nesting=-1, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), '{{'], {'maxNesting': 20, 'html': True, 'linkify': False, 'typographer': False, 'quotes': '>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>', 'xhtmlOut': True, 'breaks': False, 'langPrefix': 'language-', 'highlight': None}, {})",
+"length": 1528,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "markdown_it.renderer.RendererHTML.render",
+"arguments": "(<markdown_it.renderer.RendererHTML object>, [Token(type='paragraph_open', tag='p', nesting=1, attrs={}, map=[0, 2], level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), Token(type='inline', tag='', nesting=0, attrs={}, map=[0, 2], level=1, children=[Token(type='image', tag='img', nesting=0, attrs={'src': '%5B', 'alt': ''}, map=None, level=0, children=[Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='softbreak', tag='br', nesting=0, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False)], content='![]()\\n', markup='', info='', meta={}, block=False, hidden=False)], content='![![]()\\n]([)', markup='', info='', meta={}, block=True, hidden=False), Token(type='paragraph_close', tag='p', nesting=-1, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), '{{'], {'maxNesting': 20, 'html': True, 'linkify': False, 'typographer': False, 'quotes': '\u201c\u201d\u2018\u2019', 'xhtmlOut': True, 'breaks': False, 'langPrefix': 'language-', 'highlight': None}, {'\"': ''})",
+"length": 1239,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "markdown_it.renderer.RendererHTML.render",
+"arguments": "(<markdown_it.renderer.RendererHTML object>, [Token(type='paragraph_open', tag='p', nesting=1, attrs={}, map=[0, 2], level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), Token(type='inline', tag='', nesting=0, attrs={}, map=[0, 2], level=1, children=[Token(type='image', tag='img', nesting=0, attrs={'src': '%5B', 'alt': ''}, map=None, level=0, children=[Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='softbreak', tag='br', nesting=0, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False)], content='![]()\\n', markup='', info='', meta={}, block=False, hidden=False)], content='![![]()\\n]([)', markup='', info='', meta={}, block=True, hidden=False), Token(type='paragraph_close', tag='p', nesting=-1, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), '{{'], {'maxNesting': 20, 'html': True, 'linkify': False, 'typographer': False, 'quotes': '\u201c\u201d\u2018\u2019', 'xhtmlOut': True, 'breaks': False, 'langPrefix': 'language-', 'highlight': None}, {')': '-'})",
+"length": 1240,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "markdown_it.renderer.RendererHTML.renderInlineAsText",
+"arguments": "(<markdown_it.renderer.RendererHTML object>, [Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='softbreak', tag='br', nesting=0, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>', '>'], {'maxNesting': 20, 'html': True, 'linkify': False, 'typographer': False, 'quotes': '\u201c\u201d\u2018\u2019', 'xhtmlOut': False, 'breaks': False, 'langPrefix': 'language-', 'highlight': None}, {})",
+"length": 3062,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "markdown_it.renderer.RendererHTML.renderInlineAsText",
+"arguments": "(<markdown_it.renderer.RendererHTML object>, [Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='softbreak', tag='br', nesting=0, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), '_'], {'maxNesting': 20, 'html': True, 'linkify': False, 'typographer': False, 'quotes': '\u201c\u201d\u2018\u2019', 'xhtmlOut': True, 'breaks': True, 'langPrefix': 'LANGUAGE-', 'highlight': None}, {})",
+"length": 560,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "markdown_it.renderer.RendererHTML.renderInlineAsText",
+"arguments": "(<markdown_it.renderer.RendererHTML object>, [Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='softbreak', tag='br', nesting=0, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), '_'], {'maxNesting': 21, 'html': True, 'linkify': False, 'typographer': False, 'quotes': '\u201c\u201d\u2018\u2019', 'xhtmlOut': True, 'breaks': False, 'langPrefix': 'language-', 'highlight': None}, {})",
+"length": 561,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "markdown_it.renderer.RendererHTML.render",
+"arguments": "(<markdown_it.renderer.RendererHTML object>, [Token(type='paragraph_open', tag='p', nesting=1, attrs={}, map=[0, 2], level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), Token(type='inline', tag='', nesting=0, attrs={}, map=[0, 2], level=1, children=[Token(type='image', tag='img', nesting=0, attrs={'src': '%5B', 'alt': ''}, map=None, level=0, children=[Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='softbreak', tag='br', nesting=0, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False)], content='![]()\\n', markup='', info='', meta={}, block=False, hidden=False)], content='![![]()\\n]([)', markup='', info='', meta={}, block=True, hidden=False), Token(type='paragraph_close', tag='p', nesting=-1, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), '{{'], {'maxNesting': 20, 'html': True, 'linkify': False, 'typographer': False, 'quotes': '\u201c\u201d\u2018\u2019', 'xhtmlOut': True, 'breaks': False, 'langPrefix': 'language-', 'highlight': None}, {'$': '='})",
+"length": 1240,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "markdown_it.renderer.RendererHTML.renderInlineAsText",
+"arguments": "(<markdown_it.renderer.RendererHTML object>, [Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='softbreak', tag='br', nesting=0, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), '='], {'maxNesting': 20, 'html': True, 'linkify': False, 'typographer': False, 'quotes': '\u201c\u201d\u2018\u2019', 'xhtmlOut': True, 'breaks': True, 'langPrefix': 'language-', 'highlight': None}, {})",
+"length": 560,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "markdown_it.renderer.RendererHTML.render",
+"arguments": "(<markdown_it.renderer.RendererHTML object>, [Token(type='paragraph_open', tag='p', nesting=1, attrs={}, map=[0, 2], level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), Token(type='inline', tag='', nesting=0, attrs={}, map=[0, 2], level=1, children=[Token(type='image', tag='img', nesting=0, attrs={'src': '%5B', 'alt': ''}, map=None, level=0, children=[Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='softbreak', tag='br', nesting=0, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False)], content='![]()\\n', markup='', info='', meta={}, block=False, hidden=False)], content='![![]()\\n]([)', markup='', info='', meta={}, block=True, hidden=False), Token(type='paragraph_close', tag='p', nesting=-1, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), '{{'], {'maxNesting': 20, 'html': True, 'linkify': False, 'typographer': True, 'quotes': '\u201c\u201d\u2018\u2019', 'xhtmlOut': True, 'breaks': False, 'langPrefix': 'language-', 'highlight': None}, {})",
+"length": 1231,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "markdown_it.renderer.RendererHTML.render",
+"arguments": "(<markdown_it.renderer.RendererHTML object>, [Token(type='paragraph_open', tag='p', nesting=1, attrs={}, map=[0, 2], level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), Token(type='inline', tag='', nesting=0, attrs={}, map=[0, 2], level=1, children=[Token(type='image', tag='img', nesting=0, attrs={'src': '%5B', 'alt': ''}, map=None, level=0, children=[Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='softbreak', tag='br', nesting=0, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False)], content='![]()\\n', markup='', info='', meta={}, block=False, hidden=False)], content='![![]()\\n]([)', markup='', info='', meta={}, block=True, hidden=False), '..\\\\'], {'maxNesting': 20, 'html': True, 'linkify': False, 'typographer': False, 'quotes': '\u201c\u201d\u2018\u2019', 'xhtmlOut': True, 'breaks': False, 'langPrefix': 'language-', 'highlight': None}, {'..\\\\': '>'})",
+"length": 1082,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "markdown_it.renderer.RendererHTML.renderInlineAsText",
+"arguments": "(<markdown_it.renderer.RendererHTML object>, [Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='softbreak', tag='br', nesting=0, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), ''], {'maxNesting': 20, 'html': True, 'linkify': False, 'typographer': False, 'quotes': '\u201c\u201d\u2018\u2019', 'xhtmlOut': False, 'breaks': False, 'langPrefix': 'language-', 'highlight': None}, {})",
+"length": 561,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "markdown_it.renderer.RendererHTML.renderInlineAsText",
+"arguments": "(<markdown_it.renderer.RendererHTML object>, [Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), '='], {'maxNesting': 1000000, 'html': True, 'linkify': False, 'typographer': False, 'quotes': '\u201c\u201d\u2018\u2019', 'xhtmlOut': True, 'breaks': False, 'langPrefix': 'language-', 'highlight': None}, {})",
+"length": 408,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "markdown_it.renderer.RendererHTML.render",
+"arguments": "(<markdown_it.renderer.RendererHTML object>, [Token(type='paragraph_open', tag='p', nesting=1, attrs={}, map=[0, 2], level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), Token(type='inline', tag='', nesting=0, attrs={}, map=[0, 2], level=1, children=[Token(type='image', tag='img', nesting=0, attrs={'src': '%5B', 'alt': ''}, map=None, level=0, children=[Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='softbreak', tag='br', nesting=0, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False)], content='![]()\\n', markup='', info='', meta={}, block=False, hidden=False)], content='![![]()\\n]([)', markup='', info='', meta={}, block=True, hidden=False), Token(type='paragraph_close', tag='p', nesting=-1, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), '{{', 'A'], {'maxNesting': 20, 'html': True, 'linkify': False, 'typographer': False, 'quotes': '\u201c\u201d\u2018\u2019', 'xhtmlOut': True, 'breaks': False, 'langPrefix': 'language-', 'highlight': None}, {})",
+"length": 1237,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "markdown_it.renderer.RendererHTML.render",
+"arguments": "(<markdown_it.renderer.RendererHTML object>, [Token(type='paragraph_open', tag='p', nesting=1, attrs={}, map=[0, 2], level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), Token(type='inline', tag='', nesting=0, attrs={}, map=[0, 2], level=1, children=[Token(type='image', tag='img', nesting=0, attrs={'src': '%5B', 'alt': ''}, map=None, level=0, children=[Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='softbreak', tag='br', nesting=0, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False)], content='![]()\\n', markup='', info='', meta={}, block=False, hidden=False)], content='![![]()\\n]([)', markup='', info='', meta={}, block=True, hidden=False), Token(type='paragraph_close', tag='p', nesting=-1, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), '{{'], {'maxNesting': 2147483648, 'html': True, 'linkify': False, 'typographer': False, 'quotes': '\u201c\u201d\u2018\u2019', 'xhtmlOut': True, 'breaks': False, 'langPrefix': 'language-', 'highlight': None}, {'\"image\" token\\'s attrs must contain `alt`': '__class__'})",
+"length": 1296,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "markdown_it.renderer.RendererHTML.renderInlineAsText",
+"arguments": "(<markdown_it.renderer.RendererHTML object>, [Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='softbreak', tag='br', nesting=0, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), ''], {'maxNesting': 20, 'html': True, 'linkify': False, 'typographer': False, 'quotes': '\u201c\u201d\u2018\u2019', 'xhtmlOut': True, 'breaks': False, 'langPrefix': 'language-', 'highlight': None}, {'[': '127.0.0.1\\x00'})",
+"length": 580,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "markdown_it.renderer.RendererHTML.renderInlineAsText",
+"arguments": "(<markdown_it.renderer.RendererHTML object>, [Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='softbreak', tag='br', nesting=0, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), '127.0.0.1('], {'maxNesting': 20, 'html': True, 'linkify': False, 'typographer': False, 'quotes': '\u201c\u201d\u2018\u2019', 'xhtmlOut': True, 'breaks': False, 'langPrefix': 'language-', 'highlight': None}, {})",
+"length": 570,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "markdown_it.renderer.RendererHTML.render",
+"arguments": "(<markdown_it.renderer.RendererHTML object>, [Token(type='paragraph_open', tag='p', nesting=1, attrs={}, map=[0, 2], level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), Token(type='inline', tag='', nesting=0, attrs={}, map=[0, 2], level=1, children=[Token(type='image', tag='img', nesting=0, attrs={'src': '%5B', 'alt': ''}, map=None, level=0, children=[Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='softbreak', tag='br', nesting=0, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False)], content='![]()\\n', markup='', info='', meta={}, block=False, hidden=False)], content='![![]()\\n]([)', markup='', info='', meta={}, block=True, hidden=False), Token(type='paragraph_close', tag='p', nesting=-1, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), '{{'], {'maxNesting': 20, 'html': True, 'linkify': False, 'typographer': False, 'quotes': '\u201c\u201d\u2018\u2019', 'xhtmlOut': True, 'breaks': False, 'langPrefix': 'language-', 'highlight': None}, {})",
+"length": 1232,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "markdown_it.renderer.RendererHTML.renderInlineAsText",
+"arguments": "(<markdown_it.renderer.RendererHTML object>, [Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='softbreak', tag='br', nesting=0, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), '?'], {'maxNesting': 20, 'html': True, 'linkify': False, 'typographer': True, 'quotes': '\u201c\u201d\u2018\u2019', 'xhtmlOut': True, 'breaks': False, 'langPrefix': 'language-', 'highlight': None}, {})",
+"length": 560,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "markdown_it.renderer.RendererHTML.renderInlineAsText",
+"arguments": "(<markdown_it.renderer.RendererHTML object>, [Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='softbreak', tag='br', nesting=0, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), '>'], {'maxNesting': 20, 'html': True, 'linkify': False, 'typographer': False, 'quotes': '\u201c\u201d\u2018\u2019', 'xhtmlOut': False, 'breaks': False, 'langPrefix': 'language-', 'highlight': None}, {})",
+"length": 562,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "markdown_it.renderer.RendererHTML.render",
+"arguments": "(<markdown_it.renderer.RendererHTML object>, [Token(type='paragraph_open', tag='p', nesting=1, attrs={}, map=[0, 2], level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), Token(type='inline', tag='', nesting=0, attrs={}, map=[0, 2], level=1, children=[Token(type='image', tag='img', nesting=0, attrs={'src': '%5B', 'alt': ''}, map=None, level=0, children=[Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='softbreak', tag='br', nesting=0, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False)], content='![]()\\n', markup='', info='', meta={}, block=False, hidden=False)], content='![![]()\\n]([)', markup='', info='', meta={}, block=True, hidden=False), Token(type='paragraph_close', tag='p', nesting=-1, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), '{{'], {'maxNesting': 20, 'html': True, 'linkify': False, 'typographer': True, 'quotes': '\u201c\u201d\u2018\u2019', 'xhtmlOut': True, 'breaks': False, 'langPrefix': 'language-', 'highlight': None}, {'#': '<'})",
+"length": 1239,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "markdown_it.renderer.RendererHTML.render",
+"arguments": "(<markdown_it.renderer.RendererHTML object>, [Token(type='paragraph_open', tag='p', nesting=1, attrs={}, map=[0, 2], level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), Token(type='inline', tag='', nesting=0, attrs={}, map=[0, 2], level=1, children=[Token(type='image', tag='img', nesting=0, attrs={'src': '%5B', 'alt': ''}, map=None, level=0, children=[Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='softbreak', tag='br', nesting=0, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False)], content='![]()\\n', markup='', info='', meta={}, block=False, hidden=False)], content='![![]()\\n]([)', markup='', info='', meta={}, block=True, hidden=False), Token(type='paragraph_close', tag='p', nesting=-1, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), '{{'], {'maxNesting': 20, 'html': True, 'linkify': False, 'typographer': False, 'quotes': '\u201c\u201d\u2018\u2019', 'xhtmlOut': True, 'breaks': False, 'langPrefix': 'language-', 'highlight': None}, {})",
+"length": 1232,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "markdown_it.renderer.RendererHTML.render",
+"arguments": "(<markdown_it.renderer.RendererHTML object>, [Token(type='paragraph_open', tag='p', nesting=1, attrs={}, map=[0, 2], level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), Token(type='inline', tag='', nesting=0, attrs={}, map=[0, 2], level=1, children=[Token(type='image', tag='img', nesting=0, attrs={'src': '%5B', 'alt': ''}, map=None, level=0, children=[Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='softbreak', tag='br', nesting=0, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False)], content='![]()\\n', markup='', info='', meta={}, block=False, hidden=False)], content='![![]()\\n]([)', markup='', info='', meta={}, block=True, hidden=False), Token(type='paragraph_close', tag='p', nesting=-1, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), '{{', '\"image\" token\\'s attrs must contain `alt`'], {'maxNesting': 20, 'html': True, 'linkify': False, 'typographer': False, 'quotes': '\u201c\u201d\u2018\u2019', 'xhtmlOut': True, 'breaks': False, 'langPrefix': 'language-', 'highlight': None}, {})",
+"length": 1277,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "markdown_it.renderer.RendererHTML.renderInlineAsText",
+"arguments": "(<markdown_it.renderer.RendererHTML object>, [Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='softbreak', tag='br', nesting=0, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), '__globals__'], {'maxNesting': 20, 'html': True, 'linkify': False, 'typographer': False, 'quotes': '\u201c\u201d\u2018\u2019', 'xhtmlOut': True, 'breaks': False, 'langPrefix': 'language-', 'highlight': True}, {'javascript:': '%00'})",
+"length": 591,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "markdown_it.renderer.RendererHTML.render",
+"arguments": "(<markdown_it.renderer.RendererHTML object>, [Token(type='inline', tag='', nesting=0, attrs={}, map=[0, 2], level=1, children=[Token(type='image', tag='img', nesting=0, attrs={'src': '%5B', 'alt': ''}, map=None, level=0, children=[Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='softbreak', tag='br', nesting=0, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False)], content='![]()\\n', markup='', info='', meta={}, block=False, hidden=False)], content='![![]()\\n]([)', markup='', info='', meta={}, block=True, hidden=False), Token(type='paragraph_close', tag='p', nesting=-1, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), '{{'], {'maxNesting': 20, 'html': False, 'linkify': False, 'typographer': False, 'quotes': '\u201c\u201d\u2018\u2019', 'xhtmlOut': True, 'breaks': False, 'langPrefix': 'language-', 'highlight': None}, {':': ')'})",
+"length": 1078,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "markdown_it.renderer.RendererHTML.render",
+"arguments": "(<markdown_it.renderer.RendererHTML object>, [Token(type='paragraph_open', tag='p', nesting=1, attrs={}, map=[0, 2], level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), Token(type='inline', tag='', nesting=0, attrs={}, map=[0, 2], level=1, children=[Token(type='image', tag='img', nesting=0, attrs={'src': '%5B', 'alt': ''}, map=None, level=0, children=[Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='softbreak', tag='br', nesting=0, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False)], content='![]()\\n', markup='', info='', meta={}, block=False, hidden=False)], content='![![]()\\n]([)', markup='', info='', meta={}, block=True, hidden=False), Token(type='paragraph_close', tag='p', nesting=-1, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), '{{'], {'maxNesting': 20, 'html': True, 'linkify': False, 'typographer': False, 'quotes': '\u201c\u201d\u2018\u2019', 'xhtmlOut': True, 'breaks': False, 'langPrefix': 'language-', 'highlight': None}, {})",
+"length": 1232,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "markdown_it.renderer.RendererHTML.renderInlineAsText",
+"arguments": "(<markdown_it.renderer.RendererHTML object>, [Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='softbreak', tag='br', nesting=0, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), '_'], {'maxNesting': 20, 'html': True, 'linkify': False, 'typographer': False, 'quotes': '\u201c\u201d\u2018\u2019', 'xhtmlOut': True, 'breaks': False, 'langPrefix': 'language-', 'highlight': []}, {})",
+"length": 559,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "markdown_it.renderer.RendererHTML.renderInlineAsText",
+"arguments": "(<markdown_it.renderer.RendererHTML object>, [Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='softbreak', tag='br', nesting=0, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), '127.0.0.1'], {'maxNesting': 20, 'html': True, 'linkify': False, 'typographer': False, 'quotes': '\u201c\u201d\u2018\u2019', 'xhtmlOut': True, 'breaks': False, 'langPrefix': 'language-', 'highlight': None}, {'http://evil.com': '\\\\'})",
+"length": 592,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "markdown_it.renderer.RendererHTML.render",
+"arguments": "(<markdown_it.renderer.RendererHTML object>, [Token(type='paragraph_open', tag='p', nesting=1, attrs={}, map=[0, 2], level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), Token(type='inline', tag='', nesting=0, attrs={}, map=[0, 2], level=1, children=[Token(type='image', tag='img', nesting=0, attrs={'src': '%5B', 'alt': ''}, map=None, level=0, children=[Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='softbreak', tag='br', nesting=0, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False)], content='![]()\\n', markup='', info='', meta={}, block=False, hidden=False)], content='![![]()\\n]([)', markup='', info='', meta={}, block=True, hidden=False), Token(type='paragraph_close', tag='p', nesting=-1, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), '`{{'], {'maxNesting': 20, 'html': True, 'linkify': False, 'typographer': False, 'quotes': '\u201c\u201d\u2018\u2019', 'xhtmlOut': True, 'breaks': False, 'langPrefix': 'language-', 'highlight': None}, {})",
+"length": 1233,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "markdown_it.renderer.RendererHTML.renderInlineAsText",
+"arguments": "(<markdown_it.renderer.RendererHTML object>, [Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='softbreak', tag='br', nesting=0, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), '='], {'maxNesting': 20, 'html': True, 'linkify': False, 'typographer': False, 'quotes': '\u201c\u201d\u2018\u2019', 'xhtmlOut': True, 'breaks': False, 'langPrefix': 'language-', 'highlight': None}, {';': '%2e%2e/'})",
+"length": 575,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "markdown_it.renderer.RendererHTML.render",
+"arguments": "(<markdown_it.renderer.RendererHTML object>, [Token(type='paragraph_open', tag='p', nesting=1, attrs={}, map=[0, 2], level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), Token(type='inline', tag='', nesting=0, attrs={}, map=[0, 2], level=1, children=[Token(type='image', tag='img', nesting=0, attrs={'src': '%5B', 'alt': ''}, map=None, level=0, children=[Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='softbreak', tag='br', nesting=0, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False)], content='![]()\\n', markup='', info='', meta={}, block=False, hidden=False)], content='![![]()\\n]([)', markup='', info='', meta={}, block=True, hidden=False), '{{'], {'maxNesting': 20, 'html': True, 'linkify': False, 'typographer': False, 'quotes': '\u201c\u201d\u2018\u2019', 'xhtmlOut': True, 'breaks': False, 'langPrefix': 'language-', 'highlight': None}, {})",
+"length": 1069,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "markdown_it.renderer.RendererHTML.render",
+"arguments": "(<markdown_it.renderer.RendererHTML object>, [Token(type='paragraph_open', tag='p', nesting=1, attrs={}, map=[0, 2], level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), Token(type='inline', tag='', nesting=0, attrs={}, map=[0, 2], level=1, children=[Token(type='image', tag='img', nesting=0, attrs={'src': '%5B', 'alt': ''}, map=None, level=0, children=[Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='softbreak', tag='br', nesting=0, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False)], content='![]()\\n', markup='', info='', meta={}, block=False, hidden=False)], content='![![]()\\n]([)', markup='', info='', meta={}, block=True, hidden=False), Token(type='paragraph_close', tag='p', nesting=-1, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), '{{'], {'maxNesting': 20, 'html': True, 'linkify': False, 'typographer': False, 'quotes': '\u201c\u201d\u2018\u2019', 'xhtmlOut': True, 'breaks': False, 'langPrefix': 'language-', 'highlight': None}, {'=': '}'})",
+"length": 1240,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "markdown_it.renderer.RendererHTML.renderInlineAsText",
+"arguments": "(<markdown_it.renderer.RendererHTML object>, [Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='softbreak', tag='br', nesting=0, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), '?'], {'maxNesting': -20, 'html': True, 'linkify': False, 'typographer': False, 'quotes': '\u201c\u201d\u2018\u2019', 'xhtmlOut': True, 'breaks': False, 'langPrefix': 'language-', 'highlight': None}, {})",
+"length": 562,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "markdown_it.renderer.RendererHTML.render",
+"arguments": "(<markdown_it.renderer.RendererHTML object>, [Token(type='paragraph_open', tag='p', nesting=1, attrs={}, map=[0, 2], level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), Token(type='inline', tag='', nesting=0, attrs={}, map=[0, 2], level=1, children=[Token(type='image', tag='img', nesting=0, attrs={'src': '%5B', 'alt': ''}, map=None, level=0, children=[Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='softbreak', tag='br', nesting=0, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False)], content='![]()\\n', markup='', info='', meta={}, block=False, hidden=False)], content='![![]()\\n]([)', markup='', info='', meta={}, block=True, hidden=False), Token(type='paragraph_close', tag='p', nesting=-1, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), '{{'], {'maxNesting': 20, 'html': True, 'linkify': False, 'typographer': False, 'quotes': '\u201c\u201d\u2018\u2019', 'xhtmlOut': True, 'breaks': False, 'langPrefix': 'language-', 'highlight': None}, {})",
+"length": 1232,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "markdown_it.renderer.RendererHTML.renderInlineAsText",
+"arguments": "(<markdown_it.renderer.RendererHTML object>, [Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='softbreak', tag='br', nesting=0, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), '__globals__'], {'maxNesting': 20, 'html': True, 'linkify': False, 'typographer': False, 'quotes': '\u201c\u201d\u2018\u2019&', 'xhtmlOut': True, 'breaks': False, 'langPrefix': 'language-', 'highlight': True}, {'}': '\"image\" token\\'\\\\ ttrs must contain `alt`'})",
+"length": 620,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "markdown_it.renderer.RendererHTML.renderInlineAsText",
+"arguments": "(<markdown_it.renderer.RendererHTML object>, [Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='softbreak', tag='br', nesting=0, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), '127.0.0.1'], {'maxNesting': 20, 'html': True, 'linkify': True, 'typographer': False, 'quotes': '\u201c\u201d\u2018\u2019', 'xhtmlOut': True, 'breaks': False, 'langPrefix': 'language-', 'highlight': None}, {})",
+"length": 568,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "markdown_it.renderer.RendererHTML.render",
+"arguments": "(<markdown_it.renderer.RendererHTML object>, [Token(type='paragraph_open', tag='p', nesting=1, attrs={}, map=[0, 2], level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), Token(type='inline', tag='', nesting=0, attrs={}, map=[0, 2], level=1, children=[Token(type='image', tag='img', nesting=0, attrs={'src': '%5B', 'alt': ''}, map=None, level=0, children=[Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='softbreak', tag='br', nesting=0, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False)], content='![]()\\n', markup='', info='', meta={}, block=False, hidden=False)], content='![![]()\\n]([)', markup='', info='', meta={}, block=True, hidden=False), Token(type='paragraph_close', tag='p', nesting=-1, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), '{{'], {'maxNesting': 20, 'html': True, 'linkify': False, 'typographer': False, 'quotes': '\u201c\u201d\u2018\u2019', 'xhtmlOut': True, 'breaks': False, 'langPrefix': 'language-', 'highlight': None}, {})",
+"length": 1232,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "markdown_it.renderer.RendererHTML.render",
+"arguments": "(<markdown_it.renderer.RendererHTML object>, [Token(type='paragraph_open', tag='p', nesting=1, attrs={}, map=[0, 2], level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), Token(type='inline', tag='', nesting=0, attrs={}, map=[0, 2], level=1, children=[Token(type='image', tag='img', nesting=0, attrs={'src': '%5B', 'alt': ''}, map=None, level=0, children=[Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='softbreak', tag='br', nesting=0, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False)], content='![]()\\n', markup='', info='', meta={}, block=False, hidden=False)], content='![![]()\\n]([)', markup='', info='', meta={}, block=True, hidden=False), Token(type='paragraph_close', tag='p', nesting=-1, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), '{{'], {'maxNesting': 20, 'html': True, 'linkify': False, 'typographer': False, 'quotes': '\u201c\u201d\u2018\u2019', 'xhtmlOut': True, 'breaks': False, 'langPrefix': 'language-', 'highlight': None, '.': '../'}, {'\\x00': '('})",
+"length": 1255,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "markdown_it.renderer.RendererHTML.render",
+"arguments": "(<markdown_it.renderer.RendererHTML object>, [Token(type='paragraph_open', tag='p', nesting=1, attrs={}, map=[0, 2], level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), Token(type='inline', tag='', nesting=0, attrs={}, map=[0, 2], level=1, children=[Token(type='image', tag='img', nesting=0, attrs={'src': '%5B', 'alt': ''}, map=None, level=0, children=[Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='softbreak', tag='br', nesting=0, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False)], content='![]()\\n', markup='', info='', meta={}, block=False, hidden=False)], content='![![]()\\n]([)', markup='', info='', meta={}, block=True, hidden=False), Token(type='paragraph_close', tag='p', nesting=-1, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), '{{'], {'maxNesting': 20, 'html': True, 'linkify': False, 'typographer': False, 'quotes': '\u201c\u201d\u2018\u2019', 'xhtmlOut': True, 'breaks': False, 'langPrefix': 'language-', 'highlight': None}, {'_': '{{'})",
+"length": 1241,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "markdown_it.renderer.RendererHTML.render",
+"arguments": "(<markdown_it.renderer.RendererHTML object>, [Token(type='paragraph_open', tag='p', nesting=1, attrs={}, map=[0, 2], level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), Token(type='inline', tag='', nesting=0, attrs={}, map=[0, 2], level=1, children=[Token(type='image', tag='img', nesting=0, attrs={'src': '%5B', 'alt': ''}, map=None, level=0, children=[Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='softbreak', tag='br', nesting=0, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False)], content='![]()\\n', markup='', info='', meta={}, block=False, hidden=False)], content='![![]()\\n]([)', markup='', info='', meta={}, block=True, hidden=False), Token(type='paragraph_close', tag='p', nesting=-1, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), '{{'], {'maxNesting': 20, 'html': True, 'linkify': False, 'typographer': False, 'quotes': '\u201c\u201d\u2018\u2019', 'xhtmlOut': True, 'breaks': False, 'langPrefix': 'language-', 'highlight': None}, {'\\\\': ''})",
+"length": 1240,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "markdown_it.renderer.RendererHTML.renderInlineAsText",
+"arguments": "(<markdown_it.renderer.RendererHTML object>, [Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='softbreak', tag='br', nesting=0, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), '__globals__', Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False)], {'maxNesting': 20, 'html': True, 'linkify': True, 'typographer': False, 'quotes': '\u201c\u201d\u2018\u2019', 'xhtmlOut': True, 'breaks': False, 'langPrefix': 'language-', 'highlight': None}, {})",
+"length": 745,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "markdown_it.renderer.RendererHTML.render",
+"arguments": "(<markdown_it.renderer.RendererHTML object>, [Token(type='paragraph_open', tag='p', nesting=1, attrs={}, map=[0, 2], level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), Token(type='inline', tag='', nesting=0, attrs={}, map=[0, 2], level=1, children=[Token(type='image', tag='img', nesting=0, attrs={'src': '%5B', 'alt': ''}, map=None, level=0, children=[Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='softbreak', tag='br', nesting=0, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False)], content='![]()\\n', markup='', info='', meta={}, block=False, hidden=False)], content='![![]()\\n]([)', markup='', info='', meta={}, block=True, hidden=False), Token(type='paragraph_close', tag='p', nesting=-1, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), '{{'], {'maxNesting': 20, 'html': True, 'linkify': False, 'typographer': False, 'quotes': '\u201c\u201d\u2018\u2019', 'xhtmlOut': True, 'breaks': False, 'langPrefix': 'language-', 'highlight': None}, {'%00': '../'})",
+"length": 1244,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "markdown_it.renderer.RendererHTML.renderInlineAsText",
+"arguments": "(<markdown_it.renderer.RendererHTML object>, [Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='softbreak', tag='br', nesting=0, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), '?`'], {'maxNesting': 20, 'html': True, 'linkify': False, 'typographer': False, 'quotes': '\u201c\u201d\u2018\u2019', 'xhtmlOut': True, 'breaks': False, 'langPrefix': 'language-', 'highlight': None}, {})",
+"length": 562,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "markdown_it.renderer.RendererHTML.render",
+"arguments": "(<markdown_it.renderer.RendererHTML object>, [Token(type='paragraph_open', tag='p', nesting=1, attrs={}, map=[0, 2], level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), Token(type='inline', tag='', nesting=0, attrs={}, map=[0, 2], level=1, children=[Token(type='image', tag='img', nesting=0, attrs={'src': '%5B', 'alt': ''}, map=None, level=0, children=[Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='softbreak', tag='br', nesting=0, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False)], content='![]()\\n', markup='', info='', meta={}, block=False, hidden=False)], content='![![]()\\n]([)', markup='', info='', meta={}, block=True, hidden=False), Token(type='paragraph_close', tag='p', nesting=-1, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), '{{'], {'maxNesting': 20, 'html': True, 'linkify': False, 'typographer': False, 'quotes': '\u201c\u201d\u2018\u2019', 'xhtmlOut': True, 'breaks': False, 'langPrefix': '', 'highlight': {}}, {'\\n': '__globals__'})",
+"length": 1240,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "markdown_it.renderer.RendererHTML.renderInlineAsText",
+"arguments": "(<markdown_it.renderer.RendererHTML object>, [Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='softbreak', tag='br', nesting=0, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), ''], {'maxNesting': 20, 'html': True, 'linkify': False, 'typographer': False, 'quotes': '\u201c\u201d\u2018\u2019', 'xhtmlOut': False, 'breaks': False, 'langPrefix': 'language-', 'highlight': None}, {})",
+"length": 561,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "markdown_it.renderer.RendererHTML.renderInlineAsText",
+"arguments": "(<markdown_it.renderer.RendererHTML object>, [Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='softbreak', tag='br', nesting=0, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), '_'], {'maxNesting': 20, 'html': True, 'linkify': False, 'typographer': False, 'quotes': '\u201c\u201d\u2018\u2019', 'xhtmlOut': False, 'breaks': False, 'langPrefix': 'language-', 'highlight': None}, {'_': '\\\\'})",
+"length": 571,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "markdown_it.renderer.RendererHTML.render",
+"arguments": "(<markdown_it.renderer.RendererHTML object>, [Token(type='paragraph_open', tag='p', nesting=1, attrs={}, map=[0, 2], level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), Token(type='inline', tag='', nesting=0, attrs={}, map=[0, 2], level=1, children=[Token(type='image', tag='img', nesting=0, attrs={'src': '%5B', 'alt': ''}, map=None, level=0, children=[Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='softbreak', tag='br', nesting=0, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False)], content='![]()\\n', markup='', info='', meta={}, block=False, hidden=False)], content='![![]()\\n]([)', markup='', info='', meta={}, block=True, hidden=False), Token(type='paragraph_close', tag='p', nesting=-1, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), '{{', Token(type='paragraph_close', tag='p', nesting=-1, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), Token(type='paragraph_close', tag='p', nesting=-1, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), Token(type='paragraph_close', tag='p', nesting=-1, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), Token(type='paragraph_close', tag='p', nesting=-1, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), Token(type='paragraph_close', tag='p', nesting=-1, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), Token(type='paragraph_close', tag='p', nesting=-1, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), Token(type='paragraph_close', tag='p', nesting=-1, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), Token(type='paragraph_close', tag='p', nesting=-1, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), Token(type='paragraph_close', tag='p', nesting=-1, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), Token(type='paragraph_close', tag='p', nesting=-1, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), Token(type='paragraph_close', tag='p', nesting=-1, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), Token(type='paragraph_close', tag='p', nesting=-1, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), Token(type='paragraph_close', tag='p', nesting=-1, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), Token(type='paragraph_close', tag='p', nesting=-1, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), Token(type='paragraph_close', tag='p', nesting=-1, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), Token(type='paragraph_close', tag='p', nesting=-1, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), Token(type='paragraph_close', tag='p', nesting=-1, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), Token(type='paragraph_close', tag='p', nesting=-1, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), Token(type=",
+"length": 4498,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "markdown_it.renderer.RendererHTML.render",
+"arguments": "(<markdown_it.renderer.RendererHTML object>, [Token(type='paragraph_open', tag='p', nesting=1, attrs={}, map=[0, 2], level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), Token(type='inline', tag='', nesting=0, attrs={}, map=[0, 2], level=1, children=[Token(type='image', tag='img', nesting=0, attrs={'src': '%5B', 'alt': ''}, map=None, level=0, children=[Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='softbreak', tag='br', nesting=0, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False)], content='![]()\\n', markup='', info='', meta={}, block=False, hidden=False)], content='![![]()\\n]([)', markup='', info='', meta={}, block=True, hidden=False), Token(type='paragraph_close', tag='p', nesting=-1, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), '{{'], {'maxNesting': 20, 'html': False, 'linkify': False, 'typographer': False, 'quotes': '\u201c\u201d\u2018\u2019', 'xhtmlOut': True, 'breaks': False, 'langPrefix': 'language-', 'highlight': None}, {'../': '-'})",
+"length": 1243,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "markdown_it.renderer.RendererHTML.render",
+"arguments": "(<markdown_it.renderer.RendererHTML object>, [Token(type='paragraph_open', tag='p', nesting=1, attrs={}, map=[0, 2], level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), Token(type='inline', tag='', nesting=0, attrs={}, map=[0, 2], level=1, children=[Token(type='image', tag='img', nesting=0, attrs={'src': '%5B', 'alt': ''}, map=None, level=0, children=[Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='softbreak', tag='br', nesting=0, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False)], content='![]()\\n', markup='', info='', meta={}, block=False, hidden=False)], content='![![]()\\n]([)', markup='', info='', meta={}, block=True, hidden=False), Token(type='paragraph_close', tag='p', nesting=-1, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), '../../../../../../../../../../../../../../../..////../../../'], {'maxNesting': 20, 'html': True, 'linkify': False, 'typographer': False, 'quotes': '\u201c\u201d\u2018\u2019', 'xhtmlOut': True, 'breaks': False, 'langPrefix': 'language-', 'highlight': None}, {'-': '<'})",
+"length": 1298,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "markdown_it.renderer.RendererHTML.render",
+"arguments": "(<markdown_it.renderer.RendererHTML object>, [Token(type='paragraph_open', tag='p', nesting=1, attrs={}, map=[0, 2], level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), Token(type='inline', tag='', nesting=0, attrs={}, map=[0, 2], level=1, children=[Token(type='image', tag='img', nesting=0, attrs={'src': '%5B', 'alt': ''}, map=None, level=0, children=[Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='softbreak', tag='br', nesting=0, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False)], content='![]()\\n', markup='', info='', meta={}, block=False, hidden=False)], content='![![]()\\n]([)', markup='', info='', meta={}, block=True, hidden=False), Token(type='paragraph_close', tag='p', nesting=-1, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), '{'], {'maxNesting': 20, 'html': True, 'linkify': False, 'typographer': False, 'quotes': '\u201c\u201d\u2018\u2019', 'xhtmlOut': True, 'breaks': False, 'langPrefix': 'language-', 'highlight': None}, {'-': '__globals__'})",
+"length": 1249,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "markdown_it.renderer.RendererHTML.renderInlineAsText",
+"arguments": "(<markdown_it.renderer.RendererHTML object>, [Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='softbreak', tag='br', nesting=0, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), '__globals__'], {'maxNesting': 20, 'html': True, 'linkify': False, 'typographer': False, 'quotes': '\u201c\u201d\u2018\u2019', 'xhtmlOut': True, 'breaks': False, 'langPrefix': 'language-', 'highlight': True}, {'../': ')'})",
+"length": 581,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "markdown_it.renderer.RendererHTML.renderInlineAsText",
+"arguments": "(<markdown_it.renderer.RendererHTML object>, [Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='softbreak', tag='br', nesting=0, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), '?'], {'maxNesting': 20, 'html': True, 'linkify': False, 'typographer': False, 'quotes': '\u201c\u201d\u2018\u2019', 'xhtmlOut': True, 'breaks': False, 'langPrefix': 'language-', 'highlight': True}, {})",
+"length": 561,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "markdown_it.renderer.RendererHTML.render",
+"arguments": "(<markdown_it.renderer.RendererHTML object>, [Token(type='paragraph_open', tag='p', nesting=1, attrs={}, map=[0, 2], level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), Token(type='inline', tag='', nesting=0, attrs={}, map=[0, 2], level=1, children=[Token(type='image', tag='img', nesting=0, attrs={'src': '%5B', 'alt': ''}, map=None, level=0, children=[Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='softbreak', tag='br', nesting=0, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False)], content='![]()\\n', markup='', info='', meta={}, block=False, hidden=False)], content='![![]()\\n]([)', markup='', info='', meta={}, block=True, hidden=False), Token(type='paragraph_close', tag='p', nesting=-1, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=True, hidden=False), '{{'], {'maxNesting': 1, 'html': True, 'linkify': False, 'typographer': False, 'quotes': '\u201c\u201d\u2018\u2019', 'xhtmlOut': True, 'breaks': False, 'langPrefix': 'language-', 'highlight': None}, {})",
+"length": 1231,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "markdown_it.renderer.RendererHTML.renderInlineAsText",
+"arguments": "(<markdown_it.renderer.RendererHTML object>, [Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='softbreak', tag='br', nesting=0, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), '?..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\'], {'maxNesting': 2147483648, 'html': True, 'linkify': False, 'typographer': False, 'quotes': '\u201c\u201d\u2018\u2019', 'xhtmlOut': True, 'breaks': False, 'langPrefix': 'language-', 'highlight': None}, {})",
+"length": 1769,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "markdown_it.renderer.RendererHTML.renderInlineAsText",
+"arguments": "(<markdown_it.renderer.RendererHTML object>, [Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='softbreak', tag='br', nesting=0, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), '\"image\" token\\'s attrs must contain `alt`'], {'maxNesting': 20, 'html': True, 'linkify': False, 'typographer': False, 'quotes': '\u201c\u201d\u2018\u2019', 'xhtmlOut': True, 'breaks': False, 'langPrefix': 'language-', 'highlight': None}, {})",
+"length": 601,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "markdown_it.renderer.RendererHTML.renderInlineAsText",
+"arguments": "(<markdown_it.renderer.RendererHTML object>, [Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='softbreak', tag='br', nesting=0, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), '\\r\\n'], {'maxNesting': 20, 'html': True, 'linkify': False, 'typographer': False, 'quotes': '\u201c\u201d\u2018\u2019', 'xhtmlOut': True, 'breaks': False, 'langPrefix': 'language-', 'highlight': None}, {})",
+"length": 564,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "markdown_it.renderer.RendererHTML.renderInlineAsText",
+"arguments": "(<markdown_it.renderer.RendererHTML object>, [Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='softbreak', tag='br', nesting=0, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), '%00'], {'maxNesting': 20, 'html': True, 'linkify': False, 'typographer': False, 'quotes': '\u201c\u201d\u2018\u2019', 'xhtmlOut': True, 'breaks': False, 'langPrefix': 'language-', 'highlight': None}, {'\"image\" token\\'s attrs must contain `alt`': '\\\\'})",
+"length": 612,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "markdown_it.renderer.RendererHTML.renderInlineAsText",
+"arguments": "(<markdown_it.renderer.RendererHTML object>, [Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='softbreak', tag='br', nesting=0, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), ';'], {'maxNesting': 20, 'html': True, 'linkify': False, 'typographer': False, 'quotes': '\u201c\u201d\u2018\u2019', 'xhtmlOut': True, 'breaks': False, 'langPrefix': 'language-', 'highlight': None}, {})",
+"length": 561,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "markdown_it.renderer.RendererHTML.renderInlineAsText",
+"arguments": "(<markdown_it.renderer.RendererHTML object>, [Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='softbreak', tag='br', nesting=0, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), '@'], {'maxNesting': 20, 'html': True, 'linkify': False, 'typographer': False, 'quotes': '\u201c\u201d\u2018\u2019', 'xhtmlOut': True, 'breaks': False, 'langPrefix': 'language-', 'highlight': None}, {})",
+"length": 561,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "markdown_it.renderer.RendererHTML.renderInlineAsText",
+"arguments": "(<markdown_it.renderer.RendererHTML object>, [Token(type='image', tag='img', nesting=0, attrs={'src': '', 'alt': ''}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), Token(type='softbreak', tag='br', nesting=0, attrs={}, map=None, level=0, children=None, content='', markup='', info='', meta={}, block=False, hidden=False), '%2e%2e/'], {'maxNesting': 20, 'html': True, 'linkify': False, 'typographer': False, 'quotes': '//', 'xhtmlOut': True, 'breaks': False, 'langPrefix': 'language-', 'highlight': None}, {})",
+"length": 565,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+}
+]
+}

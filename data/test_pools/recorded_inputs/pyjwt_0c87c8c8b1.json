@@ -1,0 +1,2348 @@
+{
+"fix": "pyjwt_0c87c8c8b1",
+"selection_inputs": 150,
+"held_out_inputs": 110,
+"one_pool_split": false,
+"inputs": [
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<tests.test_compressed_jwt.CompressedPyJWT object>, b'http://evil.com')",
+"length": 72,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<tests.test_compressed_jwt.CompressedPyJWT object>, 'Oshttp://evil.comhttp://evil.com')",
+"length": 88,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, b'#xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx')",
+"length": 334,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, 0)",
+"length": 31,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<tests.test_compressed_jwt.CompressedPyJWT object>, 255)",
+"length": 57,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<tests.test_compressed_jwt.CompressedPyJWT object>, True)",
+"length": 58,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, '__globals__')",
+"length": 43,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, b'xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+"length": 4048,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<tests.test_compressed_jwt.CompressedPyJWT object>, '(')",
+"length": 57,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<tests.test_compressed_jwt.CompressedPyJWT object>, '<')",
+"length": 57,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<tests.test_compressed_jwt.CompressedPyJWT object>, ['\\n..\\\\', '?'])",
+"length": 69,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<tests.test_compressed_jwt.CompressedPyJWT object>, b'xx')",
+"length": 59,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<tests.test_compressed_jwt.CompressedPyJWT object>, '<(')",
+"length": 58,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, '//\\\\../')",
+"length": 39,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, '(value')",
+"length": 38,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<tests.test_compressed_jwt.CompressedPyJWT object>, False)",
+"length": 59,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, ['..\\\\\\t'])",
+"length": 40,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<tests.test_compressed_jwt.CompressedPyJWT object>, 65536)",
+"length": 59,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<tests.test_compressed_jwt.CompressedPyJWT object>, '.127.0.0.1')",
+"length": 66,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, '\\r\\n')",
+"length": 36,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<tests.test_compressed_jwt.CompressedPyJWT object>, 2147483648)",
+"length": 64,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, b')x')",
+"length": 35,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, ['Options'])",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, '..\\\\valuevalue[')",
+"length": 47,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, '\\t')",
+"length": 34,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<tests.test_compressed_jwt.CompressedPyJWT object>, b'x\\\\\\\\')",
+"length": 62,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<tests.test_compressed_jwt.CompressedPyJWT object>, '````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````x`````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````",
+"length": 4057,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<tests.test_compressed_jwt.CompressedPyJWT object>, b'__globals__x\\x00')",
+"length": 73,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, b\"x'\")",
+"length": 35,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, 1000000)",
+"length": 37,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, 65536)",
+"length": 35,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<tests.test_compressed_jwt.CompressedPyJWT object>, b'x')",
+"length": 58,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, '__globals__')",
+"length": 43,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, b'\\n\\n.')",
+"length": 38,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, b'Opahttp://evil.comionsx')",
+"length": 56,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<tests.test_compressed_jwt.CompressedPyJWT object>, '\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"')",
+"length": 76,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<tests.test_compressed_jwt.CompressedPyJWT object>, [')'])",
+"length": 59,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, 32)",
+"length": 32,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, b'\\r')",
+"length": 35,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<tests.test_compressed_jwt.CompressedPyJWT object>, '127.0.0].1')",
+"length": 66,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<tests.test_compressed_jwt.CompressedPyJWT object>, False)",
+"length": 59,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, 'valuvaluvaluvaluvaluvaluvaluvaluvaluvaluvaluvaluvaluvaluvaluvaluvaluvaluvaluvalue')",
+"length": 113,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, -1999998)",
+"length": 38,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, b'?\\\\=')",
+"length": 37,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<tests.test_compressed_jwt.CompressedPyJWT object>, b' ')",
+"length": 58,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<tests.test_compressed_jwt.CompressedPyJWT object>, '>@')",
+"length": 58,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, b'/#/')",
+"length": 36,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, ['=', '='])",
+"length": 40,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, 999999)",
+"length": 36,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, b'\\t\\t')",
+"length": 37,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, [';', ';__class__'])",
+"length": 49,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, ['=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '=', '='])",
+"length": 2535,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<tests.test_compressed_jwt.CompressedPyJWT object>, '```````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````.``````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````",
+"length": 4054,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<tests.test_compressed_jwt.CompressedPyJWT object>, b'valuex&')",
+"length": 64,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<tests.test_compressed_jwt.CompressedPyJWT object>, b':%00')",
+"length": 61,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<tests.test_compressed_jwt.CompressedPyJWT object>, 2)",
+"length": 55,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<tests.test_compressed_jwt.CompressedPyJWT object>, 0)",
+"length": 55,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, '__globa\\n')",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, 'oPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPT__CLASS__ASoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONSoPTIONS')",
+"length": 2139,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, '/')",
+"length": 33,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<tests.test_compressed_jwt.CompressedPyJWT object>, '[=')",
+"length": 58,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, b'\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\r\\n')",
+"length": 637,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<tests.test_compressed_jwt.CompressedPyJWT object>, '17.0.0].1')",
+"length": 65,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<tests.test_compressed_jwt.CompressedPyJWT object>, 'http://ev&il.com')",
+"length": 72,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, '../')",
+"length": 35,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, \"']\")",
+"length": 34,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, 255)",
+"length": 33,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, 1255)",
+"length": 34,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, '___g\\nbals__`x')",
+"length": 46,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, 1032)",
+"length": 34,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, b'Onsx')",
+"length": 37,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, '////')",
+"length": 36,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<tests.test_compressed_jwt.CompressedPyJWT object>, '@\\x00')",
+"length": 61,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, '>#')",
+"length": 34,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, -1)",
+"length": 32,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<tests.test_compressed_jwt.CompressedPyJWT object>, False)",
+"length": 59,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, [';', ';'])",
+"length": 40,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, ';value__globals__')",
+"length": 49,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<tests.test_compressed_jwt.CompressedPyJWT object>, ['='])",
+"length": 59,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<tests.test_compressed_jwt.CompressedPyJWT object>, ']')",
+"length": 57,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, '-http://evil.com')",
+"length": 48,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<tests.test_compressed_jwt.CompressedPyJWT object>, ']')",
+"length": 57,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, ['value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', 'value', '",
+"length": 4539,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, 2147483648)",
+"length": 40,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, b'__class__')",
+"length": 42,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<tests.test_compressed_jwt.CompressedPyJWT object>, b'X//\\x00')",
+"length": 64,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, b'\\t')",
+"length": 35,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<tests.test_compressed_jwt.CompressedPyJWT object>, b\"{{;'\")",
+"length": 61,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, ':%00$')",
+"length": 37,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, '<')",
+"length": 33,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, True)",
+"length": 34,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, b'(x')",
+"length": 35,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, b'X$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$')",
+"length": 334,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, b'x#_)')",
+"length": 37,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, '{')",
+"length": 33,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, ['file:///etc/passwd'])",
+"length": 52,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<tests.test_compressed_jwt.CompressedPyJWT object>, '                    ')",
+"length": 76,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, 128)",
+"length": 33,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, 65536)",
+"length": 35,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<tests.test_compressed_jwt.CompressedPyJWT object>, b'../../../../../../../../../../../../../../../..////../../../')",
+"length": 117,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, True)",
+"length": 34,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<tests.test_compressed_jwt.CompressedPyJWT object>, b'$$$$$$$$$$$$$$$$$$$$')",
+"length": 77,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, 2147483648)",
+"length": 40,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<tests.test_compressed_jwt.CompressedPyJWT object>, '#````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"`````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````/```````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````",
+"length": 4073,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<tests.test_compressed_jwt.CompressedPyJWT object>, [''])",
+"length": 58,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, '__class___')",
+"length": 42,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<tests.test_compressed_jwt.CompressedPyJWT object>, '@')",
+"length": 57,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, b'x\\r_')",
+"length": 37,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, '?x')",
+"length": 34,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<tests.test_compressed_jwt.CompressedPyJWT object>, 66536)",
+"length": 59,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, './<')",
+"length": 35,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<tests.test_compressed_jwt.CompressedPyJWT object>, b'x')",
+"length": 58,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, 2)",
+"length": 31,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<tests.test_compressed_jwt.CompressedPyJWT object>, b'x????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????",
+"length": 4058,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<tests.test_compressed_jwt.CompressedPyJWT object>, b'`x`x`x`x`x`x`x`x`x`x`x`x`x`x`x`x`x`x`x`x')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, '//.............................................................................................................................................................................................................................................................................................................................................`...........................................................................................................................................................................................................................................................................\\\\')",
+"length": 637,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<tests.test_compressed_jwt.CompressedPyJWT object>, ['\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"', '?'])",
+"length": 363,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, b'\\n')",
+"length": 35,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, b'{x')",
+"length": 35,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<tests.test_compressed_jwt.CompressedPyJWT object>, '%2e%2e/')",
+"length": 63,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, '/')",
+"length": 33,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, 'value')",
+"length": 37,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, '..\\\\')",
+"length": 36,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, ' ')",
+"length": 33,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<tests.test_compressed_jwt.CompressedPyJWT object>, 'AVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUEVALUE')",
+"length": 1557,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, ['127.0.0.1', ';//'])",
+"length": 50,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, '\\u202e')",
+"length": 38,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<tests.test_compressed_jwt.CompressedPyJWT object>, '\\x00')",
+"length": 60,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, '::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::')",
+"length": 332,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, ['..\\\\', '..\\\\', '..\\\\', '..\\\\', '..\\\\', '..\\\\', '..\\\\', '..\\\\', '..\\\\', '..\\\\', '..\\\\', '..\\\\', '..\\\\', '..\\\\', '..\\\\', '..\\\\', '..\\\\', '..\\\\', '..\\\\', '..\\\\', '..\\\\'])",
+"length": 198,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, b'xx')",
+"length": 35,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, '__globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals_",
+"length": 44032,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<tests.test_compressed_jwt.CompressedPyJWT object>, '<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<#{<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<",
+"length": 4056,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, 1)",
+"length": 31,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<tests.test_compressed_jwt.CompressedPyJWT object>, 'AX#{_')",
+"length": 61,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<tests.test_compressed_jwt.CompressedPyJWT object>, '?')",
+"length": 57,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, b\"':::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::_A::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::\\n:::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::\")",
+"length": 328,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, b'%2e%2e/x')",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, 32)",
+"length": 32,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, b'Optionsx\"')",
+"length": 42,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, -1)",
+"length": 32,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<tests.test_compressed_jwt.CompressedPyJWT object>, b'uex')",
+"length": 60,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<tests.test_compressed_jwt.CompressedPyJWT object>, b'X')",
+"length": 58,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<tests.test_compressed_jwt.CompressedPyJWT object>, '````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````\\t``````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````\\n````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````",
+"length": 4058,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, ';.')",
+"length": 34,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, ']')",
+"length": 33,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, '../')",
+"length": 35,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, '\\r\\n')",
+"length": 36,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, '}x\\\\')",
+"length": 36,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<tests.test_compressed_jwt.CompressedPyJWT object>, '{')",
+"length": 57,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, 0)",
+"length": 31,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, 1000000)",
+"length": 37,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, '(')",
+"length": 33,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, b'x')",
+"length": 34,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, '$')",
+"length": 33,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, \"127.0.0.1'\")",
+"length": 42,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<tests.test_compressed_jwt.CompressedPyJWT object>, '.')",
+"length": 57,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, 1)",
+"length": 31,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, '%00')",
+"length": 35,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<tests.test_compressed_jwt.CompressedPyJWT object>, b'x')",
+"length": 58,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<tests.test_compressed_jwt.CompressedPyJWT object>, 1)",
+"length": 55,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<tests.test_compressed_jwt.CompressedPyJWT object>, '.')",
+"length": 57,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<tests.test_compressed_jwt.CompressedPyJWT object>, '\\u202e')",
+"length": 62,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<tests.test_compressed_jwt.CompressedPyJWT object>, '][)')",
+"length": 59,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<tests.test_compressed_jwt.CompressedPyJWT object>, '\\x00\\x00')",
+"length": 64,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, ['value'])",
+"length": 39,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, ' value')",
+"length": 38,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, '\\u202e\\\\')",
+"length": 40,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, 255)",
+"length": 33,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, '\\x00')",
+"length": 36,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<tests.test_compressed_jwt.CompressedPyJWT object>, 0)",
+"length": 55,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, ']')",
+"length": 33,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, b'x')",
+"length": 34,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, 0)",
+"length": 31,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<tests.test_compressed_jwt.CompressedPyJWT object>, 0)",
+"length": 55,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, 2147483648)",
+"length": 40,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, ['_'])",
+"length": 35,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<tests.test_compressed_jwt.CompressedPyJWT object>, '<')",
+"length": 57,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, '=')",
+"length": 33,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, '\\x00')",
+"length": 36,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, 32)",
+"length": 32,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, ['['])",
+"length": 35,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<tests.test_compressed_jwt.CompressedPyJWT object>, 'Options')",
+"length": 63,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, b'x')",
+"length": 34,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<tests.test_compressed_jwt.CompressedPyJWT object>, ['/'])",
+"length": 59,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, ':\\\\')",
+"length": 35,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<tests.test_compressed_jwt.CompressedPyJWT object>, '\\\\}')",
+"length": 59,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<tests.test_compressed_jwt.CompressedPyJWT object>, False)",
+"length": 59,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, b'\\t')",
+"length": 35,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<tests.test_compressed_jwt.CompressedPyJWT object>, '`')",
+"length": 57,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, -2)",
+"length": 32,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, -1)",
+"length": 32,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, [' '])",
+"length": 35,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, b'x')",
+"length": 34,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<tests.test_compressed_jwt.CompressedPyJWT object>, b'x ')",
+"length": 59,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<tests.test_compressed_jwt.CompressedPyJWT object>, 2147483648)",
+"length": 64,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<tests.test_compressed_jwt.CompressedPyJWT object>, ['Options'])",
+"length": 65,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<tests.test_compressed_jwt.CompressedPyJWT object>, '}')",
+"length": 57,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, '%000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+"length": 8033,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, 'value')",
+"length": 37,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, '{{')",
+"length": 34,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<tests.test_compressed_jwt.CompressedPyJWT object>, True)",
+"length": 58,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, b'####################')",
+"length": 53,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, 'http://evil.com')",
+"length": 47,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<tests.test_compressed_jwt.CompressedPyJWT object>, 0)",
+"length": 55,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, '(')",
+"length": 33,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<tests.test_compressed_jwt.CompressedPyJWT object>, True)",
+"length": 58,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, '}')",
+"length": 33,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, ['}'])",
+"length": 35,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, 999)",
+"length": 33,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, ['{'])",
+"length": 35,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<tests.test_compressed_jwt.CompressedPyJWT object>, b'\\tx')",
+"length": 60,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, True)",
+"length": 34,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, 0)",
+"length": 31,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, 0)",
+"length": 31,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<tests.test_compressed_jwt.CompressedPyJWT object>, 'value')",
+"length": 61,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, 'a')",
+"length": 33,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, b'%2e%2e/')",
+"length": 40,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, '<')",
+"length": 33,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, ['http://evil.com'])",
+"length": 49,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, 1000)",
+"length": 34,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, 0)",
+"length": 31,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, b'=x')",
+"length": 35,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, '>')",
+"length": 33,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, '//')",
+"length": 34,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<tests.test_compressed_jwt.CompressedPyJWT object>, 'n')",
+"length": 57,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, b']x')",
+"length": 35,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, b'::::::::::::::::::::')",
+"length": 53,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, 'file:///etc/passwd')",
+"length": 50,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, ['aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa'])",
+"length": 334,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<tests.test_compressed_jwt.CompressedPyJWT object>, '../')",
+"length": 59,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<tests.test_compressed_jwt.CompressedPyJWT object>, 2147483648)",
+"length": 64,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, True)",
+"length": 34,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<tests.test_compressed_jwt.CompressedPyJWT object>, ')')",
+"length": 57,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, ';')",
+"length": 33,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<tests.test_compressed_jwt.CompressedPyJWT object>, True)",
+"length": 58,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<tests.test_compressed_jwt.CompressedPyJWT object>, '////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////')",
+"length": 356,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<tests.test_compressed_jwt.CompressedPyJWT object>, ['\"'])",
+"length": 59,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, ['%00'])",
+"length": 37,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, 'file://\\x00c/passwd')",
+"length": 51,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, 2)",
+"length": 31,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, '`')",
+"length": 33,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, b'\\\\\\nx')",
+"length": 38,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, '%2e%2e/')",
+"length": 39,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, ';')",
+"length": 33,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<tests.test_compressed_jwt.CompressedPyJWT object>, '\\\\')",
+"length": 58,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<tests.test_compressed_jwt.CompressedPyJWT object>, ']')",
+"length": 57,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, 255)",
+"length": 33,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, b'\"x')",
+"length": 35,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, False)",
+"length": 35,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, '>}')",
+"length": 34,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<tests.test_compressed_jwt.CompressedPyJWT object>, b'[[[[[[[[[[[[[[[[[[[[')",
+"length": 77,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<tests.test_compressed_jwt.CompressedPyJWT object>, 32)",
+"length": 56,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<tests.test_compressed_jwt.CompressedPyJWT object>, '%00')",
+"length": 59,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, '{')",
+"length": 33,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, '>')",
+"length": 33,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, '127.0.0.1file:///etc/passwd/')",
+"length": 60,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, b'file:///etc/passwd%2e%2e/')",
+"length": 58,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<tests.test_compressed_jwt.CompressedPyJWT object>, 0)",
+"length": 55,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "jwt.api_jwt.PyJWT._merge_options",
+"arguments": "(<jwt.api_jwt.PyJWT object>, True)",
+"length": 34,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+}
+]
+}

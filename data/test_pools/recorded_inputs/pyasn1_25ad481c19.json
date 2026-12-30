@@ -1,0 +1,1988 @@
+{
+"fix": "pyasn1_25ad481c19",
+"selection_inputs": 150,
+"held_out_inputs": 70,
+"one_pool_split": false,
+"inputs": [
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.der.decoder.SingleItemDecoder object>, <_io.BytesIO object>) {'_nestingLevel': 1000000}",
+"length": 102,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.der.decoder.SingleItemDecoder object>, <_io.BytesIO object>) {'asn1Spec': <Integer schema object, tagSet <TagSet object, tags 0:0:2>>, 'decodeOpenTypes': True, '_nestingLevel': 50000, 'asn1Object': <Sequence value object, tagSet=<TagSet object, tags 0:32:16>, subtypeSpec=<ConstraintsIntersection object>, componentType=<NamedTypes object, types <NamedType object, type id=<Integer schema object, tagSet <TagSet object, tags 0:0:2>>>, <NamedType object, type blob=<Any schema object, encoding iso-8859-1>, open type <pyasn1.type.opentype.OpenType object>>>, sizeSpec=<ConstraintsIntersection object>, payload [<Integer value object, tagSet <TagSet object, tags 0:0:2>, payload [1]>, <Any value object, encoding iso-8859-1, payload [0x02010c]>]>}",
+"length": 760,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.der.decoder.SingleItemDecoder object>, <_io.BytesIO object>, <Any schema object, encoding iso-8859-1>) {'decodeOpenTypes': True, '_nestingLevel': 1000000, 'asn1Object': <Sequence schema object, tagSet=<TagSet object, tags 0:32:16>, subtypeSpec=<ConstraintsIntersection object>, componentType=<NamedTypes object, types <NamedType object, type id=<Integer schema object, tagSet <TagSet object, tags 0:0:2>>>, <NamedType object, type blob=<SetOf schema object, tagSet=<TagSet object, tags 0:32:17>, subtypeSpec=<ConstraintsIntersection object>, componentType=<Any schema object, encoding iso-8859-1>, sizeSpec=<ConstraintsIntersection object>>, open type <pyasn1.type.opentype.OpenType object>>>, sizeSpec=<ConstraintsIntersection object>>}",
+"length": 752,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.ber.decoder.SingleItemDecoder object>, <_io.BytesIO object>, <OctetString value object, tagSet <TagSet object, tags 0:0:4>, encoding iso-8859-1, payload []>) {'substrateFun': <function AbstractSimplePayloadDecoder.substrateCollector>, 'allowEoo': False, '_nestingLevel': 1002}",
+"length": 291,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.ber.decoder.SingleItemDecoder object>, <_io.BytesIO object>, <OctetString value object, tagSet <TagSet object, tags 0:0:4>, encoding iso-8859-1, payload []>) {'substrateFun': <function AbstractSimplePayloadDecoder.substrateCollector>, 'allowEoo': True, '_nestingLevel': 65536}",
+"length": 291,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.ber.decoder.SingleItemDecoder object>, <_io.BytesIO object>, <OctetString value object, tagSet <TagSet object, tags 0:0:4>, encoding iso-8859-1, payload []>) {'substrateFun': <function AbstractSimplePayloadDecoder.substrateCollector>, 'allowEoo': True, '_nestingLevel': 200}",
+"length": 289,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.der.decoder.SingleItemDecoder object>, <_io.BytesIO object>, <Any schema object, encoding iso-8859-1>) {'decodeOpenTypes': True, '_nestingLevel': 65536, 'asn1Object': <Sequence schema object, tagSet=<TagSet object, tags 0:32:16>, subtypeSpec=<ConstraintsIntersection object>, componentType=<NamedTypes object, types <NamedType object, type id=<Integer schema object, tagSet <TagSet object, tags 0:0:2>>>, <NamedType object, type blob=<Any schema object, encoding iso-8859-1>, open type <pyasn1.type.opentype.OpenType object>>>, sizeSpec=<ConstraintsIntersection object>>}",
+"length": 586,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.der.decoder.SingleItemDecoder object>, <_io.BytesIO object>, <Any schema object, encoding iso-8859-1>) {'decodeOpenTypes': True, '_nestingLevel': 1000000, 'asn1Object': <Sequence schema object, tagSet=<TagSet object, tags 0:32:16>, subtypeSpec=<ConstraintsIntersection object>, componentType=<NamedTypes object, types <NamedType object, type id=<Integer schema object, tagSet <TagSet object, tags 0:0:2>>>, <NamedType object, type blob=<SetOf schema object, tagSet=<TagSet object, tags 0:32:17>, subtypeSpec=<ConstraintsIntersection object>, componentType=<Any schema object, encoding iso-8859-1>, sizeSpec=<ConstraintsIntersection object>>, open type <pyasn1.type.opentype.OpenType object>>>, sizeSpec=<ConstraintsIntersection object>>}",
+"length": 752,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.der.decoder.SingleItemDecoder object>, <_io.BytesIO object>) {'_nestingLevel': 0}",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.ber.decoder.SingleItemDecoder object>, <_io.BytesIO object>, <OctetString schema object, tagSet <TagSet object, tags 0:0:4>, encoding iso-8859-1>) {'_nestingLevel': 1000000, 'asn1Object': <SetOf value object, tagSet=<TagSet object, tags 0:32:17>, subtypeSpec=<ConstraintsIntersection object>, componentType=<OctetString schema object, tagSet <TagSet object, tags 0:0:4>, encoding iso-8859-1>, sizeSpec=<ConstraintsIntersection object>>}",
+"length": 451,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.cer.decoder.SingleItemDecoder object>, <_io.BytesIO object>) {'_nestingLevel': 7, 'allowEoo': True}",
+"length": 114,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.der.decoder.SingleItemDecoder object>, <_io.BytesIO object>) {'_nestingLevel': 0}",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.der.decoder.SingleItemDecoder object>, <_io.BytesIO object>, None)",
+"length": 81,
+"origin": "carved",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.der.decoder.SingleItemDecoder object>, <_io.BytesIO object>) {'_nestingLevel': 4}",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.der.decoder.SingleItemDecoder object>, <_io.BytesIO object>, <Any schema object, tagSet <TagSet object, tags 128:0:3>, encoding iso-8859-1>) {'decodeOpenTypes': True, '_nestingLevel': 1001, 'asn1Object': <Sequence schema object, tagSet=<TagSet object, tags 0:32:16>, subtypeSpec=<ConstraintsIntersection object>, componentType=<NamedTypes object, types <NamedType object, type id=<Integer schema object, tagSet <TagSet object, tags 0:0:2>>>, <NamedType object, type blob=<Any schema object, tagSet <TagSet object, tags 128:0:3>, encoding iso-8859-1>, open type <pyasn1.type.opentype.OpenType object>>>, sizeSpec=<ConstraintsIntersection object>>}",
+"length": 661,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.cer.decoder.SingleItemDecoder object>, <_io.BytesIO object>) {'_nestingLevel': 3, 'allowEoo': True}",
+"length": 114,
+"origin": "carved",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.der.decoder.SingleItemDecoder object>, <_io.BytesIO object>) {'_nestingLevel': 5}",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.cer.decoder.SingleItemDecoder object>, <_io.BytesIO object>, <SetOf schema object, tagSet=<TagSet object, tags 0:32:17>, subtypeSpec=<ConstraintsIntersection object>, componentType=<Any schema object, encoding iso-8859-1>, sizeSpec=<ConstraintsIntersection object>>) {'allowEoo': True, 'decodeOpenTypes': True, '_nestingLevel': 400, 'asn1Object': <Sequence schema object, tagSet=<TagSet object, tags 0:32:16>, subtypeSpec=<ConstraintsIntersection object>, componentType=<NamedTypes object, types <NamedType object, type id=<Integer schema object, tagSet <TagSet object, tags 0:0:2>>>, <NamedType object, type blob=<SetOf schema object, tagSet=<TagSet object, tags 0:32:17>, subtypeSpec=<ConstraintsIntersection object>, componentType=<Any schema object, encoding iso-8859-1>, sizeSpec=<ConstraintsIntersection object>>, open type <pyasn1.type.opentype.OpenType object>>>, sizeSpec=<ConstraintsIntersection object>>}",
+"length": 930,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.ber.decoder.SingleItemDecoder object>, <_io.BytesIO object>, <TagMap object, present {<TagSet object, tags 0:0:5>: <Null value object, tagSet <TagSet object, tags 0:0:5>, subtypeSpec <ConstraintsIntersection object, consts <SingleValueConstraint object, consts b''>>, encoding iso-8859-1, payload []>, <TagSet object, tags 0:0:4>: <OctetString schema object, tagSet <TagSet object, tags 0:0:4>, encoding iso-8859-1>, <TagSet object, tags 0:0:2>: <Integer value object, tagSet <TagSet object, tags 0:0:2>, payload [33]>}>) {'allowEoo': False, '_nestingLevel': 2147483648, 'asn1Object': <Set value object, tagSet=<TagSet object, tags 0:32:17>, subtypeSpec=<ConstraintsIntersection object>, componentType=<NamedTypes object, types <NamedType object, type place-holder=<Null value object, tagSet <TagSet object, tags 0:0:5>, subtypeSpec <ConstraintsIntersection object, consts <SingleValueConstraint object, consts b''>>, encoding iso-8859-1, payload []>>, <OptionalNamedType object, type first-name=<OctetString schema object, tagSet <TagSet object, tags 0:0:4>, encoding iso-8859-1>>, <DefaultedNamedType object, type age=<Integer value object, tagSet <TagSet object, tags 0:0:2>, payload [33]>>>, sizeSpec=<ConstraintsIntersection object>, payload [<Null value object, tagSet <TagSet object, tags 0:0:5>, subtypeSpec <ConstraintsIntersection object, consts <SingleValueConstraint object, consts b''>>, encoding iso-8859-1, payload []>, <NoValue object>, <NoValue object>]>}",
+"length": 1487,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.cer.decoder.SingleItemDecoder object>, <_io.BytesIO object>, <OctetString value object, tagSet <TagSet object, tags 0:0:4>, encoding i\r-8859-1, payload []>) {'substrateFun': <function AbstractSimplePayloadDecoder.substrateCollector>, 'allowEoo': True, '_nestingLevel': 65536}",
+"length": 290,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.ber.decoder.SingleItemDecoder object>, <_io.BytesIO object>, <OctetString value object, tagSet <TagSet object, tags 0:0:4>, encoding iso-8859-1, payload []>) {'substrateFun': <function AbstractSimplePayloadDecoder.substrateCollector>, 'allowEoo': True, '_nestingLevel': 2147483648}",
+"length": 296,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.ber.decoder.SingleItemDecoder object>, <_io.BytesIO object>, <OctetString value object, tagSet <TagSet object, tags 0:0:4>, encoding iso-8859-1, payload []>) {'substrateFun': <function AbstractSimplePayloadDecoder.substrateCollector>, 'allowEoo': False, '_nestingLevel': 200, 'asn1Object': <Set value object, tagSet=<TagSet object, tags 0:32:17>, subtypeSpec=<ConstraintsIntersection object>, componentType=<NamedTypes object, types <NamedType object, type place-holder=<Null value object, tagSet <TagSet object, tags 0:0:5>, subtypeSpec <ConstraintsIntersection object, consts <SingleValueConstraint object, consts b''>>, encoding iso-8859-1, payload []>>, <OptionalNamedType object, type first-name=<OctetString schema object, tagSet <TagSet object, tags 0:0:4>, encoding iso-8859-1>>, <DefaultedNamedType object, type age=<Integer value object, tagSet <TagSet object, tags 0:0:2>, payload [33]>>>, sizeSpec=<ConstraintsIntersection object>, payload [<Null value object, tagSet <TagSet object, tags 0:0:5>, subtypeSpec <ConstraintsIntersection object, consts <SingleValueConstraint object, consts b''>>, encoding iso-8859-1, payload []>, <NoValue object>, <NoValue object>]>}",
+"length": 1192,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.ber.decoder.SingleItemDecoder object>, <_io.BytesIO object>, <Null value object, tagSet <TagSet object, tags 0:0:5>, subtypeSpec <ConstraintsIntersection object, consts <SingleValueConstraint object, consts b''>>, encoding iso-8859-1, payload []>) {'_nestingLevel': 1000000, 'asn1Object': <Sequence schema object, tagSet=<TagSet object, tags 0:32:16>, subtypeSpec=<ConstraintsIntersection object>, componentType=<NamedTypes object, types <NamedType object, type place-holder=<Null value object, tagSet <TagSet object, tags 0:0:5>, subtypeSpec <ConstraintsIntersection object, consts <SingleValueConstraint object, consts b''>>, encoding iso-8859-1, payload []>>, <NamedType object, type first-name=<OctetString value object, tagSet <TagSet object, tags 0:0:4>, encoding iso-8859-1, payload []>>, <NamedType object, type age=<Integer value object, tagSet <TagSet object, tags 0:0:2>, payload [33]>>>, sizeSpec=<ConstraintsIntersection object>>}",
+"length": 958,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.cer.decoder.SingleItemDecoder object>, <_io.BytesIO object>, <SetOf schema object, tagSet=<TagSet object, tags 0:32:17>, subtypeSpec=<ConstraintsIntersection object>, componentType=<Any schema object, encoding iso-8859-1>, sizeSpec=<ConstraintsIntersection object>>) {'allowEoo': True, 'decodeOpenTypes': True, '_nestingLevel': 199, 'asn1Object': <Sequence schema object, tagSet=<TagSet object, tags 0:32:16>, subtypeSpec=<ConstraintsIntersection object>, componentType=<NamedTypes object, types <NamedType object, type id=<Integer schema object, tagSet <TagSet object, tags 0:0:2>>>, <NamedType object, type blob=<SetOf schema object, tagSet=<TagSet object, tags 0:32:17>, subtypeSpec=<ConstraintsIntersection object>, componentType=<Any schema object, encoding iso-8859-1>, sizeSpec=<ConstraintsIntersection object>>, open type <pyasn1.type.opentype.OpenType object>>>, sizeSpec=<ConstraintsIntersection object>>}",
+"length": 930,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.ber.decoder.SingleItemDecoder object>, <_io.BytesIO object>) {'asn1Spec': <Integer schema object, tagSet <TagSet object, tags 0:0:2>>, 'decodeOpenTypes': False, '_nestingLevel': 2147483648, 'asn1Object': <Sequence value object, tagSet=<TagSet object, tags 0:32:16>, subtypeSpec=<ConstraintsIntersection object>, componentType=<NamedTypes object, types <NamedType object, type id=<Integer schema object, tagSet <TagSet object, tags 0:0:2>>>, <NamedType object, type blob=<Any schema object, encoding iso-8859-1>, open type <pyasn1.type.opentype.OpenType object>>>, sizeSpec=<ConstraintsIntersection object>, payload [<Integer value object, tagSet <TagSet object, tags 0:0:2>, payload [1]>, <Any value object, encoding iso-8859-1, payload [0x02010c]>]>}",
+"length": 766,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.ber.decoder.SingleItemDecoder object>, <_io.BytesIO object>, <TagMap object, present {<TagSet object, tags 0:0:5>: <Null value object, tagSet <TagSet object, tags 0:0:5>, subtypeSpec <ConstraintsIntersection object, consts <SingleValueConstraint object, consts b''>>, encoding iso-8859-1, payload []>, <TagSet object, tags 0:0:4>: <OctetString schema object, tagSet <TagSet object, tags 0:0:4>, encoding iso-8859-1>, <TagSet object, tags 0:0:2>: <Integer value object, tagSet <TagSet object, tags 0:0:2>, payload [33]>}>) {'_nestingLevel': 1000000, 'asn1Object': <Set schema object, tagSet=<TagSet object, tags 0:32:17>, subtypeSpec=<ConstraintsIntersection object>, componentType=<NamedTypes object, types <NamedType object, type place-holder=<Null value object, tagSet <TagSet object, tags 0:0:5>, subtypeSpec <ConstraintsIntersection object, consts <SingleValueConstraint object, consts b''>>, encoding iso-8859-1, payload []>>, <OptionalNamedType object, type first-name=<OctetString schema object, tagSet <TagSet object, tags 0:0:4>, encoding iso-8859-1>>, <DefaultedNamedType object, type age=<Integer value object, tagSet <TagSet object, tags 0:0:2>, payload [33]>>>, sizeSpec=<ConstraintsIntersection object>>}",
+"length": 1233,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.der.decoder.SingleItemDecoder object>, <_io.BytesIO object>) {'_nestingLevel': 1000000}",
+"length": 102,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.der.decoder.SingleItemDecoder object>, <_io.BytesIO object>) {'_nestingLevel': 3}",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.der.decoder.SingleItemDecoder object>, <_io.BytesIO object>) {'_nestingLevel': 1}",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.ber.decoder.SingleItemDecoder object>, <_io.BytesIO object>, <OctetString schema object, tagSet <TagSet object, tags 0:0:4>, encoding iso-8859-1>) {'allowEoo': False, '_nestingLevel': 1000000, 'asn1Object': <SequenceOf value object, tagSet=<TagSet object, tags 0:32:16>, subtypeSpec=<ConstraintsIntersection object>, componentType=<OctetString schema object, tagSet <TagSet object, tags 0:0:4>, encoding iso-8859-1>, sizeSpec=<ConstraintsIntersection object>, _nestingLevel='('>}",
+"length": 494,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.ber.decoder.SingleItemDecoder object>, <_io.BytesIO object>, <Any schema object, tagSet <TagSet object, tags 128:0:3>, encoding iso-8859-1>) {'decodeOpenTypes': False, '_nestingLevel': 50000, 'asn1Object': <Sequence schema object, tagSet=<TagSet object, tags 0:32:16>, subtypeSpec=<ConstraintsIntersection object>, componentType=<NamedTypes object, types <NamedType object, type id=<Integer schema object, tagSet <TagSet object, tags 0:0:2>>>, <NamedType object, type blob=<SetOf schema object, tagSet=<TagSet object, tags 0:32:17>, subtypeSpec=<ConstraintsIntersection object>, componentType=<Any schema object, tagSet <TagSet object, tags 128:0:3>, encoding iso-8859-1>, sizeSpec=<ConstraintsIntersection object>>, open type <pyasn1.type.opentype.OpenType object>>>, sizeSpec=<ConstraintsIntersection object>>}",
+"length": 827,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.ber.decoder.SingleItemDecoder object>, <_io.BytesIO object>) {'_nestingLevel': 2}",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.ber.decoder.SingleItemDecoder object>, <_io.BytesIO object>, <Any schema object, tagSet <TagSet object, tags 128:0:3>, encoding iso-8859-1>) {'decodeOpenTypes': True, '_nestingLevel': 65536, 'asn1Object': <Sequence schema object, tagSet=<TagSet object, tags 0:32:16>, subtypeSpec=<ConstraintsIntersection object>, componentType=<NamedTypes object, types <NamedType object, type id=<Integer schema object, tagSet <TagSet object, tags 0:0:2>>>, <NamedType object, type blob=<SetOf schema object, tagSet=<TagSet object, tags 0:32:17>, subtypeSpec=<ConstraintsIntersection object>, componentType=<Any schema object, tagSet <TagSet object, tags 128:0:3>, encoding iso-8859-1>, sizeSpec=<ConstraintsIntersection object>>, open type <pyasn1.type.opentype.OpenType object>>>, sizeSpec=<ConstraintsIntersection object>>}",
+"length": 826,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.ber.decoder.SingleItemDecoder object>, <_io.BytesIO object>) {'_nestingLevel': 2, 'allowEoo': False}",
+"length": 115,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.der.decoder.SingleItemDecoder object>, <_io.BytesIO object>) {'_nestingLevel': 2}",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.ber.decoder.SingleItemDecoder object>, <_io.BytesIO object>) {'_nestingLevel': 1}",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.der.decoder.SingleItemDecoder object>, <_io.BytesIO object>) {'asn1Spec': <OctetString schema object, tagSet <TagSet object, tags 0:0:4>, encoding iso-8859-1>, 'decodeOpenTypes': True, '_nestingLevel': 1000000, 'asn1Object': <Sequence value object, tagSet=<TagSet object, tags 0:32:16>, subtypeSpec=<ConstraintsIntersection object>, componentType=<NamedTypes object, types <NamedType object, type id=<Integer schema object, tagSet <TagSet object, tags 0:0:2>>>, <NamedType object, type blob=<Any schema object, encoding iso-8859-1>, open type <pyasn1.type.opentype.OpenType object>>>, sizeSpec=<ConstraintsIntersection object>, payload [<Integer value object, tagSet <TagSet object, tags 0:0:2>, payload [2]>, <Any value object, encoding iso-8859-1, payload [0x040b717569636b2062726f776e]>]>}",
+"length": 807,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.ber.decoder.SingleItemDecoder object>, <_io.BytesIO object>, <TagMap object, present {<TagSet object, tags 0:0:5>: <Null value object, tagSet <TagSet object, tags 0:0:5>, subtypeSpec <ConstraintsIntersection object, consts <SingleValueConstraint object, consts b''>>, encoding iso-8859-1, payload []>, <TagSet object, tags 0:0:4>: <OctetString schema object, tagSet <TagSet object, tags 0:0:4>, encoding iso-8859-1>, <TagSet object, tags 0:0:2>: <Integer value object, tagSet <TagSet object, tags 0:0:2>, payload [33]>}>) {'allowEoo': True, '_nestingLevel': 255, 'asn1Object': <Set value object, tagSet=<TagSet object, tags 0:32:17>, subtypeSpec=<ConstraintsIntersection object>, componentType=<NamedTypes object, types <NamedType object, type place-holder=<Null value object, tagSet <TagSet object, tags 0:0:5>, subtypeSpec <ConstraintsIntersection object, consts <SingleValueConstraint object, consts b''>>, encoding iso-8859-1, payload []>>, <OptionalNamedType object, type first-name=<OctetString schema object, tagSet <TagSet object, tags 0:0:4>, encoding iso-8859-1>>, <DefaultedNamedType object, type age=<Integer value object, tagSet <TagSet object, tags 0:0:2>, payload [33]>>>, sizeSpec=<ConstraintsIntersection object>, payload [<Null value object, tagSet <TagSet object, tags 0:0:5>, subtypeSpec <ConstraintsIntersection object, consts <SingleValueConstraint object, consts b''>>, encoding iso-8859-1, payload []>, <NoValue object>, <NoValue object>]>}",
+"length": 1479,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.ber.decoder.SingleItemDecoder object>, <_io.BytesIO object>) {'_nestingLevel': 3}",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.ber.decoder.SingleItemDecoder object>, <_io.BytesIO object>, <Integer schema object, tagSet <TagSet object, tags 0:0:2>>) {'decodeOpenTypes': True, '_nestingLevel': 2147483648, 'asn1Object': <Sequence schema object, tagSet=<TagSet object, tags 0:32:16>, subtypeSpec=<ConstraintsIntersection object>, componentType=<NamedTypes object, types <NamedType object, type id=<Integer schema object, tagSet <TagSet object, tags 0:0:2>>>, <NamedType object, type blob=<Any schema object, encoding iso-8859-1>, open type <pyasn1.type.opentype.OpenType object>>>, sizeSpec=<ConstraintsIntersection object>>}",
+"length": 610,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.ber.decoder.SingleItemDecoder object>, <_io.BytesIO object>) {'_nestingLevel': 1, 'allowEoo': True}",
+"length": 114,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.der.decoder.SingleItemDecoder object>, <_io.BytesIO object>) {'_nestingLevel': 2}",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.der.decoder.SingleItemDecoder object>, <_io.BytesIO object>) {'_nestingLevel': 1}",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.der.decoder.SingleItemDecoder object>, <_io.BytesIO object>) {'_nestingLevel': 6}",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.cer.decoder.SingleItemDecoder object>, <_io.BytesIO object>) {'_nestingLevel': 3, 'allowEoo': True}",
+"length": 114,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.ber.decoder.SingleItemDecoder object>, <_io.BytesIO object>) {'_nestingLevel': 1003}",
+"length": 99,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.ber.decoder.SingleItemDecoder object>, <_io.BytesIO object>, <Null value object, tagSet <TagSet object, tags 0:0:5>, subtypeSpec <ConstraintsIntersection object, consts <SingleValueConstraint object, consts b''>>, encoding iso-8859-1, payload []>) {'_nestingLevel': 1000000, 'asn1Object': <Sequence schema object, tagSet=<TagSet object, tags 0:32:16>, subtypeSpec=<ConstraintsIntersection object>, componentType=<NamedTypes object, types <NamedType object, type place-holder=<Null value object, tagSet <TagSet object, tags 0:0:5>, subtypeSpec <ConstraintsIntersection object, consts <SingleValueConstraint object, consts b''>>, encoding iso-8859-1, payload []>>, <NamedType object, type first-name=<OctetString value object, tagSet <TagSet object, tags 0:0:4>, encoding iso-8859-1, payload []>>, <NamedType object, type age=<Integer value object, tagSet <TagSet object, tags 0:0:2>, payload [33]>>>, sizeSpec=<ConstraintsIntersection object>>}",
+"length": 958,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.ber.decoder.SingleItemDecoder object>, <_io.BytesIO object>, <OctetString schema object, tagSet <TagSet object, tags 0:0:4>, encoding iso-8859-1>) {'_nestingLevel': 1000000, 'asn1Object': <SetOf value object, tagSet=<TagSet object, tags 0:32:17>, subtypeSpec=<ConstraintsIntersection object>, componentType=<OctetString schema object, tagSet <TagSet object, tags 0:0:4>, encoding iso-8859-1>, sizeSpec=<ConstraintsIntersection object>>}",
+"length": 451,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.ber.decoder.SingleItemDecoder object>, <_io.BytesIO object>) {'asn1Spec': <Integer schema object, tagSet <TagSet object, tags 0:0:2>>, 'decodeOpenTypes': True, '_nestingLevel': 2147484648, 'asn1Object': <Sequence value object, tagSet=<TagSet object, tags 0:32:16>, subtypeSpec=<ConstraintsIntersection object>, componentType=<NamedTypes object, types <NamedType object, type id=<Integer schema object, tagSet <TagSet object, tags 0:0:2>>>, <NamedType object, type blob=<Any schema object, encoding iso-8859-1>, open type <pyasn1.type.opentype.OpenType object>>>, sizeSpec=<ConstraintsIntersection object>, payload [<Integer value object, tagSet <TagSet object, tags 0:0:2>, payload [1]>, <Any value object, encoding iso-8859-1, payload [0x02010c]>]>}",
+"length": 765,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.ber.decoder.SingleItemDecoder object>, <_io.BytesIO object>) {'_nestingLevel': 2147483648}",
+"length": 105,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.ber.decoder.SingleItemDecoder object>, <_io.BytesIO object>, <OctetString value object, tagSet <TagSet object, tags 0:0:4>, encoding iso-8859-1, payload [file:///etc/passwd]>) {'substrateFun': <function AbstractSimplePayloadDecoder.substrateCollector>, '_nestingLevel': 65536}",
+"length": 291,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.der.decoder.SingleItemDecoder object>, <_io.BytesIO object>) {'_nestingLevel': 2147483648}",
+"length": 105,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.ber.decoder.SingleItemDecoder object>, <_io.BytesIO object>, <Integer schema object, tagSet <TagSet object, tags 0:0:2>>) {'decodeOpenTypes': True, '_nestingLevel': 1000000, 'asn1Object': <Sequence schema object, tagSet=<TagSet object, tags 0:32:16>, subtypeSpec=<ConstraintsIntersection object>, componentType=<NamedTypes object, types <NamedType object, type id=<Integer schema object, tagSet <TagSet object, tags 0:0:2>>>, <NamedType object, type blob=<Any schema object, encoding iso-8859-1>, open type <pyasn1.type.opentype.OpenType object>>>, sizeSpec=<ConstraintsIntersection object>>}",
+"length": 607,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.ber.decoder.SingleItemDecoder object>, <_io.BytesIO object>) {'_nestingLevel': 2147483648}",
+"length": 105,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.ber.decoder.SingleItemDecoder object>, <_io.BytesIO object>, None)",
+"length": 81,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.der.decoder.SingleItemDecoder object>, <_io.BytesIO object>) {'_nestingLevel': 1}",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.ber.decoder.SingleItemDecoder object>, <_io.BytesIO object>) {'_nestingLevel': 0}",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.der.decoder.SingleItemDecoder object>, <_io.BytesIO object>) {'_nestingLevel': 1005}",
+"length": 99,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.der.decoder.SingleItemDecoder object>, <_io.BytesIO object>) {'_nestingLevel': 50000}",
+"length": 100,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.ber.decoder.SingleItemDecoder object>, <_io.BytesIO object>, <TagMap object, present {<TagSet object, tags 0:0:5>: <Null value object, tagSet <TagSet object, tags 0:0:5>, subtypeSpec <ConstraintsIntersection object, consts <SingleValueConstraint object, consts b''>>, encoding iso-8859-1, payload []>, <TagSet object, tags 0:0:4>: <OctetString schema object, tagSet <TagSet object, tags 0:0:4>, encoding iso-8859-1>, <TagSet object, tags 0:0:2>: <Integer value object, tagSet <TagSet object, tags 0:0:2>, payload [33]>}>) {'allowEoo': True, '_nestingLevel': 2147483648, 'asn1Object': <Set value object, tagSet=<TagSet object, tags 0:32:17>, subtypeSpec=<ConstraintsIntersection object>, componentType=<NamedTypes object, types <NamedType object, type place-holder=<Null value object, tagSet <TagSet object, tags 0:0:5>, subtypeSpec <ConstraintsIntersection object, consts <SingleValueConstraint object, consts b''>>, encoding iso-8859-1, payload []>>, <OptionalNamedType object, type first-name=<OctetString schema object, tagSet <TagSet object, tags 0:0:4>, encoding iso-8859-1>>, <DefaultedNamedType object, type age=<Integer value object, tagSet <TagSet object, tags 0:0:2>, payload [33]>>>, sizeSpec=<ConstraintsIntersection object>, payload [<Null value object, tagSet <TagSet object, tags 0:0:5>, subtypeSpec <ConstraintsIntersection object, consts <SingleValueConstraint object, consts b''>>, encoding iso-8859-1, payload []>, <NoValue object>, <NoValue object>]>}",
+"length": 1486,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.cer.decoder.SingleItemDecoder object>, <_io.BytesIO object>) {'_nestingLevel': 2147483648, 'allowEoo': False}",
+"length": 124,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.der.decoder.SingleItemDecoder object>, <_io.BytesIO object>) {'_nestingLevel': 3}",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.ber.decoder.SingleItemDecoder object>, <_io.BytesIO object>, <OctetString value object, tagSet <TagSet object, tags 0:0:4>, encoding iso-8859-1, payload []>) {'substrateFun': <function AbstractSimplePayloadDecoder.substrateCollector>, 'allowEoo': True, '_nestingLevel': 1002, 'asn1Object': <SequenceOf value object, tagSet=<TagSet object, tags 0:32:16>, subtypeSpec=<ConstraintsIntersection object>, componentType=<OctetString schema object, tagSet <TagSet object, tags 0:0:4>, encoding iso-8859-1>, sizeSpec=<ConstraintsIntersection object>>}",
+"length": 558,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.ber.decoder.SingleItemDecoder object>, <_io.BytesIO object>) {'_nestingLevel': 2, 'allowEoo': False}",
+"length": 115,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.ber.decoder.SingleItemDecoder object>, <_io.BytesIO object>) {'_nestingLevel': 0}",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.ber.decoder.SingleItemDecoder object>, <_io.BytesIO object>, <OctetString value object, tagSet <TagSet object, untagged>, encoding iso-8859-1, payload []>) {'substrateFun': <function AbstractSimplePayloadDecoder.substrateCollector>, 'allowEoo': False, '_nestingLevel': 2147483648}",
+"length": 295,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.ber.decoder.SingleItemDecoder object>, <_io.BytesIO object>) {'_nestingLevel': 50000}",
+"length": 100,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.ber.decoder.SingleItemDecoder object>, <_io.BytesIO object>) {'_nestingLevel': 255}",
+"length": 98,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.ber.decoder.SingleItemDecoder object>, <_io.BytesIO object>) {'_nestingLevel': 1}",
+"length": 96,
+"origin": "carved",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.der.decoder.SingleItemDecoder object>, <_io.BytesIO object>) {'_nestingLevel': 2}",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.ber.decoder.SingleItemDecoder object>, <_io.BytesIO object>, <TagMap object, present {<TagSet object, tags 0:0:5>: <Null value object, tagSet <TagSet object, tags 0:0:5>, subtypeSpec <ConstraintsIntersection object, consts <SingleValueConstraint object, consts b''>>, encoding iso-8859-1, payload []>, <TagSet object, tags 0:0:4>: <OctetString schema object, tagSet <TagSet object, tags 0:0:4>, encoding iso-8859-1>, <TagSet object, tags 0:0:2>: <Integer value object, tagSet <TagSet object, tags 0:0:2>, payload [33]>}>) {'allowEoo': True, '_nestingLevel': 2147483648, 'asn1Object': <Set value object, tagSet=<TagSet object, tags 0:32:17>, subtypeSpec=<ConstraintsIntersection object>, componentType=<NamedTypes object, types <NamedType object, type place-holder=<Null value object, tagSet <TagSet object, tags 0:0:5>, subtypeSpec <ConstraintsIntersection object, consts <SingleValueConstraint object, consts b''>>, encoding iso-8859-1, payload []>>, <OptionalNamedType object, type first-name=<OctetString schema object, tagSet <TagSet object, tags 0:0:4>, encoding iso-8859-1>>, <DefaultedNamedType object, type age=<Integer value object, tagSet <TagSet object, tags 0:0:2>, payload [33]>>>, sizeSpec=<ConstraintsIntersection object>, payload [<Null value object, tagSet <TagSet object, tags 0:0:5>, subtypeSpec <ConstraintsIntersection object, consts <SingleValueConstraint object, consts b''>>, encoding iso-8859-1, payload []>, <NoValue object>, <NoValue object>]>}",
+"length": 1486,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.ber.decoder.SingleItemDecoder object>, <_io.BytesIO object>, <TagMap object, present {<TagSet object, tags 0:0:5>: <Null value object, tagSet <TagSet object, tags 0:0:5>, subtypeSpec <ConstraintsIntersection object, consts <SingleValueConstraint object, consts b''>>, encoding iso-8859-1, payload []>, <TagSet object, tags 0:0:4>: <OctetString schema object, tagSet <TagSet object, tags 0:0:4>, encoding iso-8859-1>, <TagSet object, tags 0:0:2>: <Integer value object, tagSet <TagSet object, tags 0:0:2>, payload [33]>}>) {'allowEoo': True, '_nestingLevel': 255, 'asn1Object': <Set value object, tagSet=<TagSet object, tags 0:32:17>, subtypeSpec=<ConstraintsIntersection object>, componentType=<NamedTypes object, types <NamedType object, type place-holder=<Null value object, tagSet <TagSet object, tags 0:0:5>, subtypeSpec <ConstraintsIntersection object, consts <SingleValueConstraint object, consts b''>>, encoding iso-8859-1, payload []>>, <OptionalNamedType object, type first-name=<OctetString schema object, tagSet <TagSet object, tags 0:0:4>, encoding iso-8859-1>>, <DefaultedNamedType object, type age=<Integer value object, tagSet <TagSet object, tags 0:0:2>, payload [33]>>>, sizeSpec=<ConstraintsIntersection object>, payload [<Null value object, tagSet <TagSet object, tags 0:0:5>, subtypeSpec <ConstraintsIntersection object, consts <SingleValueConstraint object, consts b''>>, encoding iso-8859-1, payload []>, <NoValue object>, <NoValue object>]>}",
+"length": 1479,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.der.decoder.SingleItemDecoder object>, <_io.BytesIO object>, <Any schema object, encoding iso-8859-1>) {'_nestingLevel': 1000000, 'asn1Object': <Sequence schema object, tagSet=<TagSet object, tags 0:32:16>, subtypeSpec=<ConstraintsIntersection object>, componentType=<NamedTypes object, types <NamedType object, type id=<Integer schema object, tagSet <TagSet object, tags 0:0:2>>>, <NamedType object, type blob=<SetOf schema object, tagSet=<TagSet object, tags 0:32:17>, subtypeSpec=<ConstraintsIntersection object>, componentType=<Any schema object, encoding iso-8859-1>, sizeSpec=<ConstraintsIntersection object>>, open type <pyasn1.type.opentype.OpenType object>>>, sizeSpec=<ConstraintsIntersection object>>}",
+"length": 727,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.ber.decoder.SingleItemDecoder object>, <_io.BytesIO object>, <OctetString value object, tagSet <TagSet object, tags 0:0:4>, encoding iso-8859-1, payload []>) {'substrateFun': <function AbstractSimplePayloadDecoder.substrateCollector>, 'allowEoo': False, '_nestingLevel': 1002}",
+"length": 291,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.der.decoder.SingleItemDecoder object>, <_io.BytesIO object>, <Any schema object, encoding iso-8859-1>) {'decodeOpenTypes': True, '_nestingLevel': 200, 'asn1Object': <Sequence schema object, tagSet=<TagSet object, tags 0:32:16>, subtypeSpec=<ConstraintsIntersection object>, componentType=<NamedTypes object, types <NamedType object, type id=<Integer schema object, tagSet <TagSet object, tags 0:0:2>>>, <NamedType object, type blob=<SetOf schema object, tagSet=<TagSet object, tags 0:32:17>, subtypeSpec=<ConstraintsIntersection object>, componentType=<Any schema object, encoding iso-8859-1>, sizeSpec=<ConstraintsIntersection object>>, open type <pyasn1.type.opentype.OpenType object>>>, sizeSpec=<ConstraintsIntersection object>>}",
+"length": 748,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.der.decoder.SingleItemDecoder object>, <_io.BytesIO object>) {'_nestingLevel': 100}",
+"length": 98,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.ber.decoder.SingleItemDecoder object>, <_io.BytesIO object>, <Null value object, tagSet <TagSet object, tags 0:0:5>, subtypeSpec <ConstraintsIntersection object, consts <SingleValueConstraint object, consts b''>>, encoding iso-8859-1, payload []>) {'_nestingLevel': 1000000, 'asn1Object': <Sequence schema object, tagSet=<TagSet object, untagged>, subtypeSpec=<ConstraintsIntersection object>, componentType=<NamedTypes object, types <NamedType object, type place-holder=<Null value object, tagSet <TagSet object, tags 0:0:5>, subtypeSpec <ConstraintsIntersection object, consts <SingleValueConstraint object, consts b''>>, encoding iso-8859-1, payload []>>, <NamedType object, type first-name=<OctetString value object, tagSet <TagSet object, tags 0:0:4>, encoding iso-8859-1, payload []>>, <NamedType object, type age=<Integer value object, tagSet <TagSet object, tags 0:0:2>, payload [33]>>>, sizeSpec=<ConstraintsIntersection object>>}",
+"length": 954,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.ber.decoder.SingleItemDecoder object>, <_io.BytesIO object>) {'_nestingLevel': 199}",
+"length": 98,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.der.decoder.SingleItemDecoder object>, <_io.BytesIO object>) {'_nestingLevel': 1000000}",
+"length": 102,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.ber.decoder.SingleItemDecoder object>, <_io.BytesIO object>) {'_nestingLevel': 3}",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.ber.decoder.SingleItemDecoder object>, <_io.BytesIO object>, <OctetString value object, tagSet <TagSet object, tags 0:0:4>, encoding iso-8859-1, payload []>) {'substrateFun': <function AbstractSimplePayloadDecoder.substrateCollector>, 'allowEoo': True, '_nestingLevel': 200, 'asn1Object': <Set value object, tagSet=<TagSet object, tags 0:32:17>, subtypeSpec=<ConstraintsIntersection object>, componentType=<NamedTypes object, types <NamedType object, type place-holder=<Null value object, tagSet <TagSet object, tags 0:0:5>, subtypeSpec <ConstraintsIntersection object, consts <SingleValueConstraint object, consts b''>>, encoding iso-8859-1, payload []>>, <OptionalNamedType object, type first-name=<OctetString schema object, tagSet <TagSet object, tags 0:0:4>, encoding iso-8859-1>>, <DefaultedNamedType object, type age=<Integer value object, tagSet <TagSet object, tags 0:0:2>, payload [33]>>>, sizeSpec=<ConstraintsIntersection object>, payload [<Null value object, tagSet <TagSet object, tags 0:0:5>, subtypeSpec <ConstraintsIntersection object, consts <SingleValueConstraint object, consts b''>>, encoding iso-8859-1, payload []>, <NoValue object>, <NoValue object>]>}",
+"length": 1191,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.ber.decoder.SingleItemDecoder object>, <_io.BytesIO object>) {'_nestingLevel': 2}",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.ber.decoder.SingleItemDecoder object>, <_io.BytesIO object>) {'_nestingLevel': -2, 'allowEoo': True}",
+"length": 115,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.ber.decoder.SingleItemDecoder object>, <_io.BytesIO object>, <Integer schema object, tagSet <TagSet object, tags 0:0:2-0:0:2-0:0:2-0:0:2-0:0:2-0:0:2-0:0:2-0:0:2-0:0:2-0:0:2-0:0:2-0:0:2-0:0:2-0:0:2-0:0:2-0:0:2-0:0:2-0:0:2-0:0:2-0:0:2-0:0:2>>) {'decodeOpenTypes': True, '_nestingLevel': 2147483648, 'asn1Object': <Sequence schema object, tagSet=<TagSet object, tags 0:32:16>, subtypeSpec=<ConstraintsIntersection object>, componentType=<NamedTypes object, types <NamedType object, type id=<Integer schema object, tagSet <TagSet object, tags 0:0:2-0:0:2-0:0:2-0:0:2-0:0:2-0:0:2-0:0:2-0:0:2-0:0:2-0:0:2-0:0:2-0:0:2-0:0:2-0:0:2-0:0:2-0:0:2-0:0:2-0:0:2-0:0:2-0:0:2-0:0:2>>>, <NamedType object, type blob=<Any schema object, encoding iso-8859-1>, open type <pyasn1.type.opentype.OpenType object>>>, sizeSpec=<ConstraintsIntersection object>>}",
+"length": 850,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.der.decoder.SingleItemDecoder object>, <_io.BytesIO object>, <Integer schema object, tagSet <TagSet object, tags 0:0:2>>) {'decodeOpenTypes': True, '_nestingLevel': 65536, 'asn1Object': <Sequence schema object, tagSet=<TagSet object, tags 0:32:16>, subtypeSpec=<ConstraintsIntersection object>, componentType=<NamedTypes object, types <NamedType object, type id=<Integer schema object, tagSet <TagSet object, tags 0:0:2>>>, <NamedType object, type blob=<SetOf schema object, tagSet=<TagSet object, tags 0:32:17>, subtypeSpec=<ConstraintsIntersection object>, componentType=<Any schema object, tagSet <TagSet object, tags 128:32:3>, encoding iso-8859-1>, sizeSpec=<ConstraintsIntersection object>>, open type <pyasn1.type.opentype.OpenType object>>>, sizeSpec=<ConstraintsIntersection object>>}",
+"length": 808,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.ber.decoder.SingleItemDecoder object>, <_io.BytesIO object>) {'_nestingLevel': 65536}",
+"length": 100,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.ber.decoder.SingleItemDecoder object>, <_io.BytesIO object>, <Integer schema object, tagSet <TagSet object, tags 0:0:2>>) {'decodeOpenTypes': True, '_nestingLevel': 2147483648, 'asn1Object': <Sequence schema object, tagSet=<TagSet object, tags 0:32:16>, subtypeSpec=<ConstraintsIntersection object>, componentType=<NamedTypes object, types <NamedType object, type id=<Integer schema object, tagSet <TagSet object, tags 0:0:2>>>, <NamedType object, type blob=<Any schema object, encoding iso-8859-1>, open type <pyasn1.type.opentype.OpenType object>>>, sizeSpec=<ConstraintsIntersection object>>}",
+"length": 610,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.ber.decoder.SingleItemDecoder object>, <_io.BytesIO object>, <OctetString value object, tagSet <TagSet object, tags 0:0:4>, encoding iso-8859-1, payload []>) {'substrateFun': <function AbstractSimplePayloadDecoder.substrateCollector>, 'allowEoo': True, '_nestingLevel': 2147483648}",
+"length": 296,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.ber.decoder.SingleItemDecoder object>, <_io.BytesIO object>, <OctetString schema object, tagSet <TagSet object, tags 0:0:4>, encoding iso-8859-1>) {'_nestingLevel': 65536, 'asn1Object': <SequenceOf value object, tagSet=<TagSet object, tags 0:32:16>, subtypeSpec=<ConstraintsIntersection object>, componentType=<OctetString schema object, tagSet <TagSet object, tags 0:0:4>, encoding iso-8859-1>, sizeSpec=<ConstraintsIntersection object>>}",
+"length": 454,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.ber.decoder.SingleItemDecoder object>, <_io.BytesIO object>, <TagMap object, present {<TagSet object, tags 0:0:5>: <Null value object, tagSet <TagSet object, tags 0:0:5>, subtypeSpec <ConstraintsIntersection object, consts <SingleValueConstraint object, consts b''>>, encoding iso-8859-1, payload []>, <TagSet object, tags 0:0:4>: <OctetString schema object, tagSet <TagSet object, tags 0:0:4>, encoding iso-8859-1>, <TagSet object, tags 0:0:2>: <Integer value object, tagSet <TagSet object, tags 0:0:2>, payload [33]>, '-': 'Error message must indicate the nesting depth limit.'}>) {'allowEoo': True, '_nestingLevel': 2147483648, 'asn1Object': <Set value object, tagSet=<TagSet object, tags 0:32:17>, subtypeSpec=<ConstraintsIntersection object>, componentType=<NamedTypes object, types <NamedType object, type place-holder=<Null value object, tagSet <TagSet object, tags 0:0:5>, subtypeSpec <ConstraintsIntersection object, consts <SingleValueConstraint object, consts b''>>, encoding iso-8859-1, payload []>>, <OptionalNamedType object, type first-name=<OctetString schema object, tagSet <TagSet object, tags 0:0:4>, encoding iso-8859-1>>, <DefaultedNamedType object, type age=<Integer value object, tagSet <TagSet object, tags 0:0:2>, payload [33]>>>, sizeSpec=<ConstraintsIntersection object>, payload [<Null value object, tagSet <TagSet object, tags 0:0:5>, subtypeSpec <ConstraintsIntersection object, consts <SingleValueConstraint object, consts b''>>, encoding iso-8859-1, payload []>, <NoValue object>, <NoValue object>]>}",
+"length": 1547,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.ber.decoder.SingleItemDecoder object>, <_io.BytesIO object>) {'_nestingLevel': 6, 'allowEoo': True}",
+"length": 114,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.ber.decoder.SingleItemDecoder object>, <_io.BytesIO object>, <OctetString schema object, tagSet <TagSet object, tags 0:0:4>>) {'allowEoo': True, '_nestingLevel': 1000000, 'asn1Object': <SequenceOf value object, tagSet=<TagSet object, tags 0:32:16>, subtypeSpec=<ConstraintsIntersection object>, componentType=<OctetString schema object, tagSet <TagSet object, tags 0:0:4>>, sizeSpec=<ConstraintsIntersection object>>}",
+"length": 432,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.cer.decoder.SingleItemDecoder object>, <_io.BytesIO object>) {'_nestingLevel': 2147483648, 'allowEoo': False}",
+"length": 124,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.der.decoder.SingleItemDecoder object>, <_io.BytesIO object>) {'_nestingLevel': 0}",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.ber.decoder.SingleItemDecoder object>, <_io.BytesIO object>, <TagMap object, present {<TagSet object, tags 0:0:5>: <Null value object, tagSet <TagSet object, tags 0:0:5>, subtypeSpec <ConstraintsIntersection object, consts <SingleValueConstraint object, consts b''>>, encoding iso-8859-1, payload []>, <TagSet object, tags 0:0:2>: <Integer value object, tagSet <TagSet object, tags 0:0:2>, payload [0]>, <TagSet object, tags 0:0:4>: <OctetString schema object, tagSet <TagSet object, tags 0:0:4>, encoding iso-8859-1>}>, <TagSet object, tags 0:32:4>, -1, 2) {'_nestingLevel': 1001, 'asn1Object': <Choice schema object, tagSet=<TagSet object, untagged>, subtypeSpec=<ConstraintsIntersection object, consts <ValueSizeConstraint object, consts 1, 1>>, componentType=<NamedTypes object, types <NamedType object, type place-holder=<Null value object, tagSet <TagSet object, tags 0:0:5>, subtypeSpec <ConstraintsIntersection object, consts <SingleValueConstraint object, consts b''>>, encoding iso-8859-1, payload []>>, <NamedType object, type number=<Integer value object, tagSet <TagSet object, tags 0:0:2>, payload [0]>>, <NamedType object, type string=<OctetString schema object, tagSet <TagSet object, tags 0:0:4>, encoding iso-8859-1>>>, sizeSpec=<ConstraintsIntersection object>>, 'allowEoo': False}",
+"length": 1315,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.ber.decoder.SingleItemDecoder object>, <_io.BytesIO object>) {'_nestingLevel': 255}",
+"length": 98,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.ber.decoder.SingleItemDecoder object>, <_io.BytesIO object>) {'_nestingLevel': 3}",
+"length": 96,
+"origin": "carved",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.ber.decoder.SingleItemDecoder object>, <_io.BytesIO object>, <TagMap object, present {<TagSet object, tags 0:0:5>: <Null value object, tagSet <TagSet object, tags 0:0:5>, subtypeSpec <ConstraintsIntersection object, consts <SingleValueConstraint object, consts b''>>, encoding iso-8859-1, payload []>, <TagSet object, tags 0:0:4>: <OctetString schema object, tagSet <TagSet object, tags 0:0:4>, encoding iso-8859-1>, <TagSet object, tags 0:0:2>: <Integer value object, tagSet <TagSet object, tags 0:0:2>, payload [33]>}>) {'allowEoo': False, '_nestingLevel': 255, 'asn1Object': <Set value object, tagSet=<TagSet object, tags 0:32:17>, subtypeSpec=<ConstraintsIntersection object>, componentType=<NamedTypes object, types <NamedType object, type place-holder=<Null value object, tagSet <TagSet object, tags 0:0:5>, subtypeSpec <ConstraintsIntersection object, consts <SingleValueConstraint object, consts b''>>, encoding iso-8859-1, payload []>>, <OptionalNamedType object, type first-name=<OctetString schema object, tagSet <TagSet object, tags 0:0:4>, encoding iso-8859-1>>, <DefaultedNamedType object, type age=<Integer value object, tagSet <TagSet object, tags 0:0:2>, payload [33]>>>, sizeSpec=<ConstraintsIntersection object>, payload [<Null value object, tagSet <TagSet object, tags 0:0:5>, subtypeSpec <ConstraintsIntersection object, consts <SingleValueConstraint object, consts b''>>, encoding iso-8859-1, payload []>, <NoValue object>, <NoValue object>]>}",
+"length": 1480,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.cer.decoder.SingleItemDecoder object>, <_io.BytesIO object>, None)",
+"length": 81,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.ber.decoder.SingleItemDecoder object>, <_io.BytesIO object>) {'_nestingLevel': 1}",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.der.decoder.SingleItemDecoder object>, <_io.BytesIO object>) {'_nestingLevel': 5}",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.ber.decoder.SingleItemDecoder object>, <_io.BytesIO object>, <TagMap object, present {<TagSet object, tags 0:0:5>: <Null value object, tagSet <TagSet object, tags 0:0:5>, subtypeSpec <ConstraintsIntersection object, consts <SingleValueConstraint object, consts b''>>, encoding iso-8859-1, payload []>, <TagSet object, tags 0:0:2>: <Integer value object, tagSet <TagSet object, tags 0:0:2>, payload [0]>, <TagSet object, tags 0:0:4>: <OctetString schema object, tagSet <TagSet object, tags 0:0:4>, encoding iso-8859-1>}>, <TagSet object, tags 0:32:4>, -1, 2) {'_nestingLevel': 2147483648, 'asn1Object': <Choice schema object, tagSet=<TagSet object, untagged>, subtypeSpec=<ConstraintsIntersection object, consts <ValueSizeConstraint object, consts 1, 1>>, componentType=<NamedTypes object, types <NamedType object, type place-holder=<Null value object, tagSet <TagSet object, tags 0:0:5>, subtypeSpec <ConstraintsIntersection object, consts <SingleValueConstraint object, consts b''>>, encoding iso-8859-1, payload []>>, <NamedType object, type number=<Integer value object, tagSet <TagSet object, tags 0:0:2>, payload [0]>>, <NamedType object, type string=<OctetString schema object, tagSet <TagSet object, tags 0:0:4>, encoding iso-8859-1>>>, sizeSpec=<ConstraintsIntersection object>>, 'allowEoo': True}",
+"length": 1320,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.der.decoder.SingleItemDecoder object>, <_io.BytesIO object>, <Any schema object, encoding iso-8859-1>) {'_nestingLevel': 1000000, 'asn1Object': <Sequence schema object, tagSet=<TagSet object, tags 0:32:16>, subtypeSpec=<ConstraintsIntersection object>, componentType=<NamedTypes object, types <NamedType object, type id=<Integer schema object, tagSet <TagSet object, tags 0:0:2>>>, <NamedType object, type blob=<SetOf schema object, tagSet=<TagSet object, tags 0:32:17>, subtypeSpec=<ConstraintsIntersection object>, componentType=<Any schema object, encoding iso-8859-1>, sizeSpec=<ConstraintsIntersection object>>, open type <pyasn1.type.opentype.OpenType object>>>, sizeSpec=<ConstraintsIntersection object>>}",
+"length": 727,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.der.decoder.SingleItemDecoder object>, <_io.BytesIO object>, <Any schema object, encoding iso-8859-1>) {'decodeOpenTypes': True, '_nestingLevel': 1000000, 'asn1Object': <Sequence schema object, tagSet=<TagSet object, tags 0:32:16>, subtypeSpec=<ConstraintsIntersection object>, componentType=<NamedTypes object, types <NamedType object, type id=<Integer schema object, tagSet <TagSet object, tags 0:0:2>>>, <NamedType object, type blob=<SetOf schema object, tagSet=<TagSet object, tags 0:32:17>, subtypeSpec=<ConstraintsIntersection object>, componentType=<Any schema object, encoding iso-8859-1>, sizeSpec=<ConstraintsIntersection object>>, open type <pyasn1.type.opentype.OpenType object>>>, sizeSpec=<ConstraintsIntersection object>>}",
+"length": 752,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.ber.decoder.SingleItemDecoder object>, <_io.BytesIO object>, <OctetString value object, tagSet <TagSet object, tags 0:0:4>, encoding iso-8859-1, payload []>) {'substrateFun': <function AbstractSimplePayloadDecoder.substrateCollector>, 'allowEoo': True, '_nestingLevel': 200}",
+"length": 289,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.ber.decoder.SingleItemDecoder object>, <_io.BytesIO object>, <OctetString value object, tagSet <TagSet object, tags 0:0:4>, encoding iso-8859-1, payload []>) {'substrateFun': <function AbstractSimplePayloadDecoder.substrateCollector>, 'allowEoo': False, '_nestingLevel': 65536}",
+"length": 292,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.ber.decoder.SingleItemDecoder object>, <_io.BytesIO object>) {'_nestingLevel': 3, 'allowEoo': True}",
+"length": 114,
+"origin": "carved",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.ber.decoder.SingleItemDecoder object>, <_io.BytesIO object>) {'_nestingLevel': 2}",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.ber.decoder.SingleItemDecoder object>, <_io.BytesIO object>, <TagMap object, present {<TagSet object, tags 0:0:5>: <Null value object, tagSet <TagSet object, tags 0:0:5>, subtypeSpec <ConstraintsIntersection object, consts <SingleValueConstraint object, consts b''>>, encoding iso-8859-1, payload []>, <TagSet object, tags 0:0:4>: <OctetString schema object, tagSet <TagSet object, tags 0:0:4>, encoding iso-8859-1>, <TagSet object, tags 0:0:2>: <Integer value object, tagSet <TagSet object, tags 0:0:2>, payload [33]>}>) {'allowEoo': False, '_nestingLevel': 255, 'asn1Object': <Set value object, tagSet=<TagSet object, tags 0:32:17>, subtypeSpec=<ConstraintsIntersection object>, componentType=<NamedTypes object, types <NamedType object, type place-holder=<Null value object, tagSet <TagSet object, tags 0:0:5>, subtypeSpec <ConstraintsIntersection object, consts <SingleValueConstraint object, consts b''>>, encoding iso-8859-1, payload []>>, <OptionalNamedType object, type first-name=<OctetString schema object, tagSet <TagSet object, tags 0:0:4>, encoding iso-8859-1>>, <DefaultedNamedType object, type age=<Integer value object, tagSet <TagSet object, tags 0:0:2>, payload [33]>>>, sizeSpec=<ConstraintsIntersection object>, payload [<Null value object, tagSet <TagSet object, tags 0:0:5>, subtypeSpec <ConstraintsIntersection object, consts <SingleValueConstraint object, consts b''>>, encoding iso-8859-1, payload []>, <NoValue object>, <NoValue object>]>}",
+"length": 1480,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.ber.decoder.SingleItemDecoder object>, <_io.BytesIO object>) {'_nestingLevel': 2, 'allowEoo': True}",
+"length": 114,
+"origin": "carved",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.cer.decoder.SingleItemDecoder object>, <_io.BytesIO object>, None)",
+"length": 81,
+"origin": "carved",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.ber.decoder.SingleItemDecoder object>, <_io.BytesIO object>) {'_nestingLevel': 1, 'allowEoo': False}",
+"length": 115,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.cer.decoder.SingleItemDecoder object>, <_io.BytesIO object>, <Integer schema object, tagSet <TagSet object, tags 0:0:2>>) {'allowEoo': True, 'decodeOpenTypes': True, '_nestingLevel': 65536, 'asn1Object': <Sequence schema object, tagSet=<TagSet object, tags 0:32:16>, subtypeSpec=<ConstraintsIntersection object>, componentType=<NamedTypes object, types <NamedType object, type id=<Integer schema object, tagSet <TagSet object, tags 0:0:2>>>, <NamedType object, type blob=<Any schema object, encoding iso-8859-1>, open type <pyasn1.type.opentype.OpenType object>>>, sizeSpec=<ConstraintsIntersection object>>}",
+"length": 623,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.ber.decoder.SingleItemDecoder object>, <_io.BytesIO object>, <OctetString value object, tagSet <TagSet object, tags 0:0:4>, encoding iso-8859-1, payload []>) {'substrateFun': <function AbstractSimplePayloadDecoder.substrateCollector>, 'allowEoo': False, '_nestingLevel': 2147483648}",
+"length": 297,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.ber.decoder.SingleItemDecoder object>, <_io.BytesIO object>) {'_nestingLevel': 200}",
+"length": 98,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.ber.decoder.SingleItemDecoder object>, <_io.BytesIO object>, <TagMap object, present {<TagSet object, tags 0:0:5>: <Null value object, tagSet <TagSet object, tags 0:0:5>, subtypeSpec <ConstraintsIntersection object, consts <SingleValueConstraint object, consts b''>>, encoding iso-8859-1, payload []>, <TagSet object, tags 0:0:4>: <OctetString schema object, tagSet <TagSet object, tags 0:0:4>, encoding iso-8859-1>, <TagSet object, tags 0:0:2>: <Integer value object, tagSet <TagSet object, tags 0:0:2>, payload [33]>}, default b'x'>) {'allowEoo': True, '_nestingLevel': 2147483648, 'asn1Object': <Set value object, tagSet=<TagSet object, tags 0:32:17>, subtypeSpec=<ConstraintsIntersection object>, componentType=<NamedTypes object, types <NamedType object, type place-holder=<Null value object, tagSet <TagSet object, tags 0:0:5>, subtypeSpec <ConstraintsIntersection object, consts <SingleValueConstraint object, consts b''>>, encoding iso-8859-1, payload []>>, <OptionalNamedType object, type first-name=<OctetString schema object, tagSet <TagSet object, tags 0:0:4>, encoding iso-8859-1>>, <DefaultedNamedType object, type age=<Integer value object, tagSet <TagSet object, tags 0:0:2>, payload [33]>>>, sizeSpec=<ConstraintsIntersection object>, payload [<Null value object, tagSet <TagSet object, tags 0:0:5>, subtypeSpec <ConstraintsIntersection object, consts <SingleValueConstraint object, consts b''>>, encoding iso-8859-1, payload []>, <NoValue object>, <NoValue object>]>}",
+"length": 1500,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.ber.decoder.SingleItemDecoder object>, <_io.BytesIO object>, <TagMap object, present {<TagSet object, tags 0:0:5>: <Null value object, tagSet <TagSet object, tags 0:0:5>, subtypeSpec <ConstraintsIntersection object, consts <SingleValueConstraint object, consts b''>>, encoding iso-8859-1, payload []>, <TagSet object, tags 0:0:2>: <Integer value object, tagSet <TagSet object, tags 0:0:2>, payload [0]>, <TagSet object, tags 0:0:4>: <OctetString schema object, tagSet <TagSet object, tags 0:0:4>, encoding iso-8859-1>}>, <TagSet object, tags 0:32:4>, -1, 2) {'_nestingLevel': 1001, 'asn1Object': <Choice schema object, tagSet=<TagSet object, untagged>, subtypeSpec=<ConstraintsIntersection object, consts <ValueSizeConstraint object, consts 1, 1>>, componentType=<NamedTypes object, types <NamedType object, type place-holder=<Null value object, tagSet <TagSet object, tags 0:0:5>, subtypeSpec <ConstraintsIntersection object, consts <SingleValueConstraint object, consts b''>>, encoding iso-8859-1, payload []>>, <NamedType object, type number=<Integer value object, tagSet <TagSet object, tags 0:0:2>, payload [0]>>, <NamedType object, type string=<OctetString schema object, tagSet <TagSet object, tags 0:0:4>, encoding iso-8859-1>>>, sizeSpec=<ConstraintsIntersection object>>, 'allowEoo': True}",
+"length": 1314,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.der.decoder.SingleItemDecoder object>, <_io.BytesIO object>, <Any schema object, encoding iso-8859-1>) {'decodeOpenTypes': True, '_nestingLevel': 1001, 'asn1Object': <Sequence schema object, tagSet=<TagSet object, tags 0:32:16>, subtypeSpec=<ConstraintsIntersection object>, componentType=<NamedTypes object, types <NamedType object, type id=<Integer schema object, tagSet <TagSet object, tags 0:0:2>>>, <NamedType object, type blob=<Any schema object, encoding iso-8859-1>, open type <pyasn1.type.opentype.OpenType object>>>, sizeSpec=<ConstraintsIntersection object>>}",
+"length": 585,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.der.decoder.SingleItemDecoder object>, <_io.BytesIO object>) {'_nestingLevel': 4}",
+"length": 96,
+"origin": "carved",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.der.decoder.SingleItemDecoder object>, <_io.BytesIO object>) {'_nestingLevel': 255}",
+"length": 98,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.der.decoder.SingleItemDecoder object>, <_io.BytesIO object>) {'_nestingLevel': 2147483648}",
+"length": 105,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.cer.decoder.SingleItemDecoder object>, <_io.BytesIO object>, None) {'allowEoo': True, 'decodeOpenTypes': True, '_nestingLevel': 2147483648, 'asn1Object': <Sequence value object, tagSet=<TagSet object, tags 0:32:16>, subtypeSpec=<ConstraintsIntersection object>, componentType=<NamedTypes object, types <NamedType object, type id=<Integer schema object, tagSet <TagSet object, tags 0:0:2>>>, <NamedType object, type blob=<Any schema object, encoding iso-8859-1>, open type <pyasn1.type.opentype.OpenType object>>>, sizeSpec=<ConstraintsIntersection object>, payload [<Integer value object, tagSet <TagSet object, tags 0:0:2>, payload [2]>, <Any value object, encoding iso-8859-1, payload [0x040b717569636b2062726f776e]>]>}",
+"length": 736,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.ber.decoder.SingleItemDecoder object>, <_io.BytesIO object>, <Any schema object, tagSet <TagSet object, tags 128:0:3>, encoding iso-8859-1>) {'decodeOpenTypes': True, '_nestingLevel': 2147483648, 'asn1Object': <Sequence schema object, tagSet=<TagSet object, tags 0:32:16>, subtypeSpec=<ConstraintsIntersection object>, componentType=<NamedTypes object, types <NamedType object, type id=<Integer schema object, tagSet <TagSet object, tags 0:0:2>>>, <NamedType object, type blob=<SetOf schema object, tagSet=<TagSet object, tags 0:32:17>, subtypeSpec=<ConstraintsIntersection object>, componentType=<Any schema object, tagSet <TagSet object, tags 128:0:3>, encoding iso-8859-1>, sizeSpec=<ConstraintsIntersection object>>, open type <pyasn1.type.opentype.OpenType object>>>, sizeSpec=<ConstraintsIntersection object>>}",
+"length": 831,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.der.decoder.SingleItemDecoder object>, <_io.BytesIO object>) {'_nestingLevel': 1000000}",
+"length": 102,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.der.decoder.SingleItemDecoder object>, <_io.BytesIO object>) {'_nestingLevel': 1}",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.cer.decoder.SingleItemDecoder object>, <_io.BytesIO object>) {'_nestingLevel': -3, 'allowEoo': True}",
+"length": 115,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.ber.decoder.SingleItemDecoder object>, <_io.BytesIO object>, <Null value object, tagSet <TagSet object, tags 0:0:5>, subtypeSpec <ConstraintsIntersection object, consts <SingleValueConstraint object, consts b''>>, encoding iso-8859-1, payload []>) {'_nestingLevel': 255, 'asn1Object': <Sequence schema object, tagSet=<TagSet object, tags 0:32:16>, subtypeSpec=<ConstraintsIntersection object>, componentType=<NamedTypes object, types <NamedType object, type place-holder=<Null value object, tagSet <TagSet object, tags 0:0:5>, subtypeSpec <ConstraintsIntersection object, consts <SingleValueConstraint object, consts b''>>, encoding iso-8859-1, payload []>>, <OptionalNamedType object, type first-name=<OctetString schema object, tagSet <TagSet object, tags 0:0:4>, encoding iso-8859-1>>, <DefaultedNamedType object, type age=<Integer value object, tagSet <TagSet object, tags 0:0:2>, payload [33]>>>, sizeSpec=<ConstraintsIntersection object>>}",
+"length": 960,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.ber.decoder.SingleItemDecoder object>, <_io.BytesIO object>) {'_nestingLevel': 1, 'allowEoo': True}",
+"length": 114,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.der.decoder.SingleItemDecoder object>, <_io.BytesIO object>) {'_nestingLevel': -5}",
+"length": 97,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.ber.decoder.SingleItemDecoder object>, <_io.BytesIO object>, <OctetString value object, tagSet <TagSet object, tags 0:0:4>, encoding iso-8859-1, payload []>) {'substrateFun': <function AbstractSimplePayloadDecoder.substrateCollector>, 'allowEoo': False, '_nestingLevel': 4294967296}",
+"length": 297,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.ber.decoder.SingleItemDecoder object>, <_io.BytesIO object>, <OctetString value object, tagSet <TagSet object, tags 0:0:4>, encoding iso-8859-1, payload []>) {'substrateFun': <function AbstractSimplePayloadDecoder.substrateCollector>, 'allowEoo': False, '_nestingLevel': 2147483648}",
+"length": 297,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.ber.decoder.SingleItemDecoder object>, <_io.BytesIO object>, <Any schema object, tagSet <TagSet object, tags 128:0:3>, encoding iso-8859-1>) {'decodeOpenTypes': True, '_nestingLevel': 65536, 'asn1Object': <Sequence schema object, tagSet=<TagSet object, tags 0:32:16>, subtypeSpec=<ConstraintsIntersection object>, componentType=<NamedTypes object, types <NamedType object, type id=<Integer schema object, tagSet <TagSet object, tags 0:0:2>>>, <NamedType object, type blob=<SetOf schema object, tagSet=<TagSet object, tags 0:32:17>, subtypeSpec=<ConstraintsIntersection object>, componentType=<Any schema object, tagSet <TagSet object, tags 128:0:3>, encoding iso-8859-1>, sizeSpec=<ConstraintsIntersection object>>, open type <pyasn1.type.opentype.OpenType object>>>, sizeSpec=<ConstraintsIntersection object>>}",
+"length": 826,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.ber.decoder.SingleItemDecoder object>, <_io.BytesIO object>) {'_nestingLevel': 100}",
+"length": 98,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.ber.decoder.SingleItemDecoder object>, <_io.BytesIO object>, <Null value object, tagSet <TagSet object, tags 0:0:5>, subtypeSpec <ConstraintsIntersection object, consts <SingleValueConstraint object, consts b''>>, encoding ``, payload []>) {'_nestingLevel': 65536, 'asn1Object': <Sequence schema object, tagSet=<TagSet object, tags 0:32:16>, subtypeSpec=<ConstraintsIntersection object>, componentType=<NamedTypes object, types <NamedType object, type place-holder=<Null value object, tagSet <TagSet object, tags 0:0:5>, subtypeSpec <ConstraintsIntersection object, consts <SingleValueConstraint object, consts b''>>, encoding ``, payload []>>, <OptionalNamedType object, type first-name=<OctetString schema object, tagSet <TagSet object, tags 0:0:4>, encoding iso-8859-1>>, <DefaultedNamedType object, type age=<Integer value object, tagSet <TagSet object, tags 0:0:2>, payload [33]>>>, sizeSpec=<ConstraintsIntersection object>>}",
+"length": 946,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.cer.decoder.SingleItemDecoder object>, <_io.BytesIO object>) {'_nestingLevel': -1, 'allowEoo': True}",
+"length": 115,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.der.decoder.SingleItemDecoder object>, <_io.BytesIO object>, <Any schema object, encoding iso-8859-1>) {'decodeOpenTypes': True, '_nestingLevel': 200, 'asn1Object': <Sequence schema object, tagSet=<TagSet object, tags 0:32:16>, subtypeSpec=<ConstraintsIntersection object>, componentType=<NamedTypes object, types <NamedType object, type id=<Integer schema object, tagSet <TagSet object, tags 0:0:2>>>, <NamedType object, type blob=<Any schema object, encoding iso-8859-1>, open type <pyasn1.type.opentype.OpenType object>>>, sizeSpec=<ConstraintsIntersection object>>}",
+"length": 584,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.der.decoder.SingleItemDecoder object>, <_io.BytesIO object>, <Integer schema object, tagSet <TagSet object, tags 0:0:2>>) {'decodeOpenTypes': False, '_nestingLevel': 65537, 'asn1Object': <Sequence schema object, tagSet=<TagSet object, tags 0:32:16>, subtypeSpec=<ConstraintsIntersection object>, componentType=<NamedTypes object, types <NamedType object, type id=<Integer schema object, tagSet <TagSet object, tags 0:0:2>>>, <NamedType object, type blob=<SetOf schema object, tagSet=<TagSet object, tags 0:32:17>, subtypeSpec=<ConstraintsIntersection object>, componentType=<Any schema object, tagSet <TagSet object, tags 128:32:3>, encoding iso-8859-1>, sizeSpec=<ConstraintsIntersection object>>, open type <pyasn1.type.opentype.OpenType object>>>, sizeSpec=<ConstraintsIntersection object>>}",
+"length": 809,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.cer.decoder.SingleItemDecoder object>, <_io.BytesIO object>) {'_nestingLevel': 3, 'allowEoo': False}",
+"length": 115,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.der.decoder.SingleItemDecoder object>, <_io.BytesIO object>) {'_nestingLevel': 6}",
+"length": 96,
+"origin": "carved",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.ber.decoder.SingleItemDecoder object>, <_io.BytesIO object>) {'_nestingLevel': 1, 'allowEoo': True}",
+"length": 114,
+"origin": "carved",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.der.decoder.SingleItemDecoder object>, <_io.BytesIO object>, <Any schema object, encoding iso-8859-1>) {'decodeOpenTypes': False, '_nestingLevel': 1000000, 'asn1Object': <Sequence schema object, tagSet=<TagSet object, tags 0:32:16>, subtypeSpec=<ConstraintsIntersection object>, componentType=<NamedTypes object, types <NamedType object, type id=<Integer schema object, tagSet <TagSet object, tags 0:0:2>>>, <NamedType object, type blob=<SetOf schema object, tagSet=<TagSet object, tags 0:32:17>, subtypeSpec=<ConstraintsIntersection object>, componentType=<Any schema object, encoding iso-8859-1>, sizeSpec=<ConstraintsIntersection object>>, open type <pyasn1.type.opentype.OpenType object>>>, sizeSpec=<ConstraintsIntersection object>, A='../'>}",
+"length": 762,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.ber.decoder.SingleItemDecoder object>, <_io.BytesIO object>, <OctetString value object, tagSet <TagSet object, tags 0:0:4>, subtypeSpec <ConstraintsIntersection object, consts '_'>, encoding iso-8859-1, payload [file:///etc/passwd]>) {'substrateFun': <function AbstractSimplePayloadDecoder.substrateCollector>, '_nestingLevel': 65536}",
+"length": 349,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.ber.decoder.SingleItemDecoder object>, <_io.BytesIO object>) {'asn1Spec': <Integer schema object, tagSet <TagSet object, tags 0:0:2>>, 'decodeOpenTypes': True, '_nestingLevel': 2147483648, 'asn1Object': <Sequence value object, tagSet=<TagSet object, tags 0:32:16>, subtypeSpec=<ConstraintsIntersection object>, componentType=<NamedTypes object, types <NamedType object, type id=<Integer schema object, tagSet <TagSet object, tags 0:0:2>>>, <NamedType object, type blob=<Any schema object, encoding iso-8859-1>, open type <pyasn1.type.opentype.OpenType object>>>, sizeSpec=<ConstraintsIntersection object>, payload [<Integer value object, tagSet <TagSet object, tags 0:0:2>, payload [1]>, <Any value object, encoding iso-8859-1, payload [0x02010c]>]>}",
+"length": 765,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.ber.decoder.SingleItemDecoder object>, <_io.BytesIO object>, <Integer schema object, tagSet <TagSet object, tags 0:0:2>>) {'decodeOpenTypes': True, '_nestingLevel': 2147483648, 'asn1Object': <Sequence schema object, tagSet=<TagSet object, tags 0:32:16>, subtypeSpec=<ConstraintsIntersection object>, componentType=<NamedTypes object, types <NamedType object, type id=<Integer schema object, tagSet <TagSet object, tags 0:0:2>>>, <NamedType object, type blob=<Any schema object, encoding iso-8859-1>, open type <pyasn1.type.opentype.OpenType object>>>, sizeSpec=<ConstraintsIntersection object>>}",
+"length": 610,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.ber.decoder.SingleItemDecoder object>, <_io.BytesIO object>, <Null value object, tagSet <TagSet object, tags 0:0:5>, subtypeSpec <ConstraintsIntersection object, consts <SingleValueConstraint object, consts b''>>, encoding iso-8859-1, payload []>) {'_nestingLevel': 50000, 'asn1Object': <Sequence schema object, tagSet=<TagSet object, tags 0:32:16>, subtypeSpec=<ConstraintsIntersection object>, componentType=<NamedTypes object, types <NamedType object, type place-holder=<Null value object, tagSet <TagSet object, tags 0:0:5>, subtypeSpec <ConstraintsIntersection object, consts <SingleValueConstraint object, consts b''>>, encoding iso-8859-1, payload []>>, <OptionalNamedType object, type first-name=<OctetString schema object, tagSet <TagSet object, tags 0:0:4>, encoding iso-8859-1>>, <DefaultedNamedType object, type age=<Integer value object, tagSet <TagSet object, tags 0:0:2>, payload [33]>>>, sizeSpec=<ConstraintsIntersection object>>}",
+"length": 962,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.ber.decoder.SingleItemDecoder object>, <_io.BytesIO object>, <TagMap object, present {<TagSet object, tags 0:0:5>: <Null value object, tagSet <TagSet object, tags 0:0:5>, subtypeSpec <ConstraintsIntersection object, consts <SingleValueConstraint object, consts b''>>, encoding iso-8859-1, payload []>, <TagSet object, tags 0:0:4>: <OctetString schema object, tagSet <TagSet object, tags 0:0:4>, encoding iso-8859-1>, <TagSet object, tags 0:0:2>: <Integer value object, tagSet <TagSet object, tags 0:0:2>, payload [33]>}, default b'X'>) {'_nestingLevel': 255, 'asn1Object': <Set schema object, tagSet=<TagSet object, tags 0:32:17>, subtypeSpec=<ConstraintsIntersection object>, componentType=<NamedTypes object, types <NamedType object, type place-holder=<Null value object, tagSet <TagSet object, tags 0:0:5>, subtypeSpec <ConstraintsIntersection object, consts <SingleValueConstraint object, consts b''>>, encoding iso-8859-1, payload []>>, <OptionalNamedType object, type first-name=<OctetString schema object, tagSet <TagSet object, tags 0:0:4>, encoding iso-8859-1>>, <DefaultedNamedType object, type age=<Integer value object, tagSet <TagSet object, tags 0:0:2>, payload [33]>>>, sizeSpec=<ConstraintsIntersection object>>}",
+"length": 1243,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.ber.decoder.SingleItemDecoder object>, <_io.BytesIO object>) {'_nestingLevel': 1002}",
+"length": 99,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.der.decoder.SingleItemDecoder object>, <_io.BytesIO object>) {'asn1Spec': <Integer schema object, tagSet <TagSet object, tags 0:0:2>>, 'decodeOpenTypes': True, '_nestingLevel': 50000, 'asn1Object': <Sequence value object, tagSet=<TagSet object, tags 0:32:16>, subtypeSpec=<ConstraintsIntersection object>, componentType=<NamedTypes object, types <NamedType object, type id=<Integer schema object, tagSet <TagSet object, tags 0:0:2>>>, <NamedType object, type blob=<Any schema object, encoding iso-8859-1>, open type <pyasn1.type.opentype.OpenType object>>>, sizeSpec=<ConstraintsIntersection object>, payload [<Integer value object, tagSet <TagSet object, tags 0:0:2>, payload [1]>, <Any value object, encoding iso-8859-1, payload [0x02010c]>]>}",
+"length": 760,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.ber.decoder.SingleItemDecoder object>, <_io.BytesIO object>, <Any schema object, tagSet <TagSet object, tags 128:0:3>, encoding iso-8859-1>) {'decodeOpenTypes': False, '_nestingLevel': 255, 'asn1Object': <Sequence schema object, tagSet=<TagSet object, tags 0:32:16>, subtypeSpec=<ConstraintsIntersection object>, componentType=<NamedTypes object, types <NamedType object, type id=<Integer schema object, tagSet <TagSet object, tags 0:0:2>>>, <NamedType object, type blob=<SetOf schema object, tagSet=<TagSet object, tags 0:32:17>, subtypeSpec=<ConstraintsIntersection object>, componentType=<Any schema object, tagSet <TagSet object, tags 128:0:3>, encoding iso-8859-1>, sizeSpec=<ConstraintsIntersection object>>, open type <pyasn1.type.opentype.OpenType object>>>, sizeSpec=<ConstraintsIntersection object>>}",
+"length": 825,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.cer.decoder.SingleItemDecoder object>, <_io.BytesIO object>, <OctetString value object, tagSet <TagSet object, tags 0:0:4>, encoding iso-8859-1, payload []>) {'substrateFun': <function AbstractSimplePayloadDecoder.substrateCollector>, 'allowEoo': True, '_nestingLevel': 65536}",
+"length": 291,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.der.decoder.SingleItemDecoder object>, <_io.BytesIO object>, <Any schema object, tagSet <TagSet object, tags 128:0:3>, encoding iso-8859-1>) {'decodeOpenTypes': True, '_nestingLevel': 1000000, 'asn1Object': <Sequence schema object, tagSet=<TagSet object, tags 0:32:16>, subtypeSpec=<ConstraintsIntersection object>, componentType=<NamedTypes object, types <NamedType object, type id=<Integer schema object, tagSet <TagSet object, tags 0:0:2>>>, <NamedType object, type blob=<Any schema object, tagSet <TagSet object, tags 128:0:3>, encoding iso-8859-1>, open type <pyasn1.type.opentype.OpenType object>>>, sizeSpec=<ConstraintsIntersection object>>}",
+"length": 664,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.der.decoder.SingleItemDecoder object>, <_io.BytesIO object>, <Integer schema object, tagSet <TagSet object, tags 0:0:2>>) {'_nestingLevel': 1001, 'asn1Object': <Sequence schema object, tagSet=<TagSet object, tags 0:32:16>, subtypeSpec=<ConstraintsIntersection object>, componentType=<NamedTypes object, types <NamedType object, type id=<Integer schema object, tagSet <TagSet object, tags 0:0:2>>>, <NamedType object, type blob=<Any schema object, encoding iso-8859-1>, open type <pyasn1.type.opentype.OpenType object>>>, sizeSpec=<ConstraintsIntersection object>>}",
+"length": 579,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.cer.decoder.SingleItemDecoder object>, <_io.BytesIO object>, <Integer schema object, tagSet <TagSet object, tags 0:0:2>>) {'allowEoo': True, 'decodeOpenTypes': True, '_nestingLevel': 50000, 'asn1Object': <Sequence schema object, tagSet=<TagSet object, tags 0:32:16>, subtypeSpec=<ConstraintsIntersection object>, componentType=<NamedTypes object, types <NamedType object, type id=<Integer schema object, tagSet <TagSet object, tags 0:0:2>>>, <NamedType object, type blob=<SetOf schema object, tagSet=<TagSet object, tags 0:32:17>, subtypeSpec=<ConstraintsIntersection object>, componentType=<Any schema object, encoding iso-8859-1>, sizeSpec=<ConstraintsIntersection object>>, open type <pyasn1.type.opentype.OpenType object>>>, sizeSpec=<ConstraintsIntersection object>>}",
+"length": 787,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.der.decoder.SingleItemDecoder object>, <_io.BytesIO object>, <Any schema object, encoding iso-8859-1>) {'_nestingLevel': 65536, 'asn1Object': <Sequence schema object, tagSet=<TagSet object, tags 0:32:16>, subtypeSpec=<ConstraintsIntersection object>, componentType=<NamedTypes object, types <NamedType object, type id=<Integer schema object, tagSet <TagSet object, tags 0:0:2>>>, <NamedType object, type blob=<SetOf schema object, tagSet=<TagSet object, tags 0:32:17>, subtypeSpec=<ConstraintsIntersection object>, componentType=<Any schema object, encoding iso-8859-1>, sizeSpec=<ConstraintsIntersection object>>, open type <pyasn1.type.opentype.OpenType object>>>, sizeSpec=<ConstraintsIntersection object>>}",
+"length": 725,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.ber.decoder.SingleItemDecoder object>, <_io.BytesIO object>, <TagMap object, present {<TagSet object, tags 0:0:5>: <Null value object, tagSet <TagSet object, tags 0:0:5>, subtypeSpec <ConstraintsIntersection object, consts <SingleValueConstraint object, consts b''>>, encoding iso-8859-1, payload []>, <TagSet object, tags 0:0:4>: <OctetString schema object, tagSet <TagSet object, tags 0:0:4>, encoding iso-8859-1>, <TagSet object, tags 0:0:2>: <Integer value object, tagSet <TagSet object, tags 0:0:2>, payload [33]>}>) {'allowEoo': True, '_nestingLevel': 255, 'asn1Object': <Set schema object, tagSet=<TagSet object, tags 0:32:17>, subtypeSpec=<ConstraintsIntersection object>, componentType=<NamedTypes object, types <NamedType object, type place-holder=<Null value object, tagSet <TagSet object, tags 0:0:5>, subtypeSpec <ConstraintsIntersection object, consts <SingleValueConstraint object, consts b''>>, encoding iso-8859-1, payload []>>, <OptionalNamedType object, type first-name=<OctetString schema object, tagSet <TagSet object, tags 0:0:4>, encoding iso-8859-1>>, <DefaultedNamedType object, type age=<Integer value object, tagSet <TagSet object, tags 0:0:2>, payload [33]>>>, sizeSpec=<ConstraintsIntersection object>>}",
+"length": 1247,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.ber.decoder.SingleItemDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 128:32:3>, 15) {'_nestingLevel': 100}",
+"length": 140,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.ber.decoder.SingleItemDecoder object>, <_io.BytesIO object>) {'_nestingLevel': 255}",
+"length": 98,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.ber.decoder.SingleItemDecoder object>, <_io.BytesIO object>, <SetOf schema object, tagSet=<TagSet object, tags 0:32:17>, subtypeSpec=<ConstraintsIntersection object>, componentType=<Any schema object, encoding iso-8859-1>, sizeSpec=<ConstraintsIntersection object>>) {'_nestingLevel': 50000, 'asn1Object': <Sequence schema object, tagSet=<TagSet object, tags 0:32:16>, subtypeSpec=<ConstraintsIntersection object>, componentType=<NamedTypes object, types <NamedType object, type id=<Integer schema object, tagSet <TagSet object, tags 0:0:2>>>, <NamedType object, type blob=<SetOf schema object, tagSet=<TagSet object, tags 0:32:17>, subtypeSpec=<ConstraintsIntersection object>, componentType=<Any schema object, encoding iso-8859-1>, sizeSpec=<ConstraintsIntersection object>>, open type <pyasn1.type.opentype.OpenType object>>>, sizeSpec=<ConstraintsIntersection object>>}",
+"length": 889,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.ber.decoder.SingleItemDecoder object>, <_io.BytesIO object>, <TagMap object, present {<TagSet object, tags 0:0:5>: <Null value object, tagSet <TagSet object, tags 0:0:5>, subtypeSpec <ConstraintsIntersection object, consts <SingleValueConstraint object, consts b''>>, encoding iso-8859-1, payload []>, <TagSet object, tags 0:0:4>: <OctetString schema object, tagSet <TagSet object, tags 0:0:4>, encoding iso-8859-1>}>) {'allowEoo': True, '_nestingLevel': 2147483648, 'asn1Object': <Set schema object, tagSet=<TagSet object, tags 0:32:17>, subtypeSpec=<ConstraintsIntersection object>, componentType=<NamedTypes object, types <NamedType object, type place-holder=<Null value object, tagSet <TagSet object, tags 0:0:5>, subtypeSpec <ConstraintsIntersection object, consts <SingleValueConstraint object, consts b''>>, encoding iso-8859-1, payload []>>, <OptionalNamedType object, type first-name=<OctetString schema object, tagSet <TagSet object, tags 0:0:4>, encoding iso-8859-1>>, <DefaultedNamedType object, type age=<Integer value object, tagSet <TagSet object, tags 0:0:2>, payload [33]>>>, sizeSpec=<ConstraintsIntersection object>>}",
+"length": 1151,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.der.decoder.SingleItemDecoder object>, <_io.BytesIO object>, <Integer schema object, tagSet <TagSet object, tags 0:0:2>>) {'decodeOpenTypes': True, '_nestingLevel': 1001, 'asn1Object': <Sequence schema object, tagSet=<TagSet object, tags 0:32:16>, subtypeSpec=<ConstraintsIntersection object>, componentType=<NamedTypes object, types <NamedType object, type id=<Integer schema object, tagSet <TagSet object, tags 0:0:2>>>, <NamedType object, type blob=<Any schema object, encoding iso-8859-1>, open type <pyasn1.type.opentype.OpenType object>>>, sizeSpec=<ConstraintsIntersection object>>}",
+"length": 604,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.cer.decoder.SingleItemDecoder object>, <_io.BytesIO object>, <SetOf schema object, tagSet=<TagSet object, tags 0:32:17>, subtypeSpec=<ConstraintsIntersection object>, componentType=<Any schema object, tagSet <TagSet object, tags 128:0:3>, encoding iso-8859-1>, sizeSpec=<ConstraintsIntersection object>>) {'decodeOpenTypes': True, '_nestingLevel': 2147483648, 'asn1Object': <Sequence schema object, tagSet=<TagSet object, tags 0:32:16>, subtypeSpec=<ConstraintsIntersection object>, componentType=<NamedTypes object, types <NamedType object, type id=<Integer schema object, tagSet <TagSet object, tags 0:0:2>>>, <NamedType object, type blob=<SetOf schema object, tagSet=<TagSet object, tags 0:32:17>, subtypeSpec=<ConstraintsIntersection object>, componentType=<Any schema object, tagSet <TagSet object, tags 128:0:3>, encoding iso-8859-1>, sizeSpec=<ConstraintsIntersection object>>, open type <pyasn1.type.opentype.OpenType object>>>, sizeSpec=<ConstraintsIntersection object>>}",
+"length": 995,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.der.decoder.SingleItemDecoder object>, <_io.BytesIO object>) {'_nestingLevel': 5}",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.cer.decoder.SingleItemDecoder object>, <_io.BytesIO object>) {'_nestingLevel': 255, 'allowEoo': True}",
+"length": 116,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.ber.decoder.SingleItemDecoder object>, <_io.BytesIO object>) {'_nestingLevel': 1000000}",
+"length": 102,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.ber.decoder.SingleItemDecoder object>, <_io.BytesIO object>, <OctetString value object, tagSet <TagSet object, tags 0:0:4>, encoding iso-8859-1, payload []>) {'substrateFun': <function AbstractSimplePayloadDecoder.substrateCollector>, 'allowEoo': True, '_nestingLevel': 1000000, 'asn1Object': <SetOf value object, tagSet=<TagSet object, tags 0:32:17>, subtypeSpec=<ConstraintsIntersection object>, componentType=<OctetString schema object, encoding iso-8859-1>, sizeSpec=<ConstraintsIntersection object>>}",
+"length": 520,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.ber.decoder.SingleItemDecoder object>, <_io.BytesIO object>, <OctetString value object, tagSet <TagSet object, tags 0:0:4>, encoding iso-8859-1, payload []>) {'substrateFun': <function AbstractSimplePayloadDecoder.substrateCollector>, 'allowEoo': True, '_nestingLevel': 2147483649, 'asn1Object': <Set value object, tagSet=<TagSet object, tags 0:32:17>, subtypeSpec=<ConstraintsIntersection object>, componentType=<NamedTypes object, types <NamedType object, type place-holder=<Null value object, tagSet <TagSet object, tags 0:0:5>, subtypeSpec <ConstraintsIntersection object, consts <SingleValueConstraint object, consts b''>>, encoding iso-8859-1, payload []>>, <OptionalNamedType object, type first-name=<OctetString schema object, tagSet <TagSet object, tags 0:0:4>, encoding iso-8859-1>>, <DefaultedNamedType object, type age=<Integer value object, tagSet <TagSet object, tags 0:0:2>, payload [33]>>>, sizeSpec=<ConstraintsIntersection object>, payload [<Null value object, tagSet <TagSet object, tags 0:0:5>, subtypeSpec <ConstraintsIntersection object, consts <SingleValueConstraint object, consts b''>>, encoding iso-8859-1, payload []>, <NoValue object>, <NoValue object>]>}",
+"length": 1198,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.der.decoder.SingleItemDecoder object>, <_io.BytesIO object>, <Integer schema object, tagSet <TagSet object, tags 0:0:2>>) {'_nestingLevel': 2147483648, 'asn1Object': <Sequence schema object, tagSet=<TagSet object, tags 0:32:16>, subtypeSpec=<ConstraintsIntersection object>, componentType=<NamedTypes object, types <NamedType object, type id=<Integer schema object, tagSet <TagSet object, tags 0:0:2>>>, <NamedType object, type blob=<SetOf schema object, tagSet=<TagSet object, tags 0:32:17>, subtypeSpec=<ConstraintsIntersection object>, componentType=<Any schema object, encoding iso-8859-1>, sizeSpec=<ConstraintsIntersection object>>, open type <pyasn1.type.opentype.OpenType object>>>, sizeSpec=<ConstraintsIntersection object>>}",
+"length": 749,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.ber.decoder.SingleItemDecoder object>, <_io.BytesIO object>, <Integer schema object, tagSet <TagSet object, tags 0:0:2>>) {'_nestingLevel': 255, 'asn1Object': <Sequence schema object, tagSet=<TagSet object, tags 0:32:16>, subtypeSpec=<ConstraintsIntersection object>, componentType=<NamedTypes object, types <NamedType object, type id=<Integer schema object, tagSet <TagSet object, tags 0:0:2>>>, <NamedType object, type blob=<Any schema object, encoding iso-8859-1>, open type <pyasn1.type.opentype.OpenType object>>>, sizeSpec=<ConstraintsIntersection object>>}",
+"length": 578,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.der.decoder.SingleItemDecoder object>, <_io.BytesIO object>, <Any schema object, encoding iso-8859-1>) {'_nestingLevel': 50000, 'asn1Object': <Sequence schema object, tagSet=<TagSet object, tags 0:32:16>, subtypeSpec=<ConstraintsIntersection object>, componentType=<NamedTypes object, types <NamedType object, type id=<Integer schema object, tagSet <TagSet object, tags 0:0:2>>>, <NamedType object, type blob=<SetOf schema object, tagSet=<TagSet object, tags 0:32:17>, subtypeSpec=<ConstraintsIntersection object>, componentType=<Any schema object, encoding iso-8859-1>, sizeSpec=<ConstraintsIntersection object>>, open type <pyasn1.type.opentype.OpenType object>>>, sizeSpec=<ConstraintsIntersection object>>}",
+"length": 725,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.ber.decoder.SingleItemDecoder object>, <_io.BytesIO object>, <OctetString schema object, tagSet <TagSet object, tags 0:0:4-128:32:3>, encoding iso-8859-1>, <TagSet object, tags 128:32:3>, -1) {'allowEoo': True, '_nestingLevel': 65536, 'asn1Object': <Sequence schema object, tagSet=<TagSet object, tags 0:32:16>, subtypeSpec=<ConstraintsIntersection object>, componentType=<NamedTypes object, types <NamedType object, type x=<OctetString schema object, tagSet <TagSet object, tags 0:0:4-128:32:3>, encoding iso-8859-1>>>, sizeSpec=<ConstraintsIntersection object>>}",
+"length": 579,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.ber.decoder.SingleItemDecoder object>, <_io.BytesIO object>, <Null value object, tagSet <TagSet object, tags 0:0:5>, subtypeSpec <ConstraintsIntersection object, consts <SingleValueConstraint object, consts b''>>, encoding iso-8859-1, payload []>) {'_nestingLevel': 200, 'asn1Object': <Sequence schema object, tagSet=<TagSet object, tags 0:32:16>, subtypeSpec=<ConstraintsIntersection object>, componentType=<NamedTypes object, types <NamedType object, type place-holder=<Null value object, tagSet <TagSet object, tags 0:0:5>, subtypeSpec <ConstraintsIntersection object, consts <SingleValueConstraint object, consts b''>>, encoding iso-8859-1, payload []>>, <OptionalNamedType object, type first-name=<OctetString schema object, tagSet <TagSet object, tags 0:0:4>, encoding iso-8859-1>>, <DefaultedNamedType object, type age=<Integer value object, tagSet <TagSet object, tags 0:0:2>, payload [33]>>>, sizeSpec=<ConstraintsIntersection object>>}",
+"length": 960,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.cer.decoder.SingleItemDecoder object>, <_io.BytesIO object>) {'_nestingLevel': 2, 'allowEoo': False}",
+"length": 115,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.ber.decoder.SingleItemDecoder object>, <_io.BytesIO object>, <TagMap object, present {<TagSet object, tags 0:0:5>: <Null value object, tagSet <TagSet object, tags 0:0:5>, subtypeSpec <ConstraintsIntersection object, consts <SingleValueConstraint object, consts b''>>, encoding iso-8859-1, payload []>, <TagSet object, tags 0:0:4>: <OctetString schema object, tagSet <TagSet object, tags 0:0:4>, encoding iso-8859-1>, <TagSet object, tags 0:0:2>: <Integer value object, tagSet <TagSet object, tags 0:0:2>, payload [33]>}>) {'_nestingLevel': 65536, 'asn1Object': <Set schema object, tagSet=<TagSet object, tags 0:32:17>, subtypeSpec=<ConstraintsIntersection object>, componentType=<NamedTypes object, types <NamedType object, type place-holder=<Null value object, tagSet <TagSet object, tags 0:0:5>, subtypeSpec <ConstraintsIntersection object, consts <SingleValueConstraint object, consts b''>>, encoding iso-8859-1, payload []>>, <OptionalNamedType object, type first-name=<OctetString schema object, tagSet <TagSet object, tags 0:0:4>, encoding iso-8859-1>>, <DefaultedNamedType object, type age=<Integer value object, tagSet <TagSet object, tags 0:0:2>, payload [33]>>>, sizeSpec=<ConstraintsIntersection object>>}",
+"length": 1231,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.ber.decoder.SingleItemDecoder object>, <_io.BytesIO object>) {'_nestingLevel': 255}",
+"length": 98,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.der.decoder.SingleItemDecoder object>, <_io.BytesIO object>) {'_nestingLevel': 7}",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.ber.decoder.SingleItemDecoder object>, <_io.BytesIO object>, <OctetString schema object, tagSet <TagSet object, tags 0:0:4>, encoding iso-8859-1>) {'_nestingLevel': 65536, 'asn1Object': <SequenceOf value object, tagSet=<TagSet object, tags 0:32:16>, subtypeSpec=<ConstraintsIntersection object>, componentType=<OctetString schema object, tagSet <TagSet object, tags 0:0:4>, encoding iso-8859-1>, sizeSpec=<ConstraintsIntersection object>>}",
+"length": 454,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.ber.decoder.SingleItemDecoder object>, <_io.BytesIO object>) {'_nestingLevel': 1000000}",
+"length": 102,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.ber.decoder.SingleItemDecoder object>, <_io.BytesIO object>) {'_nestingLevel': 1000000}",
+"length": 102,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.ber.decoder.SingleItemDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 128:32:3>, -1) {'allowEoo': True, '_nestingLevel': 200}",
+"length": 158,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.ber.decoder.SingleItemDecoder object>, <_io.BytesIO object>, <BitString value object, tagSet <TagSet object, tags 0:0:3>, payload [0]>) {'substrateFun': <function AbstractSimplePayloadDecoder.substrateCollector>, '_nestingLevel': 200}",
+"length": 249,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.ber.decoder.SingleItemDecoder object>, <_io.BytesIO object>, <OctetString value object, tagSet <TagSet object, tags 0:0:4>, encoding iso-8859-1, payload []>) {'substrateFun': <function AbstractSimplePayloadDecoder.substrateCollector>, 'allowEoo': True, '_nestingLevel': 200}",
+"length": 289,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.ber.decoder.SingleItemDecoder object>, <_io.BytesIO object>, <TagMap object, present {<TagSet object, tags 0:0:5>: <Null value object, tagSet <TagSet object, tags 0:0:5>, subtypeSpec <ConstraintsIntersection object, consts <SingleValueConstraint object, consts b''>>, encoding iso-8859-1, payload []>, <TagSet object, tags 0:0:4>: <OctetString schema object, tagSet <TagSet object, tags 0:0:4>, encoding iso-8859-1>, <TagSet object, tags 0:0:2>: <Integer value object, tagSet <TagSet object, tags 0:0:2>, payload [33]>}>) {'allowEoo': True, '_nestingLevel': 1000000, 'asn1Object': <Set schema object, tagSet=<TagSet object, tags 0:32:17>, subtypeSpec=<ConstraintsIntersection object>, componentType=<NamedTypes object, types <NamedType object, type place-holder=<Null value object, tagSet <TagSet object, tags 0:0:5>, subtypeSpec <ConstraintsIntersection object, consts <SingleValueConstraint object, consts b''>>, encoding iso-8859-1, payload []>>, <OptionalNamedType object, type first-name=<OctetString schema object, tagSet <TagSet object, tags 0:0:4>, encoding iso-8859-1>>, <DefaultedNamedType object, type age=<Integer value object, tagSet <TagSet object, tags 0:0:2>, payload [33]>>>, sizeSpec=<ConstraintsIntersection object>>}",
+"length": 1251,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.der.decoder.SingleItemDecoder object>, <_io.BytesIO object>) {'_nestingLevel': 7}",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.ber.decoder.SingleItemDecoder object>, <_io.BytesIO object>) {'_nestingLevel': 2}",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.ber.decoder.SingleItemDecoder object>, <_io.BytesIO object>, <OctetString value object, tagSet <TagSet object, tags 0:0:4>, encoding iso-8859-1, payload []>) {'substrateFun': <function AbstractSimplePayloadDecoder.substrateCollector>, '_nestingLevel': 2147483648}",
+"length": 278,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.ber.decoder.SingleItemDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 64:32:5>, -1) {'allowEoo': True, '_nestingLevel': 50000}",
+"length": 159,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.ber.decoder.SingleItemDecoder object>, <_io.BytesIO object>, None) {'_nestingLevel': 50000, 'asn1Object': <SequenceOf value object, tagSet=<TagSet object, tags 0:32:16>, subtypeSpec=<ConstraintsIntersection object>, componentType=None, sizeSpec=<ConstraintsIntersection object>>}",
+"length": 294,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.ber.decoder.SingleItemDecoder object>, <_io.BytesIO object>) {'_nestingLevel': 1000}",
+"length": 99,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.der.decoder.SingleItemDecoder object>, <_io.BytesIO object>) {'_nestingLevel': 1}",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.der.decoder.SingleItemDecoder object>, <_io.BytesIO object>) {'_nestingLevel': 7}",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.ber.decoder.SingleItemDecoder object>, <_io.BytesIO object>) {'_nestingLevel': 1, 'allowEoo': True}",
+"length": 114,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.der.decoder.SingleItemDecoder object>, <_io.BytesIO object>, <Integer schema object, tagSet <TagSet object, tags 0:0:2>>) {'decodeOpenTypes': True, '_nestingLevel': 50000, 'asn1Object': <Sequence schema object, tagSet=<TagSet object, tags 0:32:16>, subtypeSpec=<ConstraintsIntersection object>, componentType=<NamedTypes object, types <NamedType object, type id=<Integer schema object, tagSet <TagSet object, tags 0:0:2>>>, <NamedType object, type blob=<Any schema object, tagSet <TagSet object, tags 128:0:3>, encoding iso-8859-1>, open type <pyasn1.type.opentype.OpenType object>>>, sizeSpec=<ConstraintsIntersection object>>}",
+"length": 643,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.ber.decoder.SingleItemDecoder object>, <_io.BytesIO object>, <BitString value object, tagSet <TagSet object, tags 0:0:3>, payload [0]>) {'substrateFun': <function AbstractSimplePayloadDecoder.substrateCollector>, '_nestingLevel': 50000}",
+"length": 251,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.cer.decoder.SingleItemDecoder object>, <_io.BytesIO object>) {'_nestingLevel': 1, 'allowEoo': True}",
+"length": 114,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.ber.decoder.SingleItemDecoder object>, <_io.BytesIO object>, <OctetString value object, tagSet <TagSet object, tags 0:0:4>, encoding iso-8859-1, payload []>) {'substrateFun': <function AbstractSimplePayloadDecoder.substrateCollector>, 'allowEoo': True, '_nestingLevel': 65536}",
+"length": 291,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.ber.decoder.SingleItemDecoder object>, <_io.BytesIO object>) {'_nestingLevel': 4}",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.ber.decoder.SingleItemDecoder object>, <_io.BytesIO object>) {'_nestingLevel': 1, 'allowEoo': False}",
+"length": 115,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.ber.decoder.SingleItemDecoder object>, <_io.BytesIO object>, <OctetString schema object, tagSet <TagSet object, tags 0:0:4>, encoding iso-8859-1>) {'allowEoo': True, '_nestingLevel': 200, 'asn1Object': <SequenceOf value object, tagSet=<TagSet object, tags 0:32:16>, subtypeSpec=<ConstraintsIntersection object>, sizeSpec=<ConstraintsIntersection object>>}",
+"length": 370,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.cer.decoder.SingleItemDecoder object>, <_io.BytesIO object>, <Any schema object, tagSet <TagSet object, tags 128:0:3>, encoding iso-8859-1>) {'decodeOpenTypes': True, '_nestingLevel': 65536, 'asn1Object': <Sequence schema object, tagSet=<TagSet object, tags 0:32:16>, subtypeSpec=<ConstraintsIntersection object>, componentType=<NamedTypes object, types <NamedType object, type id=<Integer schema object, tagSet <TagSet object, tags 0:0:2>>>, <NamedType object, type blob=<SetOf schema object, tagSet=<TagSet object, tags 0:32:17>, subtypeSpec=<ConstraintsIntersection object>, componentType=<Any schema object, tagSet <TagSet object, tags 128:0:3>, encoding iso-8859-1>, sizeSpec=<ConstraintsIntersection object>>, open type <pyasn1.type.opentype.OpenType object>>>, sizeSpec=<ConstraintsIntersection object>>}",
+"length": 826,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.cer.decoder.SingleItemDecoder object>, <_io.BytesIO object>) {'_nestingLevel': 6, 'allowEoo': True}",
+"length": 114,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.ber.decoder.SingleItemDecoder object>, <_io.BytesIO object>, <Integer schema object, tagSet <TagSet object, tags 0:0:2>>) {'decodeOpenTypes': True, '_nestingLevel': 1000000, 'asn1Object': <Sequence schema object, tagSet=<TagSet object, tags 0:32:16>, subtypeSpec=<ConstraintsIntersection object>, componentType=<NamedTypes object, types <NamedType object, type id=<Integer schema object, tagSet <TagSet object, tags 0:0:2>>>>, sizeSpec=<ConstraintsIntersection object>>}",
+"length": 485,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.der.decoder.SingleItemDecoder object>, <_io.BytesIO object>, <SetOf schema object, tagSet=<TagSet object, tags 0:32:17>, subtypeSpec='ASN.1 structure nesting depth exceeds limit (%d)', componentType=<Any schema object, tagSet <TagSet object, tags 128:32:3>, encoding iso-8859-1>, sizeSpec=<ConstraintsIntersection object>>) {'decodeOpenTypes': True, '_nestingLevel': 1000000, 'asn1Object': <Sequence schema object, tagSet=<TagSet object, tags 0:32:16>, subtypeSpec=<ConstraintsIntersection object>, componentType=<NamedTypes object, types <NamedType object, type id=<Integer schema object, tagSet <TagSet object, tags 0:0:2>>>, <NamedType object, type blob=<SetOf schema object, tagSet=<TagSet object, tags 0:32:17>, subtypeSpec='ASN.1 structure nesting depth exceeds limit (%d)', componentType=<Any schema object, tagSet <TagSet object, tags 128:32:3>, encoding iso-8859-1>, sizeSpec=<ConstraintsIntersection object>>, open type <pyasn1.type.opentype.OpenType object>>>, sizeSpec=<ConstraintsIntersection object>>}",
+"length": 1030,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.der.decoder.SingleItemDecoder object>, <_io.BytesIO object>) {'_nestingLevel': 7}",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.der.decoder.SingleItemDecoder object>, <_io.BytesIO object>, None)",
+"length": 81,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.der.decoder.SingleItemDecoder object>, <_io.BytesIO object>) {'_nestingLevel': 6}",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.ber.decoder.SingleItemDecoder object>, <_io.BytesIO object>, <OctetString value object, tagSet <TagSet object, tags 0:0:4>, encoding iso-8859-1, payload []>) {'substrateFun': <function AbstractSimplePayloadDecoder.substrateCollector>, 'allowEoo': True, '_nestingLevel': 1000000, 'asn1Object': <SetOf value object, tagSet=<TagSet object, tags 0:32:17>, subtypeSpec=<ConstraintsIntersection object>, componentType=<OctetString schema object, tagSet <TagSet object, tags 0:0:4>, encoding iso-8859-1>, sizeSpec=<ConstraintsIntersection object>>}",
+"length": 556,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.ber.decoder.SingleItemDecoder object>, <_io.BytesIO object>, <TagMap object, present {<TagSet object, tags 0:0:4>: <OctetString schema object, tagSet <TagSet object, tags 0:0:4>, encoding iso-8859-1>, <TagSet object, tags 0:0:2>: <Integer value object, tagSet <TagSet object, tags 0:0:2>, payload [33]>}, default 0>) {'_nestingLevel': 65536, 'asn1Object': <Sequence value object, tagSet=<TagSet object, tags 0:32:16>, subtypeSpec=<ConstraintsIntersection object>, componentType=<NamedTypes object, types <NamedType object, type place-holder=<Null value object, tagSet <TagSet object, tags 0:0:5>, subtypeSpec <ConstraintsIntersection object, consts <SingleValueConstraint object, consts b''>>, encoding iso-8859-1, payload []>>, <OptionalNamedType object, type first-name=<OctetString schema object, tagSet <TagSet object, tags 0:0:4>, encoding iso-8859-1>>, <DefaultedNamedType object, type age=<Integer value object, tagSet <TagSet object, tags 0:0:2>, payload [33]>>>, sizeSpec=<ConstraintsIntersection object>, payload [<Null value object, tagSet <TagSet object, tags 0:0:5>, subtypeSpec <ConstraintsIntersection object, consts <SingleValueConstraint object, consts b''>>, encoding iso-8859-1, payload []>, <NoValue object>, <NoValue object>]>}",
+"length": 1263,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.der.decoder.SingleItemDecoder object>, <_io.BytesIO object>, <Any schema object, encoding iso-8859-1>) {'decodeOpenTypes': True, '_nestingLevel': 255, 'asn1Object': <Sequence schema object, tagSet=<TagSet object, tags 0:32:16>, subtypeSpec=<ConstraintsIntersection object>, componentType=<NamedTypes object, types <NamedType object, type id=<Integer schema object, tagSet <TagSet object, tags 0:0:2>>>, <NamedType object, type blob=<Any schema object, encoding iso-8859-1>, open type <pyasn1.type.opentype.OpenType object>>>, sizeSpec=<ConstraintsIntersection object>>}",
+"length": 584,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.der.decoder.SingleItemDecoder object>, <_io.BytesIO object>, <Any schema object, encoding iso-8859-1>) {'decodeOpenTypes': True, '_nestingLevel': 1002, 'asn1Object': <Sequence schema object, tagSet=<TagSet object, tags 0:32:16>, subtypeSpec=<ConstraintsIntersection object>, componentType=<NamedTypes object, types <NamedType object, type id=<Integer schema object, tagSet <TagSet object, tags 0:0:2>>>, <NamedType object, type blob=<SetOf schema object, tagSet=<TagSet object, tags 0:32:17>, subtypeSpec=<ConstraintsIntersection object>, componentType=<Any schema object, encoding iso-8859-1>, sizeSpec=<ConstraintsIntersection object>>, open type <pyasn1.type.opentype.OpenType object>>, 'Deeply nested indef-length SETs not rejected'>, sizeSpec=<ConstraintsIntersection object>>}",
+"length": 797,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.ber.decoder.SingleItemDecoder object>, <_io.BytesIO object>) {'_nestingLevel': 255, 'allowEoo': True}",
+"length": 116,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.der.decoder.SingleItemDecoder object>, <_io.BytesIO object>) {'_nestingLevel': 2}",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.cer.decoder.SingleItemDecoder object>, <_io.BytesIO object>) {'_nestingLevel': 3, 'allowEoo': False}",
+"length": 115,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.ber.decoder.SingleItemDecoder object>, <_io.BytesIO object>, <OctetString value object, tagSet <TagSet object, tags 0:0:4>, encoding iso-8859-1, payload []>) {'substrateFun': <function AbstractSimplePayloadDecoder.substrateCollector>, '_nestingLevel': 1002, 'asn1Object': <Sequence value object, tagSet=<TagSet object, tags 0:32:16>, subtypeSpec=<ConstraintsIntersection object>, componentType=<NamedTypes object, types <NamedType object, type place-holder=<Null value object, tagSet <TagSet object, tags 0:0:5>, subtypeSpec <ConstraintsIntersection object, consts <SingleValueConstraint object, consts b''>>, encoding iso-8859-1, payload []>>, <OptionalNamedType object, type first-name=<OctetString schema object, tagSet <TagSet object, tags 0:0:4>, encoding iso-8859-1>>, <DefaultedNamedType object, type age=<Integer value object, tagSet <TagSet object, tags 0:0:2>, payload [33]>>>, sizeSpec=<ConstraintsIntersection object>, payload [<Null value object, tagSet <TagSet object, tags 0:0:5>, subtypeSpec <ConstraintsIntersection object, consts <SingleValueConstraint object, consts b''>>, encoding iso-8859-1, payload []>, <NoValue object>, <NoValue object>]>}",
+"length": 1179,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.ber.decoder.SingleItemDecoder object>, <_io.BytesIO object>, <TagMap object, present {<TagSet object, tags 0:0:2>: <Integer value object, tagSet <TagSet object, tags 0:0:2>, payload [33]>}>) {'_nestingLevel': 200, 'asn1Object': <Sequence value object, tagSet=<TagSet object, tags 0:32:16>, subtypeSpec=<ConstraintsIntersection object>, componentType=<NamedTypes object, types <NamedType object, type place-holder=<Null value object, tagSet <TagSet object, tags 0:0:5>, subtypeSpec <ConstraintsIntersection object, consts <SingleValueConstraint object, consts b''>>, encoding iso-8859-1, payload []>>, <OptionalNamedType object, type first-name=<OctetString schema object, tagSet <TagSet object, tags 0:0:4>, encoding iso-8859-1>>, <DefaultedNamedType object, type age=<Integer value object, tagSet <TagSet object, tags 0:0:2>, payload [33]>>>, sizeSpec=<ConstraintsIntersection object>, payload [<Null value object, tagSet <TagSet object, tags 0:0:5>, subtypeSpec <ConstraintsIntersection object, consts <SingleValueConstraint object, consts b''>>, encoding iso-8859-1, payload []>, <OctetString value object, tagSet <TagSet object, tags 0:0:4>, encoding iso-8859-1, payload [quick brown]>, <NoValue object>]>}",
+"length": 1225,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.ber.decoder.SingleItemDecoder object>, <_io.BytesIO object>, <TagMap object, present {<TagSet object, tags 0:0:4>: <OctetString schema object, tagSet <TagSet object, tags 0:0:4>, encoding iso-8859-1>, <TagSet object, tags 0:0:2>: <Integer value object, tagSet <TagSet object, tags 0:0:2>, payload [33]>}, default {}>) {'allowEoo': True, '_nestingLevel': 1001, 'asn1Object': <Sequence value object, tagSet=<TagSet object, tags 0:32:16>, subtypeSpec=<ConstraintsIntersection object>, componentType=<NamedTypes object, types <NamedType object, type place-holder=<Null value object, tagSet <TagSet object, tags 0:0:5>, subtypeSpec <ConstraintsIntersection object, consts <SingleValueConstraint object, consts b''>>, encoding iso-8859-1, payload []>>, <OptionalNamedType object, type first-name=<OctetString schema object, tagSet <TagSet object, tags 0:0:4>, encoding iso-8859-1>>, <DefaultedNamedType object, type age=<Integer value object, tagSet <TagSet object, tags 0:0:2>, payload [33]>>>, sizeSpec=<ConstraintsIntersection object>, payload [<Null value object, tagSet <TagSet object, tags 0:0:5>, subtypeSpec <ConstraintsIntersection object, consts <SingleValueConstraint object, consts b''>>, encoding iso-8859-1, payload []>, <NoValue object>, <NoValue object>]>}",
+"length": 1281,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.der.decoder.SingleItemDecoder object>, <_io.BytesIO object>) {'asn1Spec': <Integer schema object, tagSet <TagSet object, tags 0:0:2>>, 'decodeOpenTypes': False, '_nestingLevel': 200, 'asn1Object': <Sequence value object, tagSet=<TagSet object, tags 0:32:16>, subtypeSpec=<ConstraintsIntersection object>, componentType=<NamedTypes object, types <NamedType object, type id=<Integer schema object, tagSet <TagSet object, tags 0:0:2>>>, <NamedType object, type blob=<Any schema object, encoding iso-8859-1>, open type <pyasn1.type.opentype.OpenType object>>>, sizeSpec=<ConstraintsIntersection object>, payload [<Integer value object, tagSet <TagSet object, tags 0:0:2>, payload [1]>, <Any value object, encoding iso-8859-1, payload [0x02010c]>]>}",
+"length": 759,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.ber.decoder.SingleItemDecoder object>, <_io.BytesIO object>, <TagMap object, present {<TagSet object, tags 0:0:5>: <Null value object, tagSet <TagSet object, tags 0:0:5>, subtypeSpec <ConstraintsIntersection object, consts <SingleValueConstraint object, consts b''>>, encoding iso-8859-1, payload []>, <TagSet object, tags 0:0:4>: <OctetString schema object, tagSet <TagSet object, tags 0:0:4>, encoding iso-8859-1>, <TagSet object, tags 0:0:2>: <Integer value object, tagSet <TagSet object, tags 0:0:2>, payload [33]>}>) {'allowEoo': True, '_nestingLevel': 50000, 'asn1Object': <Set schema object, tagSet=<TagSet object, tags 0:32:17>, subtypeSpec=<ConstraintsIntersection object>, componentType=<NamedTypes object, types <NamedType object, type place-holder=<Null value object, tagSet <TagSet object, tags 0:0:5>, subtypeSpec <ConstraintsIntersection object, consts <SingleValueConstraint object, consts b''>>, encoding iso-8859-1, payload []>>, <OptionalNamedType object, type first-name=<OctetString schema object, tagSet <TagSet object, tags 0:0:4>, encoding iso-8859-1>>, <DefaultedNamedType object, type age=<Integer value object, tagSet <TagSet object, tags 0:0:2>, payload [33]>>>, sizeSpec=<ConstraintsIntersection object>>}",
+"length": 1249,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.der.decoder.SingleItemDecoder object>, <_io.BytesIO object>, <Any schema object, encoding iso-8859-1>) {'decodeOpenTypes': True, '_nestingLevel': 255, 'asn1Object': <Sequence schema object, tagSet=<TagSet object, tags 0:32:16-0:32:16-0:32:16-0:32:16-0:32:16-0:32:16-0:32:16-0:32:16-0:32:16-0:32:16-0:32:16-0:32:16-0:32:16-0:32:16-0:32:16-0:32:16-0:32:16-0:32:16-0:32:16-0:32:16-0:32:16>, subtypeSpec=<ConstraintsIntersection object>, componentType=<NamedTypes object, types <NamedType object, type id=<Integer schema object, tagSet <TagSet object, tags 0:0:2>>>, <NamedType object, type blob=<Any schema object, encoding iso-8859-1>, open type <pyasn1.type.opentype.OpenType object>>>, sizeSpec=<ConstraintsIntersection object>>}",
+"length": 744,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.cer.decoder.SingleItemDecoder object>, <_io.BytesIO object>, <Any schema object, tagSet <TagSet object, tags 128:32:3>, encoding iso-8859-1>) {'decodeOpenTypes': True, '_nestingLevel': 255, 'asn1Object': <Sequence schema object, tagSet=<TagSet object, tags 0:32:16>, subtypeSpec=<ConstraintsIntersection object>, componentType=<NamedTypes object, types <NamedType object, type id=<Integer schema object, tagSet <TagSet object, tags 0:0:2>>>, <NamedType object, type blob=<SetOf schema object, tagSet=<TagSet object, tags 0:32:17>, subtypeSpec=<ConstraintsIntersection object>, componentType=<Any schema object, tagSet <TagSet object, tags 128:32:3>, encoding iso-8859-1>, sizeSpec=<ConstraintsIntersection object>>, open type <pyasn1.type.opentype.OpenType object>>>, sizeSpec=<ConstraintsIntersection object>>}",
+"length": 826,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.SingleItemDecoder.__call__",
+"arguments": "(<pyasn1.codec.der.decoder.SingleItemDecoder object>, <_io.BytesIO object>) {'_nestingLevel': 4}",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+}
+]
+}

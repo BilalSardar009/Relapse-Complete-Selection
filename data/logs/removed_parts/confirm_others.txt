@@ -1,0 +1,22 @@
+joserfc 65015 pilot applies True | passed 333 already failing 0 | fix lost: passed 333 new failures 0 [] | property with fix True without False
+joserfc 65015 3.12 applies True | passed 333 already failing 0 | fix lost: passed 333 new failures 0 [] | property with fix True without False
+Traceback (most recent call last):
+  File "/home/claude/p5/confirm/others.py", line 15, in <module>
+    g('reset','-q','--hard'); B,n=run(tests); b1=run(q); r=g('apply','-R','--3way',input=g('diff',h+'^',h,'--',src).stdout);
+                                  ~~~^^^^^^^
+  File "/home/claude/p5/confirm/others.py", line 12, in run
+    o=sp.run([py,'-m','pytest','-q','-p','no:cacheprovider','-rA','--timeout=30' if v=='pilot' else '-q',t],cwd=d,env=E,capture_output=True,text=True).stdout
+      ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/subprocess.py", line 557, in run
+    stdout, stderr = process.communicate(input, timeout=timeout)
+                     ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/subprocess.py", line 1223, in communicate
+    stdout, stderr = self._communicate(input, endtime, timeout)
+                     ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/subprocess.py", line 2196, in _communicate
+    stdout = self._translate_newlines(stdout,
+                                      self.stdout.encoding,
+                                      self.stdout.errors)
+  File "/usr/local/lib/python3.13/subprocess.py", line 1100, in _translate_newlines
+    data = data.decode(encoding, errors)
+UnicodeDecodeError: 'utf-8' codec can't decode byte 0xff in position 795716: invalid start byte

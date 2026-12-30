@@ -1,0 +1,305 @@
+# attic 0 {"before_2020-01-01": 1}
+# products-isurlinportal 1 {}
+N products-isurlinportal_d4fd34990d CVE-2021-32806 record_no_call_recorded 4 k 8 f2p None ways None | one None | cov None | RCS None None | pool None
+# snowflake-connector-python 4 {"same_commit_as_other_cve": 1, "not_on_default_branch": 1}
+N snowflake-connector-python_dbc9284a3c CVE-2024-49750 error TypeError 34 k 5 f2p None ways None | one None | cov None | RCS None None | pool None
+N snowflake-connector-python_1cdbd3b140 CVE-2023-34233 record_no_call_recorded 36 k 8 f2p None ways None | one None | cov None | RCS None None | pool None
+N snowflake-connector-python_f3f9b66651 CVE-2025-24793 record_no_call_recorded 28 k 20 f2p None ways None | one None | cov None | RCS None None | pool None
+# galaxy-importer 0 no_fix_commit
+# democritus-json 0 no_fix_commit
+# mysql-mcp-server 0 {"not_on_default_branch": 1}
+# pantheon-toolsets 0 no_fix_commit
+# apache-airflow-providers-elasticsearch 0 no_fix_commit
+# products-plonepas 0 no_fix_commit
+# zenml 5 {"too_large_or_tangled": 4, "no_python_source_change": 3}
+N zenml_164cc09032 CVE-2024-4460 record_no_call_recorded 31 k 13 f2p None ways None | one None | cov None | RCS None None | pool None
+N zenml_5d22a48d7b CVE-2025-8406 record_no_input_shows_the_flaw 30 k 4 f2p None ways None | one None | cov None | RCS None None | pool None
+N zenml_87a6c2c8f4 CVE-2024-4311 record_no_call_recorded 5 k 15 f2p None ways None | one None | cov None | RCS None None | pool None
+# rdiffweb 17 {"no_python_source_change": 2, "same_commit_as_other_cve": 4, "not_on_default_branch": 13, "too_large_or_tangled": 3}
+N rdiffweb_2ffc2af65c CVE-2022-3376 record_no_call_recorded 6 k 4 f2p None ways None | one None | cov None | RCS None None | pool None
+N rdiffweb_f2a32f2a9f CVE-2022-3327+CV ok 234 k 6 f2p 150 ways [[5], [1, 2, 3, 4]] | one 0.99 | cov 1.0 | RCS 1.0 2 | pool 1.0
+N rdiffweb_c27c46bac6 CVE-2022-3363 error TypeError 44 k 17 f2p None ways None | one None | cov None | RCS None None | pool None
+# pywbem 0 no_fix_commit
+# resdata 0 no_fix_commit
+# sglang 0 {}
+# nanopb 0 {"no_python_source_change": 1, "not_on_default_branch": 1}
+# python-gnupg 0 no_fix_commit
+# trac 0 no_fix_commit
+# novajoin 0 no_fix_commit
+# tkvideoplayer 0 no_fix_commit
+# ajenti-panel 0 no_fix_commit
+# reachy-mini 1 {}
+N reachy-mini_984c7723b3 CVE-2026-55419 record_no_call_recorded 31 k 18 f2p None ways None | one None | cov None | RCS None None | pool None
+# dash-html-components 0 {"no_python_source_change": 1}
+# nvflare 0 no_fix_commit
+# quivr-core 0 no_fix_commit
+# coapthon3 0 no_fix_commit
+# tortoise-orm 1 {}
+N tortoise-orm_91c364053e CVE-2020-11010 record_no_call_recorded 12 k 39 f2p None ways None | one None | cov None | RCS None None | pool None
+# gpt-researcher 0 no_fix_commit
+# httpx 0 no_fix_commit
+# extractor 0 no_fix_commit
+# ipython 2 {"not_on_default_branch": 5}
+N ipython_46a51ed69c CVE-2022-21699 ok 109 k 5 f2p 150 ways [[2]] | one 1.0 | cov 1.0 | RCS 1.0 1 | pool 1.0
+N ipython_385d693253 CVE-2023-24816 record_no_call_recorded 27 k 4 f2p None ways None | one None | cov None | RCS None None | pool None
+# dnspython 1 {}
+N dnspython_51e3c4928d CVE-2023-29483 record_no_call_recorded 8 k 5 f2p None ways None | one None | cov None | RCS None None | pool None
+# openexr 0 {"not_on_default_branch": 5, "no_python_source_change": 1}
+# libusb 0 {"no_python_source_change": 2}
+# manila-ui 0 {"before_2020-01-01": 1}
+# social-auth-app-django 1 {}
+N social-auth-app-django_10c80e2eba CVE-2025-61783 record_no_call_recorded 5 k 4 f2p None ways None | one None | cov None | RCS None None | pool None
+# fugue 1 {}
+N fugue_6f25326779 CVE-2025-62703 record_no_call_recorded 18 k 3 f2p None ways None | one None | cov None | RCS None None | pool None
+# easybuild-framework 0 no_fix_commit
+# binwalk 1 {}
+N binwalk_fa0c0bd59b CVE-2021-4287 record_no_call_recorded 2 k 19 f2p None ways None | one None | cov None | RCS None None | pool None
+# apkleaks 1 {}
+N apkleaks_a966e78149 CVE-2021-21386 record_no_call_recorded 0 k 2 f2p None ways None | one None | cov None | RCS None None | pool None
+# micropython-os 0 {"not_on_default_branch": 2}
+# gevent 1 {}
+N gevent_2f53c851ea CVE-2023-41419 record_no_input_shows_the_flaw 100 k 26 f2p None ways None | one None | cov None | RCS None None | pool None
+# products-passwordresettool 0 no_fix_commit
+# asterix-decoder 0 {"no_python_source_change": 1}
+# sqlite-vec 0 no_fix_commit
+# democritus-networking 0 no_fix_commit
+# untangle 0 no_fix_commit
+# mod-wsgi 0 no_fix_commit
+# zhmcclient 0 {"not_on_default_branch": 1}
+# dask 0 no_fix_commit
+# apache-libcloud 0 no_fix_commit
+# cocoindex 0 {"no_python_source_change": 1}
+# django-user-sessions 0 {"no_python_source_change": 1}
+# pyo 0 no_fix_commit
+# clearml 2 {}
+N clearml_64fb2bcbdb CVE-2025-8917 record_no_call_recorded 3 k 2 f2p None ways None | one None | cov None | RCS None None | pool None
+N clearml_831c1394da CVE-2024-24591 record_no_call_recorded 3 k 5 f2p None ways None | one None | cov None | RCS None None | pool None
+# requests-xml 0 no_fix_commit
+# icalendar 1 {}
+N icalendar_cad40cd112 CVE-2026-55099 record_no_input_shows_the_flaw 40 k 25 f2p None ways None | one None | cov None | RCS None None | pool None
+# democritus-hypothesis 0 no_fix_commit
+# google-cloud-aiplatform 1 {}
+N google-cloud-aiplatform_8a00d43dbd CVE-2026-2472 record_no_input_shows_the_flaw 139 k 17 f2p None ways None | one None | cov None | RCS None None | pool None
+# enrocrypt 0 {}
+# guardrails-ai 2 {}
+N guardrails-ai_ab12701e8c CVE-2024-45858 record_no_input_shows_the_flaw 27 k 2 f2p None ways None | one None | cov None | RCS None None | pool None
+N guardrails-ai_f3d806afee CVE-2024-6961 record_no_input_shows_the_flaw 28 k 2 f2p None ways None | one None | cov None | RCS None None | pool None
+# pyftpdlib 0 no_fix_commit
+# mamba-ssm 0 no_fix_commit
+# treq 0 no_fix_commit
+# quokka 0 no_fix_commit
+# requests-kerberos 0 no_fix_commit
+# rope 0 no_fix_commit
+# nuitka 0 {"not_on_default_branch": 1}
+# tensorflow 5 {"no_python_source_change": 408}
+N tensorflow_afac8158d4 CVE-2021-41213 record_no_call_recorded 6 k 3 f2p None ways None | one None | cov None | RCS None None | pool None
+N tensorflow_4d74d8a00b CVE-2021-41206 record_no_call_recorded 4 k 3 f2p None ways None | one None | cov None | RCS None None | pool None
+N tensorflow_23d6383eb6 CVE-2021-37678 record_no_call_recorded 7 k 8 f2p None ways None | one None | cov None | RCS None None | pool None
+# python-sql 0 no_fix_commit
+# watertools 0 no_fix_commit
+# democritus-grammars 0 no_fix_commit
+# restkit 0 no_fix_commit
+# dirac 0 {"not_on_default_branch": 2}
+# protobuf 1 {}
+N protobuf_17838beda2 CVE-2025-4565 record_no_call_recorded 5 k 19 f2p None ways None | one None | cov None | RCS None None | pool None
+# taguette 1 {}
+N taguette_67de2d2612 CVE-2025-67502 record_no_call_recorded 3 k 24 f2p None ways None | one None | cov None | RCS None None | pool None
+# boxlite 0 {"no_python_source_change": 1}
+# chromadb 0 no_fix_commit
+# cleanlab 0 no_fix_commit
+# invenio-app 0 no_fix_commit
+# blazar-dashboard 0 no_fix_commit
+# apache-airflow-providers-mysql 0 no_fix_commit
+# vault-cli 0 clone_failed
+# django-filter 1 {}
+N django-filter_340cf7a23a CVE-2020-15225 record_no_call_recorded 4 k 5 f2p None ways None | one None | cov None | RCS None None | pool None
+# python-ldap 2 {}
+N python-ldap_3957526fb1 CVE-2025-61911 record_no_call_recorded 3 k 3 f2p None ways None | one None | cov None | RCS None None | pool None
+N python-ldap_6ea80326a3 CVE-2025-61912 record_no_call_recorded 3 k 2 f2p None ways None | one None | cov None | RCS None None | pool None
+# democritus-utility 0 no_fix_commit
+# nicegui 7 {"too_large_or_tangled": 1}
+N nicegui_9026962b8c CVE-2026-33332 record_no_call_recorded 28 k 4 f2p None ways None | one None | cov None | RCS None None | pool None
+N nicegui_1861f59cc3 CVE-2026-27156 record_no_call_recorded 242 k 5 f2p None ways None | one None | cov None | RCS None None | pool None
+N nicegui_6c52eb2c90 CVE-2026-21874 record_no_call_recorded 483 k 16 f2p None ways None | one None | cov None | RCS None None | pool None
+# playwrightcapture 1 {}
+N playwrightcapture_49e289eba7 CVE-2026-44439 record_no_call_recorded 5 k 9 f2p None ways None | one None | cov None | RCS None None | pool None
+# ajenti 0 {"no_python_source_change": 1, "before_2020-01-01": 1}
+# pymysql 0 {}
+# fastecdsa 0 {"no_python_source_change": 2}
+# flask-restx 0 {}
+# torchgeo 0 no_fix_commit
+# django-markupfield 0 no_fix_commit
+# docassemble-webapp 0 {"too_large_or_tangled": 2}
+# rucio-webui 0 no_fix_commit
+# apache-airflow-providers-microsoft-mssql 1 {}
+N apache-airflow-providers-microsoft-mssql_b683698684 CVE-2023-35798 record_no_call_recorded 8 k 2 f2p None ways None | one None | cov None | RCS None None | pool None
+# matrix-sydent 4 {"before_2020-01-01": 1}
+N matrix-sydent_1cd748307c CVE-2023-38686 record_no_call_recorded 8 k 4 f2p None ways None | one None | cov None | RCS None None | pool None
+N matrix-sydent_89071a1a75 CVE-2021-29430 record_no_call_recorded 2 k 7 f2p None ways None | one None | cov None | RCS None None | pool None
+N matrix-sydent_3d531ed50d CVE-2021-29431 record_no_call_recorded 1 k 16 f2p None ways None | one None | cov None | RCS None None | pool None
+# modelscope 0 {"too_large_or_tangled": 1}
+# impacket 0 {"too_large_or_tangled": 1}
+# flash-attn 0 no_fix_commit
+# democritus-strings 0 no_fix_commit
+# streampipes 0 no_fix_commit
+# malla 0 {"no_python_source_change": 1}
+# democritus-domains 0 no_fix_commit
+# django-spirit 0 {"too_large_or_tangled": 1}
+# flask-caching 0 no_fix_commit
+# mad-proxy 0 no_fix_commit
+# awsiotsdk 0 no_fix_commit
+# cherrymusic 0 {"before_2020-01-01": 2}
+# adyen 0 no_fix_commit
+# commondatamodel-objectmodel 0 no_fix_commit
+# sockeye 0 no_fix_commit
+# django-grappelli 1 {}
+N django-grappelli_4ca94bcda0 CVE-2021-46898 record_no_call_recorded 2 k 7 f2p None ways None | one None | cov None | RCS None None | pool None
+# opencv-python-headless 0 {"no_python_source_change": 1}
+# ops-cli 0 no_fix_commit
+# omero-web 4 {"same_commit_as_other_cve": 1}
+N omero-web_0168067acc CVE-2021-41132 record_no_call_recorded 260 k 2 f2p None ways None | one None | cov None | RCS None None | pool None
+N omero-web_d41207cbb8 CVE-2024-35180 record_no_call_recorded 41 k 2 f2p None ways None | one None | cov None | RCS None None | pool None
+N omero-web_8aa2789e8f CVE-2025-54791 record_no_call_recorded 42 k 2 f2p None ways None | one None | cov None | RCS None None | pool None
+# ajenti-plugin-core 0 no_fix_commit
+# xhtml2pdf 0 no_fix_commit
+# surrealdb 0 no_fix_commit
+# ollama 0 no_fix_commit
+# apache-airflow-providers-apache-kafka 0 no_fix_commit
+# scrapy-splash 1 {}
+N scrapy-splash_2b253e57fe CVE-2021-41124 record_no_call_recorded 1 k 23 f2p None ways None | one None | cov None | RCS None None | pool None
+# cisco-ai-skill-scanner 1 {}
+N cisco-ai-skill-scanner_1e35e57f30 CVE-2026-26057 record_no_input_shows_the_flaw 105 k 5 f2p None ways None | one None | cov None | RCS None None | pool None
+# pg-query 0 no_fix_commit
+# misp-maltego 0 {"too_large_or_tangled": 1}
+# mysql-connector-python 1 {}
+N mysql-connector-python_e6b927af06 CVE-2024-21272 record_no_call_recorded 12 k 7 f2p None ways None | one None | cov None | RCS None None | pool None
+# loguru 0 {}
+# utcp-gql 0 {"too_large_or_tangled": 1}
+# monailabel 0 no_fix_commit
+# apache-airflow-providers-common-sql 0 no_fix_commit
+# executor-engine 0 no_fix_commit
+# jcvi 0 no_fix_commit
+# dlib 0 no_fix_commit
+# drxhello 0 no_fix_commit
+# transifex-client 0 no_fix_commit
+# ntopng 0 no_fix_commit
+# guake 0 no_fix_commit
+# tryton 0 {"before_2020-01-01": 1}
+# lnbits 0 no_fix_commit
+# pydantic-ai-slim 9 {"too_large_or_tangled": 1}
+N pydantic-ai-slim_de4e615153 CVE-2026-107291 record_no_input_shows_the_flaw 138 k 20 f2p None ways None | one None | cov None | RCS None None | pool None
+N pydantic-ai-slim_9cdc952e4c CVE-2026-107290 record_no_input_shows_the_flaw 176 k 4 f2p None ways None | one None | cov None | RCS None None | pool None
+N pydantic-ai-slim_7a64d049c3 CVE-2026-107294 ok 727 k 37 f2p 150 ways [[6]] | one 1.0 | cov 1.0 | RCS 1.0 1 | pool 1.0
+# nemo-asr 0 no_fix_commit
+# badkeys 1 {}
+N badkeys_635a2f3b1b CVE-2026-21439 record_no_call_recorded 2 k 12 f2p None ways None | one None | cov None | RCS None None | pool None
+# rtv 0 no_fix_commit
+# dokuwiki 0 no_fix_commit
+# virtualbmc 0 no_fix_commit
+# projen 0 {"no_python_source_change": 1}
+# clickhouse-driver 0 {"no_python_source_change": 1}
+# papermerge 0 no_fix_commit
+# scu-captcha 0 no_fix_commit
+# kedro-datasets 1 {}
+N kedro-datasets_65115f76b8 CVE-2026-35492 record_no_call_recorded 5 k 10 f2p None ways None | one None | cov None | RCS None None | pool None
+# kerberos 0 no_fix_commit
+# pycryptodome 1 {}
+N pycryptodome_0deea1bfe1 CVE-2023-52323 record_no_call_recorded 24 k 10 f2p None ways None | one None | cov None | RCS None None | pool None
+# psutil 0 no_fix_commit
+# django-two-factor-auth 1 {}
+N django-two-factor-auth_454fd9842f CVE-2020-15105 record_no_call_recorded 9 k 36 f2p None ways None | one None | cov None | RCS None None | pool None
+# decepticon-sdk 1 {}
+N decepticon-sdk_79ee2aaf22 CVE-2026-61732 record_no_call_recorded 9 k 10 f2p None ways None | one None | cov None | RCS None None | pool None
+# meta-ads-mcp 1 {}
+N meta-ads-mcp_7d9926336b CVE-2026-54549 ok 301 k 24 f2p 150 ways [[16], [18]] | one 0.87 | cov 0.95 | RCS 1.0 2 | pool 1.0
+# pantheon-agents 0 no_fix_commit
+# upsonic 0 {"too_large_or_tangled": 1}
+# vncauthproxy 1 {}
+N vncauthproxy_edc149af29 CVE-2022-36436 record_no_call_recorded 8 k 2 f2p None ways None | one None | cov None | RCS None None | pool None
+# graphite-web 1 {"same_commit_as_other_cve": 2}
+N graphite-web_2f178f490e CVE-2022-4728+CV record_no_call_recorded 14 k 30 f2p None ways None | one None | cov None | RCS None None | pool None
+# sosreport 1 {"before_2020-01-01": 1}
+N sosreport_5fd872c64c CVE-2022-2806 record_no_call_recorded 3 k 2 f2p None ways None | one None | cov None | RCS None None | pool None
+# bigflow 0 {"not_on_default_branch": 1}
+# pypiserver 0 no_fix_commit
+# diplib 0 no_fix_commit
+# eyed3 0 no_fix_commit
+# orchestr8-platform 0 no_fix_commit
+# ansible 0 {"before_2020-01-01": 4, "not_on_default_branch": 6}
+# pollbot 1 {}
+N pollbot_e39d8bec2d CVE-2022-0637 record_no_call_recorded 6 k 2 f2p None ways None | one None | cov None | RCS None None | pool None
+# postgraas-server 0 {"before_2020-01-01": 1}
+# ironic 1 {"not_on_default_branch": 1, "before_2020-01-01": 1}
+N ironic_dd2df520fe CVE-2026-54421 record_no_input_shows_the_flaw 164 k 9 f2p None ways None | one None | cov None | RCS None None | pool None
+# django-piston 0 no_fix_commit
+# diskcache 0 no_fix_commit
+# unoconv 0 no_fix_commit
+# python-keystoneclient 0 {"not_on_default_branch": 1, "no_python_source_change": 1}
+# tendenci 0 {"not_on_default_branch": 1}
+# eziod 0 no_fix_commit
+# oslo-utils 0 no_fix_commit
+# duplicity 0 no_fix_commit
+# h2o 0 {"no_python_source_change": 6}
+# plone-app-theming 0 no_fix_commit
+# remarshal 1 {}
+N remarshal_fd6ac799a0 CVE-2023-47163 ok 50 k 15 f2p 150 ways [[3]] | one 1.0 | cov 1.0 | RCS 1.0 1 | pool 1.0
+# vantage6-node 0 {"no_python_source_change": 1}
+# fastfeedparser 0 no_fix_commit
+# cognee 1 {}
+N cognee_ebcf82412d CVE-2026-58473 record_no_input_shows_the_flaw 79 k 4 f2p None ways None | one None | cov None | RCS None None | pool None
+# pghoard 1 {}
+N pghoard_fe9947642c CVE-2024-56142 record_no_call_recorded 11 k 4 f2p None ways None | one None | cov None | RCS None None | pool None
+# gdown 0 {"not_on_default_branch": 1}
+# mobsfscan 1 {}
+N mobsfscan_cd01b71770 CVE-2024-29190 record_no_call_recorded 13 k 2 f2p None ways None | one None | cov None | RCS None None | pool None
+# pillow 16 {"before_2020-01-01": 1, "not_on_default_branch": 10, "no_python_source_change": 19, "same_commit_as_other_cve": 2}
+N pillow_392ee6f0d1 CVE-2026-112394 record_no_call_recorded 13 k 2 f2p None ways None | one None | cov None | RCS None None | pool None
+N pillow_d03dc3c587 CVE-2026-112896 record_no_call_recorded 9 k 3 f2p None ways None | one None | cov None | RCS None None | pool None
+N pillow_58f9a1d166 CVE-2026-42311 record_no_call_recorded 11 k 2 f2p None ways None | one None | cov None | RCS None None | pool None
+# micropython-select 0 {"not_on_default_branch": 1}
+# aleksis-core 0 no_fix_commit
+# xgrammar 1 {"no_python_source_change": 1}
+N xgrammar_b943feacb5 CVE-2025-57809 record_no_call_recorded 18 k 7 f2p None ways None | one None | cov None | RCS None None | pool None
+# rhodecode 0 no_fix_commit
+# vtk 0 no_fix_commit
+# mlalchemy 0 {"before_2020-01-01": 1}
+# embiggen 0 no_fix_commit
+# vcspull 0 {"no_python_source_change": 1}
+# democritus-dates 0 no_fix_commit
+# sentry 5 {}
+N sentry_e932b15435 CVE-2023-36826 record_no_call_recorded 16 k 21 f2p None ways None | one None | cov None | RCS None None | pool None
+N sentry_5c679521f1 CVE-2024-41656 record_no_call_recorded 34 k 9 f2p None ways None | one None | cov None | RCS None None | pool None
+N sentry_fad12c1150 CVE-2023-39349 record_no_common_function 19 k 7 f2p None ways None | one None | cov None | RCS None None | pool None
+# max 0 {}
+# keyring 0 no_fix_commit
+# pyrage 0 no_fix_commit
+# mpmath 1 {}
+N mpmath_46d44c3c8f CVE-2021-29063 record_no_call_recorded 2 k 2 f2p None ways None | one None | cov None | RCS None None | pool None
+# docling-graph 0 no_fix_commit
+# django-allauth 0 no_fix_commit
+# langchain-community 3 {"too_large_or_tangled": 1, "not_on_default_branch": 1, "same_commit_as_other_cve": 1}
+N langchain-community_604dfe2d99 CVE-2024-5998+CV record_no_common_function 8 k 5 f2p None ways None | one None | cov None | RCS None None | pool None
+N langchain-community_e188d4ecb0 CVE-2025-2828 record_no_call_recorded 16 k 18 f2p None ways None | one None | cov None | RCS None None | pool None
+N langchain-community_9a877c7adb CVE-2024-2965 record_no_call_recorded 10 k 8 f2p None ways None | one None | cov None | RCS None None | pool None
+# wabt 0 no_fix_commit
+# thefuck 1 {}
+N thefuck_e343c577cd CVE-2021-34363 record_no_call_recorded 1 k 2 f2p None ways None | one None | cov None | RCS None None | pool None
+# django-s3file 1 {}
+N django-s3file_68ccd2c621 CVE-2022-24840 record_no_input_shows_the_flaw 13 k 19 f2p None ways None | one None | cov None | RCS None None | pool None
+# arcade-mcp-server 1 {}
+N arcade-mcp-server_44660d18ce CVE-2025-66454 record_no_input_shows_the_flaw 74 k 6 f2p None ways None | one None | cov None | RCS None None | pool None
+# sentry-sdk 0 {}
+# comfyui-manager 1 {}
+N comfyui-manager_f4fa394e0f CVE-2026-22777 record_no_call_recorded 3 k 8 f2p None ways None | one None | cov None | RCS None None | pool None
+# rply 0 {"before_2020-01-01": 1}
+# hyperlpr3 0 no_fix_commit
+# uvicorn 0 no_fix_commit
+# bokeh 0 {"not_on_default_branch": 1}
+# pytigergraph 0 no_fix_commit
+# modular 0 {}
+# ansible-runner 1 {}
+N ansible-runner_3533f265f4 CVE-2021-4041 record_no_call_recorded 2 k 8 f2p None ways None | one None | cov None | RCS None None | pool None
+# catly-translate 0 no_fix_commit
+# apache-airflow-providers-apache-drill 1 {}
+N apache-airflow-providers-apache-drill_394a727ac2 CVE-2023-39553 record_no_call_recorded 4 k 3 f2p None ways None | one None | cov None | RCS None None | pool None
+N finished 60

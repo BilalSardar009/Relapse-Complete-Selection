@@ -1,0 +1,18 @@
+{
+"fix": "glances_ea4cf2f54f",
+"files": {
+"tests/test_fgvar_adv.py": "\"\"\"Property (CVE-2026-62982): no value handed to an action template keeps a shell operator, however deep it lies.\"\"\"\nfrom glances.actions import _sanitize_mustache_dict as s\ndef ok(v): r=repr(s({'a':v})); assert '|' not in r and '&&' not in r and '>' not in r\ndef test_list(): ok(['x','| id'])\ndef test_list_and(): ok(['a && id'])\ndef test_list_redirect(): ok(['a > /b'])\ndef test_tuple(): ok(('a','b | id'))\ndef test_tuple_and(): ok(('a && id',))\ndef test_dict(): ok({'c':'a | id'})\ndef test_dict_and(): ok({'c':'a && id'})\ndef test_dict_list(): ok({'c':['a | id']})\ndef test_list_dict(): ok([{'c':'a | id'}])\ndef test_list_list(): ok([['a >> b']])\n"
+},
+"fail_to_pass_tests": [
+"tests.test_fgvar_adv::test_dict",
+"tests.test_fgvar_adv::test_dict_and",
+"tests.test_fgvar_adv::test_dict_list",
+"tests.test_fgvar_adv::test_list",
+"tests.test_fgvar_adv::test_list_and",
+"tests.test_fgvar_adv::test_list_dict",
+"tests.test_fgvar_adv::test_list_list",
+"tests.test_fgvar_adv::test_list_redirect",
+"tests.test_fgvar_adv::test_tuple",
+"tests.test_fgvar_adv::test_tuple_and"
+]
+}

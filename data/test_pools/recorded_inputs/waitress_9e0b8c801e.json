@@ -1,0 +1,908 @@
+{
+"fix": "waitress_9e0b8c801e",
+"selection_inputs": 93,
+"held_out_inputs": 7,
+"one_pool_split": false,
+"inputs": [
+{
+"function": "waitress.parser.HTTPRequestParser.parse_header",
+"arguments": "(<waitress.parser.HTTPRequestParser object>, b'GET ^/foobar HTTP/8.4\\r\\ncontent-length: +10\\r\\n')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "waitress.parser.HTTPRequestParser.parse_header",
+"arguments": "(<waitress.parser.HTTPRequestParser object>, b'GET /foobar HTTP/8.4\\r\\ncontent-length: +10\\r\\n')",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "waitress.parser.HTTPRequestParser.parse_header",
+"arguments": "(<waitress.parser.HTTPRequestParser object>, b'GET /fooba 04r HTTP/8.4\\r\\ncontent-length: +10\\r\\n')",
+"length": 99,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "waitress.parser.HTTPRequestParser.parse_header",
+"arguments": "(<waitress.parser.HTTPRequestParser object>, b'GET /foob HTTP/8.4\\r\\ncontent-length: +10\\r\\n')",
+"length": 94,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "waitress.parser.HTTPRequestParser.parse_header",
+"arguments": "(<waitress.parser.HTTPRequestParser object>, b'get /FOOBAR http/8.4\\r\\nCONTENT-LENGTH: +10\\r\\n')",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "waitress.parser.HTTPRequestParser.parse_header",
+"arguments": "(<waitress.parser.HTTPRequestParser object>, b'GET /foobar HTTP/8.4\\r\\ncontent-length: +10\\r\\n')",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "waitress.parser.HTTPRequestParser.parse_header",
+"arguments": "(<waitress.parser.HTTPRequestParser object>, b'GET /foobar HTTP/8.4\\r\\ncontent-length: +10\\r\\n')",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "waitress.parser.HTTPRequestParser.parse_header",
+"arguments": "(<waitress.parser.HTTPRequestParser object>, b'GET /foobar HTTP/8.4\\r\\ncontent-length: +10\\r\\n')",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "waitress.parser.HTTPRequestParser.parse_header",
+"arguments": "(<waitress.parser.HTTPRequestParser object>, b'GET /foobar HTTP/8\\n\\r\\ncontent-length: -10\\r\\n')",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "waitress.parser.HTTPRequestParser.parse_header",
+"arguments": "(<waitress.parser.HTTPRequestParser object>, b'get /FOOBAR http/8.4\\r\\nCONTENT-LENGTH: +10\\r\\n')",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "waitress.parser.HTTPRequestParser.parse_header",
+"arguments": "(<waitress.parser.HTTPRequestParser object>, b'GET /foobar HTTP/8.4\\r\\ncontent-length: +10\\r\\n')",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "waitress.parser.HTTPRequestParser.parse_header",
+"arguments": "(<waitress.parser.HTTPRequestParser object>, b'GET /foobar HTTP/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4P/8.4\\r\\ncontent-length: -10\\r\\n')",
+"length": 1591,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "waitress.parser.HTTPRequestParser.parse_header",
+"arguments": "(<waitress.parser.HTTPRequestParser object>, b'GET /foobar HTTP/8.4\\r\\ncontent-length: +10\\r\\n')",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "waitress.parser.HTTPRequestParser.parse_header",
+"arguments": "(<waitress.parser.HTTPRequestParser object>, b'GET /foobar HTT\\r\\ncontent-length: -10\\r\\n')",
+"length": 91,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "waitress.parser.HTTPRequestParser.parse_header",
+"arguments": "(<waitress.parser.HTTPRequestParser object>, b'#get /FOOBAR http/8.4\\r\\nCONTENT-LENGTH: +10\\r\\n')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "waitress.parser.HTTPRequestParser.parse_header",
+"arguments": "(<waitress.parser.HTTPRequestParser object>, b'GET /foobar HTTP/8.4\\r\\ncontent-length: -10\\r\\n')",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "waitress.parser.HTTPRequestParser.parse_header",
+"arguments": "(<waitress.parser.HTTPRequestParser object>, b'GET /foobar HTTP/8.4\\r\\ncontent-length: +10\\r\\n')",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "waitress.parser.HTTPRequestParser.parse_header",
+"arguments": "(<waitress.parser.HTTPRequestParser object>, b'GET /foobar HTTP/8.4\\r\\ncontent-length: +10\\r\\n\\t')",
+"length": 98,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "waitress.parser.HTTPRequestParser.parse_header",
+"arguments": "(<waitress.parser.HTTPRequestParser object>, b'GET /foobar HTTP/8.4_\\r\\ncontent-length: +10\\r\\n')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "waitress.parser.HTTPRequestParser.parse_header",
+"arguments": "(<waitress.parser.HTTPRequestParser object>, b'GET /for HTTP/8.4\\r\\ncontent-length: +10\\r\\n')",
+"length": 93,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "waitress.parser.HTTPRequestParser.parse_header",
+"arguments": "(<waitress.parser.HTTPRequestParser object>, b'GET /fooTTP/8.4\\r\\ncontent-length: -10\\r\\n')",
+"length": 91,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "waitress.parser.HTTPRequestParser.parse_header",
+"arguments": "(<waitress.parser.HTTPRequestParser object>, b'Invalid chunk extensionGET /foobar HTTP/8.4\\r\\ncontent-length: +10\\r\\n')",
+"length": 119,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "waitress.parser.HTTPRequestParser.parse_header",
+"arguments": "(<waitress.parser.HTTPRequestParser object>, b'GET /foobar HTTP/8.4\\r\\ncontent-length: +10\\r\\n')",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "waitress.parser.HTTPRequestParser.parse_header",
+"arguments": "(<waitress.parser.HTTPRequestParser object>, b'+$GET /foobar HTTP/8.4\\r\\ncontent-length: +10\\r\\n')",
+"length": 98,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "waitress.parser.HTTPRequestParser.parse_header",
+"arguments": "(<waitress.parser.HTTPRequestParser object>, b'GET /foobar P/8.4\\r\\ncontent-length: -10\\r\\n')",
+"length": 93,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "waitress.parser.HTTPRequestParser.parse_header",
+"arguments": "(<waitress.parser.HTTPRequestParser object>, b'GET /foobar HTTP/8.4\\r\\ncontent-length: +10\\r\\n')",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "waitress.parser.HTTPRequestParser.parse_header",
+"arguments": "(<waitress.parser.HTTPRequestParser object>, b'GET /foobaoobaoobaoobaoobaoobaoobaoobaoobaoobaoobaoobaoobaoobaoobaoobaoobaoobaoobaoobar HTTP/8.4\\r\\ncontent-length: +10\\r\\n')",
+"length": 172,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "waitress.parser.HTTPRequestParser.parse_header",
+"arguments": "(<waitress.parser.HTTPRequestParser object>, b'GET /foobar HTTP/8.4\\r\\ncontent-length: +10\\r\\n')",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "waitress.parser.HTTPRequestParser.parse_header",
+"arguments": "(<waitress.parser.HTTPRequestParser object>, b'GET /foobar HTTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTPTP/8.4\\r\\ncontent-length: -10\\r\\n')",
+"length": 694,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "waitress.parser.HTTPRequestParser.parse_header",
+"arguments": "(<waitress.parser.HTTPRequestParser object>, b'GET /foobar HTTP/8.4\\r\\ncontent-length: -10\\r\\n')",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "waitress.parser.HTTPRequestParser.parse_header",
+"arguments": "(<waitress.parser.HTTPRequestParser object>, b'GET /foobar HTTP/8.4\\r\\ncontent-length: +10\\r\\n')",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "waitress.parser.HTTPRequestParser.parse_header",
+"arguments": "(<waitress.parser.HTTPRequestParser object>, b'GET /foobar HTTP/8.4\\r\\ncontent-length: -10\\r\\n')",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "waitress.parser.HTTPRequestParser.parse_header",
+"arguments": "(<waitress.parser.HTTPRequestParser object>, b'GET obar HTTP/8.4\\r\\ncontent-length: -10\\r\\n')",
+"length": 93,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "waitress.parser.HTTPRequestParser.parse_header",
+"arguments": "(<waitress.parser.HTTPRequestParser object>, b'GET /foobar HTTP/8.4\\r\\ncontent-length: -10\\r\\n')",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "waitress.parser.HTTPRequestParser.parse_header",
+"arguments": "(<waitress.parser.HTTPRequestParser object>, b'../GET /foobar HTTP/8.4\\r\\ncontent-length: +10\\r\\n')",
+"length": 99,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "waitress.parser.HTTPRequestParser.parse_header",
+"arguments": "(<waitress.parser.HTTPRequestParser object>, b'GET /fooba[\\t !#-[\\\\]-~r HTTP/8.4\\r\\ncontent-length: -10\\r\\n')",
+"length": 109,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "waitress.parser.HTTPRequestParser.parse_header",
+"arguments": "(<waitress.parser.HTTPRequestParser object>, b'GET /foobar HTTP/8.4\\r\\ncontent-length: -10\\r\\n')",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "waitress.parser.HTTPRequestParser.parse_header",
+"arguments": "(<waitress.parser.HTTPRequestParser object>, b'GET /foobar HTTP/8.4\\r\\ncontent-length: -10\\r\\n')",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "waitress.parser.HTTPRequestParser.parse_header",
+"arguments": "(<waitress.parser.HTTPRequestParser object>, b'GET /foobar HT:TP/8.4\\r\\ncontent-length: -10\\r\\n')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "waitress.parser.HTTPRequestParser.parse_header",
+"arguments": "(<waitress.parser.HTTPRequestParser object>, b'GET /foogarbage in chunked encoding input_TTP/8.4\\r\\ncontent-length: +10\\r\\n')",
+"length": 125,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "waitress.parser.HTTPRequestParser.parse_header",
+"arguments": "(<waitress.parser.HTTPRequestParser object>, b'GET /foobar HTTP/8.4\\r\\ncontent-length: -10\\r\\n')",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "waitress.parser.HTTPRequestParser.parse_header",
+"arguments": "(<waitress.parser.HTTPRequestParser object>, b'GET /foobar HTTP/8.4\\r\\ncontent-length: -10\\r\\n')",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "waitress.parser.HTTPRequestParser.parse_header",
+"arguments": "(<waitress.parser.HTTPRequestParser object>, b'Invalid chunk extensionGET /foobar HTTP/8.4\\r\\ncontent-length: -10\\r\\n')",
+"length": 119,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "waitress.parser.HTTPRequestParser.parse_header",
+"arguments": "(<waitress.parser.HTTPRequestParser object>, b'GET /foobar HTTP/8.4\\r\\ncontent-length: +10\\r\\n')",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "waitress.parser.HTTPRequestParser.parse_header",
+"arguments": "(<waitress.parser.HTTPRequestParser object>, b'GET /foobar HTTP/8.4\\r\\ncontent-length: +10\\r\\n')",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "waitress.parser.HTTPRequestParser.parse_header",
+"arguments": "(<waitress.parser.HTTPRequestParser object>, b'GET /foobar HTTP/8.4\\r\\ncontent-length: -10\\r\\n')",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "waitress.parser.HTTPRequestParser.parse_header",
+"arguments": "(<waitress.parser.HTTPRequestParser object>, b'GET /foobar HTTP/8.4\\r\\ncontent-length: +10\\r\\n')",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "waitress.parser.HTTPRequestParser.parse_header",
+"arguments": "(<waitress.parser.HTTPRequestParser object>, b'GET /foobar HTTP////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////8.4\\r\\ncontent-length: +10\\r\\n')",
+"length": 395,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "waitress.parser.HTTPRequestParser.parse_header",
+"arguments": "(<waitress.parser.HTTPRequestParser object>, b'GET /foobar HTTP/8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8./8.4\\r\\ncontent-length: +10\\r\\n')",
+"length": 993,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "waitress.parser.HTTPRequestParser.parse_header",
+"arguments": "(<waitress.parser.HTTPRequestParser object>, b\"'GET /foobar HTTP/8.4\\r\\ncontent-length: +10\\r\\n\")",
+"length": 97,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "waitress.parser.HTTPRequestParser.parse_header",
+"arguments": "(<waitress.parser.HTTPRequestParser object>, b'GET \\t/foobar HTTP/8.4\\r\\ncontent-length: +10\\r\\n')",
+"length": 98,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "waitress.parser.HTTPRequestParser.parse_header",
+"arguments": "(<waitress.parser.HTTPRequestParser object>, b'[\\t !#-[\\\\]-~GET /foobar HTTP/8.4\\r\\ncontent-length: +10\\r\\n')",
+"length": 109,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "waitress.parser.HTTPRequestParser.parse_header",
+"arguments": "(<waitress.parser.HTTPRequestParser object>, b'GET /foobar HTTP/8.4\\r\\ncontent-length: +10\\r\\n')",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "waitress.parser.HTTPRequestParser.parse_header",
+"arguments": "(<waitress.parser.HTTPRequestParser object>, b'GET /foobar HTT\\r\\ncontent-length: -10\\r\\n')",
+"length": 91,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "waitress.parser.HTTPRequestParser.parse_header",
+"arguments": "(<waitress.parser.HTTPRequestParser object>, b'GET / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / /foobar HTTP/8.4\\r\\ncontent-length: +10\\r\\n')",
+"length": 694,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "waitress.parser.HTTPRequestParser.parse_header",
+"arguments": "(<waitress.parser.HTTPRequestParser object>, b'GET /foobar HTTP/8.4\\r\\ncontent-length: +10\\r\\n')",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "waitress.parser.HTTPRequestParser.parse_header",
+"arguments": "(<waitress.parser.HTTPRequestParser object>, b'GET /foobar HTTP/8.4\\r\\ncontent-length: -10\\r\\n')",
+"length": 96,
+"origin": "carved",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "waitress.parser.HTTPRequestParser.parse_header",
+"arguments": "(<waitress.parser.HTTPRequestParser object>, b'GET /foobar HTTP/8.4\\r\\ncontent-length: -10\\r\\n')",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "waitress.parser.HTTPRequestParser.parse_header",
+"arguments": "(<waitress.parser.HTTPRequestParser object>, b'GET /foobar HTTP/8.4\\r\\ncontent-length: +10\\r\\n')",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "waitress.parser.HTTPRequestParser.parse_header",
+"arguments": "(<waitress.parser.HTTPRequestParser object>, b'GET[\\t !#-[\\\\]-~ 0x04obar HTTP/8.4\\r\\ncontent-length: +10\\r\\n')",
+"length": 110,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "waitress.parser.HTTPRequestParser.parse_header",
+"arguments": "(<waitress.parser.HTTPRequestParser object>, b'GET /foobaar HTTP/8.4\\r\\ncontent-length: +10\\r\\n')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "waitress.parser.HTTPRequestParser.parse_header",
+"arguments": "(<waitress.parser.HTTPRequestParser object>, b'GET /foobar HTTP/8\\r\\ncontent-length: +10\\r\\n')",
+"length": 94,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "waitress.parser.HTTPRequestParser.parse_header",
+"arguments": "(<waitress.parser.HTTPRequestParser object>, b'GET /foobar HTTP/8.4\\r\\ncontent-length: -10\\r\\n')",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "waitress.parser.HTTPRequestParser.parse_header",
+"arguments": "(<waitress.parser.HTTPRequestParser object>, b'GET /\"(?:(?:foobar HTTP/8.4\\r\\ncontent-length: +10\\r\\n')",
+"length": 103,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "waitress.parser.HTTPRequestParser.parse_header",
+"arguments": "(<waitress.parser.HTTPRequestParser object>, b'..\\\\GET /foobar HTTP/8.4\\r\\ncontent-length: +10\\r\\n')",
+"length": 100,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "waitress.parser.HTTPRequestParser.parse_header",
+"arguments": "(<waitress.parser.HTTPRequestParser object>, b'get \\x00BAR http/8.4\\r\\nCONTENT-LENGTH: -10\\r\\n')",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "waitress.parser.HTTPRequestParser.parse_header",
+"arguments": "(<waitress.parser.HTTPRequestParser object>, b'GET /foobar HTTP/8.4\\r\\ncontent-length: -10\\r\\n')",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "waitress.parser.HTTPRequestParser.parse_header",
+"arguments": "(<waitress.parser.HTTPRequestParser object>, b'GET /foobar HTTP/8.4\\r\\ncontent-length: +10\\r\\n')",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "waitress.parser.HTTPRequestParser.parse_header",
+"arguments": "(<waitress.parser.HTTPRequestParser object>, b'GET /foobar HTTP/8.4\\r\\ncontent-length: -10\\r\\n')",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "waitress.parser.HTTPRequestParser.parse_header",
+"arguments": "(<waitress.parser.HTTPRequestParser object>, b'GET /foobar HTTP/8.4\\r\\ncontent-length: -10\\r\\n')",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "waitress.parser.HTTPRequestParser.parse_header",
+"arguments": "(<waitress.parser.HTTPRequestParser object>, b'GET /foobar HT`)|(?:P/8.4\\r\\ncontent-length: -10\\r\\n')",
+"length": 101,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "waitress.parser.HTTPRequestParser.parse_header",
+"arguments": "(<waitress.parser.HTTPRequestParser object>, b'GET /foobarHTTP/8.4\\r\\ncontent-length: -10\\r\\n')",
+"length": 95,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "waitress.parser.HTTPRequestParser.parse_header",
+"arguments": "(<waitress.parser.HTTPRequestParser object>, b'GET /foobar HTTP/8.4\\r\\ncontent-length: +10')",
+"length": 92,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "waitress.parser.HTTPRequestParser.parse_header",
+"arguments": "(<waitress.parser.HTTPRequestParser object>, b'GET /foobar HTTP/8.4\\r\\ncontent-length: +10\\r\\n')",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "waitress.parser.HTTPRequestParser.parse_header",
+"arguments": "(<waitress.parser.HTTPRequestParser object>, b'GET /foobar HTTP/8.4\\r\\ncontent-length: +10\\r\\n')",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "waitress.parser.HTTPRequestParser.parse_header",
+"arguments": "(<waitress.parser.HTTPRequestParser object>, b'GET /foobar/P/8.4\\r\\ncontent-length: -10\\r\\n')",
+"length": 93,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "waitress.parser.HTTPRequestParser.parse_header",
+"arguments": "(<waitress.parser.HTTPRequestParser object>, b'GET /foobar HTTP/8.4\\r\\ncontent-length: +10\\r\\n')",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "waitress.parser.HTTPRequestParser.parse_header",
+"arguments": "(<waitress.parser.HTTPRequestParser object>, b'GET /foobar HTTP/8.4\\r\\ncontent-length: -10\\r\\n')",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "waitress.parser.HTTPRequestParser.parse_header",
+"arguments": "(<waitress.parser.HTTPRequestParser object>, b'get /FOOBAR http/8.4\\r\\nCONTENT-LENGTH: -10\\r\\n')",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "waitress.parser.HTTPRequestParser.parse_header",
+"arguments": "(<waitress.parser.HTTPRequestParser object>, b'GET /foobar HTTP/8.4\\r\\ncontent-length: -10\\r\\n')",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "waitress.parser.HTTPRequestParser.parse_header",
+"arguments": "(<waitress.parser.HTTPRequestParser object>, b')|(?:get /FOOBAR http/8.4\\r\\nCONTENT-LENGTH: -10\\r\\n')",
+"length": 101,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "waitress.parser.HTTPRequestParser.parse_header",
+"arguments": "(<waitress.parser.HTTPRequestParser object>, b'GET /foobar HTTP/8.4\\r\\ncontent-length: -10\\r\\n')",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "waitress.parser.HTTPRequestParser.parse_header",
+"arguments": "(<waitress.parser.HTTPRequestParser object>, b'GET /foobar HTTP/8.4\\r\\ncontent-length: +10\\r\\n')",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "waitress.parser.HTTPRequestParser.parse_header",
+"arguments": "(<waitress.parser.HTTPRequestParser object>, b'GET /foobar HTTP/8x04.4\\r\\ncontent-length: +10\\r\\n')",
+"length": 99,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "waitress.parser.HTTPRequestParser.parse_header",
+"arguments": "(<waitress.parser.HTTPRequestParser object>, b'GET /foob\\x00 HTTP/8.4\\r\\ncontent-length: -10\\r\\n')",
+"length": 98,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "waitress.parser.HTTPRequestParser.parse_header",
+"arguments": "(<waitress.parser.HTTPRequestParser object>, b'GET /foobar HTTP/8.4\\r\\ncontent-length: +10\\r\\n')",
+"length": 96,
+"origin": "carved",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "waitress.parser.HTTPRequestParser.parse_header",
+"arguments": "(<waitress.parser.HTTPRequestParser object>, b'GET /foobar r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r  r r r r r r r r r r r r r r r r r r r r r r r r r HTTP/8.4\\r\\ncontent-length: -10\\r\\n')",
+"length": 1593,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "waitress.parser.HTTPRequestParser.parse_header",
+"arguments": "(<waitress.parser.HTTPRequestParser object>, b'GET /foobar HTTP/8.4\\r\\ncontent-length: +10\\r\\n')",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "waitress.parser.HTTPRequestParser.parse_header",
+"arguments": "(<waitress.parser.HTTPRequestParser object>, b'GET /foobar HTTP#/8.4\\r\\ncontent-length: -10\\r\\n')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "waitress.parser.HTTPRequestParser.parse_header",
+"arguments": "(<waitress.parser.HTTPRequestParser object>, b'+04GET /foobar HTTP/8.4\\r\\ncontent-length: +10\\r\\n')",
+"length": 99,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "waitress.parser.HTTPRequestParser.parse_header",
+"arguments": "(<waitress.parser.HTTPRequestParser object>, b'\\x00GET /foobar HTTP/8.4\\r\\ncontent-length: +10\\r\\n')",
+"length": 100,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "waitress.parser.HTTPRequestParser.parse_header",
+"arguments": "(<waitress.parser.HTTPRequestParser object>, b'GET /foobTP/8.4\\r\\ncontent-length: +10\\r\\n')",
+"length": 91,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "waitress.parser.HTTPRequestParser.parse_header",
+"arguments": "(<waitress.parser.HTTPRequestParser object>, b'get /FOOBAR http/8.4\\r\\nCONTENT-LENGTH: -10\\r\\n')",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "waitress.parser.HTTPRequestParser.parse_header",
+"arguments": "(<waitress.parser.HTTPRequestParser object>, b'GET /foobar HTTP/8.4\\r\\ncontent-length: +10\\r\\n')",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "waitress.parser.HTTPRequestParser.parse_header",
+"arguments": "(<waitress.parser.HTTPRequestParser object>, b'GET /foobar HTT`P/8.4\\r\\ncontent-length: -10\\r\\n')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "waitress.parser.HTTPRequestParser.parse_header",
+"arguments": "(<waitress.parser.HTTPRequestParser object>, b'GET /foobar HTTP/8.4\\r\\ncontent-length: -10\\r\\n')",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "waitress.parser.HTTPRequestParser.parse_header",
+"arguments": "(<waitress.parser.HTTPRequestParser object>, b\"GET /foobar HTT+$'/8.4\\r\\ncontent-length: +10\\r\\n\")",
+"length": 98,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "waitress.parser.HTTPRequestParser.parse_header",
+"arguments": "(<waitress.parser.HTTPRequestParser object>, b'GET /foobar HTTP/8.4\\r\\ncontent-length: +10\\r\\n')",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "waitress.parser.HTTPRequestParser.parse_header",
+"arguments": "(<waitress.parser.HTTPRequestParser object>, b'GET / HTTP/1.0\\r\\nContent-Length: +045\\r\\n\\r\\n')",
+"length": 95,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "waitress.parser.HTTPRequestParser.parse_header",
+"arguments": "(<waitress.parser.HTTPRequestParser object>, b'GET /foobar HTTP/8.4\\r\\ncontent-length: -10\\r\\n')",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+}
+]
+}

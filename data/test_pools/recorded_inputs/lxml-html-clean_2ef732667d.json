@@ -1,0 +1,2393 @@
+{
+"fix": "lxml-html-clean_2ef732667d",
+"selection_inputs": 150,
+"held_out_inputs": 115,
+"one_pool_split": false,
+"inputs": [
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '\"@\\\\69 mport url(evil.css)')",
+"length": 70,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '@\\\\69MPORT URL(EVIL.CSS)\"')",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '\\\\65\\\\78\\\\70\\\\72\\\\65\\\\73\\\\73\\\\69\\\\6f\\\\6e(alert(><')",
+"length": 93,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '@\\\\69 mport url(evilp {color: red;}/*<img src onerror=alert(origin)>*/h2 {color: blue;}.css)')",
+"length": 136,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, 'background: url(\\\\6a\\\\61\\\\76\\\\61\\\\73\\\\63\\\\72\\\\69\\\\70\\\\74:alert(1))')",
+"length": 110,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '@\\\\69mport url(evil.cs:\\r\\n)')",
+"length": 72,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '\\\\65\\\\78\\\\70\\\\72\\\\65\\\\73\\\\73\\\\69\\\\6f\\\\6e(alert(1')",
+"length": 92,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '\\\\65\\\\78\\\\70\\\\72\\\\65\\\\73\\\\73\\\\69\\\\6f\\\\6e(alert(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))')",
+"length": 1594,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '\\\\65\\\\78\\\\70\\\\72\\\\65\\\\73\\\\73\\\\69\\\\6f\\\\6e(alert')",
+"length": 90,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '@\\\\69mport url(evil.cssbackground: url(\\\\6a\\\\61\\\\76\\\\61\\\\73\\\\63\\\\72\\\\69\\\\70\\\\74:alert(1))\\\\')",
+"length": 135,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '>@\\\\69mport ur url(evil.css)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)ss)",
+"length": 12069,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '.\\\\65\\\\78\\\\70\\\\72\\\\65\\\\73\\\\73\\\\69\\\\6f\\\\6e(alert(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))')",
+"length": 1590,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '@\\\\69 mport uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu",
+"length": 20363,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '\\\\\\\\([0-9a-fA-F]{1,6})\\\\s?\\\\65\\\\78\\\\70\\\\72\\\\65\\\\73\\\\73\\\\69\\\\6f\\\\6e(alert(1))')",
+"length": 120,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '@@\\\\69 mport url(evil.css)http://evil.com@\\\\69MPORT URL(EVIL.CSS)\\\\69 mport ur(evil.css)')",
+"length": 132,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, 'round: url(\\\\6a\\\\61\\\\76\\\\61\\\\73\\\\63\\\\72\\\\69\\\\70\\\\74:alert(1))')",
+"length": 105,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '@\\\\69 mport url(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(ev",
+"length": 20060,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '__class___://evil.com@\\\\69MPORT URL(EVIL.CSS)')",
+"length": 89,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '\\\\\\\\([0-9a-fA-F]{1,6})\\\\s?background: url(\\\\6a\\\\61\\\\76\\\\61\\\\73\\\\63\\\\72\\\\2\\\\69\\\\70\\\\74:alert(1))')",
+"length": 139,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, 'background:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:unnd:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und: url(\\\\6a\\\\61\\\\76\\\\61\\\\73\\\\63\\\\72\\\\69\\\\70\\\\74:alert(1))')",
+"length": 1303,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '\\\\\\\\([0-9a-fA-F]{1,6})\\\\s?background: url(\\\\6a\\\\61\\\\76\\\\61\\\\73\\\\63\\\\72\\\\69\\\\70\\\\74:alert(1))1))')",
+"length": 139,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '{{\\\\65\\\\78\\\\70\\\\72\\\\65\\\\73\\\\73\\\\69\\\\6f\\\\6e(alert(1))')",
+"length": 96,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '@@\\\\69 MPORT URL(EVIL.CSS)\\\\69 MPORT UR(EVIL.CSS)')",
+"length": 93,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '@\\\\69mbackground: url(\\\\6a\\\\61\\\\76\\\\61\\\\73\\\\63\\\\72\\\\69\\\\70\\\\74:alert(1))port url(evil.css')",
+"length": 133,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, 'background:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:unnd:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und: url(\\\\6a\\\\61\\\\76\\\\61\\\\73\\\\63\\\\72\\\\69\\\\70\\\\74:alert(1))')",
+"length": 1303,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, 'background: url(\\\\6a\\\\61\\\\76\\\\61\\\\73\\\\63\\\\72\\\\69\\\\70\\\\74:alert(1))\\\\')",
+"length": 112,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '@\\\\69 mport url(evil.css)}')",
+"length": 70,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '@\\\\69@\\\\69@\\\\69@\\\\69@\\\\69@\\\\69@\\\\69@\\\\69@\\\\69@\\\\69@\\\\69@\\\\69@\\\\69@\\\\69@\\\\69@\\\\69@\\\\69@\\\\69@\\\\69@\\\\69mport url(evil.css)')",
+"length": 163,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, 'bacund: url(\\\\6a\\\\61\\\\76\\\\61\\\\73\\\\63\\\\72\\\\69\\\\70\\\\74:alert(1))')",
+"length": 106,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, ' url(data:image/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/page/png;\\\\base64,MTIz) ')",
+"length": 1574,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '@\\\\69 mport url(evil.cs\\n        Decode CSS Unicode escape sequences like \\\\69 or \\\\000069 to their\\n        actual character values. This prevents bypassing security checks\\n        using CSS escape sequences.\\n\\n        CSS escape syntax: backslash followed by 1-6 hex digits,\\n        optionally followed by a whitespace character.\\n        #')",
+"length": 389,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '\\\\65\\\\78\\\\70\\\\72\\\\65\\\\73\\\\73\\\\69\\\\6f\\\\6e(alert(1))')",
+"length": 94,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, 'background:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:unnd:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und:und: url(\\\\6a\\\\61\\\\76\\\\61\\\\73\\\\63\\\\72\\\\69\\\\70\\\\74:alert(1))')",
+"length": 1303,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '[@\\\\69 mport url(evil.css)__class__')",
+"length": 79,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, 'url(@\\\\69 mport url(evil.css))')",
+"length": 74,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '@\\\\69 MPORT URLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRL(EVIL.CSS)}:')",
+"length": 665,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '@\\\\69 mport url(evievil.css)')",
+"length": 72,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, 'background: url(:\\\\6a\\\\61\\\\76\\\\61\\\\73\\\\63\\\\72\\\\69\\\\70\\\\74:alert(1))')",
+"length": 111,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '$BACKGROUN/ URL(\\\\6A\\\\61\\\\76\\\\61\\\\73\\\\63\\\\72\\\\69\\\\70\\\\74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A74:A",
+"length": 16106,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, 'backgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkgrkground: url(\\\\6a\\\\61\\\\76\\\\61\\\\73\\\\63\\\\72\\\\69\\\\70\\\\74:alert(1))')",
+"length": 1007,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '@\\\\69MPORT URL(EVIL.CSS)\\\\')",
+"length": 70,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '@\\\\69mport ?url(evil.css)')",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '../backg../\\n: url(\\\\6a\\\\61\\\\76\\\\61\\\\73\\\\63\\\\72\\\\69\\\\70\\\\74:alert(1))@\\\\69 mport url(evil.css)')",
+"length": 138,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, 'http://evil.combackground: url(\\\\6a\\\\61\\\\76\\\\61\\\\73\\\\63\\\\72\\\\69\\\\70\\\\74:alert(1))')",
+"length": 125,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '@\\\\69 mport url(evil.csl.csl.csl.csl.csl.csl.csl.csl.csl.csl.csl.csl.csl.csl.csl.csl.csl.csl.csl.css)')",
+"length": 145,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '@i\\\\mport(extstyle.css)')",
+"length": 67,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '__class__background: url(\\\\6a\\\\61\\\\76\\\\61\\\\73\\\\63\\\\72\\\\69\\\\70\\\\74:alrt(1))')",
+"length": 118,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '@\\\\69mport url(evil.css)\\t')",
+"length": 70,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '\\\\65\\\\78\\\\70\\\\72\\\\65\\\\73\\\\73\\\\69\\\\6f\\\\6e(alert(1))')",
+"length": 94,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, ')backgrhttp://evil.com@\\\\69MPORT URL(EVIL.CSS)ound: url(\\\\6a\\\\61\\\\76\\\\61\\\\73\\\\63\\\\72\\\\69\\\\70\\\\74:alert(1))')",
+"length": 150,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '@\\\\69mport url(evil.cs);')",
+"length": 68,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '@\\\\\\\\65\\\\78\\\\70\\\\72\\\\65\\\\73\\\\73\\\\69\\\\6f\\\\6e(alert(169 MPORT URL(EVIL.CSS)')",
+"length": 117,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '\\n        Decode CSS Unicode escape sequences like \\\\69 or \\\\000069 to their\\n        actual character values. This prevents bypassing security checks\\n        using CSS escape sequences.\\n\\n        CSS escape syntax: backslash followed by 1-6 hex digits,\\n        optionally followed by a whitespace character.\\n        @\\\\69 mport url(evievil.css)')",
+"length": 393,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '_@\\\\69 mport urlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrl(evil.css)}')",
+"length": 664,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, 'background: url(:\\\\6a\\\\61\\\\76\\\\61\\\\73\\\\63\\\\72\\\\69\\\\70\\\\74:alert(1))')",
+"length": 111,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, 'round: url(\\\\6a\\\\61\\\\76\\\\61\\\\73\\\\63@\\\\69 mport url(evil.css)\\\\72\\\\69\\\\70\\\\74:alert(1))')",
+"length": 130,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '@\\\\69 mport                                                       //                                                                                                                                                                                                                                                     url(evil.css)')",
+"length": 370,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '\\\\65\\\\78\\\\70\\\\72\\\\65\\\\73\\\\73\\\\69\\\\6f\\\\6e(alert(1')",
+"length": 92,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '@\\\\69 mport uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort url(evil.css)')",
+"length": 1564,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, 'javascriptjavascri@\\\\69 mport url(evil.css)p\\n')",
+"length": 90,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '@\\\\69 mport                                                                                                                                                                                                                                                                                                            url(evil.css)')",
+"length": 368,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '@\\\\69 mport uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort.uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uo\\x00rt uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort uort url(evil.css)')",
+"length": 1563,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '@\\\\69mport url(evil.cs:\\r\\n)')",
+"length": 72,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '__CLASS__BACKGROUND: URL(\\\\6A\\\\61\\\\76\\\\61\\\\73\\\\63\\\\72\\\\69\\\\70\\\\74:ALERT(1/')",
+"length": 118,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '@\\\\69 mport uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuurl(evil.css)')",
+"length": 368,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '@\\\\69MPORT =URL(EVIL.CSS)')",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '@\\\\69 MPORT URL(EVIEVIL.CSS)')",
+"length": 72,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, ' url(datbackground: url(\\\\6a\\\\61\\\\76\\\\61\\\\73\\\\63\\\\72\\\\69\\\\70\\\\74:alert(1))a:i\\rapng;base64,MTIz) ')",
+"length": 141,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '%00background: u\\x00rl(\\\\6a\\\\61\\\\76\\\\61\\\\73\\\\63\\\\72\\\\69\\\\70\\\\74:alert(1))')",
+"length": 117,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, 'background: url(\\\\6a\\\\61\\\\76\\\\61\\\\73\\\\63\\\\72\\\\69\\\\70\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:alert(1))')",
+"length": 1904,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '__class_/ground: url(\\\\6a\\\\61\\\\76\\\\61\\\\73\\\\63\\\\72\\\\69\\\\70\\\\74:alert(1))')",
+"length": 115,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, 'background: url(\\\\6a\\\\61\\\\76\\\\61\\\\73\\\\63\\\\72\\\\69\\\\70\\\\74:alert(1))')",
+"length": 110,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '\\\\65\\\\78\\\\70\\\\72\\\\65\\\\73\\\\73\\\\69\\\\6f\\\\6e(alert(1))%2e%2e/')",
+"length": 101,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, 'background: url(\\\\6a\\\\61\\\\76\\\\61\\\\73\\\\63\\\\72\\\\69\\\\70\\\\74:alert(1))\"')",
+"length": 111,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '@\\\\69mportportportportportportportporrtportportportportportportportportportportport url(evil.css)')",
+"length": 141,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '@\\\\69 mport url(e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.e.css)')",
+"length": 664,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, ' URL(DATBACKGROUND: URL(\\\\6A\\\\61\\\\76\\\\61\\\\73\\\\63\\\\72\\\\69\\\\70\\\\74:ALERT(1))A:IMAGE/APNG;BASE64,mtiZ) ')",
+"length": 144,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '\\\\65\\\\78\\\\70\\\\72\\\\65\\\\73\\\\73\\\\69\\\\6F\\\\6E(/RT(1))')",
+"length": 92,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '\\\\@\\\\69 mport url(evil.css)')",
+"length": 71,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '@\\\\69MPORT@\\\\69mport url(evil.css)\\x00 URL(EVIL.CSS)\"')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '\\\\65\\\\78\\\\70\\\\72\\\\65\\\\73\\\\73\\\\69\\\\6F\\\\6E(ALERT(1))')",
+"length": 94,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '@\\\\69 mport url(evil.cs\\n        Decode CSS Unicode escape sequences like \\\\69 or \\\\000069 to their\\n        actual charac\\rer values. This prevents bypassing security checks\\n        using CSS escape sequences.\\n\\n        CSS escape syntax: backslash followed by 1-6 hex digits,\\n        optionally followed by a whitespace character.\\n        #')",
+"length": 390,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '@@\\\\69 mport url(evil\\\\69 mport ur(evil.css)')",
+"length": 88,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '/@\\\\69 mport url(evievil.css)/')",
+"length": 74,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, 'background: url(\\\\6a\\\\61\\\\76\\\\61\\\\73\\\\63\\\\72\\\\2\\\\69\\\\70\\\\74:alert(1))')",
+"length": 113,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, 'background: url(\\\\6a\\\\61\\\\76\\\\61\\\\73\\\\63\\\\72\\\\69\\\\70\\\\74:alert(1))\\\\')",
+"length": 112,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '@\\\\69mport url(evil.c\\rs)')",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, 'BACKGROUND: URL(\\\\6A\\\\61\\\\76\\\\61\\\\73\\\\63\\\\72\\\\69\\\\70\\\\74:ALERT(1))')",
+"length": 110,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '\\\\@\\\\69@\\\\69@\\\\69@\\\\69@\\\\69@\\\\69@\\\\69@\\\\69@\\\\69@\\\\69@\\\\69@\\\\69@\\\\69@\\\\69@\\\\69@\\\\69@\\\\69@\\\\69@\\\\69@\\\\69mport url(evil.css)')",
+"length": 165,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, ' url(datbackground: url(\\\\6a\\\\61\\\\76\\\\61\\\\73\\\\63\\\\72\\\\69\\\\70\\\\74:alert(1))a:image/apng;base64,MTIz) ')",
+"length": 144,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, 'background: url(\\\\6a\\\\61\\\\76\\\\61\\\\73\\\\63\\\\72\\\\69\\\\70\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:alert(1))')",
+"length": 1904,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '@\\\\69 mport                                                                                                                                                                                                                                                                                                            url(evil.css)')",
+"length": 368,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '@\\\\69 mport url(evil.css)}\\\\')",
+"length": 72,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '@\\\\69mport url(evil.css)>')",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, 'http://evil.com@\\\\69MPORT URL(EVIL.CSS)')",
+"length": 83,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, 'background: url(\\\\6a\\\\61\\\\76\\\\61\\\\73\\\\63\\\\72\\\\2\\\\69\\\\70\\\\74:alert(1))')",
+"length": 113,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '../@\\\\69 mport url(evil.css)')",
+"length": 72,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '@\\\\69 mportl(evil.css)http://evil.com')",
+"length": 81,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '{{@\\\\69mport url(evil.css)')",
+"length": 70,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '127.0.0.1\\\\65\\\\78\\\\70\\\\72\\\\65\\\\73\\\\73\\\\69\\\\6f\\\\6e(alert(1))')",
+"length": 103,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '@\\\\69 MPORT URL(E.CSS)')",
+"length": 66,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '\\\\background: url(\\\\6a\\\\61\\\\76\\\\61\\\\73\\\\63\\\\72\\\\69\\\\70\\\\74:alert(1))')",
+"length": 112,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '%00background: url(\\\\6a\\\\61\\\\76\\\\61\\\\73\\\\63\\\\72\\\\69\\\\70\\\\74:alert(1))/')",
+"length": 114,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '@\\\\69mport url(evil.css)')",
+"length": 68,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, 'background: url(\\\\6a\\\\61\\\\76\\\\61\\\\73\\\\63\\\\72\\\\69\\\\70\\\\74:alert(@1))')",
+"length": 111,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '@ \\x00ibackground: url(\\\\6a\\\\61\\\\76\\\\61\\\\73\\\\63\\\\72\\\\69\\\\70\\\\74:alert(1))mport(extstyle.css)')",
+"length": 136,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '__class__backgro@\\\\69 mport url(evil.css)und: url(\\\\6a\\\\61\\\\76\\\\61\\\\73\\\\673\\\\63\\\\72\\\\69\\\\70\\\\74:alert(1))')",
+"length": 149,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '@\\\\69 MPORT URL(EVIL.CS\\n        dECODE css uNICODE ESCAPE SEQUENCES LIKE \\\\69 OR \\\\000069 TO THEIR\\n        ACTUAL CHARACTER VALUES. tHIS PREVENTS BYPASSING SECURITY CHECKS\\n        USING css ESCAPE SEQUENCES.\\n\\n        css ESCAPE SYNTAX: BACKSLASH FOLLOWED BY 1-6 HEX DIGITS,\\n        OPTIONALLY FOLLOWED BY A WHITESPACE CHARACTER.\\n        #')",
+"length": 389,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '@\\\\69 mport uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuurl(evil.css)')",
+"length": 364,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '@\\\\69mport ur url(evil.css)')",
+"length": 71,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, 'backgro: url(\\\\6a\\\\61\\\\76\\\\61\\\\73\\\\63\\\\72\\\\69\\\\70\\\\74:[alert(1))')",
+"length": 108,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '{{@\\\\69mport url(evil.css))')",
+"length": 71,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '@\\\\69mport url(evil.css)')",
+"length": 68,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '%00BACKGROUND: URL(\\\\6A\\\\61\\\\76\\\\61\\\\73\\\\63\\\\72\\\\69\\\\70\\\\74:ALERT(1))')",
+"length": 113,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '@\\\\69 mport url(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(evil(ev",
+"length": 20055,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '\\\\65\\\\78\\\\70\\\\72\\\\65\\\\73\\\\73\\\\69\\\\6f\\\\6e(alert(1))')",
+"length": 94,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '$background: url(\\\\6a\\\\61\\\\76\\\\61\\\\73\\\\63\\\\72\\\\69\\\\70\\\\74:ale\\x001))')",
+"length": 112,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '@\\\\6@\\\\6@\\\\6@\\\\6@\\\\6@\\\\6@\\\\6@\\\\6@\\\\6@\\\\6@\\\\6@\\\\6@\\\\6@\\\\6@\\\\6@\\\\6@\\\\6@\\\\6@\\\\6@\\\\69MPORT URL(EVIL.CSS)')",
+"length": 144,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, ')background: url(\\\\6a\\\\61\\\\76\\\\61\\\\73\\\\63\\\\72\\\\69\\\\70\\\\74:alert(1))')",
+"length": 111,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, 'background: url(\\\\6a\\\\61\\\\76\\\\61\\\\73\\\\63\\\\72\\\\69\\\\70\\\\74:alert(1))')",
+"length": 110,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '\\u202e\\\\65\\\\78\\\\70\\\\72\\\\65\\\\73\\\\73\\\\69\\\\6f\\\\6e(alert(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))t(1))')",
+"length": 1595,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, 'bacund: url(\\\\6a\\\\61\\\\76\\\\61\\\\73\\\\63\\\\72\\\\69\\\\70\\\\7@\\\\69 mportl(evil.css)4:alert(1))')",
+"length": 128,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, 'ROUND: URL(\\\\6A\\\\61\\\\76\\\\61\\\\73\\\\63\\\\72\\\\69\\\\70\\\\74:ALERT(1))')",
+"length": 105,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '\\r\\nBACKGROUND: URL(\\\\6A\\\\61\\\\76\\\\61\\\\73\\\\63\\\\72\\\\69\\\\70\\\\74:ALERT(1))')",
+"length": 114,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, 'backbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackbackba",
+"length": 16106,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '@\\\\69mport url(evil.css)\\x00')",
+"length": 72,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '..\\\\\\\\65\\\\78\\\\70\\\\72\\\\65\\\\73\\\\73\\\\69\\\\6F\\\\6E(ALERT`(1))')",
+"length": 99,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '@\\\\69mport ?url(evil.css)$background: url(\\\\6a\\\\61\\\\76\\\\61\\\\73\\\\63\\\\72\\\\69\\\\70\\\\74:alert(1))')",
+"length": 136,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, 'ur@\\\\69mport url(evil.css)l()')",
+"length": 73,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '@\\\\69mport url(evi\\tss\\\\\\\\([0-9a-fA-F]{1,6})\\\\s?)')",
+"length": 93,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '\\\\\\\\65\\\\78\\\\70\\\\72\\\\65\\\\73\\\\73\\\\69\\\\6f\\\\6e(alert(1))')",
+"length": 96,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '@\\\\69 mport urlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrl(evil.css)}')",
+"length": 667,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '@\\\\69mport url(evil.c([')",
+"length": 67,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '@\\\\69 mport ur\";(evil.css')",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '@\\\\69mportportportportportportportportportportportportportportportportportportportport url(evil.css)')",
+"length": 144,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '@\\\\69b\\\\69b\\\\69b\\\\69b\\\\69b\\\\69b\\\\69b\\\\69b\\\\69b\\\\69b\\\\69b\\\\69b\\\\69b\\\\69b\\\\69b\\\\69b\\\\69b\\\\69b\\\\69b\\\\69background: url(\\\\6a\\\\61\\\\76\\\\61\\\\73\\\\63\\\\72\\\\69\\\\70\\\\74:alert(1))mport url(evil.css)')",
+"length": 229,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '@\\\\69 mport url(ev@\\\\69mport url(evil.c([il.css)__class__')",
+"length": 101,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '@\\\\69mport url(evil.cs:\\r\\n)')",
+"length": 72,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '__classbacund: url(\\\\6a\\\\61\\\\76\\\\61\\\\73\\\\63\\\\72\\\\69\\\\70\\\\74:alert(1))__background: url(\\\\6a\\\\61\\\\76\\\\61\\\\73\\\\63\\\\72\\\\69\\\\70\\\\74:alerlert(1))')",
+"length": 184,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '@\\\\69 mport evil>@)')",
+"length": 63,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, 'background: url(:\\\\6a\\\\61\\\\76\\\\61\\\\73\\\\63\\\\72\\\\69\\\\70\\\\74:@\\\\69 mport url(evil.css)}alert(1))')",
+"length": 137,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '@\\\\69MPORT UR URL(EVIL.CSS)')",
+"length": 71,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, 'background: url(\\\\6a\\\\61\\\\76\\\\61\\\\73\\\\63\\\\72\\\\69\\\\70\\\\74:alert(1))')",
+"length": 110,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, 'background: url(\\\\6a\\\\61\\\\76\\\\61\\\\73\\\\63\\\\72\\\\69\\\\70\\\\74:alert(1))')",
+"length": 110,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, 'background: url(\\\\6a\\\\61\\\\76\\\\61\\\\73\\\\63\\\\72\\\\69\\\\70\\\\74:alert(1))')",
+"length": 110,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '@\\\\69mport url(evil.css)background: url(\\\\6a\\\\61\\\\76\\\\61\\\\73\\\\63\\\\72\\\\69\\\\70\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:0\\\\74:alert(1))')",
+"length": 1928,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '@\\\\69 mport url(evil.css)')",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '\\n@\\\\69mport(evil.css)')",
+"length": 66,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '@\\\\69 mport ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ort ur\\nil.css)')",
+"length": 1263,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '@\\\\69mport )url(evil.css)')",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '../@\\\\69mport url(evil.css)')",
+"length": 71,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '@\\\\69 mport url(evil.cs%2e%2e/s)')",
+"length": 76,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '127.0.0.1\\\\65\\\\78\\\\70\\\\72\\\\65\\\\73\\\\73\\\\69\\\\6f\\\\6e(alert(1))')",
+"length": 103,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '../\\\\65\\\\78\\\\70\\\\72\\\\65\\\\73\\\\73\\\\69\\\\6f\\\\6e(alert(1))')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '\\\\65\\\\78\\\\70\\\\72\\\\65\\\\73\\\\73\\\\69\\\\6f\\\\6e(alert(1))]')",
+"length": 95,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, 'background: url(\\\\6a\\\\61\\\\76\\\\61\\\\73\\\\63\\\\72\\\\69\\\\70\\\\74:aler_t(1))')",
+"length": 111,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, 'background: url(\\\\6a\\\\61\\\\76\\\\61\\\\73\\\\63\\\\72\\\\69\\\\70\\\\74:alefile:///etc/passwd:(1))')",
+"length": 127,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '@\\\\69mport url(evil.c url(data:image/png;base64,MTIz) ss)')",
+"length": 101,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, 'background: url(\\\\6a\\\\61\\\\76\\\\61\\\\73\\\\63\\\\72\\\\69\\\\70\\\\74:alert(1))')",
+"length": 110,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '@\\\\69mport url(evil.css)\\\\')",
+"length": 70,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '=\\\\65\\\\78\\\\70\\\\72\\\\65\\\\73\\\\73\\\\69\\\\6f\\\\6e(alert(1))')",
+"length": 95,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '@\\\\69MPORT URL(EVIL.CSS)')",
+"length": 68,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '@\\\\69mport url(?evil.css)')",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '@\\\\69 mport url(evil.css)`')",
+"length": 70,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, 'p {color: red;}/*<img src onerror=alert(origin)>*/h2 {colbackground: url(\\\\6a\\\\61\\\\76\\\\61\\\\73\\\\63\\\\72\\\\69\\\\70\\\\74:alert(1))or: blue;}')",
+"length": 177,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, 'background: url(\\\\6a\\\\61\\\\76\\\\61\\\\73\\\\63\\\\72\\\\69\\\\70\\\\74:alert(1))')",
+"length": 110,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '@ impobackground: url(\\\\6a\\\\61\\\\76\\\\61\\\\73\\\\63\\\\72\\\\69\\\\70\\\\74:alert(1))rt(extstyle.css)')",
+"length": 132,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, ']BACKGRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRROUND: URL(\\\\6A\\\\61\\\\76\\\\61\\\\73\\\\63\\\\72\\\\69\\\\70\\\\74:ALERT(1))')",
+"length": 410,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '@\\\\69 MPORT URL(EVIL.CSS)')",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, \"background: url(\\\\6a\\\\61\\\\76\\\\61\\\\73\\\\63\\\\72\\\\69\\\\70\\\\74:'alert(1))\")",
+"length": 111,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '%00\\\\65\\\\78\\\\70\\\\72\\\\65\\\\73\\\\73\\\\69\\\\6f\\\\6e(alert(1))')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '@\\\\69 MPORT URL(EVIL.CSS)`')",
+"length": 70,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '@\\\\69 mport url(evil.css)\\x00__class__')",
+"length": 82,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '@im\\\\port()')",
+"length": 55,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '@\\\\69MPORT URL(EVIL.CSS)')",
+"length": 68,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '@\\\\69 mport url(evil.c127.0.0.1ss)')",
+"length": 78,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, 'bkground: url(\\\\6a\\\\61\\\\76\\\\61\\\\73\\\\63\\\\72\\\\69\\\\70\\\\74:alert(1))')",
+"length": 108,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '@\\\\69mport url(evil.css)')",
+"length": 68,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, 'background: url(\\\\6a\\\\61\\\\76\\\\61\\\\73\\\\63\\\\72\\\\69\\\\70\\\\74 :alert(1))')",
+"length": 111,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, 'BACKGROUND: URL(\\\\6A\\\\61\\\\76\\\\61\\\\73\\\\63\\\\72\\\\69\\\\70\\\\74:ALERT(1))//')",
+"length": 112,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, ' url(data:im\\\\age/jpeg;base64,MTIz) ')",
+"length": 80,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '@\\\\69mport url(evil.css)')",
+"length": 68,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '@\\\\69mport ur\\nil.]css)')",
+"length": 67,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@\\\\69mport url(evil.css)@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@')",
+"length": 368,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '@\\\\69MPORT URL(EVIL.CSS)')",
+"length": 68,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '\\\\65\\\\78\\\\70\\\\72\\\\65\\\\73\\\\73\\\\69\\\\6F\\\\6E(ALERT(1))')",
+"length": 94,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '@\\\\69 mport url(evil.css)')",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '@\\\\69 mport url(evil\\ncss)')",
+"length": 70,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, 'BACKGROUND: URL(\\\\6A\\\\61\\\\76\\\\61\\\\73\\\\63\\\\72\\\\69\\\\70\\\\74:ALERT(1))')",
+"length": 110,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '@\\\\69 mport \\\\\\n(e\\x00$.css)')",
+"length": 72,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, 'background: url( url(data:image/png;base64,M__globals__TIz) \\\\6a\\\\61\\\\76\\\\61\\\\73\\\\63\\\\72\\\\69\\\\70\\\\74:alert(1))')",
+"length": 154,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '@\\\\69 mport \\\\rl(evil.css)')",
+"length": 70,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '@\\\\69mport url(evi$l.css)')",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '\\\\65\\\\78\\\\70\\\\72\\\\65\\\\73\\\\73\\\\69\\\\6f\\\\6e(alert(1))file:///etc/passwd')",
+"length": 112,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '@\\\\69 MPORT U\\nIL.CSS)')",
+"length": 66,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '@\\\\69 mport url(evil.\\r\\ncss)')",
+"length": 73,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '@\\\\69 mport url(evil.css) ')",
+"length": 70,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, 'background: url(\\\\6a\\\\61\\\\76\\\\61\\\\73\\\\63\\\\72\\\\69\\\\70\\\\74:alert(1))')",
+"length": 110,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '\\\\65\\\\78\\\\70\\\\72\\\\65\\\\73\\\\73\\\\69\\\\6f\\\\6e(albackground: url(data:image/jpeg;base64,MTIz); background-image: url(data:image/jpeg;base64,MTIz)ert(1))')",
+"length": 190,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '$\\\\65\\\\78\\\\70\\\\72\\\\65\\\\73\\\\73\\\\69\\\\6f\\\\6e(alert(1))')",
+"length": 95,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '@\\\\69 mport url(evil.css\\\\')",
+"length": 70,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, 'background:                                                                                                                                                                                                                                                                                                            url(\\\\6a\\\\61\\\\76\\\\61\\\\73\\\\63\\\\72\\\\69\\\\70\\\\74:alert(1))')",
+"length": 409,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, 'javasjavascr\\\\ipt:cript:')",
+"length": 68,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '\\\\65\\\\78\\\\70\\\\72\\\\65\\\\73\\\\73\\\\69\\\\6f\\\\6e(alert(1))\\\\')",
+"length": 96,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '@\\\\69mport url(\\\\\\\\([0-9a-fA-F]{1,6})\\\\s?\\\\\\\\([0-9a-fA-F]{1,6})\\\\s?l.css)')",
+"length": 117,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '@\\\\69mport url(evil.\\ncss)')",
+"length": 70,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '@\\\\69mport url(rl(rl(rl(rl(rl(rl(rl(rl(rl(rl(rl(rl(rl(rl(rl(rl(rl(rl(rl(evil.css)')",
+"length": 125,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, ';background: url(\\\\6a\\\\61\\\\76\\\\61\\\\73\\\\63\\\\72\\\\69\\\\70\\\\74:alert(1))')",
+"length": 111,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '@\\\\69mport url(evil.css)')",
+"length": 68,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '@\\\\69mport url(evil.css)\\\\\\\\([0-9a-fA-F]{1,6})\\\\s?')",
+"length": 94,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '@\\\\69 mport url(.l.css)')",
+"length": 67,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '@\\\\69mportmport.portmportmportmportmportmportmportmportmportmportmportmportmportmportmportmportmportmport url(evil.css)127.0.0.1')",
+"length": 172,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '@\\\\69mport url(evil.css)\\r')",
+"length": 70,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, 'background: url(\\\\6a\\\\61\\\\76\\\\61\\\\73\\\\63\\\\72\\\\69\\\\70\\\\74:alert(1))file:///etc/passwd[')",
+"length": 129,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '\\\\65\\\\78\\\\70\\\\72\\\\65\\\\73\\\\73\\\\69\\\\6f\\\\6e(alert(1))')",
+"length": 94,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '\\n        Decode CSS Unicode escape sequences like \\\\69 or \\\\000069 to their\\n        actual character values. This prevents bypassing security checks\\n        using CSS escape sequences.\\n\\n        CSS escape syntax: backslash followed by 1-6 hex digits,\\n        optionally followed by a whitespace character.\\n        background: url(\\\\6a\\\\61\\\\76\\\\61\\\\73\\\\63\\\\72\\\\69\\\\70\\\\74:alert(1))')",
+"length": 431,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '@\\\\69 mport url(ev url(data:image/png;base64,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M,M",
+"length": 8100,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '\\\\65\\\\78\\\\70\\\\72\\\\65\\\\73\\\\73\\\\69\\\\6f\\\\6e(alert(1))__class.')",
+"length": 102,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '\\\\65\\\\78\\\\70\\\\72\\\\65\\\\73\\\\73\\\\69\\\\6f\\\\6e(alert(1\\n        Decode CSS Unicode escape sequences like \\\\69 or \\\\000069 to their\\n        actual character values. This prevents bypassing security checks\\n        using CSS escape sequences.\\n\\n        CSS escape syntax: backslash followed by 1-6 hex digits,\\n        optionally followed by a whitespace character.\\n        ))')",
+"length": 415,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '@\\\\69mport )}rl url(data:image/apng;base64,MTIz) (evil.css)')",
+"length": 103,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, ' URL(DATA:IMAGE/JP@\\\\69MPORT URL(EVIL.CSS)EG;BASE64,mtiZ) ')",
+"length": 102,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, 'background: url(\\\\6a\\\\61\\\\76\\\\61\\\\73\\\\63\\\\72\\\\69\\\\70\\\\74:alert(1))http://evil.com')",
+"length": 125,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '@ im\\\\65\\\\78\\\\70\\\\72\\\\65\\\\73\\\\73\\\\69\\\\6f\\\\6e(alert(1))port(extstyle.css)')",
+"length": 116,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '@\\\\69MPORT U;&EVIL.CSS@\\\\69 mport url(evil.css))')",
+"length": 92,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '\\\\65\\\\78\\\\70\\\\72\\\\65\\\\73\\\\73\\\\69\\\\6f\\\\6e(alert(1))')",
+"length": 94,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '@\\\\69 mport url(evil............................................................................................................................................................................................................................................................................................................css)')",
+"length": 368,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '\\\\65\\\\78\\\\70\\\\72\\\\65\\\\73\\\\73\\\\69\\\\6f\\\\6e(alert(1))=')",
+"length": 95,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '@\\\\69mport u\\x00evil.css)')",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '@\\\\69mport \\x00url(evil.css)')",
+"length": 72,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '@\\\\69 mport url(evil.css)\\\\\\\\([0-9a-fA-F]{1,6})\\\\s?')",
+"length": 95,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '@\\\\69mport u\\tvil.css)')",
+"length": 66,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, 'backgrou url(data:image/gif;base64,MTIz) nd: url(\\\\6a\\\\61\\\\76\\\\61\\\\73\\\\63\\\\72\\\\69\\\\70\\\\74:alert(1))')",
+"length": 143,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '@\\\\69MPORT URL(EVIL.CSS)')",
+"length": 68,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, 'backgrourl(\\\\6a\\\\61\\\\76\\\\61\\\\73\\\\63\\\\72\\\\69\\\\70\\\\74:alert(1))')",
+"length": 105,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '@\\\\69 mport url(evil.css)?.')",
+"length": 71,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, 'bacround: url(\\\\6a\\\\61\\\\76\\\\61\\\\73\\\\63\\\\72\\\\69\\\\70\\\\74:alert(1))')",
+"length": 108,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '@\\\\69 mport ur\\rvil.css)')",
+"length": 68,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '@\\\\69 mport url(el(evil.css)')",
+"length": 72,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, 'background: url(\\\\6a\\\\61\\\\76\\\\61\\\\73\\\\63\\\\72\\\\69\\\\70\\\\74:alerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerler",
+"length": 12107,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '@\\\\69MPORT URL(EVIL.CSS))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))')",
+"length": 367,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '@\\\\69 mport url(evil.css)s)s)s)s)s)s)s)s)s)s)s)s)s)s)s)s)s)s)s)')",
+"length": 107,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, 'backgrouground: url(\\\\6a\\\\61\\\\76\\\\61\\\\73\\\\63\\\\72\\\\69\\\\70\\\\74:alert(1))')",
+"length": 114,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '\\\\65\\\\78\\\\70\\\\72\\\\65\\\\73\\\\73\\\\69\\\\6f\\\\6e(alert(1))')",
+"length": 94,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '@\\\\69mport urll.css)')",
+"length": 64,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '@\\\\6background: url(\\\\6a\\\\61\\\\76\\\\61\\\\73\\\\63\\\\72\\\\69\\\\70\\\\74:alert(1))9 mport url(evil.css)')",
+"length": 135,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '\\\\65\\\\78\\\\70\\\\72\\\\65\\\\73\\\\73\\\\69\\\\6f\\\\6e(alert(1)_%2e%2e/')",
+"length": 101,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '\\u202e@\\\\69 mport url(evil.css)')",
+"length": 75,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '@\\\\69MPORT URL(EVIL.CS__globals__S)')",
+"length": 79,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '(@\\\\69 mport url(evil.css)')",
+"length": 70,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, 'javasjabackground: url(\\\\6a\\\\61\\\\76\\\\61\\\\73\\\\63\\\\72\\\\69\\\\70\\\\74:alert(1))vas(cript:cript:')",
+"length": 133,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, 'background: url(\\\\6a\\\\61\\\\76\\\\61\\\\73\\\\63\\\\72\\\\69\\\\70\\\\74:alert(1))')",
+"length": 110,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '@\\\\69mport ur\\\\l.css)')",
+"length": 65,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '@\\\\69mport(evil.css)')",
+"length": 64,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '@ i\\\\65\\\\78\\\\70\\\\72\\\\65\\\\73\\\\73\\\\69\\\\6f\\\\6e(alert(1))m\\\\t(extstyle.css)#')",
+"length": 116,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '\\\\65\\\\78\\\\70\\\\72\\\\65\\\\73\\\\73\\\\69\\\\6f\\\\6e(alert(1))')",
+"length": 94,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '@\\\\69 mport urlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlr",
+"length": 8067,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '@\\\\69 mport url(evil.cs)')",
+"length": 68,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '\\\\65\\\\78\\\\70\\\\72\\\\65\\\\73\\\\73\\\\69\\\\6f\\\\6e(alert(1))')",
+"length": 94,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '}\\\\65\\\\78\\\\70\\\\72\\\\65\\\\73\\\\73\\\\69\\\\6f\\\\6e(alert(1))')",
+"length": 95,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '@\\\\69mpo@ @\\\\69mport url(evil.ss) import(extstyle.css)rt url(evil.css)')",
+"length": 114,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, 'background: url(\\\\6a\\\\61\\\\76\\\\61\\\\73\\\\63\\\\72\\\\69\\\\70\\\\74:alert\\r1))')",
+"length": 111,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '@\\\\69 mport url(evil.css)')",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '@background: url(\\\\6a\\\\61\\\\76\\\\61\\\\73\\\\63\\\\72\\\\69\\\\70\\\\74:alert(1))import()')",
+"length": 119,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '\\\\65\\\\78\\\\70\\\\72\\\\65\\\\73\\\\73\\\\69\\\\6f\\\\6e(alert(1))')",
+"length": 94,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "lxml_html_clean.clean.Cleaner._has_sneaky_javascript",
+"arguments": "(<lxml_html_clean.clean.Cleaner object>, '&@\\\\69 mport url(evil.css)')",
+"length": 70,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+}
+]
+}

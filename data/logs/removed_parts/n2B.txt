@@ -1,0 +1,12 @@
+## markdown-it-py fixes 2 {}
+markdown-it-py CVE-2023-26302 ok 30 k 1 {'witnesses': 46, 'orders': 1, 'runs_replay': 0, 'runs_suite': 1, 'audit': [0, 0, 0, 0], 'full_caught': 1, 'silent_distance': None} EC 1.0 silent [] weak silent 0 
+markdown-it-py CVE-2023-26303 no_witness_test 14 k 5 {'witnesses': 0} EC None silent [] weak silent 0 
+## setuptools fixes 4 {}
+setuptools CVE-2025-47273 no_changed_test 0 k 4 {} EC None silent [] weak silent 0 
+setuptools CVE-2022-40897 test_suite_unusable 5 k 1 {} EC None silent [] weak silent 0 
+setuptools CVE-2026-59890 ok 69 k 6 {'witnesses': 5, 'orders': 200, 'runs_replay': 2, 'runs_suite': 3, 'audit': [1, 0, 1, 0], 'full_caught': 1, 'silent_distance': None} EC 1.0 silent [] weak silent 0 
+setuptools CVE-2024-6345 shipped_test_does_not_show_flaw 9 k 11 {} EC None silent [] weak silent 0 
+## aiosmtpd fixes 2 {}
+aiosmtpd CVE-2024-34083 no_changed_test 0 k 1 {} EC None silent [] weak silent 0 
+aiosmtpd CVE-2024-27305 variants_unusable 969 k 5 {} EC None silent [] weak silent 0 
+## eml-parser fixes 1 {'no_python_source_change': 1, 'same_commit_as_other_cve': 2}

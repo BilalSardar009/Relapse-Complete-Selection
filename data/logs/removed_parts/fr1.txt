@@ -1,0 +1,43 @@
+## authlib fixes 14 {'same_commit_as_other_cve': 2}
+authlib CVE-2026-28802 record_no_witness k None None f2p None min None | one None None None | cov None None size None | RCS None size None | random None | pool None
+authlib CVE-2026-27962 record_no_witness k None None f2p None min None | one None None None | cov None None size None | RCS None size None | random None | pool None
+## pymdown-extensions fixes 4 {}
+pymdown-extensions CVE-2025-68142 record_no_witness k None None f2p None min None | one None None None | cov None None size None | RCS None size None | random None | pool None
+pymdown-extensions CVE-2026-67422 record_no_witness k None None f2p None min None | one None None None | cov None None size None | RCS None size None | random None | pool None
+## python-multipart fixes 3 {}
+python-multipart CVE-2024-24762 ok k 9 changed result f2p 150 min [[4, 5, 7, 8]] | one 0.86 0.82 122 | cov 0.87 0.82 size 1.99 | RCS 1.0 size 1 | random 0.86 | pool 1.0
+## pyjwt fixes 15 {'same_commit_as_other_cve': 1}
+pyjwt CVE-2026-102265 record_no_witness k None None f2p None min None | one None None None | cov None None size None | RCS None size None | random None | pool None
+pyjwt CVE-2026-102272 record_no_witness k None None f2p None min None | one None None None | cov None None size None | RCS None size None | random None | pool None
+## requests fixes 4 {'not_on_default_branch': 2}
+requests CVE-2026-25645 record_no_witness k None None f2p None min None | one None None None | cov None None size None | RCS None size None | random None | pool None
+## joserfc fixes 2 {'not_on_default_branch': 1}
+joserfc CVE-2025-65015 record_no_witness k None None f2p None min None | one None None None | cov None None size None | RCS None size None | random None | pool None
+## aiosmtpd fixes 2 {}
+aiosmtpd CVE-2024-34083 record_test_suite_unusable k None None f2p None min None | one None None None | cov None None size None | RCS None size None | random None | pool None
+## llama-index-retrievers-duckdb-retriever fixes 1 {}
+llama-index-retrievers-duckdb-retriever CVE-2024-11958 record_test_suite_unusable k None None f2p None min None | one None None None | cov None None size None | RCS None size None | random None | pool None
+## libp2p fixes 2 {}
+libp2p CVE-2026-73568 record_test_suite_unusable k None None f2p None min None | one None None None | cov None None size None | RCS None size None | random None | pool None
+libp2p CVE-2025-29606 record_test_suite_unusable k None None f2p None min None | one None None None | cov None None size None | RCS None size None | random None | pool None
+## pypickle fixes 0 {'too_large_or_tangled': 2}
+## python-scciclient no records KeyError('python-scciclient')
+## altcha fixes 0 {'no_python_source_change': 1}
+## composio-claude fixes 0 {'not_on_default_branch': 1}
+## tinytag fixes 1 {}
+tinytag CVE-2026-32889 record_no_witness k None None f2p None min None | one None None None | cov None None size None | RCS None size None | random None | pool None
+## httpie fixes 0 {'too_large_or_tangled': 2}
+## foreman-mcp-server fixes 1 {}
+foreman-mcp-server CVE-2026-9073 ok k 2 changed result f2p 68 min [[2]] | one 1.0 1.0 0 | cov 1.0 1.0 size 1 | RCS 1.0 size 1 | random 1.0 | pool 1.0
+## httpx2 fixes 4 {'too_large_or_tangled': 1}
+httpx2 CVE-2026-84381 record_no_witness k None None f2p None min None | one None None None | cov None None size None | RCS None size None | random None | pool None
+httpx2 CVE-2026-84380 record_no_witness k None None f2p None min None | one None None None | cov None None size None | RCS None size None | random None | pool None
+httpx2 CVE-2026-84379 record_no_witness k None None f2p None min None | one None None None | cov None None size None | RCS None size None | random None | pool None
+httpx2 CVE-2026-84378 record_no_witness k None None f2p None min None | one None None None | cov None None size None | RCS None size None | random None | pool None
+## fschat fixes 0 {'not_on_default_branch': 1}
+## plone-app-event fixes 0 {'too_large_or_tangled': 1}
+## mitmproxy fixes 1 {'no_python_source_change': 1}
+mitmproxy CVE-2022-24766 record_no_witness k None None f2p None min None | one None None None | cov None None size None | RCS None size None | random None | pool None
+## searchor fixes 1 {}
+searchor CVE-2023-43364 record_test_suite_unusable k None None f2p None min None | one None None None | cov None None size None | RCS None size None | random None | pool None
+## openviking fixes 3 {}

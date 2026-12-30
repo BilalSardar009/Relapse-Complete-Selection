@@ -1,0 +1,890 @@
+{
+"fix": "banks_23ed13e50b",
+"selection_inputs": 85,
+"held_out_inputs": 13,
+"one_pool_split": false,
+"inputs": [
+{
+"function": "banks.registries.directory.DirectoryPromptRegistry._save",
+"arguments": "(<banks.registries.directory.DirectoryPromptRegistry object>,)",
+"length": 62,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "banks.registries.directory.DirectoryPromptRegistry.__init__",
+"arguments": "(<banks.registries.directory.DirectoryPromptRegistry object>, PosixPath('/tmp/pytest-of-root/pytest-1125/test_save_rejects_symlink_inde0/registry')) {'force_reindex': False}",
+"length": 173,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "banks.registries.directory.DirectoryPromptRegistry._save",
+"arguments": "(<banks.registries.directory.DirectoryPromptRegistry object>,)",
+"length": 62,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "banks.registries.directory.DirectoryPromptRegistry._save",
+"arguments": "(<banks.registries.directory.DirectoryPromptRegistry object>,)",
+"length": 62,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "banks.registries.directory.DirectoryPromptRegistry._save",
+"arguments": "(<banks.registries.directory.DirectoryPromptRegistry object>,)",
+"length": 62,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "banks.registries.directory.DirectoryPromptRegistry._save",
+"arguments": "(<banks.registries.directory.DirectoryPromptRegistry object>,)",
+"length": 62,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "banks.registries.directory.DirectoryPromptRegistry._save",
+"arguments": "(<banks.registries.directory.DirectoryPromptRegistry object>,)",
+"length": 62,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "banks.registries.directory.DirectoryPromptRegistry.__init__",
+"arguments": "(<banks.registries.directory.DirectoryPromptRegistry object>, PosixPath('/tmp/pytest-of-root/pytest-1125/test_save_rejects_symlink_inde0/registry')) {'force_reindex': True}",
+"length": 172,
+"origin": "carved",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "banks.registries.directory.DirectoryPromptRegistry._save",
+"arguments": "(<banks.registries.directory.DirectoryPromptRegistry object>,)",
+"length": 62,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "banks.registries.directory.DirectoryPromptRegistry._save",
+"arguments": "(<banks.registries.directory.DirectoryPromptRegistry object>,)",
+"length": 62,
+"origin": "carved",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "banks.registries.directory.DirectoryPromptRegistry._save",
+"arguments": "(<banks.registries.directory.DirectoryPromptRegistry object>,)",
+"length": 62,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "banks.registries.directory.DirectoryPromptRegistry._save",
+"arguments": "(<banks.registries.directory.DirectoryPromptRegistry object>,)",
+"length": 62,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "banks.registries.directory.DirectoryPromptRegistry._save",
+"arguments": "(<banks.registries.directory.DirectoryPromptRegistry object>,)",
+"length": 62,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "banks.registries.directory.DirectoryPromptRegistry._save",
+"arguments": "(<banks.registries.directory.DirectoryPromptRegistry object>,)",
+"length": 62,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "banks.registries.directory.DirectoryPromptRegistry._scan",
+"arguments": "(<banks.registries.directory.DirectoryPromptRegistry object>,)",
+"length": 62,
+"origin": "carved",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "banks.registries.directory.DirectoryPromptRegistry.__init__",
+"arguments": "(<banks.registries.directory.DirectoryPromptRegistry object>, PosixPath('/tmp/pytest-of-root/pytest-1125/test_scan_rejects_symlink_insi0/registry')) {'force_reindex': False}",
+"length": 173,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "banks.registries.directory.DirectoryPromptRegistry._save",
+"arguments": "(<banks.registries.directory.DirectoryPromptRegistry object>,)",
+"length": 62,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "banks.registries.directory.DirectoryPromptRegistry.__init__",
+"arguments": "(<banks.registries.directory.DirectoryPromptRegistry object>, PosixPath('/tmp/pytest-of-root/pytest-1125/test_load_rejects_symlink_inde0/registry'))",
+"length": 148,
+"origin": "carved",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "banks.registries.directory.DirectoryPromptRegistry._save",
+"arguments": "(<banks.registries.directory.DirectoryPromptRegistry object>,)",
+"length": 62,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "banks.registries.directory.DirectoryPromptRegistry._save",
+"arguments": "(<banks.registries.directory.DirectoryPromptRegistry object>,)",
+"length": 62,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "banks.registries.directory.DirectoryPromptRegistry._load",
+"arguments": "(<banks.registries.directory.DirectoryPromptRegistry object>,)",
+"length": 62,
+"origin": "carved",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "banks.registries.directory.DirectoryPromptRegistry._save",
+"arguments": "(<banks.registries.directory.DirectoryPromptRegistry object>,)",
+"length": 62,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "banks.registries.directory.DirectoryPromptRegistry._save",
+"arguments": "(<banks.registries.directory.DirectoryPromptRegistry object>,)",
+"length": 62,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "banks.registries.directory.DirectoryPromptRegistry._save",
+"arguments": "(<banks.registries.directory.DirectoryPromptRegistry object>,)",
+"length": 62,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "banks.registries.directory.DirectoryPromptRegistry.__init__",
+"arguments": "(<banks.registries.directory.DirectoryPromptRegistry object>, PosixPath('/tmp/pytest-of-root/pytest-1125/test_scan_rejects_symlink_insi0/registry')) {'force_reindex': True}",
+"length": 172,
+"origin": "carved",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "banks.registries.directory.DirectoryPromptRegistry.__init__",
+"arguments": "(<banks.registries.directory.DirectoryPromptRegistry object>, PosixPath('/tmp/pytest-of-root/pytest-1125/test_scan_rejects_symlink_outs0/registry')) {'force_reindex': False}",
+"length": 173,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "banks.registries.directory.DirectoryPromptRegistry._save",
+"arguments": "(<banks.registries.directory.DirectoryPromptRegistry object>,)",
+"length": 62,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "banks.registries.directory.DirectoryPromptRegistry._save",
+"arguments": "(<banks.registries.directory.DirectoryPromptRegistry object>,)",
+"length": 62,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "banks.registries.directory.DirectoryPromptRegistry._scan",
+"arguments": "(<banks.registries.directory.DirectoryPromptRegistry object>,)",
+"length": 62,
+"origin": "carved",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "banks.registries.directory.DirectoryPromptRegistry._save",
+"arguments": "(<banks.registries.directory.DirectoryPromptRegistry object>,)",
+"length": 62,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "banks.registries.directory.DirectoryPromptRegistry._scan",
+"arguments": "(<banks.registries.directory.DirectoryPromptRegistry object>,)",
+"length": 62,
+"origin": "carved",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "banks.registries.directory.DirectoryPromptRegistry._save",
+"arguments": "(<banks.registries.directory.DirectoryPromptRegistry object>,)",
+"length": 62,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "banks.registries.directory.DirectoryPromptRegistry._save",
+"arguments": "(<banks.registries.directory.DirectoryPromptRegistry object>,)",
+"length": 62,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "banks.registries.directory.DirectoryPromptRegistry._save",
+"arguments": "(<banks.registries.directory.DirectoryPromptRegistry object>,)",
+"length": 62,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "banks.registries.directory.DirectoryPromptRegistry._save",
+"arguments": "(<banks.registries.directory.DirectoryPromptRegistry object>,)",
+"length": 62,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "banks.registries.directory.DirectoryPromptRegistry._save",
+"arguments": "(<banks.registries.directory.DirectoryPromptRegistry object>,)",
+"length": 62,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "banks.registries.directory.DirectoryPromptRegistry._save",
+"arguments": "(<banks.registries.directory.DirectoryPromptRegistry object>,)",
+"length": 62,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "banks.registries.directory.DirectoryPromptRegistry._save",
+"arguments": "(<banks.registries.directory.DirectoryPromptRegistry object>,)",
+"length": 62,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "banks.registries.directory.DirectoryPromptRegistry._save",
+"arguments": "(<banks.registries.directory.DirectoryPromptRegistry object>,)",
+"length": 62,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "banks.registries.directory.DirectoryPromptRegistry._save",
+"arguments": "(<banks.registries.directory.DirectoryPromptRegistry object>,)",
+"length": 62,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "banks.registries.directory.DirectoryPromptRegistry._save",
+"arguments": "(<banks.registries.directory.DirectoryPromptRegistry object>,)",
+"length": 62,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "banks.registries.directory.DirectoryPromptRegistry._save",
+"arguments": "(<banks.registries.directory.DirectoryPromptRegistry object>,)",
+"length": 62,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "banks.registries.directory.DirectoryPromptRegistry._save",
+"arguments": "(<banks.registries.directory.DirectoryPromptRegistry object>,)",
+"length": 62,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "banks.registries.directory.DirectoryPromptRegistry._save",
+"arguments": "(<banks.registries.directory.DirectoryPromptRegistry object>,)",
+"length": 62,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "banks.registries.directory.DirectoryPromptRegistry._save",
+"arguments": "(<banks.registries.directory.DirectoryPromptRegistry object>,)",
+"length": 62,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "banks.registries.directory.DirectoryPromptRegistry._save",
+"arguments": "(<banks.registries.directory.DirectoryPromptRegistry object>,)",
+"length": 62,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "banks.registries.directory.DirectoryPromptRegistry._save",
+"arguments": "(<banks.registries.directory.DirectoryPromptRegistry object>,)",
+"length": 62,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "banks.registries.directory.DirectoryPromptRegistry._save",
+"arguments": "(<banks.registries.directory.DirectoryPromptRegistry object>,)",
+"length": 62,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "banks.registries.directory.DirectoryPromptRegistry._save",
+"arguments": "(<banks.registries.directory.DirectoryPromptRegistry object>,)",
+"length": 62,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "banks.registries.directory.DirectoryPromptRegistry._save",
+"arguments": "(<banks.registries.directory.DirectoryPromptRegistry object>,)",
+"length": 62,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "banks.registries.directory.DirectoryPromptRegistry._save",
+"arguments": "(<banks.registries.directory.DirectoryPromptRegistry object>,)",
+"length": 62,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "banks.registries.directory.DirectoryPromptRegistry._save",
+"arguments": "(<banks.registries.directory.DirectoryPromptRegistry object>,)",
+"length": 62,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "banks.registries.directory.DirectoryPromptRegistry._save",
+"arguments": "(<banks.registries.directory.DirectoryPromptRegistry object>,)",
+"length": 62,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "banks.registries.directory.DirectoryPromptRegistry._save",
+"arguments": "(<banks.registries.directory.DirectoryPromptRegistry object>,)",
+"length": 62,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "banks.registries.directory.DirectoryPromptRegistry.__init__",
+"arguments": "(<banks.registries.directory.DirectoryPromptRegistry object>, PosixPath('/tmp/pytest-of-root/pytest-1125/test_set_rejects_symlink_promp0/registry')) {'force_reindex': True}",
+"length": 172,
+"origin": "carved",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "banks.registries.directory.DirectoryPromptRegistry._save",
+"arguments": "(<banks.registries.directory.DirectoryPromptRegistry object>,)",
+"length": 62,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "banks.registries.directory.DirectoryPromptRegistry.__init__",
+"arguments": "(<banks.registries.directory.DirectoryPromptRegistry object>, PosixPath('/tmp/pytest-of-root/pytest-1125/test_scan_rejects_symlink_outs0/registry')) {'force_reindex': True}",
+"length": 172,
+"origin": "carved",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "banks.registries.directory.DirectoryPromptRegistry._save",
+"arguments": "(<banks.registries.directory.DirectoryPromptRegistry object>,)",
+"length": 62,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "banks.registries.directory.DirectoryPromptRegistry._save",
+"arguments": "(<banks.registries.directory.DirectoryPromptRegistry object>,)",
+"length": 62,
+"origin": "carved",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "banks.registries.directory.DirectoryPromptRegistry._save",
+"arguments": "(<banks.registries.directory.DirectoryPromptRegistry object>,)",
+"length": 62,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "banks.registries.directory.DirectoryPromptRegistry._save",
+"arguments": "(<banks.registries.directory.DirectoryPromptRegistry object>,)",
+"length": 62,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "banks.registries.directory.DirectoryPromptRegistry._save",
+"arguments": "(<banks.registries.directory.DirectoryPromptRegistry object>,)",
+"length": 62,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "banks.registries.directory.DirectoryPromptRegistry._save",
+"arguments": "(<banks.registries.directory.DirectoryPromptRegistry object>,)",
+"length": 62,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "banks.registries.directory.DirectoryPromptRegistry._save",
+"arguments": "(<banks.registries.directory.DirectoryPromptRegistry object>,)",
+"length": 62,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "banks.registries.directory.DirectoryPromptRegistry._save",
+"arguments": "(<banks.registries.directory.DirectoryPromptRegistry object>,)",
+"length": 62,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "banks.registries.directory.DirectoryPromptRegistry._save",
+"arguments": "(<banks.registries.directory.DirectoryPromptRegistry object>,)",
+"length": 62,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "banks.registries.directory.DirectoryPromptRegistry._save",
+"arguments": "(<banks.registries.directory.DirectoryPromptRegistry object>,)",
+"length": 62,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "banks.registries.directory.DirectoryPromptRegistry._save",
+"arguments": "(<banks.registries.directory.DirectoryPromptRegistry object>,)",
+"length": 62,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "banks.registries.directory.DirectoryPromptRegistry._save",
+"arguments": "(<banks.registries.directory.DirectoryPromptRegistry object>,)",
+"length": 62,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "banks.registries.directory.DirectoryPromptRegistry._save",
+"arguments": "(<banks.registries.directory.DirectoryPromptRegistry object>,)",
+"length": 62,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "banks.registries.directory.DirectoryPromptRegistry._save",
+"arguments": "(<banks.registries.directory.DirectoryPromptRegistry object>,)",
+"length": 62,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "banks.registries.directory.DirectoryPromptRegistry._save",
+"arguments": "(<banks.registries.directory.DirectoryPromptRegistry object>,)",
+"length": 62,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "banks.registries.directory.DirectoryPromptRegistry._save",
+"arguments": "(<banks.registries.directory.DirectoryPromptRegistry object>,)",
+"length": 62,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "banks.registries.directory.DirectoryPromptRegistry._scan",
+"arguments": "(<banks.registries.directory.DirectoryPromptRegistry object>,)",
+"length": 62,
+"origin": "carved",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "banks.registries.directory.DirectoryPromptRegistry._save",
+"arguments": "(<banks.registries.directory.DirectoryPromptRegistry object>,)",
+"length": 62,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "banks.registries.directory.DirectoryPromptRegistry._save",
+"arguments": "(<banks.registries.directory.DirectoryPromptRegistry object>,)",
+"length": 62,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "banks.registries.directory.DirectoryPromptRegistry._save",
+"arguments": "(<banks.registries.directory.DirectoryPromptRegistry object>,)",
+"length": 62,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "banks.registries.directory.DirectoryPromptRegistry._save",
+"arguments": "(<banks.registries.directory.DirectoryPromptRegistry object>,)",
+"length": 62,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "banks.registries.directory.DirectoryPromptRegistry._save",
+"arguments": "(<banks.registries.directory.DirectoryPromptRegistry object>,)",
+"length": 62,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "banks.registries.directory.DirectoryPromptRegistry._save",
+"arguments": "(<banks.registries.directory.DirectoryPromptRegistry object>,)",
+"length": 62,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "banks.registries.directory.DirectoryPromptRegistry._save",
+"arguments": "(<banks.registries.directory.DirectoryPromptRegistry object>,)",
+"length": 62,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "banks.registries.directory.DirectoryPromptRegistry._save",
+"arguments": "(<banks.registries.directory.DirectoryPromptRegistry object>,)",
+"length": 62,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "banks.registries.directory.DirectoryPromptRegistry._save",
+"arguments": "(<banks.registries.directory.DirectoryPromptRegistry object>,)",
+"length": 62,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "banks.registries.directory.DirectoryPromptRegistry._save",
+"arguments": "(<banks.registries.directory.DirectoryPromptRegistry object>,)",
+"length": 62,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "banks.registries.directory.DirectoryPromptRegistry._save",
+"arguments": "(<banks.registries.directory.DirectoryPromptRegistry object>,)",
+"length": 62,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "banks.registries.directory.DirectoryPromptRegistry._save",
+"arguments": "(<banks.registries.directory.DirectoryPromptRegistry object>,)",
+"length": 62,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "banks.registries.directory.DirectoryPromptRegistry._save",
+"arguments": "(<banks.registries.directory.DirectoryPromptRegistry object>,)",
+"length": 62,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "banks.registries.directory.DirectoryPromptRegistry._save",
+"arguments": "(<banks.registries.directory.DirectoryPromptRegistry object>,)",
+"length": 62,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "banks.registries.directory.DirectoryPromptRegistry._save",
+"arguments": "(<banks.registries.directory.DirectoryPromptRegistry object>,)",
+"length": 62,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "banks.registries.directory.DirectoryPromptRegistry._save",
+"arguments": "(<banks.registries.directory.DirectoryPromptRegistry object>,)",
+"length": 62,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "banks.registries.directory.DirectoryPromptRegistry._save",
+"arguments": "(<banks.registries.directory.DirectoryPromptRegistry object>,)",
+"length": 62,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "banks.registries.directory.DirectoryPromptRegistry._save",
+"arguments": "(<banks.registries.directory.DirectoryPromptRegistry object>,)",
+"length": 62,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "banks.registries.directory.DirectoryPromptRegistry._save",
+"arguments": "(<banks.registries.directory.DirectoryPromptRegistry object>,)",
+"length": 62,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "banks.registries.directory.DirectoryPromptRegistry._save",
+"arguments": "(<banks.registries.directory.DirectoryPromptRegistry object>,)",
+"length": 62,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "banks.registries.directory.DirectoryPromptRegistry._save",
+"arguments": "(<banks.registries.directory.DirectoryPromptRegistry object>,)",
+"length": 62,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "banks.registries.directory.DirectoryPromptRegistry._save",
+"arguments": "(<banks.registries.directory.DirectoryPromptRegistry object>,)",
+"length": 62,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "banks.registries.directory.DirectoryPromptRegistry._save",
+"arguments": "(<banks.registries.directory.DirectoryPromptRegistry object>,)",
+"length": 62,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "banks.registries.directory.DirectoryPromptRegistry._save",
+"arguments": "(<banks.registries.directory.DirectoryPromptRegistry object>,)",
+"length": 62,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+}
+]
+}

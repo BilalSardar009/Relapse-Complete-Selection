@@ -1,0 +1,6 @@
+tornado CVE-2025-47287 ok 168 k 16 refusal f2p 150 min [[1, 12], [1, 11], [1, 13], [1, 10], [1, 14]] | one 0.52 0.33 150 | cov 1.0 0.97 size 6 8 / 16 | RCS 1.0 size 4 runs 80 | random 0.74 | pool 1.0
+eml-parser CVE-2026-55618+C ok 477 k 12 refusal f2p 76 min [[1], [4], [8, 12]] | one 0.69 0.33 76 | cov 0.99 0.72 size 3.12 14 / 22 | RCS 1.0 size 3 runs 40 | random 0.9 | pool 1.0
+nltk CVE-2026-81723 ok 788 k 26 refusal f2p 19 min [[14], [18], [24, 25], [8, 9, 10]] | one 0.77 0.72 19 | cov 1.0 1.0 size 5.17 44 / 47 | RCS 0.97 size 4 runs 112 | random 0.85 | pool 1.0
+python-multipart CVE-2024-24762 ok 591 k 9 refusal f2p 63 min [[4, 5, 7, 8]] | one 0.99 0.82 4 | cov 1.0 1.0 size 2.75 14 / 16 | RCS 1.0 size 1 runs 53 | random 0.99 | pool 1.0
+h2 CVE-2025-57804 ok 7 k 7 refusal f2p 50 min [[7], [1, 6]] | one 0.97 0.75 6 | cov 1.0 1.0 size 2 9 / 10 | RCS 1.0 size 2 runs 20 | random 0.99 | pool 1.0
+psd-tools_6c0a78f195 CVE-2026-27809 ok 342 k 30 changed tests do not show the flaw adv 12 f2p 6 ways [[19], [20], [22, 24]] | one 0.8 6 | cov 0.95 0.95 | RCS 0.95 3 | pool 0.95 

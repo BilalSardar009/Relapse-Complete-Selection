@@ -1,0 +1,7 @@
+werkzeug_cf275f42ac CVE-2023-23934 ok 1343 k 7 ok adv 3 f2p 2 ways [[1]] | one 0.5 2 | cov 0.51 0.29 | RCS 0.71 1 | pool 0.76 
+zeep_83eb07bc6c CVE-2026-58501 no_loss 121 k 21 only interface failures adv 4 f2p 2 ways None | one None None | cov None None | RCS None None | pool None 
+werkzeug_3386395b24 CVE-2024-34069 no_loss 81 k 13 no changed test adv 14 f2p 7 ways None | one None None | cov None None | RCS None None | pool None 
+joserfc_63932f169d CVE-2025-65015 no_loss 28 k 8 no changed test adv 16 f2p 8 ways None | one None None | cov None None | RCS None None | pool None 
+oauthlib_c888359f3c CVE-2026-49264 no_loss 62 k 11 changed tests do not show the flaw adv 8 f2p 4 ways None | one None None | cov None None | RCS None None | pool None 
+scrapy_8ce01b3b76 CVE-2022-0577 no_loss 125 k 6 ok adv 12 f2p 26 ways None | one None None | cov None None | RCS None None | pool None 
+skops_29d61ea8a9 CVE-2025-54886 no_loss 326 k 13 only interface failures adv 4 f2p 2 ways None | one None None | cov None None | RCS None None | pool None 

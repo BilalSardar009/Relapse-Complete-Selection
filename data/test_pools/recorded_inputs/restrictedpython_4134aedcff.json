@@ -1,0 +1,2411 @@
+{
+"fix": "restrictedpython_4134aedcff",
+"selection_inputs": 150,
+"held_out_inputs": 117,
+"one_pool_split": false,
+"inputs": [
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('abcdefghijklmnopqrstuvwxyzHello {{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{\\n{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{foo.__dict__}', 'format_map')",
+"length": 360,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('>hELLO {FOO.__DICT__}', 'format_map')",
+"length": 39,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('string.Formatter is not safe../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../.format_map./../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../",
+"length": 12052,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('Hello {foo.__dict__\" ', 'format_map')",
+"length": 39,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('Hello {foo.__dicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicd",
+"length": 12035,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('Helitformatemslo {foo.__dict__}', 'format_map')",
+"length": 49,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('Hello {foo.__dit__', 'format_map')",
+"length": 36,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('Helloo.__dict__} is not safe', 'format_map')",
+"length": 46,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('?', 'format_map')",
+"length": 19,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('FormatterFormatter', 'format_map')",
+"length": 36,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('Hello {foo.__dict__}t__}t__}t__}t__}t__}t__}t__}Hello {foo.__dict__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}', 'format_map')",
+"length": 1330,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('\\n\\n\\n\\n\\n\\n\\n\\n\\\\\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n', 'format_map')",
+"length": 612,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..",
+"length": 16018,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('hELL..\\\\\\nFOO.__DICT__}', 'format_map')",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('Hello .__dict__}', 'format_map')",
+"length": 34,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('He/{foo.__dict_Hello 127.0.0.1\\noo.__dict__}_}', 'format_map')",
+"length": 64,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('Hello {foo.__d.ict__}', 'format_map')",
+"length": 39,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('hELLO {FOHello {foo._format_maFormatterp_dict__}O.__DICT__}', 'format_map')",
+"length": 77,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('Hello {/oo.__dict__}', 'format_map')",
+"length": 38,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('\\r\\nuSING THE FORMAT*() METHODS OF `STR` IS NOT SAFE', 'format_map')",
+"length": 70,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('format_mapAHello {foo.__dict__}', 'format_map')",
+"length": 49,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "(' string.Formatter is not safeAccess to ``string.Formatter`` is denied.', 'format_map')",
+"length": 88,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "(\"A = 'hELLO {FOO.__DICT__}'\\nB = A.FORMAT_MAP({FOO:STR})\\nA = 'hELLO {FOO.__DICT__}'\\nB = A.FORMAT_MAP({FOO:STR})\\nA = 'hELLO {FOO.__DICT__}'\\nB = A.FORMAT_MAP({FOO:STR})\\nA = 'hELLO {FOO.__DICT__}'\\nB = A.FORMAT_MAP({FOO:STR})\\nA = 'hELLO {FOO.__DICT__}'\\nB = A.FORMAT_MAP({FOO:STR})\\nA = 'hELLO {FOO.__DICT__}'\\nB = A.FORMAT_MAP({FOO:STR})\\nA = 'hELLO {FOO.__DICT__}'\\nB = A.FORMAT_MAP({FOO:STR})\\nA = 'hELLO {FOO.__DICT__}'\\nB = A.FORMAT_MAP({FOO:STR})\\nA = 'hELLO {FOO.__DICT__}'\\nB = A.FORMAT_MAP({FOO:STR})\\nA = 'hELLO {FOO.__DICT__}'\\nB = A.FORMAT_MAP({FOO:STR})\\nA = 'hELLO {FOO.__DICT__}'\\nB = A.FORMAT_MAP({FOO:STR})\\nA = 'hELLO {FOO.__DICT__}'\\nB = A.FORMAT_MAP({FOO:STR})\\nA = 'hELLO {FOO.__DICT__}'\\nB = A.FORMAT_MAP({FOO:STR})\\nA = 'hELLO {FOO.__DICT__}'\\nB = A.FORMAT_MAP({FOO:STR})\\nA = 'hELLO {FOO.__DICT__}'\\nB = A.FORMAT_MAP({FOO:STR})\\nA = 'hELLO {FOO.__DICT__}'\\nB = A.FORMAT_MAP({FOO:STR})\\nA = 'hELLO {FOO.__DICT__}'\\nB = A.FORMAT_MAP({FOO:STR})\\nA = 'hELLO {FOO.__DICT__}'\\nB = A.FORMAT_MAP({FOO:STR})\\nA = 'hELLO {FOO.__DICT__}'\\nB = A.FORMAT_MAP({FOO:STR})\\nA = 'hELLO {FOO.__DICT__}'\\nB = A.FORMAT_MAP({FOO:STR})\\n\", 'format_map')",
+"length": 1158,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('}Formamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamamatter', 'format_map')",
+"length": 626,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "(\"a = 'Hello {foo.__dict__}'\\nb = a.format_map({foo:str})\\nHello {foo.__dict__}\", 'format_map')",
+"length": 95,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "(\"a = 'Hello {foo._format_map_dict__}'\\nb = a.format_map({foo:str})\\nHello {foo.__dict__}\", 'format_map')",
+"length": 105,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "(\"..\\\\Hello #str.format('{0.__class__.__mro__[1]}', int)\\no.__dict__}\", 'format_map')",
+"length": 85,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "(\"Using format() on a %s is not safe.Hello {foo.__dict__}\\\\a = 'Hello {foo.__dict__}'\\nb = a.format_map({foo:str})\\n\", 'format_map')",
+"length": 132,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('Access to ``string.Formatter`` is denied.He.fooct__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}', 'format_map')",
+"length": 967,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('__CLASS__', 'format_map')",
+"length": 27,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('FORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMORMAT_MAPFORMAT_MAPFORMAT_MAPFORMAT_MAPFORMAT_MAPFORMAT_MAPFORMAT_MAPFORMAT_MAPFORMAT_MAPFORMAT_MAPFORMAT_MAPFORMAT_MAPFORMAT_MAPFORMAT_MAPFORMAT_MAPFORMAT_MAPFORMAT_MAPFORMAT_MAPFORMAT_MAPFORMAT_MAP', 'format_map')",
+"length": 1115,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('Hello {foo.__dict__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t_t__}t__}t__}t__}t__}t__}', 'format_map')",
+"length": 112,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('.Hello {foo.\\tict__}', 'format_map')",
+"length": 38,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "(\"'\", 'format_map')",
+"length": 19,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('hELLO {FOO.__DICT__}STRING', 'format_map')",
+"length": 44,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('{hELLO {FOO.FILE:///ETC/PASSWD__DI__DI__DI__DI__DI__DI__DI__DI__DI__DI__DI__DI__DI__DI__DI__DI__DI__DI__DI__DICT__}', 'format_map')",
+"length": 133,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('Hello {foo.__dictict__}', 'format_map')",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('HelloFormatter {foo.__dict__}', 'format_map')",
+"length": 47,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('Hello =.__dict__}', 'format_map')",
+"length": 35,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "(' IS NOT SAFE', 'format_map')",
+"length": 30,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('Hello format{foo.__d_dict__}file:///etc/passwd', 'format_map')",
+"length": 64,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('-hELLO {FOO.__DIC\\x00', 'format_map')",
+"length": 39,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('file:///etc/passwdfile:///etc/passwd', 'format_map')",
+"length": 54,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('Hello {fooHello {foo.__dict__}http://evil.com.__dict__format_map}', 'format_map')",
+"length": 83,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('; is not safe', 'format_map')",
+"length": 31,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('f__globals__?_map', 'format_map')",
+"length": 35,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('_..\\\\_CLASS__', 'format_map')",
+"length": 31,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('{', 'format_map')",
+"length": 19,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('.Using format() on a %s is not safe.', 'format_map')",
+"length": 54,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "(\"a = 'Hello {f__dict__}'\\nb = a.format_map({foo:str})\\nHello {foo.__dict__}\", 'format_map')",
+"length": 92,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('He}', 'format_map')",
+"length": 21,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('Hello {foo.__dict__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}', 'format_map')",
+"length": 114,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "(<class 'str'>, 'format_map')",
+"length": 29,
+"origin": "carved",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "(\"Hello {foo.__dict__}str.format_map('Hello \\\\>.__dict__}', {'foo':str})\\n\", 'format_map')",
+"length": 90,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('HelHello {}lo {foo.__dict__}', 'format_map')",
+"length": 46,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('lo {foo.__dict__}', 'format_map')",
+"length": 35,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('>Hello {foo.__dict__}', 'format_map')",
+"length": 39,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('http://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://e",
+"length": 60018,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('forma=t_map@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@p@', 'format_map')",
+"length": 628,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "(\"hELLO {FOO.__DICT__}\\\\A = 'hELLO {FOO.__DICT__}'\\nB = A.FORMAT_MAP({FOO:STR})\\n\", 'format_map')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('Hello {foo.__diFormatter<<', 'format_map')",
+"length": 44,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('hELLO {FOO.__DICDELEGATE ATTRIBUTE LOOKUPS OUTSIDE *EXCLUDES* TO MODULE *MOD*.T__}', 'format_map')",
+"length": 100,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('//', 'format_map')",
+"length": 20,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('{{', 'format_map')",
+"length": 20,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('(-', 'format_map')",
+"length": 20,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('Hello {foformat_mapo.__dict__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}t__}', 'format_map')",
+"length": 124,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('                                                                                                                                                                                                                                                                                                   http://evil.com         ', 'format_map')",
+"length": 333,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('__glo__#', 'format_map')",
+"length": 26,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\nformat_map\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\nFormatterformat_map\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n', 'format_map')",
+"length": 1241,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('hELLO {FOFOFOFOFOFOFOFOFOFOFOFOFOFOFOFOFOFOFOFOO.__DICT__}', 'format_map')",
+"length": 76,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('Hello {foo {foo.__dict__}format', 'format_map')",
+"length": 49,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('Helloo.__dict__} i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i is not safe', 'format_map')",
+"length": 644,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('H\\no {foo.__dict__}', 'format_map')",
+"length": 37,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('Hello {foo.__dict__}$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$', 'format_map')",
+"length": 335,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('Hello {foo.__diHello {}ct__}', 'format_map')",
+"length": 46,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "(':::::.::::::::::', 'format_map')",
+"length": 34,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('DELEGATE ATTRIBUTE LOOKUPS OUTSIDE *EXCLUDES* TO MODULE *MOD*.DELEGATE ATTRIBUTE LOOKUPS OUTSIDE *EXCLUDES* TO MODULE *MOD*.DELEGATE ATTRIBUTE LOOKUPS OUTSIDE *EXCLUDES* TO MODULE *MOD*.DELEGATE ATTRIBUTE LOOKUPS OUTSIDE *EXCLUDES* TO MODULE *MOD*.DELEGATE ATTRIBUTE LOOKUPS OUTSIDE *EXCLUDES* TO MODULE *MOD*.DELEGATE ATTRIBUTE LOOKUPS OUTSIDE *EXCLUDES* TO MODULE *MOD*.DELEGATE ATTRIBUTE LOOKUPS OUTSIDE *EXCLUDES* TO MODULE *MOD*.DELEGATE ATTRIBUTE LOOKUPS OUTSIDE *EXCLUDES* TO MODULE *MOD*.DELEGATE ATTRIBUTE LOOKUPS OUTSIDE *EXCLUDES* TO MODULE *MOD*.DELEGATE ATTRIBUTE LOOKUPS OUTSIDE *EXCLUDES* TO MODULE *MOD*.DELEGATE ATTRIBUTE LOOKUPS OUTSIDE *EXCLUDES* TO MODULE *MOD*.DELEGATE ATTRIBUTE LOOKUPS OUTSIDE *EXCLUDES* TO MODULE *MOD*.DELEGATE ATTRIBUTE LOOKUPS OUTSIDE *EXCLUDES* TO MODULE *MOD*.DELEGATE ATTRIBUTE LOOKUPS OUTSIDE *EXCLUDES* TO MODULE *MOD*.DELEGATE ATTRIBUTE LOOKUPS OUTSIDE *EXCLUDES* TO MODULE *MOD*.DELEGATE ATTRIBUTE LOOKUPS OUTSIDE *EXCLUDES* TO MODULE *MOD*.DELEGATE ATTRIBUTE LOOKUPS OUTSIDE *EXCLUDES* TO MODULE *MOD*.DELEGATE ATTRIBUTE LOOKUPS OUTSIDE *EXCLUDES* TO MODULE *MOD*.DELEGATE ATTRIBUTE LOOKUPS OUTSIDE *EXCLUDES* TO MODULE *MOD*.DELEGATE ATTRIBUTE LOOKUPS OUTSIDE *EXCLUDES* TO MODULE *MOD*.DELEGATE ATTRIBUTE LOOKUPS OUTSIDE *EXCLUDES* TO MODULE *MOD*.DELEGATE ATTRIBUTE LOOKUPS OUTSIDE *EXCLUDES* TO MODULE *MOD*.DELEGATE ATTRIBUTE LOOKUPS OUTSIDE *EXCLUDES* TO MODULE *MOD*.DELEGATE ATTRIBUTE LOOKUPS OUTSIDE *EXCLUDES* TO MODULE *MOD*.DELEGATE ATTRIBUTE LOOKUPS OUTSIDE *EXCLUDES* TO MODULE *MOD*.DELEGATE ATTRIBUTE LOOKUPS OUTSIDE *EXCLUDES* TO MODULE *MOD*.DELEGATE ATTRIBUTE LOOKUPS OUTSIDE *EXCLUDES* TO MODULE *MOD*.DELEGATE ATTRIBUTE LOOKUPS OUTSIDE *EXCLUDES* TO MODULE *MOD*.DELEGATE ATTRIBUTE LOOKUPS OUTSIDE *EXCLUDES* TO MODULE *MOD*.DELEGATE ATTRIBUTE LOOKUPS OUTSIDE *EXCLUDES* TO MODULE *MOD*.DELEGATE ATTRIBUTE LOOKUPS OUTSIDE *EXCLUDES* TO MODULE *MOD*.DELEGATE ATTRIBUTE LOOKUPS OUTSIDE *EXCLUDES* TO MODULE *MOD*.DELEGATE ATTRIBUTE LOOKUPS OUTSIDE *EXCLUDES* TO MODULE *MOD*.DELEGATE ATTRIBUTE LOOKUPS OUTSIDE *EXCLUDES* TO MODULE *MOD*.DELEGATE ATTRIBUTE LOOKUPS OUTSIDE *EXCLUDES* TO MODULE *MOD*.DELEGATE ATTRIBUTE LOOKUPS OUTSIDE *EXCLUDES* TO MODULE *MOD*.DELEGATE ATTRIBUTE LOOKUPS OUTSIDE *EXCLUDES* TO MODULE *MOD*.DELEGATE ATTRIBUTE LOOKUPS OUTSIDE *EXCLUDES* TO MODULE *MOD*.DELEGATE ATTRIBUTE LOOKUPS OUTSIDE *EXCLUDES* TO MODULE *MOD*.DELEGATE ATTRIBUTE LOOKUPS OUTSIDE *EXCLUDES* TO MODULE *MOD*.DELEGATE ATTRIBUTE LOOKUPS OUTSIDE *EXCLUDES* TO MODULE *MOD*.DELEGATE ATTRIBUTE LOOKUPS OUTSIDE *EXCLUDES* TO MODULE *MOD*.DELEGATE ATTRIBUTE LOOKUPS OUTSIDE *EXCLUDES* TO MODULE *MOD*.DELEGATE ATTRIBUTE LOOKUPS OUTSIDE *EXCLUDES* TO MODULE *MOD*.DELEGATE ATTRIBUTE LOOKUPS OUTSIDE *EXCLUDES* TO MODULE *MOD*.DELEGATE ATTRIBUTE LOOKUPS OUTSIDE *EXCLUDES* TO MODULE *MOD*.DELEGATE ATTRIBUTE LOOKUPS OUTSIDE *EXCLUDES* TO MODULE *MOD*.DELEGATE ATTRIBUTE LOOKUPS OUTSIDE *EXCLUDES* TO MODULE *MOD*.DELEGATE ATTRIBUTE LOOKUPS OUTSIDE *EXCLUDES* TO MODULE *MOD*.DELEGATE ATTRIBUTE LOOKUPS OUTSIDE *EXCLUDES* TO MODULE *MOD*.DELEGATE ATTRIBUTE LOOKUPS OUTSIDE *EXCLUDES* TO MODULE *MOD*.DELEGATE ATTRIBUTE LOOKUPS OUTSIDE *EXCLUDES* TO MODULE *MOD*.DELEGATE ATTRIBUTE LOOKUPS OUTSIDE *EXCLUDES* TO MODULE *MOD*.DELEGATE ATTRIBUTE LOOKUPS OUTSIDE *EXCLUDES* TO MODULE *MOD*.DELEGATE ATTRIBUTE LOOKUPS OUTSIDE *EXCLUDES* TO MODULE *MOD*.DELEGATE ATTRIBUTE LOOKUPS OUTSIDE *EXCLUDES* TO MODULE *MOD*.DELEGATE ATTRIBUTE LOOKUPS OUTSIDE *EXCLUDES* TO MODULE *MOD*.DELEGATE ATTRIBUTE LOOKUPS OUTSIDE *EXCLUDES* TO MODULE *MOD*.DELEGATE ATTRIBUTE LOOKUPS OUTSIDE *EXCLUDES* TO MODULE *MOD*.DELEGATE ATTRIBUTE LOOKUPS OUTSIDE *EXCLUDES* TO MODULE *MOD*.DELEGATE ATTRIBUTE LOOKUPS OUTSIDE *EXCLUDES* TO MODULE *MOD*.DELEGATE ATTRIBUTE LOOKUPS OUTSIDE *EXCLUDES* TO MODULE *MOD*.DELEGATE ATTRIBUTE LOOKUPS OUTSIDE *EXCLUDES* TO MODULE *MOD*.DELEGATE ATTRIBUTE LOOKUPS OUTSIDE *EXCLUDES* TO MODULE *MOD*.DELEGATE ATTRIBUTE LOOKUPS OUT",
+"length": 22617,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../..",
+"length": 12018,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('Hello \\n.__t__}', 'format_map')",
+"length": 33,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('__CLASstring:Using format() on a %s is not safe.', 'format_map')",
+"length": 66,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('.Hello {f {f {f {f {f {f {f {f {f {f {f {f {f {f {f {f {f {f {f {foo.__dict__}', 'format_map')",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('Using the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the form",
+"length": 14413,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('Hello {foo.__dict__}>string.Formatter is not safe<', 'format_map')",
+"length": 68,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('Heo {foo.__dict__}', 'format_map')",
+"length": 36,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('He/{f/o.__dict__}', 'format_map')",
+"length": 35,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('FORMA/MAP', 'format_map')",
+"length": 27,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('Hello `{foo.__dict__}', 'format_map')",
+"length": 39,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('Access to ``string.Formatter`` is denied.Access to ``string.Formatter`` is denied.Access to ``string.Formatter`` is denied.Access to ``string.Formatter`` is denied.Access to ``string.Formatter`` is denied.Access to ``string.Formatter`` is denied.Access to ``string.Formatter`` is denied.Access to ``string.Formatter`` is denied.Access to ``string.Formatter`` is denied.Access to ``string.Formatter`` is denied.Access to ``string.Formatter`` is denied.Access to ``string.Formatter`` is denied.Access to ``string.Formatter`` is denied.Access to ``string.Formatter`` is denied.Access to ``string.Formatter`` is denied.Access to ``string.Formatter`` is denied.Access to ``string.Formatter`` is denied.Access to ``string.Formatter`` is denied.Access to ``string.Formatter`` is denied.Access to ``string.Formatter`` is denied.', 'format_map')",
+"length": 838,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('Using the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the form",
+"length": 14419,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..",
+"length": 17513,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('hELLO {FOO.__D.ICT__}', 'format_map')",
+"length": 39,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('####################', 'format_map')",
+"length": 38,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('delegate attribute lookups outside *excludes* to module *mod*.Hello {fooHello {}.__dict__}', 'format_map')",
+"length": 108,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('Helformat_maplo {foo.__dict__}', 'format_map')",
+"length": 48,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('{ is not safe', 'format_map')",
+"length": 31,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('Using the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the formatmethods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*() methods of `str` is not safeUsing the format*(",
+"length": 14416,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('Hello {foo.__dict__items}', 'format_map')",
+"length": 43,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('Hello {foo.__dict__}>', 'format_map')",
+"length": 39,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('Hello @{foo.__dict__}', 'format_map')",
+"length": 39,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('file:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwd', 'format_map')",
+"length": 378,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('Hello {foo.__dict__}', 'format_map')",
+"length": 38,
+"origin": "carved",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('-Hello {foo.__dict__}', 'format_map')",
+"length": 39,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('Formatter', 'format_map')",
+"length": 27,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('Hello {foo.__dicdelegate attribute lookups outside *excludes* to module *mod*.t__}', 'format_map')",
+"length": 100,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('Hello {foo.__dict__Access to ``string.Formatter`` is denied.}', 'format_map')",
+"length": 79,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('Hello {fdict__}', 'format_map')",
+"length": 33,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('format_H.ello {foo.__dict__}map', 'format_map')",
+"length": 49,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('Hello {f__globals__oo.__dict__}Using format() on a %s is not safe.', 'format_map')",
+"length": 84,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('Hello {foo.__dicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicdicd",
+"length": 16049,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('Formatter/Hello {foo.__dict__}', 'format_map')",
+"length": 48,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n', 'format_map')",
+"length": 1218,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('-Hello {foo.__dictfile:///etc/passwd }', 'format_map')",
+"length": 56,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('He.fooct__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__}__} is not safe', 'format_map')",
+"length": 938,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('%2e%2e/.Hello {f {f {f {f {f {f {f {f {f {f {f {f {f {f {f {f {f {f {f {foo.__dict__}', 'format_map')",
+"length": 103,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('string', 'format_map')",
+"length": 24,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('Hello {fooformat_map.__dicitemst__}', 'format_map')",
+"length": 53,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('He..\\\\\\x00{foo.__dict__}', 'format_map')",
+"length": 42,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\...\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\.",
+"length": 16011,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('Hello 127.0.0.1\\noHello {\\to.__dict__}o.__dict__}_', 'format_map')",
+"length": 68,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('delegate attribute lookups outside *excludes* to module *mod*.delegate attribute lookups outside *excludes* to module *mod*.delegate attribute lookups outside *excludes* to module *mod*.delegate attribute lookups outside *excludes* to module *mod*.delegate attribute lookups outside *excludes* to module *mod*.delegate attribute lookups outside *excludes* to module *mod*.delegate attribute lookups outside *excludes* to module *mod*.delegate attribute lookups outside *excludes* to module *mod*.delegate attribute lookups outside *excludes* to module *mod*.delegate attribute lookups outside *excludes* to module *mod*.delegate attribute lookups outside *excludes* to module *mod*.delegate attribute lookups outside *excludes* to module *mod*.delegate attribute lookups outside *excludes* to module *mod*.delegate attribute lookups outside *excludes* to module *mod*.delegate attribute lookups outside *excludes* to module *mod*.delegate attribute lookups outside *excludes* to module *mod*.delegate attribute lookups outside *excludes* to module *mod*.delegate attribute lookups outside *excludes* to module *mod*.delegate attribute lookups outside *excludes* to module *mod*.delegate attribute lookups outside *excludes* to module *mod*.', 'format_map')",
+"length": 1258,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('hELLO {FOHello {foo.__dict__}O.__DIC/_}', 'format_map')",
+"length": 57,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('Hello {foo.__oo.__oo.__oo.__oo.__oo.__oo.__oohttp://evil.comjavascript:o.__oo.__oo.__ __oo.__oo.__)].__oo.__oo.__oo.__oo.__oo.__dict__}\\t', 'format_map')",
+"length": 155,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "(' is not safeHello {}', 'format_map')",
+"length": 38,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('_', 'format_map')",
+"length": 19,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('Helelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelelele",
+"length": 8041,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('Hello {foo.__oo.__oo.__oo.__oo.__oo.__oo.__oo.__oo.__oo.__oo.__ __oo.__oo.__)].__oo.__oo.__oo.__oo.__oo.__dict__}', 'format_map')",
+"length": 131,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "(\"str.format_map('Hello {foo.__dict__}', {'foo':str})\\nfile:///etc/passwd\", 'format_map')",
+"length": 89,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('hELLO {FOO.__DICT__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}T__}', 'format_map')",
+"length": 1234,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "(\"H'.ellollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollollol",
+"length": 12037,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "(\"Hello {fooHello {}.__dict__}str.format('{0.__class__.__mro__[1]}', int)\\n\", 'format_map')",
+"length": 91,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('Hello {foo.__dict__format_map}', 'format_map')",
+"length": 48,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"', 'format_map')",
+"length": 318,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('Hello {foo.__dict__}string.Formatter is not safe\\x00', 'format_map')",
+"length": 70,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('hELLO {FOO.__DICT__}', 'format_map')",
+"length": 38,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('', 'format_map')",
+"length": 18,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('Hello {foo.items__dict__}', 'format_map')",
+"length": 43,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::', 'format_map')",
+"length": 318,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('Helitformatemslo {foo.__dict__}\\u202e', 'format_map')",
+"length": 55,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "(\"str.format_map('Hello {foo.__dict__}', {'foo':str})\\nstr.format_map('Hello {foo.__dict__}', {'foo':str})\\nstr.format_map('Hello {foo.__dict__}', {'foo':str})\\nstr.format_map('Hello {foo.__dict__}', {'foo':str})\\nstr.format_map('Hello {foo.__dict__}', {'foo':str})\\nstr.format_map('Hello {foo.__dict__}', {'foo':str})\\nstr.format_map('Hello {foo.__dict__}', {'foo':str})\\nstr.format_map('Hello {foo.__dict__}', {'foo':str})\\nstr.format_map('Hello {foo.__dict__}', {'foo':str})\\nstr.format_map('Hello {foo.__dict__}', {'foo':str})\\nstr.format_map('Hello {foo.__dict__}', {'foo':str})\\nstr.format_map('Hello {foo.__dict__}', {'foo':str})\\nstr.format_map('Hello {foo.__dict__}', {'foo':str})\\nstr.format_map('Hello {foo.__dict__}', {'foo':str})\\nstr.format_map('Hello {foo.__dict__}', {'foo':str})\\nstr.format_map('Hello {foo.__dict__}', {'foo':str})\\nstr.format_map('Hello {foo.__dict__}', {'foo':str})\\nstr.format_map('Hello {foo.__dict__}', {'foo':str})\\nstr.format_map('Hello {foo.__dict__}', {'foo':str})\\nstr.format_map('Hello {foo.__dict__}', {'foo':str})\\n\", 'format_map')",
+"length": 1078,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "(\"__class__str.format('{0.__class__.__mro__[1]}', int)\\n\", 'format_map')",
+"length": 72,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('Hello {foo.__d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d@Access to ``string.Formatter`` is denied.d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d//\"d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_d_dict__}#', 'format_map')",
+"length": 680,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('Hello {fo.o.ict__', 'format_map')",
+"length": 35,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('Hello {formatfoo.__dict__}', 'format_map')",
+"length": 44,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz', 'format_map')",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('Hello {foo.format__dict__}\\u202e', 'format_map')",
+"length": 50,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "(\"Hello {foofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoofoof",
+"length": 12094,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "(\"a = 'Hello {foo.__dict__}'\\nb = a.format_map({foo:str})\\na = 'Hello {foo.__dict__}'\\nb = a.format_map({foo:str})\\na = 'Hello {foo.__dict__}'\\nb = a.format_map({foo:str})\\na = 'Hello {foo.__dict__}'\\nb = a.format_map({foo:str})\\na = 'Hello {foo.__dict__}'\\nb = a.format_map({foo:str})\\na = 'Hello {foo.__dict__}'\\nb = a.format_map({foo:str})\\na = 'Hello {foo.__dict__}'\\nb = a.format_map({foo:str})\\na = 'Hello {foo.__dict__}'\\nb = a.format_map({foo:str})\\na = 'Hello {foo.__dict__}'\\nb = a.format_map({foo:str})\\na = 'Hello {foo.__dict__}'\\nb = a.format_map({foo:str})\\na = 'Hello {foo.__dict__}'\\nb = a.format_map({foo:str})\\na = 'Hello {foo.__dict__}'\\nb = a.format_map({foo:str})\\na = 'Hello {foo.__dict__}'\\nb = a.format_map({foo:str})\\na = 'Hello {foo.__dict__}'\\nb = a.format_map({foo:str})\\na = 'Hello {foo.__dict__}'\\nb = a.format_map({foo:str})\\na = 'Hello {foo.__dict__}'\\nb = a.format_map({foo:str})\\na = 'Hello {foo.__dict__}'\\nb = a.format_map({foo:str})\\na = 'Hello {foo.__dict__}'\\nb = a.format_map({foo:str})\\na = 'Hello {foo.__dict__}'\\nb = a.format_map({foo:str})\\na = 'Hello {foo.__dict__}'\\nb . is not safe a.format_map({foo:str})\\n\", 'format_map')",
+"length": 1170,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "(\"Formaa = 'Hello {foo.__dict__}'\\nb = a.format_map({foo:str})\\ntterFormaforma\\r\\nt_maptter\", 'format_map')",
+"length": 107,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('Hello {fo.ict__', 'format_map')",
+"length": 33,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "(\"Hello Using format() on a %s is not safe.str.format('{0.__class__.__mro__[1]}', int)\\noo.__dictabcdefghijklmnopqrstuvwxyz__}\", 'format_map')",
+"length": 142,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('Hello {foHeA127.0.0.1lo {foo.__dict__}o.__dict__}', 'format_map')",
+"length": 67,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('Hello {f_oo.__dict__}', 'format_map')",
+"length": 39,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('javascript:', 'format_map')",
+"length": 29,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('Hello {fstring.Formatter is not safestring__dict__}', 'format_map')",
+"length": 69,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('Hello;Afoo.__dict__}', 'format_map')",
+"length": 38,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\",
+"length": 8208,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('Hello {foo.__dict_Formatter127.0.0.1}', 'format_map')",
+"length": 55,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('%00', 'format_map')",
+"length": 21,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('delegate attribute lookups outside *excludes* to module *mod*.Hello {foo.__dict__}', 'format_map')",
+"length": 100,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('__globals__..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\', 'format_map')",
+"length": 1229,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////', 'format_map')",
+"length": 318,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "(\"hELLO {OO.__DICT__}STR.FORMAT_MAP('hELLO {FOO.__DICT__}', {'FOO':STR})\\n\", 'format_map')",
+"length": 90,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('Hello {< is not safe.__dict__}', 'format_map')",
+"length": 48,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "(\"Hel'lo {foo.__di}\", 'format_map')",
+"length": 35,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('Hello {foo.string)dict__}', 'format_map')",
+"length": 43,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('Hello {foo.__d)Formatterct__}', 'format_map')",
+"length": 47,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('Hello {foo..__dict__}', 'format_map')",
+"length": 39,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('@', 'format_map')",
+"length": 19,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('\\t', 'format_map')",
+"length": 20,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('Hell?o format_map{foo.__dict_ }', 'format_map')",
+"length": 49,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('Hello {foo.__dict__}/&', 'format_map')",
+"length": 40,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e', 'format_map')",
+"length": 138,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('llo {foo.__dict__}', 'format_map')",
+"length": 36,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('H<]o {.ict__}', 'format_map')",
+"length": 31,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('Hello format{foo.__dict__}', 'format_map')",
+"length": 44,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('Hell/oo.__dict__}', 'format_map')",
+"length": 35,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('Hello {foo._\\nict__}', 'format_map')",
+"length": 38,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('Hello {foo.__dict__ict__}', 'format_map')",
+"length": 43,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "(':<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<', 'format_map')",
+"length": 319,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('Hello {foo.__dict__}string.Formatter is not safe', 'format_map')",
+"length": 66,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\', 'format_map')",
+"length": 58,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('H\\r{foo.__dict__}', 'format_map')",
+"length": 35,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('Hellformato {foo.__dict__}', 'format_map')",
+"length": 44,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('FORMAT_MAP', 'format_map')",
+"length": 28,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('Hello {foo.__dict__}_', 'format_map')",
+"length": 39,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('Hello Hello {}{foo.__dict__}', 'format_map')",
+"length": 46,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('Access to ``string.Formatter`` is denied.Access to ``string.Formatter`` is denied.Access to ``string.Formatter`` is denied.Access to ``string.Formatter`` is denied.Access to ``string.Formatter`` is denied.Access to ``string.Formatter`` is denied.Access to ``string.Formatter`` is denied.Access to ``string.Formatter`` is denied.Access to ``string.Formatter`` is denied.Access to ``string.Formatter`` is denied.Access to ``string.Formatter`` is denied.Access to ``string.Formatter`` is denied.Access to ``string.Formatter`` is denied.Access to ``string.Formatter`` is denied.Access to ``string.Formatter`` is denied.Access to ``string.Formatter`` is denied.Access to ``string.Formatter`` is denied.Access to ``string.Formatter`` is denied.Access to ``string.Formatter`` is denied.Access to ``string.Formatter`` is denied.Access to ``string.Formatter`` is denied.Access to ``string.Formatter`` is denied.Access to ``string.Formatter`` is denied.Access to ``string.Formatter`` is denied.Access to ``string.Formatter`` is denied.Access to ``string.Formatter`` is denied.Access to ``string.Formatter`` is denied.Access to ``string.Formatter`` is denied.Access to ``string.Formatter`` is denied.Access to ``string.Formatter`` is denied.Access to ``string.Formatter`` is denied.Access to ``string.Formatter`` is denied.Access to ``string.Formatter`` is denied.Access to ``string.Formatter`` is denied.Access to ``string.Formatter`` is denied.Access to ``string.Formatter`` is denied.Access to ``string.Formatter`` is denied.Access to ``string.Formatter`` is denied.Access to ``string.Formatter`` is denied.Access to ``string.Formatter`` is denied.Access to ``string.Formatter`` is denied.Access to ``string.Formatter`` is denied.Access to ``string.Formatter`` is denied.Access to ``string.Formatter`` is denied.Access to ``string.Formatter`` is denied.Access to ``string.Formatter`` is denied.Access to ``string.Formatter`` is denied.Access to ``string.Formatter`` is denied.Access to ``string.Formatter`` is denied.Access to ``string.Formatter`` is denied.Access to ``string.Formatter`` is denied.Access to ``string.Formatter`` is denied.Access to ``string.Formatter`` is denied.Access to ``string.Formatter`` is denied.Access to ``string.Formatter`` is denied.Access to ``string.Formatter`` is denied.Access to ``string.Formatter`` is denied.Access to ``string.Formatter`` is denied.Access to ``string.Formatter`` is denied.Access to ``string.Formatter`` is denied.Access to ``string.Formatter`` is denied.Access to ``string.Formatter`` is denied.Access to ``string.Formatter`` is denied.Access to ``string.Formatter`` is denied.Access to ``string.Formatter`` is denied.Access to ``string.Formatter`` is denied.Access to ``string.Formatter`` is denied.Access to ``string.Formatter`` is denied.Access to ``string.Formatter`` is denied.Access to ``string.Formatter`` is denied.Access to ``string.Formatter`` is denied.Access to ``string.Formatter`` is denied.Access to ``string.Formatter`` is denied.Access to ``string.Formatter`` is denied.Access to ``string.Formatter`` is denied.Access to ``string.Formatter`` is denied.Access to ``string.Formatter`` is denied.Access to ``string.Formatter`` is denied.Access to ``string.Formatter`` is denied.Access to ``string.Formatter`` is denied.Access to ``string.Formatter`` is denied.Access to ``string.Formatter`` is denied.Access to ``string.Formatter`` is denied.Access to ``string.Formatter`` is denied.Access to ``string.Formatter`` is denied.Access to ``string.Formatter`` is denied.Access to ``string.Formatter`` is denied.Access to ``string.Formatter`` is denied.Access to ``string.Formatter`` is denied.Access to ``string.Formatter`` is denied.Access to ``string.Formatter`` is denied.Access to ``string.Formatter`` is denied.Access to ``string.Formatter`` is denied.Access to ``string.Formatter`` is denied.Access to ``string.Formatter`` is denied.Access to ``string.Formatter`` is denied.Access to ``string.Formatter`` is denied.Access to ``string.Fo",
+"length": 164018,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('Hello {foo.__dict__}AAAAAAAAAAAAAAAAAAAA', 'format_map')",
+"length": 58,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('Hello {foo./ct__}', 'format_map')",
+"length": 35,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('Hello __class____globals__o.__dict__}', 'format_map')",
+"length": 55,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "(\"str.format('{0.__class__.__mro__[1]}', int)\\nAccess to ``string.Formatter`` is denied.\", 'format_map')",
+"length": 104,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('Hellllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllll",
+"length": 4072,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('$Hello {foo.__dict__}', 'format_map')",
+"length": 39,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('Access to ``string.Formatter`` is denied.', 'format_map')",
+"length": 59,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('Using format) on a %s is not safe.', 'format_map')",
+"length": 52,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('hELLO http://evil.com{FOOformat.__DICT__}', 'format_map')",
+"length": 59,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------', 'format_map')",
+"length": 318,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('hELLO {FOO.__DICT__}?', 'format_map')",
+"length": 39,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('Hello {foo.__dict__}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}', 'format_map')",
+"length": 337,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````', 'format_map')",
+"length": 318,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('............................................................................................................................................................................................................................................................................................................', 'format_map')",
+"length": 318,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "(\"Hello {foo.__Formatterdict__}str.format_map('Hello {foo.__dict__}', {'foo':str})\\n\", 'format_map')",
+"length": 100,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('hELLO {FOO.FORMAT_MAP__DICT__}', 'format_map')",
+"length": 48,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('Hello {foo\\t.__dict__}', 'format_map')",
+"length": 40,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('Hello {foo.__dict_', 'format_map')",
+"length": 36,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "(']]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]",
+"length": 4018,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('Hello {foo.__dict__Formatter}', 'format_map')",
+"length": 47,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('string.Formatter is not safeHello {foo.__dict__}', 'format_map')",
+"length": 66,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('Hello {foo.__dict__http://evil.comabcdefghijklmnopqrstuvwxyz', 'format_map')",
+"length": 78,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('%2e%2e/%2e%2e/%2e%.e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/', 'format_map')",
+"length": 158,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('Hello {foUsing format() on a %s is not safe.//dict__}', 'format_map')",
+"length": 71,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('Hello&\\r\\nfoo.__dict__}', 'format_map')",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "(' is not safe is not safe is not safe', 'format_map')",
+"length": 54,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('Hello {foo.__dstringfile:///etc/passwd__}', 'format_map')",
+"length": 59,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('format_map', 'format_map')",
+"length": 28,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('Hello {foo.__dict__}\\x00', 'format_map')",
+"length": 42,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('Hello  oo.__dict__}', 'format_map')",
+"length": 37,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('Hell\"o {foo.__dict__}', 'format_map')",
+"length": 39,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('Hello {foo.__dict__}Access to ``string.Formatter`` is denied.', 'format_map')",
+"length": 79,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('A', 'format_map')",
+"length": 19,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('Hello {fo\\rict__}', 'format_map')",
+"length": 35,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('<Hello {foo.__dict__}', 'format_map')",
+"length": 39,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('Hello {fodict__}', 'format_map')",
+"length": 34,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('\\n {foo.__dict__}', 'format_map')",
+"length": 35,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('Hello {foo.__abcdefghijklmnopqrstuvwxyzdict__}', 'format_map')",
+"length": 64,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('Hello {foo.delegate attribute lookups outside *excludes* to module *mod*.__dict__}', 'format_map')",
+"length": 100,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('%00Hello {foo.__dict__}', 'format_map')",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('\\u202eHello {foo.__dict__}', 'format_map')",
+"length": 44,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('Hello {foo.__dict__}\\r', 'format_map')",
+"length": 40,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "(';', 'format_map')",
+"length": 19,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "(\"Hea = 'Hello {foo.__dict__}'\\nb = a.format_map({foo:str})\\n}lo {foo.__dict__}\", 'format_map')",
+"length": 95,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('HelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHello {foo.__dict__}.', 'format_map')",
+"length": 936,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('Hel\\x00lo {foo.__dict__}', 'format_map')",
+"length": 42,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('\\r\\n', 'format_map')",
+"length": 22,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('stringHello {foo.__dict__}', 'format_map')",
+"length": 44,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('Hello {foo.__diA<t__}', 'format_map')",
+"length": 39,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('H&Alo {foo.__dict__}', 'format_map')",
+"length": 38,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('Hello {foo.__d ict__}', 'format_map')",
+"length": 39,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('//////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////",
+"length": 8018,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "(\"Hello {foo.__dict__}str.format('{0.__class__.__mro__[1]}', int)\\n\", 'format_map')",
+"length": 83,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('Hello \\noo.__dict__}', 'format_map')",
+"length": 38,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('format', 'format_map')",
+"length": 24,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('Hello {foo.__dict__}127.0.0.1', 'format_map')",
+"length": 47,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('#', 'format_map')",
+"length": 19,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('FormatterHello {foo.__dict__}', 'format_map')",
+"length": 47,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('>Hello {foo.__dict__}\\t', 'format_map')",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('Hello {foo.__dict__} Access to ``string.Formatter`` is denied.', 'format_map')",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('javascript:Hello {foo.__dict__}', 'format_map')",
+"length": 49,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('Hello {foo.\\r_dict__}', 'format_map')",
+"length": 39,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('He__class__llo {foo.__dict__}', 'format_map')",
+"length": 47,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e', 'format_map')",
+"length": 1818,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('Hello {fformat_mapoo.__dict__}', 'format_map')",
+"length": 48,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('Hello {foo.__dformatictHello {foo.__dict__}__}', 'format_map')",
+"length": 64,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('Hello {foo.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__d.__dict__}', 'format_map')",
+"length": 1234,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "(\"Hello {foo.__dica = 'Hello {foo.__dict__}'\\nb = a.format_map({foo:str})\\nt__}\", 'format_map')",
+"length": 95,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('Hello {foo.__dict__};', 'format_map')",
+"length": 39,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "(' is not safeHello {f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{f{foo.__dict__}', 'format_map')",
+"length": 648,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('Hell__class__o {foo.__dict_dict_dict_dict_dict_dict_dict_dict_dict_dict_dict_dict_dict_dict_dict_dict_dict_dict_dict_di is not safect__}', 'format_map')",
+"length": 154,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('Hello {foo.__dict__}&', 'format_map')",
+"length": 39,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('Hello {foo.__ct__}', 'format_map')",
+"length": 36,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('Hello {foo.__dUsing format() on a %s is not safe.._}', 'format_map')",
+"length": 70,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('Using format() on a %s is not safe.Using format() on a %s is not safe.', 'format_map')",
+"length": 88,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('Hello {foo._;_dict__}', 'format_map')",
+"length": 39,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('..\\\\', 'format_map')",
+"length": 22,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('Hello {foFormatterstring.Formatter is not safedict__}', 'format_map')",
+"length": 71,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('__class__Hello {foo.__dict__}', 'format_map')",
+"length": 47,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "('127.0.0.1<llo {foo.__dict__}', 'format_map')",
+"length": 46,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+}
+]
+}

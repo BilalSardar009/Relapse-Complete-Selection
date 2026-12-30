@@ -1,0 +1,2708 @@
+{
+"fix": "ecdsa_bd66899550",
+"selection_inputs": 150,
+"held_out_inputs": 150,
+"one_pool_split": false,
+"inputs": [
+{
+"function": "ecdsa.der.remove_constructed",
+"arguments": "(b'\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\x10\\x00ABC',)",
+"length": 2417,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_octet_string",
+"arguments": "(b'\\x04\\x82\\x10\\xa0\\x82\\x10abc\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00ABC',)",
+"length": 344,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_constructed",
+"arguments": "(b'\\xa0\\x82\\x10\\x00ABC]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]",
+"length": 4025,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_implicit",
+"arguments": "(b'\\x80\\x82\\x10 <',)",
+"length": 20,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_constructed",
+"arguments": "(b'\\xa0\\x82\\x10\\x00A\\x00ABC',)",
+"length": 30,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_octet_string",
+"arguments": "(b'\\x04\\x82\\x10\\x00ABC..file:///etc/passwd\\\\',)",
+"length": 47,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_octet_string",
+"arguments": "(b'\\x04\\x82\\x86\\x02\\n\\x0b',)",
+"length": 28,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_octet_string",
+"arguments": "(b'\\x04\\x82ABC\\x00ABC$',)",
+"length": 25,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_octet_string",
+"arguments": "(b'\\x04\\x82\\x10\\x00a$bc\\xa0\\x82\\x10\\x00',)",
+"length": 42,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_implicit",
+"arguments": "(b'\\x86&\\xa0 \\x10\\x00',)",
+"length": 24,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_implicit",
+"arguments": "(b'\\x80\\x82\\x10\\x04\\x82\\x10\\x00\\x00c$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$\\x80\\x82\\x10\\x00$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$',)",
+"length": 355,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_constructed",
+"arguments": "(b'\\xa0\\x82\\x10\\x00ab\\x00\\x00b\\x00ab\\x00ab\\x00ab\\x00ab\\x00ab\\x00ab\\x00ab\\x00ab\\x00ab\\x00ab\\x00ab\\x00ab\\x00ab\\x00ab\\x00ab\\x00ab\\x00abc?',)",
+"length": 137,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_octet_string",
+"arguments": "(b'\\x04/\\xbb\\xccLength longer than the provided buffer',)",
+"length": 57,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_constructed",
+"arguments": "(b'\\xa0\\x82@\"$C',)",
+"length": 18,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_implicit",
+"arguments": "(b'\\xc6\\t\\x0b', 'private')",
+"length": 26,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_implicit",
+"arguments": "(b'\\x86-]\\n\\x0b?',)",
+"length": 19,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_constructed",
+"arguments": "(b'\\xa0\\x82\\x10\\x00AB\\x04BCC',)",
+"length": 31,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_octet_string",
+"arguments": "(b'\\x04\\x82\\x10\\x00A\\xc6\\x02\\n\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bB\\x0bBC__class__',)",
+"length": 1553,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_constructed",
+"arguments": "(b'\\xa0\\x82\\x10\\x00ABCC]#',)",
+"length": 28,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_octet_string",
+"arguments": "(b'\\x04\\x82\\x10:.bcHTTP://EVIL.COM',)",
+"length": 37,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_constructed",
+"arguments": "(b'\\xa0\\x82\\x10\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A\\x00A',)",
+"length": 1518,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_octet_string",
+"arguments": "(b'\\x04\\n',)",
+"length": 12,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_octet_string",
+"arguments": "(b'\\x04\\x82\\x10\\x00ABChttp://evil.comABC',)",
+"length": 43,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_octet_string",
+"arguments": "(b'\\x04\\\\',)",
+"length": 12,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_octet_string",
+"arguments": "(b'\\x04=\\x03\\xaa\\xbb\\xcc',)",
+"length": 27,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_implicit",
+"arguments": "(b'\\x80\\x82[(C',)",
+"length": 17,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_implicit",
+"arguments": "(b'\\x80\\x82..\\\\(BC$$',)",
+"length": 23,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_implicit",
+"arguments": "(b'ABCLength longer tthe prov\\xa0\\x82\\x10\\x00ABCded bufferF\\x02\\n\\x0b', 'application')",
+"length": 86,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_constructed",
+"arguments": "(b'\\xa1 ',)",
+"length": 11,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_octet_string",
+"arguments": "(b'\\x04\\x82\\x10\\x00\\x03\\x03\\xaaapplicatition\\xbb\\xcc',)",
+"length": 55,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_octet_string",
+"arguments": "(b'\\x04\\x82\\x80\\x82\\x10\\x00\\x10\\x00)ABC',)",
+"length": 42,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_octet_string",
+"arguments": "(b'\\x04\\x82\\x10\\x00C',)",
+"length": 23,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_constructed",
+"arguments": "(b'\\xa0\\x82\\x10\\x00ABCLength l\\x80\\x82\\x10\\x00A\\r\\x02\\n\\x0bConger than the provided buffer',)",
+"length": 93,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_octet_string",
+"arguments": "(b'\\x04\\x82\\x10\\x00AABC',)",
+"length": 26,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_constructed",
+"arguments": "(b'\\xa0\\x82\\x10\\x00ABCjavascript:',)",
+"length": 36,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_implicit",
+"arguments": "(b'\\x80\\x82\\x10\\x86\\x02\\n\\x0b\\x00ABCBCBCBCBCBCBCBCBCBCBCBCBCBCBCBCBCBCBCBC',)",
+"length": 77,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_octet_string",
+"arguments": "(b'\\x04\\x82\\x10\\x00abcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbc',)",
+"length": 623,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_implicit",
+"arguments": "(b'\\x80\\x82\\\\\\x00ab',)",
+"length": 22,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_octet_string",
+"arguments": "(b'\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10 \\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00ABC',)",
+"length": 326,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_implicit",
+"arguments": "(b'\\x80\\x82\\x10\\x00ab',)",
+"length": 24,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_octet_string",
+"arguments": "(b'\\x04\\x82.\\x00ABC',)",
+"length": 22,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_constructed",
+"arguments": "(b'\\xa1\\x02',)",
+"length": 14,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_octet_string",
+"arguments": "(b'\\x04\\x82ABC\\x00AB\\x00',)",
+"length": 27,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_octet_string",
+"arguments": "(b'\\x04\\x82\\x10\\x00ABC127.0.\\x04\\x82\\x10\\x00ABC..file:///etc/passwd\\\\0.1',)",
+"length": 75,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_octet_string",
+"arguments": "(b'\\x04\\x82\\x10\\x00A\\x04\\x82\\x10\\x00`///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////",
+"length": 4040,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_constructed",
+"arguments": "(b'\\xa0\\x82\\x10\\x00\\\\$',)",
+"length": 25,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_constructed",
+"arguments": "(b'\\xa0\\x82\\x10\\x00AapplicationBC}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}',)",
+"length": 336,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_constructed",
+"arguments": "(b'\\xa0\\x82\\x10\\x00F\\x02\\n\\x0bABC',)",
+"length": 36,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_implicit",
+"arguments": "(b'Length longer than the provided bufferF\\x02\\n\\x0b', 'application')",
+"length": 69,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_octet_string",
+"arguments": "(b'\\x04\\x03.\\xcc',)",
+"length": 19,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_octet_string",
+"arguments": "(b'\\x04file:///etc/passwd\\x03\\xaa\\xbb\\xec',)",
+"length": 44,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_constructed",
+"arguments": "(b'\\xa0\\x82\\x10\\\\',)",
+"length": 20,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_constructed",
+"arguments": "(b'\\xa0\\x82\\x10\\x00\\\\',)",
+"length": 24,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_constructed",
+"arguments": "(b'\\xa0\\x82\\x10\\x00AapplicationBC',)",
+"length": 36,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_constructed",
+"arguments": "(b'\\xa1}\\x02\\xff\\x04\\x82\\x10\\x00',)",
+"length": 35,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_constructed",
+"arguments": "(b'\\xa0\\x82\\x10\\x00abc%2E%2E/)`',)",
+"length": 34,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_octet_string",
+"arguments": "(b'\\x04\\x82\\x10\\x00ABC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03BC\\x04\\x03\\xaa\\xbb\\xcc',)",
+"length": 3035,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_constructed",
+"arguments": "(b'\\xa1http://evil.com\\x02\\xff\\xaa',)",
+"length": 37,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_octet_string",
+"arguments": "(b'\\x04/\\xbb\\xcc',)",
+"length": 19,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_implicit",
+"arguments": "(b'\\x86\\x02/',)",
+"length": 15,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_octet_string",
+"arguments": "(b'\\x04\\x82\\x10\\x00.127.0.0.1',)",
+"length": 32,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_constructed",
+"arguments": "(b'\\xa0\\x82\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10%00\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x00ABC',)",
+"length": 1224,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_implicit",
+"arguments": "(b'\\x80\\x82\\x10\\x00ABC\\x86\\x02\\xc6\\x02\\n\\x0b\\n\\x0b',)",
+"length": 53,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_constructed",
+"arguments": "(b'\\xa0\\x82\\x10\\x00AprivateBC',)",
+"length": 32,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_constructed",
+"arguments": "(b'\\xa0\\x82\\r\\n\\x10\\x00abc',)",
+"length": 29,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_implicit",
+"arguments": "(b'\\x80..\\\\file:///etc/passw\\x80\\x82\\x10\\x00dC',)",
+"length": 49,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_octet_string",
+"arguments": "(b'\\x04)\\x82\\x10\\x00ABC\\x04\\x03\\xaa\\xbb\\xcc',)",
+"length": 46,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_implicit",
+"arguments": "(b'Fapplication\\x02\\n\\x0b', 'application')",
+"length": 42,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_implicit",
+"arguments": "(b'\\x80\\x82\\x10\\x00A&&&&&&&&&&&&&&&&&&&&',)",
+"length": 43,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_implicit",
+"arguments": "(b'\\x80\\x82\\x10\\x00\\xa0\\x82\\x10javascript:\\x00ABCAB',)",
+"length": 54,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_constructed",
+"arguments": "(b'\\xa0F\\x13some longisLength longer than the provided buffer. string\\x82\\x10\\x00ABC',)",
+"length": 87,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_octet_string",
+"arguments": "(b'\\x04\\x82\\x10//\\x00A../BC',)",
+"length": 30,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_octet_string",
+"arguments": "(b'\\x04\\x82\\x10\\x02\\n\\x0b',)",
+"length": 28,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_octet_string",
+"arguments": "(b'\\x04\\x82\\x10\\x00a\\xa0\\x82\\x10\\x00bc',)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_octet_string",
+"arguments": "(b'\\x04\\x82\\x10\\x00AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+"length": 4024,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_octet_string",
+"arguments": "(b'\\x04\\x82\\x10\\x00ABC',)",
+"length": 25,
+"origin": "carved",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_octet_string",
+"arguments": "(b'\\x04\\x82http://evil.com(\\x02\\n\\x0b',)",
+"length": 40,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_octet_string",
+"arguments": "(b'\\x04=\\x03;\\xaa\\xbb\\xcc',)",
+"length": 28,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_octet_string",
+"arguments": "(b'\\x04\\x82\\x10\\x00ABC127.0.0.1',)",
+"length": 34,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_constructed",
+"arguments": "(b'\\xa0\\x82\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x00ABCLength longer than the provided buffer',)",
+"length": 1259,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_octet_string",
+"arguments": "(b'\\x04\\x82\\x10\\x00ABC@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
+"length": 4030,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_octet_string",
+"arguments": "(b'\\x04\\x82\\x10\\x00A\\xa0\\x82\\x10\\x00BC',)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_constructed",
+"arguments": "(b'\\xa0\\x82\\x10\\x00ABC%2e%2e/)',)",
+"length": 33,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_implicit",
+"arguments": "(b'F\\x13some #>ish string', 'application')",
+"length": 42,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_octet_string",
+"arguments": "(b'\\x04\\x82\\x10\\x00A\\x86\\x02\\n\\x0bB\\x00',)",
+"length": 42,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_octet_string",
+"arguments": "(b'\\x04\\x82\\x10\\x00ab.\\xa0\\x82\\x10\\x00ABC\\\\.\\\\\\x04\\x82\\x10\\x00',)",
+"length": 65,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_octet_string",
+"arguments": "(b'\\x04Length longer than the provided buffer\\xa0\\x82\\x10\\x00\\xbb\\xcc\\xbb\\r',)",
+"length": 78,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_implicit",
+"arguments": "(b'\\x86\\x86\\x02\\n\\x0b\\x02\\x86-]\\n\\x0b\\n\\x0b`',)",
+"length": 47,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_octet_string",
+"arguments": "(b'\\x04\\x82\\x10:.BC',)",
+"length": 22,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_implicit",
+"arguments": "(b'\\x80\\x82__CLASS__\\x10@127.0.0.1b',)",
+"length": 38,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_constructed",
+"arguments": "(b'\\xa0\\x82\\x10F\\x13some longish string\\x00ABC',)",
+"length": 49,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_implicit",
+"arguments": "(b'\\x80\\x82\\x10\\x00foobarABC',)",
+"length": 31,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_octet_string",
+"arguments": "(b'\\x04\\x82\\x10application\\x00ABC<',)",
+"length": 37,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_constructed",
+"arguments": "(b'\\xa0\\x82\\x10\\x00ABChttp://evil.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.com.comcom.com.com.com.com.com.com.com.com.com.com.com.com.com.com',)",
+"length": 1235,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_octet_string",
+"arguments": "(b'\\x04\\x03\\xaa\\r',)",
+"length": 20,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_implicit",
+"arguments": "(b\"\\x86>'F\\x13some longish string\\x80\\x82\\x10\\x00`\",)",
+"length": 53,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_constructed",
+"arguments": "(b'\\xa0\\x82\\x10F\\x13some longish s\\nring\\x00ABC',)",
+"length": 50,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_octet_string",
+"arguments": "(b'\\x04\\x82\\x10\\x00\\x04\\x03\\xaa\\xbb\\xccLength longer than the provided buffer',)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_constructed",
+"arguments": "(b'\\xa0F\\x02\\n\\x0b\\x10\\x00ABC',)",
+"length": 32,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_constructed",
+"arguments": "(b'\\xa0\\x82\\x10\\x00\\r\\r',)",
+"length": 26,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_octet_string",
+"arguments": "(b'\\x04\\x82\\x10\\x00A ',)",
+"length": 24,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_constructed",
+"arguments": "(b'\\xa0\\x82\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x04\\x82\\x10\\x00\\x04\\x03/\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x10\\x00ABC',)",
+"length": 1246,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_octet_string",
+"arguments": "(b'\\x04\\x82\\x10\\x00AB@}',)",
+"length": 26,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_octet_string",
+"arguments": "(b'\\x04\\x82\\x10\\x00abc<',)",
+"length": 26,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_octet_string",
+"arguments": "(b'\\x04\\x82\\x10\\x00\\x04\\x03\\xbb\\xec',)",
+"length": 38,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_constructed",
+"arguments": "(b'\\xa0\\x82\\x10\\x00\\n__cla\\x86&\\xa0\\x82\\x10\\x00ss_C__class__#',)",
+"length": 64,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_constructed",
+"arguments": "(b'\\xa0\\x82\\x10\\x00abc>',)",
+"length": 26,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_implicit",
+"arguments": "(b'\\x80\\x82\\rbarABC',)",
+"length": 22,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_octet_string",
+"arguments": "(b'\\x04\\x82-\\x10\\xa0\\x82\\x10\\x00ABC\\x00ABCABC',)",
+"length": 48,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_octet_string",
+"arguments": "(b'\\x04\\x82\\x80\\x82\\x10\\x00\\x10\\x00ABC',)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_octet_string",
+"arguments": "(b'\\x04\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x8",
+"length": 4211,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_octet_string",
+"arguments": "(b'\\x04\\x82\\x10\\x00ABC<',)",
+"length": 26,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_octet_string",
+"arguments": "(b'\\x04\\x82\\x10\\x00ABC#',)",
+"length": 26,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_constructed",
+"arguments": "(b'\\xa0\\x82\\x10\\x00A.-AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA\\\\AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA',)",
+"length": 322,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_octet_string",
+"arguments": "(b'\\x04\\x82\\x80\\x82\\x10\\x00ABC\\x10\\x00A\\r',)",
+"length": 44,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_octet_string",
+"arguments": "(b'\\x04\\x82\\x10\\x00ABAC',)",
+"length": 26,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_octet_string",
+"arguments": "(b'\\x04\\x82\\x04\\x82\\x04\\x82\\x04\\x04\\x82\\x04\\x82\\x04\\x82\\x04\\x82\\x04\\x82\\x04\\x82\\x04\\x82\\x04\\x82\\x04\\x82\\\\\\x82\\x04\\x82\\x04\\x82\\x04\\x82\\x04\\x82 C',)",
+"length": 146,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_constructed",
+"arguments": "(b'\\xa6\\x02\\x00',)",
+"length": 18,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_implicit",
+"arguments": "(b'\\x80\\x82\\x10\\x00ABC;',)",
+"length": 26,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_implicit",
+"arguments": "(b'\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x00ABC\\x86\\x02\\xc6\\x02\\n\\x0b\\n\\x0b\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x80\\x82\\x10\\x00ABC',)",
+"length": 3660,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_octet_string",
+"arguments": "(b'\\x04\\x82\\x10\\x00ab\\t',)",
+"length": 26,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_implicit",
+"arguments": "(b'\\xc6\\n\\x0b', 'private')",
+"length": 26,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_octet_string",
+"arguments": "(b'\\x04\\x82\\x04\\x82\\x04\\x82\\x04\\x04\\x82\\x04\\x82\\x04\\x82\\x04\\x82\\x04\\x82\\x04\\x82\\x04\\x82\\x04\\x82\\x04\\x82\\x04\\x82\\x04\\x82\\x04\\x82\\x04\\x82\\x04\\x82\\x04\\x82 C',)",
+"length": 156,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_constructed",
+"arguments": "(b'\\xa0\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00ABC\\n',)",
+"length": 293,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_constructed",
+"arguments": "(b'\\xa0\\x82\\x10\\n',)",
+"length": 20,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_constructed",
+"arguments": "(b'\\xa0\\x82\\x10\\x00abc#',)",
+"length": 26,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_octet_string",
+"arguments": "(b'\\x04f\\xa0\\x82\\x10\\x00ABC127.0.0.1ile:///etc/passwd\\x03\\xaa\\xbb\\xec',)",
+"length": 72,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_constructed",
+"arguments": "(b'\\xa0\\x82\\x10\\x00\\\\%2e%2e/?',)",
+"length": 32,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_constructed",
+"arguments": "(b'\\xa0\\x82\\x10\\x00ab\\x00ab\\x00ab\\x00ab\\x00ab\\x00ab\\x00ab\\x00ab\\x00ab\\x00ab\\x00ab\\x00ab\\x00ab\\x00ab\\x00ab\\x00ab\\x00ab\\x00ab\\x00ab\\x00abc?',)",
+"length": 140,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_implicit",
+"arguments": "(b'\\x80\\x82\\x10;\\x00ABC',)",
+"length": 26,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_octet_string",
+"arguments": "(b'\\x04\\x82\\x10\\x00ABC]AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA\\\\AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA',)",
+"length": 381,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_implicit",
+"arguments": "(b'\\x80\\x82\\x10\\x00ABBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBC',)",
+"length": 343,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_implicit",
+"arguments": "(b'__GLOBALS__', 'application')",
+"length": 31,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_implicit",
+"arguments": "(b'\\x80\\x82\\x10\\x00abc',)",
+"length": 25,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_octet_string",
+"arguments": "(b'\\x04\\x82\\x10%2e%2e/\\x00A?BC',)",
+"length": 33,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_constructed",
+"arguments": "(b'\\xa1\\x86\\x02\\n\\x0b\\x02?\\xaa',)",
+"length": 33,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_constructed",
+"arguments": "(b'\\xa0\\x82\\x10\\x00ABBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBC\\xa0\\x82\\x10\\x00',)",
+"length": 340,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_constructed",
+"arguments": "(b'\\xa0\\x82\\x10\\x00abcLength\\x80\\x82\\x10\\x00ABC longer than the provided buffer',)",
+"length": 82,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_constructed",
+"arguments": "(b'\\xa0\\x82\\x10f\\x13SOME LONG%00ISH STRING\\x00abc(',)",
+"length": 53,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_constructed",
+"arguments": "(b'\\xa0\\x82\\x10\\x00ABC&',)",
+"length": 26,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_constructed",
+"arguments": "(b'\\xa0\\x82\\x10\\x00A{{BC',)",
+"length": 27,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_implicit",
+"arguments": "(b'\\x86&\\xa0\\x82\\x10\\x00',)",
+"length": 27,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_octet_string",
+"arguments": "(b'\\x04\\x82\\x10\\x00abc\\x04\\x03\\xaa\\xbb\\xec',)",
+"length": 45,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_constructed",
+"arguments": "(b'\\xa0\\x82\\x10\\x00ABChttp://evil.comomomomomomomomomomomomomomomomomomomom',)",
+"length": 78,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_octet_string",
+"arguments": "(b'\\x04\\x82\\x10\\xc6\\x02\\n\\x0b\\x00ABC',)",
+"length": 39,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_octet_string",
+"arguments": "(b'\\x04\\x82\\x10\\x00\\x04\\tbc\\r\\n',)",
+"length": 34,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_octet_string",
+"arguments": "(b'\\x04\\x82/\\x04\\x82\\x04\\x82\\x80\\x82\\x10\\x00ABC\\x10\\x00ABC\\x10\\x00ABC)A ',)",
+"length": 75,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_octet_string",
+"arguments": "(b'\\x04\\x82\\x10\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc\\x00abc',)",
+"length": 2118,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_octet_string",
+"arguments": "(b'\\x04\\x82\\x10\\x00ABC]AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA',)",
+"length": 326,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_octet_string",
+"arguments": "(b'\\x04\\x82\\x10\\x00f\\x02\\n\\x0babc',)",
+"length": 36,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_implicit",
+"arguments": "(b'ABCABC\\t', 'application')",
+"length": 28,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_octet_string",
+"arguments": "(b'\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04-\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10",
+"length": 4826,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_constructed",
+"arguments": "(b'\\xa0\\x82\\x10\\x00abc__globals__',)",
+"length": 36,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_constructed",
+"arguments": "(b'\\xa0\\x82\\x10\\x00a_[c\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n',)",
+"length": 1226,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_octet_string",
+"arguments": "(b'\\x04\\x82\\x10\\x00A\\r\\xa0\\x82\\x10\\x00',)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_octet_string",
+"arguments": "(b'\\x04\\x82\\x10\\x00AB__class__$',)",
+"length": 34,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_implicit",
+"arguments": "(b'\\x80\\x82\\x10\\x00ab__class__c',)",
+"length": 34,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_octet_string",
+"arguments": "(b'\\x04\\x82\\x10\\x00? bc__class__',)",
+"length": 35,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_octet_string",
+"arguments": "(b'\\x04\\x82\\x86\\x02\\n\\x0b\\x10\\x00ABC',)",
+"length": 39,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_constructed",
+"arguments": "(b'\\xa0\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00ABC',)",
+"length": 3613,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_octet_string",
+"arguments": "(b'\\x04http://evil.com\\x82\\x10\\x00ABC',)",
+"length": 40,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_octet_string",
+"arguments": "(b'\\x04\\x82\\x10\\x00A\\x10\\x00ABC',)",
+"length": 34,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_implicit",
+"arguments": "(b'\\x86\\x02',)",
+"length": 14,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_octet_string",
+"arguments": "(b'\\x04\\x82\\x10\\x00ABCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+"length": 4024,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_implicit",
+"arguments": "(b'\\x80\\x82\\x10\\x00javascript:',)",
+"length": 33,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_octet_string",
+"arguments": "(b'\\x04]\\n',)",
+"length": 13,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_constructed",
+"arguments": "(b'\\xa1foobar\\x02\\xff\\xaa[',)",
+"length": 29,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_constructed",
+"arguments": "(b'\\xa0\\x82\\x10\\x00ABprivateC',)",
+"length": 32,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_implicit",
+"arguments": "(b'\\x80\\x82?@\\x00ABC',)",
+"length": 23,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_octet_string",
+"arguments": "(b'\\x04\\x03\\xaa\\n',)",
+"length": 20,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_octet_string",
+"arguments": "(b'\\x04/',)",
+"length": 11,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_implicit",
+"arguments": "(b'\\x80\\x82\\t\\x10\\x00ABC',)",
+"length": 27,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_octet_string",
+"arguments": "(b'\\x04\\x82\\x10\\x00ABC(',)",
+"length": 26,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_implicit",
+"arguments": "(b'\\x80\\x82\\x10\\x00ABC\\x04\\x82\\x10\\x00ABC',)",
+"length": 44,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_constructed",
+"arguments": "(b'\\xa0\\x82\\x10\\x00A{{ C',)",
+"length": 27,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_implicit",
+"arguments": "(b'\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00',)",
+"length": 326,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_constructed",
+"arguments": "(b'\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00',)",
+"length": 326,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_octet_string",
+"arguments": "(b'\\x04\\x82\\xc6\\x02\\n\\x0b\\x10\\x00ABC',)",
+"length": 39,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_implicit",
+"arguments": "(b'\\x86#//\\x0b',)",
+"length": 17,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_constructed",
+"arguments": "(b'\\xa0\\x82\\x10\\x00?',)",
+"length": 23,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_octet_string",
+"arguments": "(b'\\x04fil_%00/etc/passwd%00',)",
+"length": 31,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_octet_string",
+"arguments": "(b'\\x04\\x82\\x10\\x00_../',)",
+"length": 26,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_implicit",
+"arguments": "(b'\\x80@}BC',)",
+"length": 14,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_implicit",
+"arguments": "(b'\\x86\\x0b\\x00\\x01',)",
+"length": 22,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_octet_string",
+"arguments": "(b'\\x04\\x82\\x10\\x00ABC\\x86\\x02\\n\\x0b',)",
+"length": 39,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_octet_string",
+"arguments": "(b'\\x04\\x82\\x10\\x00foobarABC',)",
+"length": 31,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_octet_string",
+"arguments": "(b'\\x04\\x82\\x10\\x00A>BC',)",
+"length": 26,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_constructed",
+"arguments": "(b'\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\x82\\xa0\\",
+"length": 32010,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_octet_string",
+"arguments": "(b'\\x04\\x82\\x10\\x00=ABC?__class__',)",
+"length": 36,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_octet_string",
+"arguments": "(b'\\x04\\x82\\x10\\x00A\\t',)",
+"length": 25,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_octet_string",
+"arguments": "(b'\\x04\\x82\\x10\\x00A)',)",
+"length": 24,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_octet_string",
+"arguments": "(b'\\x04\\x82\\x10\\t',)",
+"length": 20,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_octet_string",
+"arguments": "(b'\\x04\\x82\\x10\\x00a$$c',)",
+"length": 26,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_octet_string",
+"arguments": "(b'\\x04\\x82\\x10>\\x00ABC',)",
+"length": 26,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_constructed",
+"arguments": "(b'\\xa0\\x82\\x10\\x00A\\xc6\\x02\\n\\x0bBC',)",
+"length": 39,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_octet_string",
+"arguments": "(b'\\x04\\x82\\x10\\x00A_BC',)",
+"length": 26,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_octet_string",
+"arguments": "(b'\\x04\\x82\\x10\\x00ABC>',)",
+"length": 26,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_implicit",
+"arguments": "(b'\\x86\\x02\\t',)",
+"length": 16,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_constructed",
+"arguments": "(b'\\xa0\\x82\\x10\\x00ABC@__class__',)",
+"length": 35,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_implicit",
+"arguments": "(b'\\x80\\x82\\x10\\x00A\\\\',)",
+"length": 25,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_octet_string",
+"arguments": "(b'\\x04\\x82\\x10\\x00ABC\\x10\\x00ABC\\x10\\x00ABC\\x10\\x00ABC\\x10\\x00ABC\\x10\\x00ABC\\x10\\x00ABC\\x10\\x00ABC\\x10\\x00ABC\\x10\\x00ABC\\x10\\x00ABC\\x10\\x00ABC\\x10\\x00ABC\\x10\\x00ABC\\x10\\x00ABC\\x10\\x00ABC\\x10\\x00ABC\\x10\\x00ABC\\x10\\x00ABC\\x10\\x00ABC',)",
+"length": 234,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_constructed",
+"arguments": "(b'\\xa0\\x82-\\x10/',)",
+"length": 20,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_octet_string",
+"arguments": "(b'\\x04\\x82\\x10\\x00AB\\x04\\x82\\x10\\x00ABCC',)",
+"length": 44,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_octet_string",
+"arguments": "(b'\\x04\\x82\\x10\\x00AC',)",
+"length": 24,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_octet_string",
+"arguments": "(b'\\x04\\x82\\x10\\x00\\xa0\\x82\\x10\\x00&',)",
+"length": 39,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_octet_string",
+"arguments": "(b'\\x04//\\xa0\\x82\\x10\\x00\\xcc\\xbb\\xcc\\xbb\\xcc\\xbb\\xcc\\xbb\\xcc\\xbb\\xcc\\xbb\\xcc\\xbb\\xcc\\xbb\\xcc\\xbb\\xcc\\xbb\\xcc\\xbb\\xcc\\xbb\\xcc\\xbb\\xcc\\xbb\\xcc\\xbb\\xcc\\xbb\\xcc\\xbb\\xcc\\xbb\\xcc\\xbb\\xcc',)",
+"length": 184,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_octet_string",
+"arguments": "(b'\\x04 \\x00ABC',)",
+"length": 18,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_constructed",
+"arguments": "(b'\\xa1ABC\\x02Length longer than the provided buffer\\xff\\xaa',)",
+"length": 63,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_implicit",
+"arguments": "(b'\\x80\\x82\\x10\\x00ABC ',)",
+"length": 26,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_constructed",
+"arguments": "(b'\\xa1\\x0b\\x02\\xff\\xaa',)",
+"length": 26,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_constructed",
+"arguments": "(b'\\xa0\\x82\\x10\\x00A(BC',)",
+"length": 26,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_octet_string",
+"arguments": "(b'\\x04\\x82\\x10\\x00ABC&',)",
+"length": 26,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_constructed",
+"arguments": "(b'\\xa0\\x82\\x10\\x00A',)",
+"length": 23,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_implicit",
+"arguments": "(b'F\\x02', 'application')",
+"length": 25,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_octet_string",
+"arguments": "(b'\\x04\\x82\\x10\\x00ABCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC',)",
+"length": 324,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_octet_string",
+"arguments": "(b'\\x04\\x82\\x10\\xa6\\x02\\n\\x0b\\x00ABC',)",
+"length": 39,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_octet_string",
+"arguments": "(b'\\x04\\x82\\x10\\x00ABC\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n',)",
+"length": 619,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_implicit",
+"arguments": "(b'\\x80\\x82\\x10\\x00AB\\xa6\\x02\\n\\x0bF\\x02\\n\\x0bC',)",
+"length": 50,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_implicit",
+"arguments": "(b'\\x80\\x82\\x10\\x00ABCBCBCBCBCBCBCBCBCBCBCBCBCBCBCBCBCBCBCBC',)",
+"length": 63,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_octet_string",
+"arguments": "(b'\\x04\\x82\\x10\\x00ABCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC',)",
+"length": 328,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_implicit",
+"arguments": "(b'\\x80\\x82\\x10\\xa1\\x02\\xff\\xaa\\x00abc\\x80\\x82\\x10\\x00',)",
+"length": 57,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_octet_string",
+"arguments": "(b'\\x04:\\x03\\xaa\\xbb\\xcc',)",
+"length": 27,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_octet_string",
+"arguments": "(b'\\x04\\x82\\x10\\nA)=C',)",
+"length": 24,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_constructed",
+"arguments": "(b'\\xa0\\x82\\x10\\x00\\x86\\x02\\n\\x0bABC',)",
+"length": 39,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_octet_string",
+"arguments": "(b'\\x04\\x82\\x10\\n',)",
+"length": 20,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_octet_string",
+"arguments": "(b'\\x04\\x82\\x10\\x00ABC\\t',)",
+"length": 27,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_constructed",
+"arguments": "(b'\\xa0\\x82\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00ABC',)",
+"length": 215,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_constructed",
+"arguments": "(b'\\xa0\\x82\\x10\\x00A\\tBC',)",
+"length": 27,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_constructed",
+"arguments": "(b'\\xa1\\t\\x02\\xff\\xaa',)",
+"length": 24,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_octet_string",
+"arguments": "(b'\\x04\\x82\\x10\\x00ABC\\x00',)",
+"length": 29,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_implicit",
+"arguments": "(b'\\x80\\x82\\x10\\x00_<C',)",
+"length": 25,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_octet_string",
+"arguments": "(b'\\x04\\x82\\x10\\x00AB',)",
+"length": 24,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_octet_string",
+"arguments": "(b'\\x04\\x82\\x10\\x00//',)",
+"length": 24,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_constructed",
+"arguments": "(b'\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\",
+"length": 4806,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_octet_string",
+"arguments": "(b'\\x04\\x82\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00AB\\x10\\x00ABC',)",
+"length": 3015,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_octet_string",
+"arguments": "(b'\\x04\\x82\\x10\\x00A(BC',)",
+"length": 26,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_implicit",
+"arguments": "(b'__lass__', 'application')",
+"length": 28,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_octet_string",
+"arguments": "(b'\\x04\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00\\x82\\x10\\x00ABC',)",
+"length": 253,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_constructed",
+"arguments": "(b'\\xa0\\x82\\x10\\x00a127.0.0.1\\t',)",
+"length": 34,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_implicit",
+"arguments": "(b'\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\x00\\x80\\x82\\x10\\",
+"length": 4806,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_octet_string",
+"arguments": "(b'\\x04\\x82\\x10\\x00ABC\\n',)",
+"length": 27,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_octet_string",
+"arguments": "(b'\\x04\\x82\\x10=\\x00\\x04\\x82\\x10\\x00ABC',)",
+"length": 42,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_constructed",
+"arguments": "(b'\\xa0\\x82\\x10\\x00ABCapplication',)",
+"length": 36,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_constructed",
+"arguments": "(b'\\xa0\\x82\\x10\\x00/C',)",
+"length": 24,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_constructed",
+"arguments": "(b'\\xa0\\x82 ABC',)",
+"length": 18,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_octet_string",
+"arguments": "(b'\\x04\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10.\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x82\\x10\\x00ABC',)",
+"length": 2418,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_constructed",
+"arguments": "(b'\\xa0\\x82\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00\\x10\\x00ABC',)",
+"length": 2417,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_octet_string",
+"arguments": "(b'\\x04\\x03\\xaa\\xcc',)",
+"length": 22,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_constructed",
+"arguments": "(b'\\xa0\\x82\\x10\\x00\\xa0\\x82\\x10\\x00',)",
+"length": 38,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_octet_string",
+"arguments": "(b'\\x04\\x82\\x10\\t\\x00ABC',)",
+"length": 27,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_constructed",
+"arguments": "(b'\\xa0\\x82\\x10\\x00\\x86\\x02\\n\\x0bAB',)",
+"length": 38,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_octet_string",
+"arguments": "(b'\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\x00\\x04\\x82\\x10\\",
+"length": 8398,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_octet_string",
+"arguments": "(b'\\x04\\x82http://evil.com\\x10\\x00ABC',)",
+"length": 40,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_octet_string",
+"arguments": "(b'\\x04\\x03',)",
+"length": 14,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_constructed",
+"arguments": "(b'\\xa0\\x82\\x10\\x00]?BC',)",
+"length": 26,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_constructed",
+"arguments": "(b'\\xa0\\x82\\x10=AC',)",
+"length": 21,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_implicit",
+"arguments": "(b'\\x86\\t',)",
+"length": 12,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_constructed",
+"arguments": "(b'\\xa0\\x82\\x10\\x00\\x01\\x02\\xff\\xaa',)",
+"length": 38,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_constructed",
+"arguments": "(b'\\xa0\\x82\\x10\\x00ABC__class__%00',)",
+"length": 37,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_octet_string",
+"arguments": "(b'\\x04\\x82\\x10\\x00AB\\x80\\x82\\x10\\x00ABC',)",
+"length": 43,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_constructed",
+"arguments": "(b'\\xa0\\x82\\x10\\x00ABC]]]]]]]]]]]]]]]]]]]]',)",
+"length": 45,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_implicit",
+"arguments": "(b'\\x80\\x82(\\x10\\x00ABC',)",
+"length": 26,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_octet_string",
+"arguments": "(b'\\x04\\x82\\x10\\x00ABC\\x04\\x03\\xaa\\xbb\\xcc',)",
+"length": 45,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_octet_string",
+"arguments": "(b'\\x04\\x82\\x10@\\x00ABC',)",
+"length": 26,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_octet_string",
+"arguments": "(b'\\x04@\\x03\\xaa\\xbb\\xcc',)",
+"length": 27,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_octet_string",
+"arguments": "(b'\\x04]\\x82\\x10\\x00ABC',)",
+"length": 26,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_implicit",
+"arguments": "(b'\\x80\\x82\\x10\\x00ABC\\x86\\x02\\n\\x0b]',)",
+"length": 40,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_implicit",
+"arguments": "(b'\\xc6\\x02\\n', 'private')",
+"length": 26,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_implicit",
+"arguments": "(b'Length longer than the provided bufferLength longer than the provided buffer', 'application')",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_constructed",
+"arguments": "(b'\\xa0\\x82\\x10\\x00ABC$',)",
+"length": 26,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_constructed",
+"arguments": "(b'\\xa0\\x82\\x10%00\\x00ABC',)",
+"length": 28,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_octet_string",
+"arguments": "(b'\\x04\\x82\\x10\\x00ABC\\xa1\\x02\\x00',)",
+"length": 37,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_constructed",
+"arguments": "(b'\\xa1\\x02 ',)",
+"length": 15,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_constructed",
+"arguments": "(b'\\xa0\\x82\\x10\\x00ABC/',)",
+"length": 26,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_octet_string",
+"arguments": "(b'\\x04\\x82\\x10\\x00A\\x04\\x03\\xaa\\xbb\\xccBC',)",
+"length": 45,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_octet_string",
+"arguments": "(b'\\x04\\x82 abc',)",
+"length": 18,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_implicit",
+"arguments": "(b'\\x80)\\x82\\x10\\x00ABC',)",
+"length": 26,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_octet_string",
+"arguments": "(b'\\x04\\x82\\x10\\x00ABC)',)",
+"length": 26,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_constructed",
+"arguments": "(b'\\xa0\\x82\\x10\\x00abc?',)",
+"length": 26,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_octet_string",
+"arguments": "(b'\\x04\\x82\\x10\\x00A$\\x80\\x82\\x10\\x00C',)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_implicit",
+"arguments": "(b'\\x80\\x82\\x10\\x00AB',)",
+"length": 24,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_octet_string",
+"arguments": "(b'\\x04\\x82\\x10\\x00A[..\\\\C',)",
+"length": 29,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_octet_string",
+"arguments": "(b'\\x04\\x82\\x10\\x00ALength longer than the provided buffer<C',)",
+"length": 63,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_implicit",
+"arguments": "(b'\\x80\\x82\\x10\\x00A#@<<<<<<<<<<<<<<<<<<<<',)",
+"length": 45,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_octet_string",
+"arguments": "(b'\\x04\\x82\\x10\\x00ABC-',)",
+"length": 26,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_implicit",
+"arguments": "(b'\\x86\\\\.',)",
+"length": 13,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_implicit",
+"arguments": "(b'\\x86\\n\\n\\x0b',)",
+"length": 18,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_octet_string",
+"arguments": "(b'\\x04`\\x00',)",
+"length": 15,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_constructed",
+"arguments": "(b'\\xa0\\x82\\x10Length longer than the provided buffer\\x00ABC=',)",
+"length": 64,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_constructed",
+"arguments": "(b'\\xa0\\x82\\x10.applicationfile:///etc/passwdC',)",
+"length": 49,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_implicit",
+"arguments": "(b'\\x86#file:///etc/passwd',)",
+"length": 29,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_octet_string",
+"arguments": "(b'\\x04:Length longer than the provided bufferBC',)",
+"length": 51,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_implicit",
+"arguments": "(b'\\x86\\n\\x0b\\x00\\x01',)",
+"length": 24,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_octet_string",
+"arguments": "(b'\\x04Length longer than the provided buffer;\\x10\\x00ABC',)",
+"length": 60,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_constructed",
+"arguments": "(b'\\xa0\\x82\\x10\\x00AB',)",
+"length": 24,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_octet_string",
+"arguments": "(b'\\x04\\x82\\x10\\x00ABCfoobar',)",
+"length": 31,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_constructed",
+"arguments": "(b'\\xa0\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00AB\\x82\\x10\\x00ABC',)",
+"length": 291,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_octet_string",
+"arguments": "(b'\\x04\\x82?[BC',)",
+"length": 18,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_octet_string",
+"arguments": "(b'\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x10\\x04\\x82\\x10\\x04\\x10\\x04\\x82\\x10\\x04\\x10\\x04\\x82\\x10\\x04\\x10\\x04\\x82\\x10\\x04\\x10\\x04\\x82\\x10\\x04\\x10\\x04\\x82\\x10\\x04\\x10\\x04\\x82\\x10\\x04\\x10\\x04\\x82\\x10\\x04\\x10\\x04\\x82\\x10\\x04\\x10\\x04\\x82\\x10\\x04\\x10\\x04\\x82\\x10\\x04\\x10\\x04\\x82\\x10\\x04\\x10\\x04\\x82\\x10\\x04\\x10\\x04\\x82\\x10\\x04\\x10\\x04\\x82\\x10\\x04\\x10\\x04\\x82\\x10\\x04\\x10\\x04\\x82\\x10\\x04\\x10\\x04\\x82\\x10\\x04\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x04\\x82\\x10\\x00abc',)",
+"length": 3993,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "ecdsa.der.remove_constructed",
+"arguments": "(b'\\xa0\\x82\\x10\\x00AC',)",
+"length": 24,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+}
+]
+}

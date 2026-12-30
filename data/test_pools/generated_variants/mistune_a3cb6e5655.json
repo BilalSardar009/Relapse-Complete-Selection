@@ -1,0 +1,22 @@
+{
+"fix": "mistune_a3cb6e5655",
+"files": {
+"tests/test_fgvar_adv.py": "\"\"\"Property (CVE-2026-59926): text from a directive cannot leave its attribute or element.\"\"\"\nimport mistune\nfrom mistune.directives import Admonition,Figure,Image,RSTDirective,FencedDirective\ndef md(t,f=RSTDirective): return mistune.create_markdown(escape=True,plugins=[f([Admonition(),Figure(),Image()])])(t)\nB='x\"onclick=\"a'\ndef ok(h): assert '\"onclick=\"' not in h and '<script>' not in h\ndef test_admonition(): ok(md('.. note:: t\\n   :class: '+B+'\\n\\n   b\\n'))\ndef test_admonition_tag(): ok(md('.. warning:: t\\n   :class: \"><script>\\n\\n   b\\n'))\ndef test_admonition_fenced(): ok(md('```{note} t\\n:class: '+B+'\\n\\nb\\n```\\n',FencedDirective))\ndef test_figclass(): ok(md('.. figure:: a.png\\n   :figclass: '+B+'\\n\\n   b\\n'))\ndef test_figclass_tag(): ok(md('.. figure:: a.png\\n   :figclass: \"><script>\\n\\n   b\\n'))\ndef test_figwidth(): ok(md('.. figure:: a.png\\n   :figwidth: '+B+'\\n\\n   b\\n'))\ndef test_figwidth_tag(): ok(md('.. figure:: a.png\\n   :figwidth: \"><script>\\n\\n   b\\n'))\ndef r(): return mistune.HTMLRenderer(escape=True)\ndef test_error(): ok(r().block_error('<script>'))\ndef test_error_attr(): ok(r().block_error('<b a=\"x\"onclick=\"a\">'))\ndef test_error_unknown(): assert '<i>' not in r().block_error('<i>')\nfrom mistune.directives.admonition import render_admonition\nfrom mistune.directives.image import render_figure\ndef test_direct_admonition(): ok(render_admonition(r(),'t','note',**{'class':B}))\ndef test_direct_figclass(): ok(render_figure(r(),'t',figclass=B))\ndef test_direct_figwidth(): ok(render_figure(r(),'t',figwidth=B))\ndef test_direct_figwidth_align(): ok(render_figure(r(),'t',align='left',figwidth='1\"><script>'))\n"
+},
+"fail_to_pass_tests": [
+"tests.test_fgvar_adv::test_admonition",
+"tests.test_fgvar_adv::test_admonition_fenced",
+"tests.test_fgvar_adv::test_admonition_tag",
+"tests.test_fgvar_adv::test_direct_admonition",
+"tests.test_fgvar_adv::test_direct_figclass",
+"tests.test_fgvar_adv::test_direct_figwidth",
+"tests.test_fgvar_adv::test_direct_figwidth_align",
+"tests.test_fgvar_adv::test_error",
+"tests.test_fgvar_adv::test_error_attr",
+"tests.test_fgvar_adv::test_error_unknown",
+"tests.test_fgvar_adv::test_figclass",
+"tests.test_fgvar_adv::test_figclass_tag",
+"tests.test_fgvar_adv::test_figwidth",
+"tests.test_fgvar_adv::test_figwidth_tag"
+]
+}

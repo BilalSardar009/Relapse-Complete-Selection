@@ -31,12 +31,15 @@ The gain of RCS-W over the combination is 0.13 [0.04, 0.27] and 0.13 [0.03, 0.26
 | `data/final_tried.csv` | all 358 fixes that were tried, with the reason when one was excluded |
 | `data/code` | the prototype: parts of a fix, states, RCS, judge |
 | `data/results` | raw result of each fix |
-| `data/maintenance_edits` | rules, prompts, answers of the models, verdicts, readings, scripts |
+| `data/test_pools` | the pools of recorded inputs of 93 fixes and the generated tests of 26 fixes |
+| `data/state_records` | every executed state of 42 fixes with the tests that fail in it |
+| `data/maintenance_edits` | rules, prompts, answers of the models, verdicts for each edit and input, readings, scripts |
 | `data/maintenance_edits/RULES_fresh.txt` | rules of the confirmation run, fixed before its first answer |
 | `data/maintenance_edits/confirmation_run` | its answers, verdicts, comparison (`cmp6.txt`) and scripts |
 | `data/bypassed_fixes`, `data/bypassed_fixes_second_stage` | fixes that were later bypassed, both stages |
 | `data/fixed_prompt_run`, `data/second_sample` | the run with a fixed prompt and the second sample |
 | `data/rating` | sheets of the two human raters and the agreement |
+| `data/logs` | outputs of the scripts that judged fixes and edits |
 | `analysis` | scripts that make the figures and tables |
 | `roihu` | kits for the runs of the open models on the Roihu supercomputer (CSC, Finland) |
 | `docs` | the project page, without external dependencies |

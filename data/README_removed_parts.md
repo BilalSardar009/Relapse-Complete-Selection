@@ -4,8 +4,7 @@
 - final_tried.csv: all 358 fixes tried, with the reason when not usable.
 - results/: raw result per fix. single/ holds the extra runs for one-part removal.
 - code/: scripts. final2.py makes all tables, agree.py compares ratings with the tool.
-- rating/: rater page and items. KEY_do_not_give_to_raters.csv is the key. Do NOT give it to the raters.
-- rating/ai_*.csv: ratings by AI agents. They are not a replacement for two people.
-- independent_review_before_this_text.md: independent review of the version before this text.
+- rating/: items and sheets of the raters. KEY_do_not_give_to_raters.csv is the key, which the raters did not see.
+- rating/human_rater_R1.csv, human_rater_R2.csv: the two human raters, used in the paper. rating/ai_*.csv: ratings by AI agents, only for comparison.
 
 Known limits: python-multipart CVE-2024-24762 gave different values in two runs (time limits). One-part removal equals RCS by construction when every way back has one part, falls back to one test when no single part shows the flaw, and was measured in extra runs for the mixed cases. Both AI raters of the second rating confirm 97 of 136 ways back.

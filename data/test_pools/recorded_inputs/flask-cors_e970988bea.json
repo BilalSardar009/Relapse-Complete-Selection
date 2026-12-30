@@ -1,0 +1,2708 @@
+{
+"fix": "flask-cors_e970988bea",
+"selection_inputs": 150,
+"held_out_inputs": 150,
+"one_pool_split": false,
+"inputs": [
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/test_acl*': '?', '\\t': '['},)",
+"length": 33,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': 'http://foo.com', '/': '{', '[': '['}, re.compile('/.*'): {}, re.compile('/api/v1/.*'): '<'},)",
+"length": 116,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {}, re.compile('/.*'): {'origins': 'http://some-domain.com'}, re.compile('/api/v1/.*'): {'origins': 'http://specific-domain.com'}, '\\u202e': '?'},)",
+"length": 157,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': 'http://foo.com'}, re.compile('/.*'): {'origins': 'HTTP://SOME-DOMAIN.COM'}, re.compile('/api/v1/.*'): {'origins': ']]'}},)",
+"length": 145,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': '__class__', re.compile('/.*'): {}, re.compile('/api/v1/.*'): {'origins': 'httpspecific-domain.com', 'A': '\\r\\n'}, '{': '\\u202e'},)",
+"length": 141,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/test_acl*': '\\\\', '{': '<'},)",
+"length": 33,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': 'http://foo.com{{'}, re.compile('/.*'): {'origins': 'http://some-domain.com'}, re.compile('/api/v1/.*'): {'origins': '`'}},)",
+"length": 146,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': '{{;'}, re.compile('/.*'): {'origins': 'http://some-domain.com'}, re.compile('/api/v1/.*'): {'origins': '%2e%2e/'}},)",
+"length": 139,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/test_acl*': {}, '\"': '['},)",
+"length": 31,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': 'http://foo.com'}, re.compile('/.*'): {'origins': 'http://some-domain.com'}, re.compile('/api/v1/.*'): {'origins': 'http://specific-domain.com'}, '/': '&'},)",
+"length": 179,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': 'http://foo.coooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooom'}, re.compile('/.*'): {'origins': 'http://some-domain.com'}, re.compile('/api/v1/.*'): {'origins': 'http://specific-domain.com'}},)",
+"length": 468,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': 'http://foo.c>['}, re.compile('/.*'): {'origins': 'http://some-domain.com'}, re.compile('/api/v1/.*'): {'origins': 'http://specific-domain.com'}},)",
+"length": 169,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': 'ht/://foo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo.coo",
+"length": 16164,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': '/', '/': 'file:///etc/passwd'}, re.compile('/.*'): {'origins': 'HTTP://SOME-DOMAIN.COM'}, re.compile('/api/v1/.*'): {'origins': 'http://specific-domain.com'}, '__class__': '\\n'},)",
+"length": 202,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': ''}, re.compile('/api/v1/.*'): {'origins': '/http://specific-domain.com'}},)",
+"length": 98,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {}, re.compile('/.*'): {'origins': 'http://some-domain.com'}, re.compile('/api/v1/.*'): {'origins': '\\\\'}},)",
+"length": 118,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/test_acl*': {}, '_': ' '},)",
+"length": 31,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': 'http:::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::://foo.com'}, re.compile('/.*'): {'origins': 'http://some-domain.c#/'}, re.compile('/api/v1/.*'): {'origins': 'http://specific-domain.com'}},)",
+"length": 468,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/test_acl*': {}, '{{': '%2e%2e/javascript:', ':': '\\x00'},)",
+"length": 62,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': 'http:/p://foo.com'}, re.compile('/api/v1/.*'): {'origins': '/http://specific-domain.com'}},)",
+"length": 115,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': 'http://foo.com', '<': ' '}, re.compile('/.*'): {'origins': 'http://some-domain.com'}, re.compile('/api/v1/.*'): {'origins': 'http://specific-domain.com'}},)",
+"length": 179,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': '))))))))))))))))))))'}, re.compile('/.*'): {'origins': '\\nhttp://some-domain.com'}, re.compile('/api/v1/.*'): {'origins': '-'}},)",
+"length": 152,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/test_acl*': {'__class__': 'A'}, '.': '{'},)",
+"length": 47,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': '//'}, re.compile('/.*'): {'origins': ':'}, re.compile('/api/v1/.*'): {'origins': 'http://specific-domain.com'}, '../': '\"'},)",
+"length": 148,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/test_acl*': {'$': '`'}, '\"': ''},)",
+"length": 38,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': 'http:/p://foo.com'}, re.compile('/.*'): {'origins': 'http://some-domain.com'}, re.compile('/api/v1/.*'): {'origins': 'http://specific-domain.com'}},)",
+"length": 172,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {}, re.compile('/.*'): {'origins': '?'}, re.compile('/api/v1/.*'): {'origins': 'ttp://specific-domain.com', 'A': ' '}},)",
+"length": 130,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/test_acl*': {'A': ''}, '\\x00': ')'},)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': 'http://foo.com_'}, re.compile('/.*'): {'origins': 'http://some-domain.com'}, re.compile('/api/v1/.*'): {'origins': 'http://specific-domain.com'}},)",
+"length": 170,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/test_acl*': {}, '-': '#'},)",
+"length": 31,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/test_acl*': {}, '\\n': '..\\\\)'},)",
+"length": 36,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': 'http://foo.com', '@': '>'}, re.compile('/.*'): {'origins': 'http://some-domain.com'}, re.compile('/api/v1/.*'): {'origins': 'http://specific-domain.com', 'file:///etc/passwd': '%2e%2e/'}},)",
+"length": 212,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {}, re.compile('/.*'): {'origins': 'http://some-domain.com', '\\u202e': '\\\\'}, re.compile('/api/v1/.*'): {'origins': 'http://specific-domain.com'}},)",
+"length": 158,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': 'http://foo.com'}, re.compile('/.*'): {'origins': 'http://some-domain.com'}, re.compile('/api/v1/.*'): {'origins': '}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}'}},)",
+"length": 443,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': 'http://foo.com'}, re.compile('/.*'): {'origins': 'hthttp://evil.com{/some-domain.com'}, re.compile('/api/v1/.*'): {'origins': '=http://specific-domain.com'}},)",
+"length": 182,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {}, re.compile('/.*'): {'origins': ''}, re.compile('/api/v1/.*'): {'origins': 'http://specific-domain.com'}},)",
+"length": 120,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/test_acl*': '}\\r', '.': '..\\\\'},)",
+"length": 37,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': 'htt/foo.com'}, re.compile('/.*'): {'origins': 'http://some-domain.com'}, re.compile('/api/v1/.*'): {'origins': 'http://sp:ecific-domain.com', 'A': \"'\"}},)",
+"length": 177,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': 'HTTP://FOO.COM', '#': '`'}, re.compile('/.*'): {'origins': 'http://some-domai/.com'}, re.compile('/api/v1/.*'): {'origins': 'http://specific-domain.com{{'}},)",
+"length": 181,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': '['}, re.compile('/.*'): {'origins': 'http://some-domain.com'}, re.compile('/api/v1/.*'): {'origins': 'http://specific-domain.com', '/': '%2e%2e/'}},)",
+"length": 172,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': ' ', re.compile('/.*'): {'origins': 'http://some-domain.com'}, re.compile('/api/v1/.*'): {'origins': 'http://spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/spec/s",
+"length": 20138,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {}, re.compile('/.*'): {'origins': 'http://some-domain.com'}, re.compile('/api/v1/.*'): {'origins': 'HTTP://SPECIFIC-DOMAIN.COM'}, \"'\": '%00'},)",
+"length": 154,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': 'http://foo.com'}, re.compile('/.*'): {'origins': '\\u202e'}, re.compile('/api/v1/.*'): {'origins': 'http://specific-domain.com'}, \"'\": '@'},)",
+"length": 163,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/test_acl*': {';': '\\t'}, '(': '&', '$': '.'},)",
+"length": 50,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': ']file:///etc/passwd', ']': '('}, re.compile('/.*'): {'origins': 'http://some-domain.com'}, re.compile('/api/v1/.*'): {'origins': '`'}, ';': '\\t'},)",
+"length": 170,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': 'http://foo.com', ')': '\\n'}, re.compile('/.*'): {'origins': 'http://some-domain.com'}, re.compile('/api/v1/.*'): {'origins': 'http://specific-domain.com'}},)",
+"length": 180,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': ';'}, re.compile('/.*'): {'origins': 'http://some-domain.com', 'http://evil.com': '%2e%2e/'}, re.compile('/api/v1/.*'): {}},)",
+"length": 147,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': '__class__'}, re.compile('/.*'): {'origins': 'http://some-domain.com\\x00'}, re.compile('/api/v1/.*'): {'origins': 'http://127.0.0.1specific-domain.com'}},)",
+"length": 177,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': 'http://foo.com', '[': '/'}, re.compile('/.*'): {'origins': 'http://some-domain.com'}, re.compile('/api/v1/.*'): {'origins': 'http://specific-domain.com'}},)",
+"length": 179,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': 'http://foo.com'}, re.compile('/.*'): {'origins': 'http://some-domain.com'}, re.compile('/api/v1/.*'): {'origins': 'http://specific-domain.com'}},)",
+"length": 169,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': 'http://foo.com'}, re.compile('/.*'): {'origins': 'http://some-domain.com'}, re.compile('/api/v1/.*'): {'origins': 'http://specific-domain.com'}, '%00': '$'},)",
+"length": 181,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/test_acl*': {}, '127.0.0.1': '?'},)",
+"length": 39,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {}, re.compile('/.*'): {'origins': 'http://some-domain.com', '\\r\\n': '//'}, re.compile('/api/v1/.*'): {'origins': 'http://specific-domain.com'}},)",
+"length": 156,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/test_acl*': {}, '/': '$'},)",
+"length": 31,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/test_acl*': {'=': '\\u202e'}, '?': '%2e%2e/'},)",
+"length": 50,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': 'http://foo.com_'}, re.compile('/.*'): {}, re.compile('/api/v1/.*'): {'origins': 'http://specific-domain.com', '&': '\\u202e'}},)",
+"length": 150,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': 'http://foo.com', '@': '>'}, re.compile('/.*'): {'origins': '='}, re.compile('/api/v1/.*'): {'origins': 'http://specific-domain.com'}},)",
+"length": 158,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/test_acl*': {'A': '__globals__'}, '%00': ')'},)",
+"length": 51,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': '%2e%2e/'}, re.compile('/.*'): {'origins': ')'}, re.compile('/api/v1/.*'): {'origins': 'http://specific-domain.com', '`': '$'}},)",
+"length": 151,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': 'http\\x00//foo.com'}, re.compile('/.*'): {'origins': 'http://some-domain.com'}, re.compile('/api/v1/.*'): {'origins': 'http://specific-domain.com'}},)",
+"length": 172,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': '..\\\\'}, re.compile('/.*'): {'origins': 'HTTP://SOME-DOMAIN.COM'}, re.compile('/api/v1/.*'): {'origins': '\"'}},)",
+"length": 134,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': 'http://foo.com'}, re.compile('/.*'): {'origins': 'http://some-domain.com'}, re.compile('/api/v1/.*'): {'origins': 'http://specific-domain.com'}, '%2e%2e/': '}'},)",
+"length": 185,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/test_acl*': {}, '_': '.'},)",
+"length": 31,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': '=', re.compile('/.*'): {'origins': 'http://some-domain.com'}, re.compile('/api/v1/.*'): {'origins': 'http://specific-domain.com', ';': '//'}},)",
+"length": 154,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': '`````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````",
+"length": 4175,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/test_acl*': '}', '=': '?'},)",
+"length": 32,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/test_acl*': {'%00': 'http://evil.com'}, ' ': '@'},)",
+"length": 55,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': 'http://foo.com', '..\\\\': '_'}, re.compile('/.*'): {'origins': 'http://some-domain.com'}, re.compile('/api/v1/.*'): {'origins': 'http://specific-domain.com'}},)",
+"length": 182,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': 'http://foo.com'}, re.compile('/.*'): {'origins': 'http://some-domain.com\\n'}, re.compile('/api/v1/.*'): {'origins': 'http://specific-domain.com', '?': '#'}},)",
+"length": 181,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': 'http://foo.com'}, re.compile('/.*'): {'origins': 'http://some-domain.com'}, re.compile('/api/v1/.*'): {'origins': '\\n'}},)",
+"length": 145,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': 'A', re.compile('/.*'): {'origins': 'http:?//some-domain.com'}, re.compile('/api/v1/.*'): {}},)",
+"length": 105,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': 'http://foo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.cfoo.c",
+"length": 20114,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': '//', re.compile('/.*'): {'origins': 'http://some-domain.com'}, re.compile('/api/v1/.*'): {'origins': 'http://specific-domain.com'}},)",
+"length": 144,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': '', '#': '\\x00'}, re.compile('/.*'): {'origins': 'HTTP://SOME-DOMAIN.COM'}, re.compile('/api/v1/.*'): {'origins': 'http://specific-domain.com'}, '__class__': '\\n'},)",
+"length": 187,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': 'HTTP://FOO.C\\\\OM'}, re.compile('/.*'): ':A', re.compile('/api/v1/.*'): {'origins': '$'}},)",
+"length": 113,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'javascript:': '{{'}, re.compile('/.*'): {}, re.compile('/api/v1/.*'): {'origins': 'http://specific-domain.com'}},)",
+"length": 126,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/test_acl*': {\"'\": '__globobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobbobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobobals__'}, ':': '\\n'},)",
+"length": 645,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': 'http://foo.com>'}, re.compile('/.*'): {'origins': 'http://some-domain.com'}, re.compile('/api/v1/.*'): {'origins': '@'}},)",
+"length": 145,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/test_acl*': {}, '//': '////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////'},)",
+"length": 331,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': '//'}, re.compile('/.*'): {'origins': ':'}, re.compile('/api/v1/.*'): {'origins': 'http://specific-domain.com'}},)",
+"length": 136,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': 'HTTP://EVIL.COM'}, re.compile('/.*'): {'origins': ')http://some-domain.com'}, re.compile('/api/v1/.*'): {'origins': 'http://specific-domain.com'}},)",
+"length": 171,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': 'http://foo.com'}, re.compile('/.*'): {'origins': 'http://some-domain.com'}, re.compile('/api/v1/.*'): {'origins': 'http://specific-domain.com'}, '__class__': '\\n'},)",
+"length": 188,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': 'http://foo.com', ')': '__globals__'}, re.compile('/.*'): {'origins': 'http://some-domain.com'}, re.compile('/api/v1/.*'): {'origins': 'http://specific-domain.com'}},)",
+"length": 189,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/': '__class__', '\\u202e': '/'},)",
+"length": 36,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': 'http://foo.oo.oo.oo.oo.oo.oo.oo.oo.oo.oo.oo.oo.oo.oo.oo.oo.oo.oo.oo.com'}, re.compile('/.*'): {'origins': 'http://some-domain.com'}, re.compile('/api/v1/.*'): {'origins': '{{/{{'}},)",
+"length": 205,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': 'A', re.compile('/.*'): {}, re.compile('/api/v1/.*'): {'origins': '/}http://specific-domain.com'}},)",
+"length": 110,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': '.)\\n/'}, re.compile('/.*'): {'origins': 'http://some-domain.com'}, re.compile('/api/v1/.*'): {'origins': 'http://specific-domain.com'}},)",
+"length": 160,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': 'http://foo.com'}, re.compile('/.*'): {'origins': 'http://some-domain.com'}, re.compile('/api/v1/.*'): {'origins': 'http://specific-domain.com', '_': ''}},)",
+"length": 178,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/test_acl*': {' ': ':'}, '<': '\\r\\n'},)",
+"length": 42,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': 'http://foo.com/'}, re.compile('/.*'): {'origins': 'http://some-domain.com'}, re.compile('/api/v1/.*'): {'origins': 'http://specific-domain.com'}},)",
+"length": 170,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {}, re.compile('/api/v1/.*'): '\\r'},)",
+"length": 47,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': '__globals__javascript:ttp://foo.com'}, re.compile('/.*'): {'origins': 'http://some-domain.com'}, re.compile('/api/v1/.*'): {'origins': 'http://specific-domain.com'}},)",
+"length": 190,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': '{'}, re.compile('/.*'): {'origins': 'http://some-domain.com', '../': '\\t'}, re.compile('/api/v1/.*'): {'origins': 'http://specific-domain.com', '(': '-'}},)",
+"length": 179,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': 'HTTP://FOO.COM'}, re.compile('/.*'): 'A', re.compile('/api/v1/.*'): {'origins': '$'}},)",
+"length": 110,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': ';'}, re.compile('/.*'): {'origins': 'http://some-domain.com'}, re.compile('/api/v1/.*'): {'origins': ')'}},)",
+"length": 131,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': '\\r\\n'}, re.compile('/.*'): '/', re.compile('/api/v1/.*'): {'origins': 'http://specific-domain.com'}},)",
+"length": 125,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': '\\x00', re.compile('/api/v1/.*'): {'origins': 'http://specific-domain.com'}},)",
+"length": 88,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/test_acl*': {'__globals__': '}'}, '\\t': '\\x00'},)",
+"length": 53,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': '(', re.compile('/.*'): {'origins': 'http://some-domain.com'}, re.compile('/api/v1/.*'): {'origins': 'http://specific-dc-dc-dc-dc-dc-dc-dc-dc-dc-dc-dc-dc-dc-dc-dc-dc-dc-dc-dc-domain.com'}},)",
+"length": 200,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': 'http://foo.com'}, re.compile('/.*'): {'origins': 'http://some-domain.com'}, re.compile('/api/v1/.*'): {'origins': 'http://specific-domain.com'}, '`': '{'},)",
+"length": 179,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/test_acl*': {}, '../': '-'},)",
+"length": 33,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': 'http://foo.com'}, re.compile('/.*'): {'origins': 'http://some-domain.com'}, re.compile('/api/v1/.*'): {'origins': 'http://specificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificcificci",
+"length": 20164,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': 'http://foo.com'}, re.compile('/.*'): {'origins': 'http://some-domain.com'}, re.compile('/api/v1/.*'): {'origins': '//'}},)",
+"length": 145,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {}, re.compile('/.*'): {'origins': 'http://some-domain.com'}, re.compile('/api/v1/.*'): {'origins': 'http://specific-domain.com{'}, '%00': '@'},)",
+"length": 155,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {}, re.compile('/.*'): {}, re.compile('/api/v1/.*'): {}},)",
+"length": 68,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {}, re.compile('/.*'): {'origins': 'http://some-domain.com#'}, re.compile('/api/v1/.*'): ']'},)",
+"length": 105,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/test_acl*': ';\\n', '\\\\': '-'},)",
+"length": 35,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': ''}, re.compile('/.*'): {'origins': 'http://some-domain.com', ' ': ')'}, re.compile('/api/v1/.*'): {'origins': 'http://specific-domain.com', '&': '&'}},)",
+"length": 175,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': 'http://foo.com'}, re.compile('/.*'): {'origins': 'http://some-domain.com'}, re.compile('/api/v1/.*'): {'origins': ''}},)",
+"length": 143,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/test_acl*': {}, '__globals__': ']', '\\r\\n': ''},)",
+"length": 53,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/test_acl*': {'/': '/'}, '?': ')'},)",
+"length": 39,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': 'http://foo.com', '#': 'A'}, re.compile('/.*'): {'origins': 'http://some-domain.com'}, re.compile('/api/v1/.*'): {'origins': 'http://specific-domain.com'}},)",
+"length": 179,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': '$http://foo.com'}, re.compile('/.*'): {'origins': 'http://some-domain.com'}, re.compile('/api/v1/.*'): {'origins': 'http://specific-domain.com'}},)",
+"length": 170,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': 'http://foo.com'}, re.compile('/.*'): {'origins': 'HTTP://SOME-DOMAIN.COM'}, re.compile('/api/v1/.*'): {'origins': '>'}},)",
+"length": 144,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': 'http://foo.com'}, re.compile('/.*'): {}, re.compile('/api/v1/.*'): {'origins': '\\t'}},)",
+"length": 110,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': 'http://foo.comfile:///etc/passwd'}, re.compile('/.*'): {'origins': 'http://some-domain.com'}, re.compile('/api/v1/.*'): {'origins': '/'}},)",
+"length": 162,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': 'http://foo.com%00'}, re.compile('/.*'): {'origins': 'http://some-domain.com'}, re.compile('/api/v1/.*'): {'origins': 'http://specific-domain.com'}},)",
+"length": 172,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': '>', re.compile('/.*'): {'origins': 'http://some-domain.com'}, re.compile('/api/v1/.*'): {'origins': ')'}},)",
+"length": 118,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': '__class__', re.compile('/.*'): {'origins': 'http://some-domain.com\\n'}, re.compile('/api/v1/.*'): {'origins': 'http://specific-domain.com', 'A': '\\r\\n'}},)",
+"length": 166,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/test_acl*': {'[': ']'}, '/': '?'},)",
+"length": 39,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/test_acl*': {}, \"'\": '\\x00//\\n'},)",
+"length": 38,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {}, re.compile('/.*'): {'origins': 'http://some-domain.com'}, re.compile('/api/v1/.*'): {'origins': '\\x00'}},)",
+"length": 120,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/test_acl*': {}, '#': '../'},)",
+"length": 33,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': '_'}, re.compile('/.*'): {'origins': 'htsome-domain.com'}, re.compile('/api/v1/.*'): {'origins': 'http://specific-domain.com'}, '{': '__class__'},)",
+"length": 169,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/test_acl*': {}, '`': '\\\\'},)",
+"length": 32,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': 'http://foo.com'}, re.compile('/.*'): {'origins': 'http://some-domain.com\\n'}, re.compile('/api/v1/.*'): {'origins': 'http://specific-domain.com', '?': '#__class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class__'}},)",
+"length": 2881,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': 'http://foo.com'}, re.compile('/.*'): {}, re.compile('/api/v1/.*'): {'origins': '\\n\\n'}},)",
+"length": 112,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': 'http://foo.com'}, re.compile('/.*'): 'http://evil.com', re.compile('/api/v1/.*'): '\\r\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e'},)",
+"length": 1912,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': 'http://foo.com'}, re.compile('/.*'): {'origins': 'http://some-domain.com'}, re.compile('/api/v1/.*'): {'origins': 'http://specific-domain.com'}, 'file:///etc/passwd': ' '},)",
+"length": 196,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': '{{', '@': '['}, re.compile('/api/v1/.*'): {'origins': 'http://specific-domaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimain.com'}},)",
+"length": 1006,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/test_acl*': \"'\", ')': '>'},)",
+"length": 32,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/test_acl*': {}, '\"': '\\n'},)",
+"length": 32,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': 'htt__class__p://foo.com'}, re.compile('/.*'): {'origins': 'http://some-domain.com'}, re.compile('/api/v1/.*'): {'origins': 'http://specific-domain.com'}},)",
+"length": 178,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': '{{'}, re.compile('/api/v1/.*'): {'origins': 'http://specific-domaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimaimain.com'}},)",
+"length": 996,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': 'http://foo.com__globals__'}, re.compile('/.*'): {'origins': 'http://some-domain.com'}, re.compile('/api/v1/.*'): {'origins': 'http://specific-domain.com'}},)",
+"length": 180,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': 'http://foo.com', ']': '\\x00'}, re.compile('/.*'): {'origins': ' '}, re.compile('/api/v1/.*'): {'origins': 'http://specific-domain.com'}},)",
+"length": 161,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/test_acl*': {'\\\\': '%00'}, '[': '__globals__'},)",
+"length": 52,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/test_acl*': {}, '//': '\"'},)",
+"length": 32,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/test_acl*': {'?': ':'}, '@': '%00'},)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': '%2e%2e/', re.compile('/.*'): {'origins': 'http://some-domain.com'}, re.compile('/api/v1/.*'): {'origins': 'http://specific-domain.com'}},)",
+"length": 149,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': 'http://foo.com'}, re.compile('/.*'): {'origins': 'http://some-domain.com'}, re.compile('/api/v1/.*'): {'origins': '\\nhttp://specific-domain.com'}},)",
+"length": 171,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/test_acl*': {}, '\\x00': ';'},)",
+"length": 34,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/test_acl*': {'_': '__globals__'}, '[': '}'},)",
+"length": 49,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({re.compile('/.*'): {'origins': 'http://some-domain.com', 'javascript:': '='}, re.compile('/api/v1/.*'): {'origins': 'http://specific-domain.com'}},)",
+"length": 150,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': 'http://foo.com'}, re.compile('/.*'): {'origins': '__globals__http://some-domain.com'}, re.compile('/api/v1/.*'): {'origins': 'http://specific-domain.com'}, '`': ';'},)",
+"length": 190,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': 'http://foo.com'}, re.compile('/.*'): {'origins': 'http://some-domain.com'}, re.compile('/api/v1/.*'): {'origins': 'ttp://specific-domain.com', '{{': '('}},)",
+"length": 179,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': '/', 'http://evil.com': '/'}, re.compile('/.*'): {'origins': 'http://some-domain.com'}, re.compile('/api/v1/.*'): {'origins': 'http://specific-domain.com'}},)",
+"length": 180,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': '                                                                                                                                                                                                                                                                                                            '}, re.compile('/.*'): {'origins': 'http://some-domain.com'}, re.compile('/api/v1/.*'): {'origins': 'http://specific-domain.com'}},)",
+"length": 455,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': 'http://foo.com', '__class__': '{{'}, re.compile('/.*'): {'origins': 'http://some-domain.com'}, re.compile('/api/v1/.*'): {'origins': 'http://specific-domain.com'}},)",
+"length": 188,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': 'http://foo.com'}, re.compile('/.*'): {'origins': 'http://some-domain.com'}, re.compile('/api/v1/.*'): {'origins': '='}},)",
+"length": 144,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/test_acl*': '@', 'A': '{'},)",
+"length": 32,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/test_acl*': {}, '>': '/'},)",
+"length": 31,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': 'http://foo.com'}, re.compile('/.*'): {'origins': 'http://someeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee-domain.com'}, re.compile('/api/v1/.*'): {'origins': 'http://specific-domain.com', '_': 'A'}},)",
+"length": 478,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': 'http://foo.com'}, re.compile('/.*'): {'origins': '='}, re.compile('/api/v1/.*'): {'origins': 'http://specific-domain.com'}},)",
+"length": 148,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': 'http://foo.com'}, re.compile('/.*'): {'origins': 'A'}, re.compile('/api/v1/.*'): {'origins': 'http://specific-domain.com'}},)",
+"length": 148,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': 'http://foo.com'}, re.compile('/.*'): {'origins': '$'}, re.compile('/api/v1/.*'): {}},)",
+"length": 109,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': 'http://foo.com'}, re.compile('/.*'): {'origins': 'http://some-domain.co__globals__m'}, re.compile('/api/v1/.*'): {'origins': 'http://specific-domain.com'}},)",
+"length": 180,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/test_acl*': {}, '@': '?'},)",
+"length": 31,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': 'http://foo.\\\\m'}, re.compile('/.*'): {'origins': 'http://some-domain.com', ':': '@'}, re.compile('/api/v1/.*'): {'origins': 'http://specific-domain.com'}},)",
+"length": 179,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/test_acl*': {}, '__class__': ':'},)",
+"length": 39,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': 'http://foo.com'}, re.compile('/.*'): {'origins': 'http://some-doma-__class__m'}, re.compile('/api/v1/.*'): {'origins': 'http://specificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificificific-domain.com'}},)",
+"length": 1370,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': 'http://foo.com'}, re.compile('/api/v1/.*'): {'origins': 'http://specific-domain.com'}, '__globals__': '#'},)",
+"length": 131,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': 'http:]//foo.com'}, re.compile('/.*'): {'origins': 'http://some-domain.com'}, re.compile('/api/v1/.*'): {'origins': 'http://specific-domain.com'}},)",
+"length": 170,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {}, re.compile('/.*'): {'origins': 'http://some-domain.com', '\"': '$'}, re.compile('/api/v1/.*'): {'origins': 'http://specific-domain.com'}},)",
+"length": 152,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': '>'}, re.compile('/.*'): {'origins': 'http://some-domain.com'}, re.compile('/api/v1/.*'): {'origins': 'HTTP://SPECIFIC-DOMAIN.COM'}, '[': ':'},)",
+"length": 166,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': 'http://foo.com'}, re.compile('/.*'): {'origins': '\\t'}, re.compile('/api/v1/.*'): {'origins': 'http://specific-domacom', '?': '../'}},)",
+"length": 158,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/test_acl*': {'http://evil.com': '__class__'}, '>': 'javascript:'},)",
+"length": 71,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': 'http://foo.com', '..\\\\': '\\x00'}, re.compile('/.*'): {'origins': 'http://some-domain.com'}, re.compile('/api/v1/.*'): {'origins': 'http://specific-domain.com'}},)",
+"length": 185,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/test_acl*': {'\\u202e': '../'}, ']': 'file:///etc/passwd'},)",
+"length": 63,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': 'http://foo.com'}, re.compile('/.*'): {'origins': 'http://some-domain.com'}, re.compile('/api/v1/.*'): {'origins': 'http://specific-domain.com', 'file:///etc/passwd': '_'}},)",
+"length": 196,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/test_acl*': {}, '\\\\': '%2e%2e/'},)",
+"length": 38,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {}, re.compile('/.*'): {'origins': 'http://some-domain.com'}, re.compile('/api/v1/.*'): {'origins': 'http://specific-domain.com', 'file:///etc/passwd': 'A'}},)",
+"length": 169,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/test_acl*': {}, '%00': '['},)",
+"length": 33,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': 'http://foo.com'}, re.compile('/.*'): {'origins': 'http://some-domain.com', ')': '@'}, re.compile('/api/v1/.*'): {'origins': 'http://specific-domain.com'}},)",
+"length": 179,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': 'http://foo.com'}, re.compile('/.*'): {'origins': 'http://some-domain.com'}, re.compile('/api/v1/.*'): {'origins': ']]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]'}},)",
+"length": 443,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/test_acl*': {'%00': '../'}, 'A': ''},)",
+"length": 42,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': '$'}, re.compile('/api/v1/.*'): {}},)",
+"length": 59,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/test_acl*': {'(': ';'}, '/': '/', '{{': '/'},)",
+"length": 50,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/test_acl*': {}, '../': ';'},)",
+"length": 33,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/test_acl*': {'@': ' ', '%00': '{'}, '<': '\\u202e'},)",
+"length": 56,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': 'http://foo.com'}, re.compile('/.*'): {'origins': '\\n'}, re.compile('/api/v1/.*'): ')%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00'},)",
+"length": 171,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/test_acl*': '?', '127.0.0.1': '__class__'},)",
+"length": 48,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': 'htt\\x00foo.com'}, re.compile('/.*'): {'origins': 'http://some-domain.com'}, re.compile('/api/v1/.*'): {'origins': 'http://specific-domain.com'}},)",
+"length": 169,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/test_acl*': {}, ':': '$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$'},)",
+"length": 330,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': '\\\\'}, re.compile('/.*'): {'origins': '%00'}, re.compile('/api/v1/.*'): '\\n'},)",
+"length": 101,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': 'http://foo.com'}, re.compile('/.*'): {'origins': 'http://some-domain.com/'}, re.compile('/api/v1/.*'): {'origins': 'http://specific-domain.com'}},)",
+"length": 170,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/test_acl*': {}, '../': '&'},)",
+"length": 33,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': 'http://foo.com', '[': '\\x00'}, re.compile('/.*'): {'origins': ''}, re.compile('/api/v1/.*'): {'origins': 'http://specific-domain.com'}, '(': '__globals__'},)",
+"length": 180,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': 'http://foo.com'}, re.compile('/.*'): {'origins': 'http://some-domain.com'}, re.compile('/api/v1/.*'): {'origins': 'http://specific-domain.com', '&': \"'\"}},)",
+"length": 179,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/test_acl*': '{', '\\u202e': '.'},)",
+"length": 37,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': 'http://foo.com'}, re.compile('/.*'): {'origins': 'http://some-domain.com'}, re.compile('/api/v1/.*'): {'origins': 'http://specific-/main.com'}},)",
+"length": 168,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/test_acl*': {}, '=': '__class__'},)",
+"length": 39,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': 'HTTP://FOO.COM'}, re.compile('/.*'): {'origins': 'http:[127.0.0.1/some-domain.com'}, re.compile('/api/v1/.*'): {'origins': 'http://specific-domain.com'}},)",
+"length": 178,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': 'http://foo.com'}, re.compile('/.*'): {'origins': 'http://some-domain.com', '(': '../}javascript:'}, re.compile('/api/v1/.*'): {'origins': 'http://specific-domain.com'}},)",
+"length": 193,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': 'httpttp://foo.com'}, re.compile('/.*'): {'origins': 'http://some-domain.com'}, re.compile('/api/v1/.*'): {'origins': 'http://specific-domain.com'}},)",
+"length": 172,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': 'http://foo.com', '%2e%2e/': '\"'}, re.compile('/.*'): {'origins': 'http://some-do/ain.com'}, re.compile('/api/v1/.*'): {'origins': '\\x00'}},)",
+"length": 163,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/test_acl*': {'\"': '\"'}, ']': '/'},)",
+"length": 39,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/test_acl*': {}, '\"': '127.0.0.1'},)",
+"length": 39,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': '%2e%2e/'}, re.compile('/.*'): {'origins': 'http://some-domain.com'}, re.compile('/api/v1/.*'): {'origins': 'http://specific-domain.com'}},)",
+"length": 162,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/test_acl*': {}, \"'\": '%2e%2e/'},)",
+"length": 37,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': 'http://foo.com'}, re.compile('/.*'): {'origins': '@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@'}, re.compile('/api/v1/.*'): {'origins': 'http://specific-domain.com'}},)",
+"length": 447,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {}, re.compile('/.*'): {}, re.compile('/api/v1/.*'): {'origins': 'http:/.ific-domain.com'}},)",
+"length": 103,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/test_acl*': {'[': ')'}, '%00': '\\u202e'},)",
+"length": 46,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': 'http://foo.com'}, re.compile('/.*'): {'origins': 'http://some-domain.com', '\\n': '%\\n0'}, re.compile('/api/v1/.*'): {'origins': 'http://specific-domain.com'}, '{': '/'},)",
+"length": 193,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': ' '}, re.compile('/.*'): {'origins': ''}, re.compile('/api/v1/.*'): {'origins': ''}},)",
+"length": 108,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': 'http://foo.com'}, re.compile('/.*'): {'origins': 'http://some-domain.com', '-': '\\x00'}, re.compile('/api/v1/.*'): {'origins': 'http://specific-domain.com'}, ':': '__globals__'},)",
+"length": 202,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': 'http://foo.com'}, re.compile('/.*'): {'origins': '\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\\'\\\\\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"",
+"length": 4148,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': 'http://foo.com'}, re.compile('/.*'): {'origins': 'http://some-domain.com'}, re.compile('/api/v1/.*'): {'`': '\\x00'}},)",
+"length": 141,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': 'http://foo.com'}, re.compile('/.*'): {}, re.compile('/api/v1/.*'): {'origins': '#'}},)",
+"length": 109,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': 'http://foo.com'}, re.compile('/.*'): {'origins': 'http://some-domain.com', '\\r\\n': '.'}, re.compile('/api/v1/.*'): {}},)",
+"length": 143,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': 'HTTP://FOO.COM'}, re.compile('/.*'): {'origins': '.'}, re.compile('/api/v1/.*'): {'origins': 'http://specific-domain.com'}},)",
+"length": 148,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': 'http://foo.com'}, re.compile('/.*'): {'origins': 'http://some-domain.com'}, re.compile('/api/v1/.*'): {'origins': 'h\"A//specific-domain.com'}},)",
+"length": 167,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': 'http://foo.com', '/': '>'}, re.compile('/.*'): {'origins': 'http://some-domain.com'}, re.compile('/api/v1/.*'): {'origins': '?'}},)",
+"length": 154,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': 'httphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttphttph",
+"length": 16165,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': 'file:///etc/passwd'}, re.compile('/.*'): {'origins': 'http://some-domain.com'}, re.compile('/api/v1/.*'): {'origins': 'http://specific?/in.com'}},)",
+"length": 170,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/test_acl*': {}, '\\x00': '\"'},)",
+"length": 34,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': 'http://foo.com'}, re.compile('/.*'): {'origins': 'http://some-domain.com'}, re.compile('/api/v1/.*'): {'origins': 'http://specific-domain.com', '/': '\"'}},)",
+"length": 179,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': 'http://foo.com'}, re.compile('/.*'): {'origins': '############################################################################################################################################################################################################################################################################################################'}, re.compile('/api/v1/.*'): {'origins': 'http://specific-domain.com', '/': ' '}},)",
+"length": 457,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': 'http://foo.com'}, re.compile('/.*'): {'origins': 'http://some-domain.com'}, re.compile('/api/v1/.*'): '\\n'},)",
+"length": 132,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': 'http://foo.com'}, re.compile('/.*'): {'origins': 'http://some-domain.com', 'http://evil.com': '$'}, re.compile('/api/v1/.*'): {'origins': 'http://specific-d/>main.com'}},)",
+"length": 194,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': 'http://foo.comcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcom'}, re.compile('/.*'): {'origins': 'http://some-domain.com'}, re.compile('/api/v1/.*'): {'origins': 'http://specific-domain.com'}},)",
+"length": 1066,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': '__class__'}, re.compile('/.*'): {'origins': 'http://some-domain.c'}, re.compile('/api/v1/.*'): {'origins': 'http://specific-domain.com'}},)",
+"length": 162,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/test_acl*': {}, '%00': '__globals__'},)",
+"length": 43,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': 'http://foo.com'}, re.compile('/.*'): {'origins': 'http://some-domain.com'}, re.compile('/api/v1/.*'): {'origins': \"'\"}},)",
+"length": 144,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': 'http://foo.com'}, re.compile('/.*'): {'origins': '\\r\\n'}, re.compile('/api/v1/.*'): {'origins': '>__globals__'}},)",
+"length": 137,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': ':\\x00..\\\\', re.compile('/.*'): {'origins': 'http://some-domain.com'}, re.compile('/api/v1/.*'): {'origins': 'http://specific-domain.com'}},)",
+"length": 151,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {}, re.compile('/.*'): {'origins': '{'}, re.compile('/api/v1/.*'): {'origins': 'http://specific-domain.com'}},)",
+"length": 121,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': 'http://evil.comhttp://foo.com'}, re.compile('/.*'): {'origins': 'http://some-domain.com'}, re.compile('/api/v1/.*'): {'origins': ''}},)",
+"length": 158,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': 'http://foo.com'}, re.compile('/.*'): {'origins': 'http://some-domain.com'}, re.compile('/api/v1/.*'): {'origins': 'http://specific-domain.co/'}},)",
+"length": 169,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': 'http://foo.com'}, re.compile('/.*'): {'origins': 'http://some-domain.com'}, re.compile('/api/v1/.*'): {'origins': 'http://specific-domain.com'}, '127.0.0.1': '<'},)",
+"length": 187,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {}, re.compile('/.*'): {'origins': 'http://some-domain.com', '#': '{{'}, re.compile('/api/v1/.*'): {'origins': 'http://specific-domain.com'}},)",
+"length": 153,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': 'http://foo.com'}, re.compile('/.*'): {'origins': 'HTTP://SOME)..\\\\DOMAIN.COM'}, re.compile('/api/v1/.*'): {'origins': 'http://specific-domain.com'}},)",
+"length": 173,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': 'http://foo.com'}, re.compile('/.*'): {'origins': 'http://some-domain.com'}, re.compile('/api/v1/.*'): {'origins': '\\\\'}},)",
+"length": 145,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/test_acl*': {}, '-': '/'},)",
+"length": 31,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': 'http://foo.com'}, re.compile('/.*'): {'origins': '\\n'}, re.compile('/api/v1/.*'): {'origins': 'http://specific-domain.com'}, '__globals__': ';'},)",
+"length": 169,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': '__globals__'}, re.compile('/.*'): {'origins': 'http://some-domain.com'}, re.compile('/api/v1/.*'): {'origins': 'http://specific-domain.com'}},)",
+"length": 166,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {}, re.compile('/.*'): {'origins': '..\\\\'}, re.compile('/api/v1/.*'): {'origins': 'http://specific-domain.comfile:///etc/passwd'}},)",
+"length": 142,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': 'http://foo.com'}, re.compile('/.*'): {'file:///etc/passwd': '\\r\\n'}, re.compile('/api/v1/.*'): {'origins': 'http://specific-domain.com'}},)",
+"length": 162,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': 'http://foo.com', '$': '%2e%2e/'}, re.compile('/.*'): {'origins': 'http://some-domain.com'}, re.compile('/api/v1/.*'): {'origins': 'http://specific-domain.com'}},)",
+"length": 185,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': 'http://foo.co'}, re.compile('/.*'): {'origins': 'http://some-domain.com'}, re.compile('/api/v1/.*'): {'origins': 'http://specific-domain.com'}},)",
+"length": 168,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': 'httpp://foo.com'}, re.compile('/.*'): {'origins': 'http://some-domain.com'}, re.compile('/api/v1/.*'): {'origins': 'http://specific-domain.com'}},)",
+"length": 170,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': 'http://foo.com'}, re.compile('/.*'): {'origins': 'http://some-domain.com'}, re.compile('/api/v1/.*'): {'origins': 'http://specific-domain.com`'}},)",
+"length": 170,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/test_acl*': {'<': '\"'}, '=': '/{'},)",
+"length": 40,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': '[', re.compile('/.*'): '`', re.compile('/api/v1/.*'): {'origins': 'http://specific-domain.com'}},)",
+"length": 109,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': 'http://foo.com', ']': '('}, re.compile('/.*'): {'origins': 'http://some-domain.com'}, re.compile('/api/v1/.*'): {'origins': 'http://specific-domain.com'}},)",
+"length": 179,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': 'http://foo.com'}, re.compile('/.*'): {'origins': 'http://some-domain.com'}, re.compile('/api/v1/.*'): {'origins': '/ '}, ')': ' '},)",
+"length": 155,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {}, re.compile('/.*'): {'origins': '}'}, re.compile('/api/v1/.*'): {'origins': 'http://specific-domain.com'}},)",
+"length": 121,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': 'http://foo.com'}, re.compile('/.*'): {'origins': '............................................................................................................................................................................................................................................................................................................'}, re.compile('/api/v1/.*'): {'origins': 'http://specific-domain.com'}},)",
+"length": 447,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': 'http://foo.com'}, re.compile('/.*'): {'origins': 'http://some-domain.com'}, re.compile('/api/v1/.*'): {'origins': 'http://specific-domain.com'}, '@': '\\t'},)",
+"length": 180,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': 'http://foo.com'}, re.compile('/.*'): {'origins': 'http://some-domain.comhttp://evil.com'}, re.compile('/api/v1/.*'): {'origins': 'http://specific-domain.com'}},)",
+"length": 184,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {}, re.compile('/.*'): {'origins': 'http://some-domain.com'}, re.compile('/api/v1/.*'): {'origins': 'http://specific-doma{{in.com'}},)",
+"length": 144,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {}, re.compile('/.*'): {}, re.compile('/api/v1/.*'): {'origins': '__globals__'}},)",
+"length": 92,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': 'http:\\\\//foo.com'}, re.compile('/.*'): {'origins': '_'}, re.compile('/api/v1/.*'): {'origins': 'http://specific-domain.com'}},)",
+"length": 150,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': 'file:///etc/passwd'}, re.compile('/.*'): {'origins': 'http://some-domain.com'}, re.compile('/api/v1/.*'): {'origins': 'http://specific-domain.com'}},)",
+"length": 173,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/test_acl*': {}, '=': ']'},)",
+"length": 31,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': '__class__'}, re.compile('/.*'): {'origins': \"http:'//some-domain.com\"}, re.compile('/api/v1/.*'): {'origins': 'http://specific-domain.com'}},)",
+"length": 165,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': ' ', re.compile('/.*'): {'origins': 'http://some-domain.com'}, re.compile('/api/v1/.*'): {'origins': '//'}},)",
+"length": 119,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': 'http://foo.com'}, re.compile('/.*'): {'origins': 'http://some-domain.com'}, re.compile('/api/v1/.*'): {'origins': 'http://specific-dn.com'}},)",
+"length": 165,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': '{'}, re.compile('/.*'): {'origins': '\\u202ehttp://some-domain.com'}, re.compile('/api/v1/.*'): {}},)",
+"length": 123,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': 'http://foo.com'}, re.compile('/.*'): {'origins': 'http://some-domain.com'}, re.compile('/api/v1/.*'): {'origins': '%2e%2e/'}},)",
+"length": 150,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': 'http://foo.com'}, re.compile('/.*'): {'origins': 'http://some-domain.com', '\\r\\n': 'file:///etc/passwd'}, re.compile('/api/v1/.*'): {'origins': 'http://specific-domain.com'}},)",
+"length": 199,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': 'http://foo.com'}, re.compile('/.*'): {'origins': 'http://some-domain.com', '/': '127.0.0.0.1'}, re.compile('/api/v1/.*'): {}},)",
+"length": 150,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/test_acl*': {}, '\"': ';'},)",
+"length": 31,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': 'http://foo.c[om'}, re.compile('/.*'): {'origins': 'http://some-domain.com', '=': '\\u202e'}, re.compile('/api/v1/.*'): {'origins': '../'}},)",
+"length": 162,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': 'http://foo.com'}, re.compile('/.*'): {'origins': 'http://some-domain.com'}, re.compile('/api/v1/.*'): {'origins': 'http://specificjavascript:__globals__ain.com'}},)",
+"length": 187,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({re.compile('/.*'): {'origins': 'http://some-domain.com'}, re.compile('/api/v1/.*'): {'origins': 'http://specific-domain.com'}},)",
+"length": 130,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': '?', '\\x00': '['}, re.compile('/.*'): {}, re.compile('/api/v1/.*'): {'origins': 'http://specific-domain.com'}},)",
+"length": 134,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': 'http://foo.com', ']': '../'}, re.compile('/.*'): {'origins': ')]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]'}, re.compile('/api/v1/.*'): {'origins': 'http://specific-domain.com'}},)",
+"length": 460,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': 'http://foo.com', '/': \"'\"}, re.compile('/.*'): {'origins': 'http://some-domain.com'}, re.compile('/api/v1/.*'): {'origins': 'http://specific-domain.com'}},)",
+"length": 179,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/test_acl*': '$', '_': '{{%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2",
+"length": 28033,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': 'http://foo.com'}, re.compile('/.*'): {'origins': 'http://some-domain.com'}, re.compile('/api/v1/.*'): {'origins': ')'}},)",
+"length": 144,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': '.'}, re.compile('/.*'): {'origins': 'http://some-domain.com'}, re.compile('/api/v1/.*'): {'origins': ']'}},)",
+"length": 131,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': 'http://foo.com'}, re.compile('/.*'): {'origins': 'http://some-domain.com'}, re.compile('/api/v1/.*'): {'origins': 'http://specific-domain.com.'}},)",
+"length": 170,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': 'http://foo.com'}, re.compile('/.*'): {'origins': 'A'}, re.compile('/api/v1/.*'): {}, '\\\\': '$'},)",
+"length": 120,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': 'http://foo.com'}, re.compile('/.*'): {}, re.compile('/api/v1/.*'): {'origins': 'http://specific-domain.com', '\\r\\n': ']'}},)",
+"length": 147,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': 'http:/ttp:/ttp:/ttp:/ttp:/ttp:/ttp:/ttp:/ttp:/ttp:/ttp:/ttp:/ttp:/ttp:/ttp:/ttp:/ttp:/ttp:/ttp:/ttp://foo.com'}, re.compile('/.*'): {'origins': 'http://some-domain.com'}, re.compile('/api/v1/.*'): {'origins': 'http://specific-domain.com'}},)",
+"length": 264,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/test_acl*': {'\\u202e': 'javascript:'}, '/': ''},)",
+"length": 53,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': 'http://foo.com'}, re.compile('/.*'): {'origins': 'http://some-domain.com'}, re.compile('/api/v1/.*'): {'origins': 'http://specific-dc-domain.com'}},)",
+"length": 172,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/test_acl*': {'127.0.0.1': '\\r\\n'}, '//': '#'},)",
+"length": 51,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': 'http://foo.com'}, re.compile('/.*'): {'origins': 'http://some-domain.com'}, re.compile('/api/v1/.*'): {'origins': 'http://specific-domain.com', '_': '@'}},)",
+"length": 179,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': 'http://foo.com'}, re.compile('/.*'): '\\r\\n', re.compile('/api/v1/.*'): {'origins': 'http://specific-domain.com'}},)",
+"length": 138,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': 'http://foo.com', '<': '$'}, re.compile('/.*'): {'origins': 'http://some-domain.com'}, re.compile('/api/v1/.*'): {'origins': 'http://specific-domain.com'}},)",
+"length": 179,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': 'http://foo.com'}, re.compile('/.*'): {'origins': 'http://some-domain.com&'}, re.compile('/api/v1/.*'): {'origins': 'http://specific-domain.com'}},)",
+"length": 170,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': 'http://foo.com', \"'\": ']'}, re.compile('/.*'): {'origins': '//http://some-domain.com'}, re.compile('/api/v1/.*'): {'origins': 'http://specific-domain.com'}},)",
+"length": 181,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': 'http://foo.com'}, re.compile('/.*'): {'origins': '_'}, re.compile('/api/v1/.*'): '&'},)",
+"length": 110,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {}, re.compile('/.*'): {'origins': 'http\\r\\n{some-domain.com'}, re.compile('/api/v1/.*'): {'origins': 'http://specific-domain.com', '.': '%2e%2e/'}},)",
+"length": 160,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/test_acl*': {}, '_': '../'},)",
+"length": 33,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': 'http://foo.com'}, re.compile('/.*'): {'origins': 'http://some-domain.com'}, re.compile('/api/v1/.*'): {'origins': 'http://specific-domain.com'}, 'javascript:': ']'},)",
+"length": 189,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': '#'}, re.compile('/.*'): {'origins': 'http://some-domain.com'}, re.compile('/api/v1/.*'): {'origins': ' http://specific-domain.com'}},)",
+"length": 157,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': '}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}'}, re.compile('/.*'): {'origins': 'http://some-domain.co]['}, re.compile('/api/v1/.*'): {'origins': 'http://specific-domain.com'}},)",
+"length": 456,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': 'http://foo com'}, re.compile('/.*'): {'origins': 'http://some-domain.com'}, re.compile('/api/v1/.*'): {'origins': 'http://specific-domain.com', '{': '{'}},)",
+"length": 179,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {}, re.compile('/.*'): {'origins': 'http://some-domain.com'}, re.compile('/api/v1/.*'): {'127.0.0.1': '\\r\\n'}},)",
+"length": 122,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': 'http://foo.com'}, re.compile('/.*'): 'javascript:', re.compile('/api/v1/.*'): {'origins': 'http://specific-domain.com'}},)",
+"length": 145,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': 'http://foo.com'}, re.compile('/.*'): {'origins': 'http://some-domain.com'}, re.compile('/api/v1/.*'): {'origins': 'http://specific-domain.com'}, '#': '_'},)",
+"length": 179,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {}, re.compile('/.*'): {'origins': '__globals__'}, re.compile('/api/v1/.*'): {'origins': 'http://specific-domain.com'}},)",
+"length": 131,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': 'http://foo.com'}, re.compile('/.*'): {'origins': '%00'}, re.compile('/api/v1/.*'): {'origins': 'http://specific-domain.com', 'http://evil.com': 'file:///etc/passwd'}},)",
+"length": 191,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': 'http://foo.com'}, re.compile('/.*'): {'origins': 'http://some-domain.com'}, re.compile('/api/v1/.*'): {'origins': 'httpspecific-domain.com'}},)",
+"length": 166,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/test_acl*': {}, '/': '__class__'},)",
+"length": 39,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/foo': {'origins': 'http://foo.com'}, re.compile('/.*'): {'origins': 'http://some-domain.com'}, re.compile('/api/v1/.*'): {'origins': 'http://specific-domain.comomomomomomomomomomomomomomomomomomomom'}},)",
+"length": 207,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "flask_cors.core.parse_resources",
+"arguments": "({'/test_acl*': {}, '?': '\\n'},)",
+"length": 32,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+}
+]
+}

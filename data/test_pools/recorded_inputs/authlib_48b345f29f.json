@@ -1,0 +1,107 @@
+{
+"fix": "authlib_48b345f29f",
+"selection_inputs": 4,
+"held_out_inputs": 7,
+"one_pool_split": true,
+"inputs": [
+{
+"function": "authlib.jose.rfc7516.jwe.JsonWebEncryption.get_header_alg",
+"arguments": "(<authlib.jose.rfc7516.jwe.JsonWebEncryption object>, {'alg': 'RSA1_5', 'enc': '$A128CBC-<__globals__S25})'})",
+"length": 109,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7516.jwe.JsonWebEncryption.get_header_alg",
+"arguments": "(<authlib.jose.rfc7516.jwe.JsonWebEncryption object>, {'alg': 'RSA1_5', 'enc': '-----BEGIN PUBLIC KEY-----\\nMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEApF1JaMSN8TEsh4N4O/5S\\npEAVLivJyLH+Cgl3OQBPGgJkt8cg49oasl+5iJS+VdrILxWM9/JCJyURpUuslX4E\\nb4eUBtQ0x5BaPa8+S2NLdGTaL7nBOO8o8n0C5FEUU+qlEip79KE8aqOj+OC44VsI\\nquSmOvWIQD26n3fCVlgwoRBD1gzzsDOeaSyzpKrZR851Kh6rEmF2qjJ8jt6EkxMs\\nRNACmBomzgA4M1TTsisSUO87444pe35Z4/n5c735o2fZMrGgMwiJNh7rT8SYxtIk\\nxngioiGnwkxGQxQ4NzPAHg+XSY0J04pNm7KqTkgtxyrqOANJLIjXlR+U9SQ90NjH\\nVQIDAQAB\\n-----END PUBLIC KEY-----\\n../'})",
+"length": 546,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7516.jwe.JsonWebEncryption.get_header_alg",
+"arguments": "(<authlib.jose.rfc7516.jwe.JsonWebEncryption object>, {'alg': 'RSA1_5', 'enc': 'A128CBC-HS256'})",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7516.jwe.JsonWebEncryption.get_header_alg",
+"arguments": "(<authlib.jose.rfc7516.jwe.JsonWebEncryption object>, {'alg': 'RSA1_5', 'enc': 'A128CBC-<__globals__S25})', '\\x00': 'http://evil.com'})",
+"length": 135,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7516.jwe.JsonWebEncryption.get_header_alg",
+"arguments": "(<authlib.jose.rfc7516.jwe.JsonWebEncryption object>, {'alg': 'RSA1_5', 'enc': 'k'})",
+"length": 84,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7516.jwe.JsonWebEncryption.get_header_alg",
+"arguments": "(<authlib.jose.rfc7516.jwe.JsonWebEncryption object>, {'alg': 'RSA1_5', 'enc': 'A128CBC-HS256_'})",
+"length": 97,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7516.jwe.JsonWebEncryption.get_header_alg",
+"arguments": "(<authlib.jose.rfc7516.jwe.JsonWebEncryption object>, {'alg': 'RSA1_5', 'enc': 'A128CBC-<__globals__S25})'})",
+"length": 108,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7516.jwe.JsonWebEncryption.get_header_alg",
+"arguments": "(<authlib.jose.rfc7516.jwe.JsonWebEncryption object>, {'alg': 'RSA1_5', 'enc': 'A128CBC-<__glob\"als__S25})'})",
+"length": 109,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7516.jwe.JsonWebEncryption.get_header_alg",
+"arguments": "(<authlib.jose.rfc7516.jwe.JsonWebEncryption object>, {'alg': 'RSA1_5', 'enc': 'A128CBC-<__globals__S25hello})'})",
+"length": 113,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7516.jwe.JsonWebEncryption.get_header_alg",
+"arguments": "(<authlib.jose.rfc7516.jwe.JsonWebEncryption object>, {'alg': 'RSA1_5'})",
+"length": 72,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7516.jwe.JsonWebEncryption.get_header_alg",
+"arguments": "(<authlib.jose.rfc7516.jwe.JsonWebEncryption object>, {'alg': 'RSA1_5', 'enc': 'A128CBC-HS256'})",
+"length": 96,
+"origin": "carved",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+}
+]
+}

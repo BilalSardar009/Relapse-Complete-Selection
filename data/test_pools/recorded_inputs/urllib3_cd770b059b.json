@@ -1,0 +1,1700 @@
+{
+"fix": "urllib3_cd770b059b",
+"selection_inputs": 150,
+"held_out_inputs": 38,
+"one_pool_split": false,
+"inputs": [
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "carved",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "urllib3.response.HTTPResponse.read_chunked",
+"arguments": "(<urllib3.response.HTTPResponse object>,)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+}
+]
+}

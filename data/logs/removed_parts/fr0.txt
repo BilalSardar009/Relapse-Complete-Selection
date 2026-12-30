@@ -1,0 +1,74 @@
+## python-socketio fixes 0 {'too_large_or_tangled': 1}
+## linuxfabrik-lib fixes 2 {}
+linuxfabrik-lib CVE-2026-67435 record_test_suite_unusable k None None f2p None min None | one None None None | cov None None size None | RCS None size None | random None | pool None
+linuxfabrik-lib CVE-2026-73974 record_test_suite_unusable k None None f2p None min None | one None None None | cov None None size None | RCS None size None | random None | pool None
+## cinder fixes 1 {'not_on_default_branch': 1, 'no_python_source_change': 1, 'before_2022-01-01': 1}
+cinder CVE-2024-32498 record_test_suite_unusable k None None f2p None min None | one None None None | cov None None size None | RCS None size None | random None | pool None
+## vitrage fixes 0 {'not_on_default_branch': 1}
+## mcp-neo4j-cypher fixes 1 {}
+mcp-neo4j-cypher CVE-2025-10193 record_test_suite_unusable k None None f2p None min None | one None None None | cov None None size None | RCS None size None | random None | pool None
+## agentscope fixes 0 {'not_on_default_branch': 1}
+## mocodo fixes 1 {}
+mocodo CVE-2024-35374 record_no_witness k None None f2p None min None | one None None None | cov None None size None | RCS None size None | random None | pool None
+## markdownify fixes 1 {}
+markdownify CVE-2025-46656 record_no_witness k None None f2p None min None | one None None None | cov None None size None | RCS None size None | random None | pool None
+## plone-namedfile fixes 1 {}
+plone-namedfile CVE-2023-41048 record_test_suite_unusable k None None f2p None min None | one None None None | cov None None size None | RCS None size None | random None | pool None
+## ouroboros-ai fixes 1 {}
+ouroboros-ai CVE-2026-47211 record_test_suite_unusable k None None f2p None min None | one None None None | cov None None size None | RCS None size None | random None | pool None
+## glance-store fixes 1 {}
+glance-store CVE-2024-1141 record_no_witness k None None f2p None min None | one None None None | cov None None size None | RCS None size None | random None | pool None
+## plotai fixes 1 {}
+plotai CVE-2025-1497 ok k 1 refusal f2p 150 min [[1]] | one 1.0 1.0 0 | cov 1.0 1.0 size 1 | RCS 1.0 size 1 | random 1.0 | pool 1.0
+## geonode fixes 2 {'not_on_default_branch': 2}
+geonode CVE-2026-39921 record_test_suite_unusable k None None f2p None min None | one None None None | cov None None size None | RCS None size None | random None | pool None
+geonode CVE-2023-40017 record_test_suite_unusable k None None f2p None min None | one None None None | cov None None size None | RCS None size None | random None | pool None
+## alerta-server fixes 1 {'before_2022-01-01': 1}
+alerta-server CVE-2026-34400 record_test_suite_unusable k None None f2p None min None | one None None None | cov None None size None | RCS None size None | random None | pool None
+## mangadex-downloader fixes 1 {}
+mangadex-downloader CVE-2022-36082 record_test_suite_unusable k None None f2p None min None | one None None None | cov None None size None | RCS None size None | random None | pool None
+## qiskit-ibm-runtime fixes 0 {'not_on_default_branch': 1}
+## indico fixes 5 {'no_python_source_change': 2, 'same_commit_as_other_cve': 1}
+indico CVE-2026-33046 record_test_suite_unusable k None None f2p None min None | one None None None | cov None None size None | RCS None size None | random None | pool None
+indico CVE-2026-107396+ record_test_suite_unusable k None None f2p None min None | one None None None | cov None None size None | RCS None size None | random None | pool None
+indico CVE-2026-25738 record_test_suite_unusable k None None f2p None min None | one None None None | cov None None size None | RCS None size None | random None | pool None
+indico CVE-2026-107395 record_test_suite_unusable k None None f2p None min None | one None None None | cov None None size None | RCS None size None | random None | pool None
+indico CVE-2026-107394 record_test_suite_unusable k None None f2p None min None | one None None None | cov None None size None | RCS None size None | random None | pool None
+## pymatgen fixes 1 {'not_on_default_branch': 1}
+pymatgen CVE-2024-23346 record_test_suite_unusable k None None f2p None min None | one None None None | cov None None size None | RCS None size None | random None | pool None
+## pyminizip fixes 0 {'no_python_source_change': 1}
+## bedrock-agentcore fixes 0 {'no_python_source_change': 1}
+## calibreweb fixes 3 {'no_python_source_change': 5, 'before_2022-01-01': 4, 'same_commit_as_other_cve': 1}
+calibreweb CVE-2022-0339 record_test_suite_unusable k None None f2p None min None | one None None None | cov None None size None | RCS None size None | random None | pool None
+calibreweb CVE-2022-0273 record_test_suite_unusable k None None f2p None min None | one None None None | cov None None size None | RCS None size None | random None | pool None
+calibreweb CVE-2022-0766+CV record_test_suite_unusable k None None f2p None min None | one None None None | cov None None size None | RCS None size None | random None | pool None
+## awslabs-aws-api-mcp-server fixes 1 {}
+awslabs-aws-api-mcp-server CVE-2026-16584 record_test_suite_unusable k None None f2p None min None | one None None None | cov None None size None | RCS None size None | random None | pool None
+## internetarchive fixes 0 {'too_large_or_tangled': 1}
+## docling-core fixes 0 {'no_python_source_change': 1}
+## llama-stack fixes 2 {}
+llama-stack CVE-2026-25211 record_no_witness k None None f2p None min None | one None None None | cov None None size None | RCS None size None | random None | pool None
+llama-stack CVE-2025-55178 record_no_witness k None None f2p None min None | one None None None | cov None None size None | RCS None size None | random None | pool None
+## scancodeio fixes 1 {}
+scancodeio CVE-2023-39523 record_test_suite_unusable k None None f2p None min None | one None None None | cov None None size None | RCS None size None | random None | pool None
+## kafka-python fixes 1 {'same_commit_as_other_cve': 1}
+kafka-python CVE-2026-10142+C record_no_witness k None None f2p None min None | one None None None | cov None None size None | RCS None size None | random None | pool None
+## senaite-core fixes 1 {}
+senaite-core CVE-2026-54569 record_test_suite_unusable k None None f2p None min None | one None None None | cov None None size None | RCS None size None | random None | pool None
+## apm fixes 1 {}
+apm CVE-2026-45539 record_test_suite_unusable k None None f2p None min None | one None None None | cov None None size None | RCS None size None | random None | pool None
+## emmett-core fixes 1 {}
+emmett-core CVE-2026-25577 record_no_witness k None None f2p None min None | one None None None | cov None None size None | RCS None size None | random None | pool None
+## anthropic fixes 0 {'no_python_source_change': 2}
+## bbot fixes 8 {'same_commit_as_other_cve': 1}
+bbot CVE-2026-12565 record_test_suite_unusable k None None f2p None min None | one None None None | cov None None size None | RCS None size None | random None | pool None
+bbot CVE-2026-14967 record_test_suite_unusable k None None f2p None min None | one None None None | cov None None size None | RCS None size None | random None | pool None
+bbot CVE-2026-14966 record_test_suite_unusable k None None f2p None min None | one None None None | cov None None size None | RCS None size None | random None | pool None
+bbot CVE-2025-10281+C record_test_suite_unusable k None None f2p None min None | one None None None | cov None None size None | RCS None size None | random None | pool None
+bbot CVE-2026-12568 record_test_suite_unusable k None None f2p None min None | one None None None | cov None None size None | RCS None size None | random None | pool None
+bbot CVE-2026-12567 record_test_suite_unusable k None None f2p None min None | one None None None | cov None None size None | RCS None size None | random None | pool None
+bbot CVE-2025-10284 record_test_suite_unusable k None None f2p None min None | one None None None | cov None None size None | RCS None size None | random None | pool None
+bbot CVE-2026-12566 record_test_suite_unusable k None None f2p None min None | one None None None | cov None None size None | RCS None size None | random None | pool None
+## inspiremusic fixes 1 {}
+inspiremusic CVE-2025-5148 record_test_suite_unusable k None None f2p None min None | one None None None | cov None None size None | RCS None size None | random None | pool None
+## qwed-mcp fixes 1 {}

@@ -1,0 +1,692 @@
+{
+"fix": "pyjwt_f91ed44dd6",
+"selection_inputs": 36,
+"held_out_inputs": 40,
+"one_pool_split": true,
+"inputs": [
+{
+"function": "jwt.api_jws.PyJWS._verify_signature",
+"arguments": "(<jwt.api_jws.PyJWS object>, b'eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhdHRhY2tlciJ9', {'alg': 'HS256'}, b'B\\x9d\\xcd?\\xdeM\\xbe\\x8c\\xf0\\x93\\x8c\\x9e\\xc3\\x98\\xb6T\\xfcpCo%P\\x97\\xfa\\x90\\xdbM\\x9c\\x8c\\x85v\\xd1', <jwt.api_jwk.PyJWK object>, ['HS256']) {'options': {'verify_signature': True, 'enforce_minimum_key_length': False}}",
+"length": 312,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._verify_signature",
+"arguments": "(<jwt.api_jws.PyJWS object>, b'eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhdHRhY2tlciJ9', {'alg': 'HS256'}, b'B\\x9d\\xcd?\\xdeM\\xbe\\x8c\\xf0\\x93\\x8c\\x9e\\xc3\\x98\\xb6T\\xfcpCo%P\\x97\\xfa\\x90\\xdbM\\x9c\\x8c\\x85v\\xd1', <jwt.api_jwk.PyJWK object>, ['HS256']) {'options': {'verify_signature': True, 'enforce_minimum_key_length': False}}",
+"length": 312,
+"origin": "carved",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._verify_signature",
+"arguments": "(<jwt.api_jws.PyJWS object>, b'eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhdHRhY2tlciJ9', {'alg': 'HS256'}, b'B\\x9d\\xcd?\\xdeM\\xbe\\x8c\\xf0\\x93\\x8c\\x9e\\xc3\\x98\\xb6T\\xfcpCo%P\\x97\\xfa\\x90\\xdbM\\x9c\\x8c\\x85v\\xd1', <jwt.api_jwk.PyJWK object>, ['HS256']) {'options': {'verify_signature': True, 'enforce_minimum_key_length': False}}",
+"length": 312,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._verify_signature",
+"arguments": "(<jwt.api_jws.PyJWS object>, b'eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhdHRhY2tlciJ9', {'alg': 'HS256'}, b'B\\x9d\\xcd?\\xdeM\\xbe\\x8c\\xf0\\x93\\x8c\\x9e\\xc3\\x98\\xb6T\\xfcpCo%P\\x97\\xfa\\x90\\xdbM\\x9c\\x8c\\x85v\\xd1', <jwt.api_jwk.PyJWK object>, ['HS256']) {'options': {'enforce_minimum_key_length': False}}",
+"length": 286,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._verify_signature",
+"arguments": "(<jwt.api_jws.PyJWS object>, b'eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhdHRhY2tlciJ9', {'alg': 'HS256'}, b'B\\x9d\\xcd?\\xdeM\\xbe\\x8c\\xf0\\x93\\x8c\\x9e\\xc3\\x98\\xb6T\\xfcpCo%P\\x97\\xfa\\x90\\xdbM\\x9c\\x8c\\x85v\\xd1', <jwt.api_jwk.PyJWK object>, ['HS256']) {'options': {'verify_signature': True, 'enforce_minimum_key_length': False}}",
+"length": 312,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._verify_signature",
+"arguments": "(<jwt.api_jws.PyJWS object>, b'eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhdHRhY2tlciJ9', {'alg': 'HS256'}, b'B\\x9d\\xcd?\\xdeM\\xbe\\x8c\\xf0\\x93\\x8c\\x9e\\xc3\\x98\\xb6T\\xfcpCo%P\\x97\\xfa\\x90\\xdbM\\x9c\\x8c\\x85v\\xd1', <jwt.api_jwk.PyJWK object>, ['HS256']) {'options': {'verify_signature': True, 'enforce_minimum_key_length': False}}",
+"length": 312,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._verify_signature",
+"arguments": "(<jwt.api_jws.PyJWS object>, b'eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhdHRhY2tlciJ9', {'alg': 'HS256'}, b'B\\x9d\\xcd?\\xdeM\\xbe\\x8c\\xf0\\x93\\x8c\\x9e\\xc3\\x98\\xb6T\\xfcpCo%P\\x97\\xfa\\x90\\xdbM\\x9c\\x8c\\x85v\\xd1', <jwt.api_jwk.PyJWK object>, ['HS256']) {'options': {'verify_signature': True, 'enforce_minimum_key_length': False}}",
+"length": 312,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._verify_signature",
+"arguments": "(<jwt.api_jws.PyJWS object>, b'eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhdHRhY2tlciJ9', {'alg': 'HS256'}, b'B\\x9d\\xcd?\\xdeM\\xbe\\x8c\\xf0\\x93\\x8c\\x9e\\xc3\\x98\\xb6T\\xfcpCo%P\\x97\\xfa\\x90\\xdbM\\x9c\\x8c\\x85v\\xd1', <jwt.api_jwk.PyJWK object>, ['HS256', '\\n']) {'options': {'verify_signature': True, 'enforce_minimum_key_length': False}}",
+"length": 318,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._verify_signature",
+"arguments": "(<jwt.api_jws.PyJWS object>, b'eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhdHRhY2tlciJ9', {'alg': 'HS256'}, b'B\\x9d\\xcd?\\xdeM\\xbe\\x8c\\xf0\\x93\\x8c\\x9e\\xc3\\x98\\xb6T\\xfcpCo%P\\x97\\xfa\\x90\\xdbM\\x9c\\x8c\\x85v\\xd1', <jwt.api_jwk.PyJWK object>, ['HS256']) {'options': {'verify_signature': True, 'enforce_minimum_key_length': False, '\\n': '`'}}",
+"length": 323,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._verify_signature",
+"arguments": "(<jwt.api_jws.PyJWS object>, b'eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhdHRhY2tlciJ9', {'alg': 'HS256'}, b'B\\x9d\\xcd?\\xdeM\\xbe\\x8c\\xf0\\x93\\x8c\\x9e\\xc3\\x98\\xb6T\\xfcpCo%P\\x97\\xfa\\x90\\xdbM\\x9c\\x8c\\x85v\\xd1', <jwt.api_jwk.PyJWK object>, ['HS256']) {'options': {'verify_signature': True, 'enforce_minimum_key_length': False}}",
+"length": 312,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._verify_signature",
+"arguments": "(<jwt.api_jws.PyJWS object>, b'eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhdHRhY2tlciJ9', {'alg': 'HS256'}, b'B\\x9d\\xcd?\\xdeM\\xbe\\x8c\\xf0\\x93\\x8c\\x9e\\xc3\\x98\\xb6T\\xfcpCo%P\\x97\\xfa\\x90\\xdbM\\x9c\\x8c\\x85v\\xd1', <jwt.api_jwk.PyJWK object>, ['HS256']) {'options': {'verify_signature': True, 'enforce_minimum_key_length': False, '127.0.0.1': '>'}}",
+"length": 330,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._verify_signature",
+"arguments": "(<jwt.api_jws.PyJWS object>, b'eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhdHRhY2tlciJ9', {'alg': 'HS256'}, b'B\\x9d\\xcd?\\xdeM\\xbe\\x8c\\xf0\\x93\\x8c\\x9e\\xc3\\x98\\xb6T\\xfcpCo%P\\x97\\xfa\\x90\\xdbM\\x9c\\x8c\\x85v\\xd1', <jwt.api_jwk.PyJWK object>, ['HS256']) {'options': {'verify_signature': True, 'enforce_minimum_key_length': False}}",
+"length": 312,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._verify_signature",
+"arguments": "(<jwt.api_jws.PyJWS object>, b'eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhdHRhY2tlciJ9', {'alg': 'HS256'}, b'B\\x9d\\xcd?\\xdeM\\xbe\\x8c\\xf0\\x93\\x8c\\x9e\\xc3\\x98\\xb6T\\xfcpCo%P\\x97\\xfa\\x90\\xdbM\\x9c\\x8c\\x85v\\xd1', <jwt.api_jwk.PyJWK object>, ['HS256']) {'options': {'verify_signature': True, 'enforce_minimum_key_length': False}}",
+"length": 312,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._verify_signature",
+"arguments": "(<jwt.api_jws.PyJWS object>, b'eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhdHRhY2tlciJ9', {'alg': 'HS256'}, b'B\\x9d\\xcd?\\xdeM\\xbe\\x8c\\xf0\\x93\\x8c\\x9e\\xc3\\x98\\xb6T\\xfcpCo%P\\x97\\xfa\\x90\\xdbM\\x9c\\x8c\\x85v\\xd1', <jwt.api_jwk.PyJWK object>, ['HS256']) {'options': {'verify_signature': True, 'enforce_minimum_key_length': False}}",
+"length": 312,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._verify_signature",
+"arguments": "(<jwt.api_jws.PyJWS object>, b'eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhdHRhY2tlciJ9', {'alg': 'HS256'}, b'B\\x9d\\xcd?\\xdeM\\xbe\\x8c\\xf0\\x93\\x8c\\x9e\\xc3\\x98\\xb6T\\xfcpCo%P\\x97\\xfa\\x90\\xdbM\\x9c\\x8c\\x85v\\xd1', <jwt.api_jwk.PyJWK object>, ['HS256']) {'options': {'enforce_minimum_key_length': False}}",
+"length": 286,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._verify_signature",
+"arguments": "(<jwt.api_jws.PyJWS object>, b'eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhdHRhY2tlciJ9', {'alg': 'HS256'}, b'B\\x9d\\xcd?\\xdeM\\xbe\\x8c\\xf0\\x93\\x8c\\x9e\\xc3\\x98\\xb6T\\xfcpCo%P\\x97\\xfa\\x90\\xdbM\\x9c\\x8c\\x85v\\xd1', <jwt.api_jwk.PyJWK object>, ['HS256']) {'options': {'verify_signature': True, 'enforce_minimum_key_length': False}}",
+"length": 312,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._verify_signature",
+"arguments": "(<jwt.api_jws.PyJWS object>, b'eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhdHRhY2tlciJ9', {'alg': 'HS256'}, b'B\\x9d\\xcd?\\xdeM\\xbe\\x8c\\xf0\\x93\\x8c\\x9e\\xc3\\x98\\xb6T\\xfcpCo%P\\x97\\xfa\\x90\\xdbM\\x9c\\x8c\\x85v\\xd1', <jwt.api_jwk.PyJWK object>, ['HS256']) {'options': {'verify_signature': True, 'enforce_minimum_key_length': False}}",
+"length": 312,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._verify_signature",
+"arguments": "(<jwt.api_jws.PyJWS object>, b'eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhdHRhY2tlciJ9', {'alg': 'HS256'}, b'B\\x9d\\xcd?\\xdeM\\xbe\\x8c\\xf0\\x93\\x8c\\x9e\\xc3\\x98\\xb6T\\xfcpCo%P\\x97\\xfa\\x90\\xdbM\\x9c\\x8c\\x85v\\xd1', <jwt.api_jwk.PyJWK object>, ['HS256', 'HS256', 'HS256', 'HS256', 'HS256', 'HS256', 'HS256', 'HS256', 'HS256', 'HS256', 'HS256', 'HS256', 'HS256', 'HS256', 'HS256', 'HS256', 'HS256', 'HS256', 'HS256', 'HS256', 'HS256']) {'options': {'verify_signature': True, 'enforce_minimum_key_length': False}}",
+"length": 492,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._verify_signature",
+"arguments": "(<jwt.api_jws.PyJWS object>, b'eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhdHRhY2tlciJ9', {'alg': 'HS256'}, b'B\\x9d\\xcd?\\xdeM\\xbe\\x8c\\xf0\\x93\\x8c\\x9e\\xc3\\x98\\xb6T\\xfcpCo%P\\x97\\xfa\\x90\\xdbM\\x9c\\x8c\\x85v\\xd1', <jwt.api_jwk.PyJWK object>, ['HS256']) {'options': {'verify_signature': True}}",
+"length": 275,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._verify_signature",
+"arguments": "(<jwt.api_jws.PyJWS object>, b'eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhdHRhY2tlciJ9', {'alg': 'HS256'}, b'B\\x9d\\xcd?\\xdeM\\xbe\\x8c\\xf0\\x93\\x8c\\x9e\\xc3\\x98\\xb6T\\xfcpCo%P\\x97\\xfa\\x90\\xdbM\\x9c\\x8c\\x85v\\xd1', <jwt.api_jwk.PyJWK object>, ['HS256']) {'options': {'verify_signature': True, 'enforce_minimum_key_length': False}}",
+"length": 312,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._verify_signature",
+"arguments": "(<jwt.api_jws.PyJWS object>, b'eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhdHRhY2tlciJ9', {'alg': 'HS256'}, b'B\\x9d\\xcd?\\xdeM\\xbe\\x8c\\xf0\\x93\\x8c\\x9e\\xc3\\x98\\xb6T\\xfcpCo%P\\x97\\xfa\\x90\\xdbM\\x9c\\x8c\\x85v\\xd1', <jwt.api_jwk.PyJWK object>, ['HS256']) {'options': {'verify_signature': True, 'enforce_minimum_key_length': False}}",
+"length": 312,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._verify_signature",
+"arguments": "(<jwt.api_jws.PyJWS object>, b'eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhdHRhY2tlciJ9', {'alg': 'HS256'}, b'B\\x9d\\xcd?\\xdeM\\xbe\\x8c\\xf0\\x93\\x8c\\x9e\\xc3\\x98\\xb6T\\xfcpCo%P\\x97\\xfa\\x90\\xdbM\\x9c\\x8c\\x85v\\xd1', <jwt.api_jwk.PyJWK object>, ['HS256']) {'options': {'verify_signature': True, 'enforce_minimum_key_length': False}}",
+"length": 312,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._verify_signature",
+"arguments": "(<jwt.api_jws.PyJWS object>, b'eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhdHRhY2tlciJ9', {'alg': 'HS256'}, b'B\\x9d\\xcd?\\xdeM\\xbe\\x8c\\xf0\\x93\\x8c\\x9e\\xc3\\x98\\xb6T\\xfcpCo%P\\x97\\xfa\\x90\\xdbM\\x9c\\x8c\\x85v\\xd1', <jwt.api_jwk.PyJWK object>, ['HS256']) {'options': {'verify_signature': True, 'enforce_minimum_key_length': False}}",
+"length": 312,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._verify_signature",
+"arguments": "(<jwt.api_jws.PyJWS object>, b'eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhdHRhY2tlciJ9', {'alg': 'HS256'}, b'B\\x9d\\xcd?\\xdeM\\xbe\\x8c\\xf0\\x93\\x8c\\x9e\\xc3\\x98\\xb6T\\xfcpCo%P\\x97\\xfa\\x90\\xdbM\\x9c\\x8c\\x85v\\xd1', <jwt.api_jwk.PyJWK object>, ['HS256']) {'options': {'verify_signature': True, 'enforce_minimum_key_length': False}}",
+"length": 312,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._verify_signature",
+"arguments": "(<jwt.api_jws.PyJWS object>, b'eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhdHRhY2tlciJ9', {'alg': 'HS256'}, b'B\\x9d\\xcd?\\xdeM\\xbe\\x8c\\xf0\\x93\\x8c\\x9e\\xc3\\x98\\xb6T\\xfcpCo%P\\x97\\xfa\\x90\\xdbM\\x9c\\x8c\\x85v\\xd1', <jwt.api_jwk.PyJWK object>, ['HS256']) {'options': {'verify_signature': False, 'enforce_minimum_key_length': False}}",
+"length": 313,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._verify_signature",
+"arguments": "(<jwt.api_jws.PyJWS object>, b'eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhdHRhY2tlciJ9', {'alg': 'HS256'}, b'B\\x9d\\xcd?\\xdeM\\xbe\\x8c\\xf0\\x93\\x8c\\x9e\\xc3\\x98\\xb6T\\xfcpCo%P\\x97\\xfa\\x90\\xdbM\\x9c\\x8c\\x85v\\xd1', <jwt.api_jwk.PyJWK object>, ['HS256']) {'options': {'verify_signature': True, 'enforce_minimum_key_length': False}}",
+"length": 312,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._verify_signature",
+"arguments": "(<jwt.api_jws.PyJWS object>, b'eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhdHRhY2tlciJ9', {'alg': 'HS256'}, b'B\\x9d\\xcd?\\xdeM\\xbe\\x8c\\xf0\\x93\\x8c\\x9e\\xc3\\x98\\xb6T\\xfcpCo%P\\x97\\xfa\\x90\\xdbM\\x9c\\x8c\\x85v\\xd1', <jwt.api_jwk.PyJWK object>, ['HS256']) {'options': {'verify_signature': True, 'enforce_minimum_key_length': False}}",
+"length": 312,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._verify_signature",
+"arguments": "(<jwt.api_jws.PyJWS object>, b'eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhdHRhY2tlciJ9', {'alg': 'HS256', '\\x00': '/'}, b'B\\x9d\\xcd?\\xdeM\\xbe\\x8c\\xf0\\x93\\x8c\\x9e\\xc3\\x98\\xb6T\\xfcpCo%P\\x97\\xfa\\x90\\xdbM\\x9c\\x8c\\x85v\\xd1', <jwt.api_jwk.PyJWK object>, ['HS256']) {'options': {'verify_signature': True, 'enforce_minimum_key_length': False}}",
+"length": 325,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._verify_signature",
+"arguments": "(<jwt.api_jws.PyJWS object>, b'eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhdHRhY2tlciJ9', {'alg': 'HS256'}, b'B\\x9d\\xcd?\\xdeM\\xbe\\x8c\\xf0\\x93\\x8c\\x9e\\xc3\\x98\\xb6T\\xfcpCo%P\\x97\\xfa\\x90\\xdbM\\x9c\\x8c\\x85v\\xd1', <jwt.api_jwk.PyJWK object>, ['HS256', 'HS256', '%00']) {'options': {'verify_signature': True, 'enforce_minimum_key_length': False}}",
+"length": 328,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._verify_signature",
+"arguments": "(<jwt.api_jws.PyJWS object>, b'eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhdHRhY2tlciJ9', {'alg': 'HS256'}, b'B\\x9d\\xcd?\\xdeM\\xbe\\x8c\\xf0\\x93\\x8c\\x9e\\xc3\\x98\\xb6T\\xfcpCo%P\\x97\\xfa\\x90\\xdbM\\x9c\\x8c\\x85v\\xd1', <jwt.api_jwk.PyJWK object>, ['HS256']) {'options': {'verify_signature': True, 'enforce_minimum_key_length': False, '127.0.0.1': ' '}}",
+"length": 330,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._verify_signature",
+"arguments": "(<jwt.api_jws.PyJWS object>, b'eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhdHRhY2tlciJ9', {'alg': 'HS256'}, b'B\\x9d\\xcd?\\xdeM\\xbe\\x8c\\xf0\\x93\\x8c\\x9e\\xc3\\x98\\xb6T\\xfcpCo%P\\x97\\xfa\\x90\\xdbM\\x9c\\x8c\\x85v\\xd1', <jwt.api_jwk.PyJWK object>, ['HS256']) {'options': {'verify_signature': True, 'enforce_minimum_key_length': False}}",
+"length": 312,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._verify_signature",
+"arguments": "(<jwt.api_jws.PyJWS object>, b'eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhdHRhY2tlciJ9', {'alg': 'HS256', 'javascript:': '\"'}, b'B\\x9d\\xcd?\\xdeM\\xbe\\x8c\\xf0\\x93\\x8c\\x9e\\xc3\\x98\\xb6T\\xfcpCo%P\\x97\\xfa\\x90\\xdbM\\x9c\\x8c\\x85v\\xd1', <jwt.api_jwk.PyJWK object>, ['HS256']) {'options': {'verify_signature': True, 'enforce_minimum_key_length': False}}",
+"length": 332,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._verify_signature",
+"arguments": "(<jwt.api_jws.PyJWS object>, b'eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhdHRhY2tlciJ9', {'alg': 'HS256'}, b'B\\x9d\\xcd?\\xdeM\\xbe\\x8c\\xf0\\x93\\x8c\\x9e\\xc3\\x98\\xb6T\\xfcpCo%P\\x97\\xfa\\x90\\xdbM\\x9c\\x8c\\x85v\\xd1', <jwt.api_jwk.PyJWK object>, ['HS256']) {'options': {'verify_signature': True, 'enforce_minimum_key_length': False}}",
+"length": 312,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._verify_signature",
+"arguments": "(<jwt.api_jws.PyJWS object>, b'eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhdHRhY2tlciJ9', {'alg': 'HS256'}, b'B\\x9d\\xcd?\\xdeM\\xbe\\x8c\\xf0\\x93\\x8c\\x9e\\xc3\\x98\\xb6T\\xfcpCo%P\\x97\\xfa\\x90\\xdbM\\x9c\\x8c\\x85v\\xd1', <jwt.api_jwk.PyJWK object>, ['HS256']) {'options': {'verify_signature': False, 'enforce_minimum_key_length': False}}",
+"length": 313,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._verify_signature",
+"arguments": "(<jwt.api_jws.PyJWS object>, b'eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhdHRhY2tlciJ9', {'alg': 'HS256'}, b'B\\x9d\\xcd?\\xdeM\\xbe\\x8c\\xf0\\x93\\x8c\\x9e\\xc3\\x98\\xb6T\\xfcpCo%P\\x97\\xfa\\x90\\xdbM\\x9c\\x8c\\x85v\\xd1', <jwt.api_jwk.PyJWK object>, ['HS256']) {'options': {'verify_signature': True, 'enforce_minimum_key_length': False}}",
+"length": 312,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._verify_signature",
+"arguments": "(<jwt.api_jws.PyJWS object>, b'eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhdHRhY2tlciJ9', {'alg': 'HS256'}, b'B\\x9d\\xcd?\\xdeM\\xbe\\x8c\\xf0\\x93\\x8c\\x9e\\xc3\\x98\\xb6T\\xfcpCo%P\\x97\\xfa\\x90\\xdbM\\x9c\\x8c\\x85v\\xd1', <jwt.api_jwk.PyJWK object>, ['HS256']) {'options': {'enforce_minimum_key_length': False}}",
+"length": 286,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._verify_signature",
+"arguments": "(<jwt.api_jws.PyJWS object>, b'eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhdHRhY2tlciJ9', {'alg': 'HS256'}, b'B\\x9d\\xcd?\\xdeM\\xbe\\x8c\\xf0\\x93\\x8c\\x9e\\xc3\\x98\\xb6T\\xfcpCo%P\\x97\\xfa\\x90\\xdbM\\x9c\\x8c\\x85v\\xd1', <jwt.api_jwk.PyJWK object>, ['HS256']) {'options': {'verify_signature': True, 'enforce_minimum_key_length': False, '__class__': '\\r\\n'}}",
+"length": 333,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._verify_signature",
+"arguments": "(<jwt.api_jws.PyJWS object>, b'eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhdHRhY2tlciJ9', {'alg': 'HS256'}, b'B\\x9d\\xcd?\\xdeM\\xbe\\x8c\\xf0\\x93\\x8c\\x9e\\xc3\\x98\\xb6T\\xfcpCo%P\\x97\\xfa\\x90\\xdbM\\x9c\\x8c\\x85v\\xd1', <jwt.api_jwk.PyJWK object>, ['HS256']) {'options': {'verify_signature': True, 'enforce_minimum_key_length': False}}",
+"length": 312,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._verify_signature",
+"arguments": "(<jwt.api_jws.PyJWS object>, b'eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhdHRhY2tlciJ9', {'alg': 'HS256'}, b'B\\x9d\\xcd?\\xdeM\\xbe\\x8c\\xf0\\x93\\x8c\\x9e\\xc3\\x98\\xb6T\\xfcpCo%P\\x97\\xfa\\x90\\xdbM\\x9c\\x8c\\x85v\\xd1', <jwt.api_jwk.PyJWK object>, ['HS256', 'eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhdHRhY2tlciJ9']) {'options': {'verify_signature': True, 'enforce_minimum_key_length': False}}",
+"length": 361,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._verify_signature",
+"arguments": "(<jwt.api_jws.PyJWS object>, b'eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhdHRhY2tlciJ9', {'alg': 'HS256'}, b'B\\x9d\\xcd?\\xdeM\\xbe\\x8c\\xf0\\x93\\x8c\\x9e\\xc3\\x98\\xb6T\\xfcpCo%P\\x97\\xfa\\x90\\xdbM\\x9c\\x8c\\x85v\\xd1', <jwt.api_jwk.PyJWK object>, ['HS256']) {'options': {'verify_signature': True, 'enforce_minimum_key_length': False}}",
+"length": 312,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._verify_signature",
+"arguments": "(<jwt.api_jws.PyJWS object>, b'eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhdHRhY2tlciJ9', {'alg': 'HS256'}, b'B\\x9d\\xcd?\\xdeM\\xbe\\x8c\\xf0\\x93\\x8c\\x9e\\xc3\\x98\\xb6T\\xfcpCo%P\\x97\\xfa\\x90\\xdbM\\x9c\\x8c\\x85v\\xd1', <jwt.api_jwk.PyJWK object>, ['HS256']) {'options': {'verify_signature': False, 'enforce_minimum_key_length': False}}",
+"length": 313,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._verify_signature",
+"arguments": "(<jwt.api_jws.PyJWS object>, b'eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhdHRhY2tlciJ9', {'alg': 'HS256'}, b'B\\x9d\\xcd?\\xdeM\\xbe\\x8c\\xf0\\x93\\x8c\\x9e\\xc3\\x98\\xb6T\\xfcpCo%P\\x97\\xfa\\x90\\xdbM\\x9c\\x8c\\x85v\\xd1', <jwt.api_jwk.PyJWK object>, ['HS256', '{{']) {'options': {'verify_signature': True, 'enforce_minimum_key_length': False}}",
+"length": 318,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._verify_signature",
+"arguments": "(<jwt.api_jws.PyJWS object>, b'eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhdHRhY2tlciJ9', {'alg': 'HS256'}, b'B\\x9d\\xcd?\\xdeM\\xbe\\x8c\\xf0\\x93\\x8c\\x9e\\xc3\\x98\\xb6T\\xfcpCo%P\\x97\\xfa\\x90\\xdbM\\x9c\\x8c\\x85v\\xd1', <jwt.api_jwk.PyJWK object>, ['HS256']) {'options': {'verify_signature': True, 'enforce_minimum_key_length': False}}",
+"length": 312,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._verify_signature",
+"arguments": "(<jwt.api_jws.PyJWS object>, b'eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhdHRhY2tlciJ9', {'alg': 'HS256'}, b'B\\x9d\\xcd?\\xdeM\\xbe\\x8c\\xf0\\x93\\x8c\\x9e\\xc3\\x98\\xb6T\\xfcpCo%P\\x97\\xfa\\x90\\xdbM\\x9c\\x8c\\x85v\\xd1', <jwt.api_jwk.PyJWK object>, ['HS256']) {'options': {'verify_signature': True, 'enforce_minimum_key_length': False}}",
+"length": 312,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._verify_signature",
+"arguments": "(<jwt.api_jws.PyJWS object>, b'eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhdHRhY2tlciJ9', {'alg': 'HS256'}, b'B\\x9d\\xcd?\\xdeM\\xbe\\x8c\\xf0\\x93\\x8c\\x9e\\xc3\\x98\\xb6T\\xfcpCo%P\\x97\\xfa\\x90\\xdbM\\x9c\\x8c\\x85v\\xd1', <jwt.api_jwk.PyJWK object>, ['HS256', '$']) {'options': {'verify_signature': True, 'enforce_minimum_key_length': False}}",
+"length": 317,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._verify_signature",
+"arguments": "(<jwt.api_jws.PyJWS object>, b'eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhdHRhY2tlciJ9', {'alg': 'HS256'}, b'B\\x9d\\xcd?\\xdeM\\xbe\\x8c\\xf0\\x93\\x8c\\x9e\\xc3\\x98\\xb6T\\xfcpCo%P\\x97\\xfa\\x90\\xdbM\\x9c\\x8c\\x85v\\xd1', <jwt.api_jwk.PyJWK object>, ['HS256', 'HS256']) {'options': {'verify_signature': False, 'enforce_minimum_key_length': False}}",
+"length": 322,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._verify_signature",
+"arguments": "(<jwt.api_jws.PyJWS object>, b'eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhdHRhY2tlciJ9', {'alg': 'HS256'}, b'B\\x9d\\xcd?\\xdeM\\xbe\\x8c\\xf0\\x93\\x8c\\x9e\\xc3\\x98\\xb6T\\xfcpCo%P\\x97\\xfa\\x90\\xdbM\\x9c\\x8c\\x85v\\xd1', <jwt.api_jwk.PyJWK object>, ['HS256']) {'options': {'verify_signature': True, 'enforce_minimum_key_length': False}}",
+"length": 312,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._verify_signature",
+"arguments": "(<jwt.api_jws.PyJWS object>, b'eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhdHRhY2tlciJ9', {'alg': 'HS256'}, b'B\\x9d\\xcd?\\xdeM\\xbe\\x8c\\xf0\\x93\\x8c\\x9e\\xc3\\x98\\xb6T\\xfcpCo%P\\x97\\xfa\\x90\\xdbM\\x9c\\x8c\\x85v\\xd1', <jwt.api_jwk.PyJWK object>, ['HS256']) {'options': {'verify_signature': True, 'enforce_minimum_key_length': False, '\"': \"'\"}}",
+"length": 322,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._verify_signature",
+"arguments": "(<jwt.api_jws.PyJWS object>, b'eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhdHRhY2tlciJ9', {'alg': 'HS256'}, b'B\\x9d\\xcd?\\xdeM\\xbe\\x8c\\xf0\\x93\\x8c\\x9e\\xc3\\x98\\xb6T\\xfcpCo%P\\x97\\xfa\\x90\\xdbM\\x9c\\x8c\\x85v\\xd1', <jwt.api_jwk.PyJWK object>, ['HS256']) {'options': {'verify_signature': True, 'enforce_minimum_key_length': False}}",
+"length": 312,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._verify_signature",
+"arguments": "(<jwt.api_jws.PyJWS object>, b'eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhdHRhY2tlciJ9', {'alg': 'HS256', '(': '='}, b'B\\x9d\\xcd?\\xdeM\\xbe\\x8c\\xf0\\x93\\x8c\\x9e\\xc3\\x98\\xb6T\\xfcpCo%P\\x97\\xfa\\x90\\xdbM\\x9c\\x8c\\x85v\\xd1', <jwt.api_jwk.PyJWK object>, ['HS256']) {'options': {'verify_signature': True, 'enforce_minimum_key_length': False}}",
+"length": 322,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._verify_signature",
+"arguments": "(<jwt.api_jws.PyJWS object>, b'eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhdHRhY2tlciJ9', {'alg': 'HS256'}, b'B\\x9d\\xcd?\\xdeM\\xbe\\x8c\\xf0\\x93\\x8c\\x9e\\xc3\\x98\\xb6T\\xfcpCo%P\\x97\\xfa\\x90\\xdbM\\x9c\\x8c\\x85v\\xd1', <jwt.api_jwk.PyJWK object>, ['HS256']) {'options': {'verify_signature': '<', 'enforce_minimum_key_length': False}}",
+"length": 311,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._verify_signature",
+"arguments": "(<jwt.api_jws.PyJWS object>, b'eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhdHRhY2tlciJ9', {'alg': 'HS256'}, b'B\\x9d\\xcd?\\xdeM\\xbe\\x8c\\xf0\\x93\\x8c\\x9e\\xc3\\x98\\xb6T\\xfcpCo%P\\x97\\xfa\\x90\\xdbM\\x9c\\x8c\\x85v\\xd1', <jwt.api_jwk.PyJWK object>, ['HS256']) {'options': {'verify_signature': True, 'enforce_minimum_key_length': False}}",
+"length": 312,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._verify_signature",
+"arguments": "(<jwt.api_jws.PyJWS object>, b'eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhdHRhY2tlciJ9', {'alg': 'HS256'}, b'B\\x9d\\xcd?\\xdeM\\xbe\\x8c\\xf0\\x93\\x8c\\x9e\\xc3\\x98\\xb6T\\xfcpCo%P\\x97\\xfa\\x90\\xdbM\\x9c\\x8c\\x85v\\xd1', <jwt.api_jwk.PyJWK object>, ['HS256']) {'options': {'verify_signature': True, 'enforce_minimum_key_length': False}}",
+"length": 312,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._verify_signature",
+"arguments": "(<jwt.api_jws.PyJWS object>, b'eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhdHRhY2tlciJ9', {'alg': 'HS256'}, b'B\\x9d\\xcd?\\xdeM\\xbe\\x8c\\xf0\\x93\\x8c\\x9e\\xc3\\x98\\xb6T\\xfcpCo%P\\x97\\xfa\\x90\\xdbM\\x9c\\x8c\\x85v\\xd1', <jwt.api_jwk.PyJWK object>, ['HS256']) {'options': {'verify_signature': True, 'enforce_minimum_key_length': False}}",
+"length": 312,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._verify_signature",
+"arguments": "(<jwt.api_jws.PyJWS object>, b'eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhdHRhY2tlciJ9', {'alg': 'HS256'}, b'B\\x9d\\xcd?\\xdeM\\xbe\\x8c\\xf0\\x93\\x8c\\x9e\\xc3\\x98\\xb6T\\xfcpCo%P\\x97\\xfa\\x90\\xdbM\\x9c\\x8c\\x85v\\xd1', <jwt.api_jwk.PyJWK object>, ['HS256']) {'options': {'verify_signature': True, 'enforce_minimum_key_length': False}}",
+"length": 312,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._verify_signature",
+"arguments": "(<jwt.api_jws.PyJWS object>, b'eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhdHRhY2tlciJ9', {'alg': 'HS256'}, b'B\\x9d\\xcd?\\xdeM\\xbe\\x8c\\xf0\\x93\\x8c\\x9e\\xc3\\x98\\xb6T\\xfcpCo%P\\x97\\xfa\\x90\\xdbM\\x9c\\x8c\\x85v\\xd1', <jwt.api_jwk.PyJWK object>, ['HS256']) {'options': {'verify_signature': True, 'enforce_minimum_key_length': False}}",
+"length": 312,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._verify_signature",
+"arguments": "(<jwt.api_jws.PyJWS object>, b'eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhdHRhY2tlciJ9', {'alg': 'HS256'}, b'B\\x9d\\xcd?\\xdeM\\xbe\\x8c\\xf0\\x93\\x8c\\x9e\\xc3\\x98\\xb6T\\xfcpCo%P\\x97\\xfa\\x90\\xdbM\\x9c\\x8c\\x85v\\xd1', <jwt.api_jwk.PyJWK object>, ['HS256', '\\u202e']) {'options': {'verify_signature': True, 'enforce_minimum_key_length': False}}",
+"length": 322,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._verify_signature",
+"arguments": "(<jwt.api_jws.PyJWS object>, b'eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhdHRhY2tlciJ9', {'alg': 'HS256'}, b'B\\x9d\\xcd?\\xdeM\\xbe\\x8c\\xf0\\x93\\x8c\\x9e\\xc3\\x98\\xb6T\\xfcpCo%P\\x97\\xfa\\x90\\xdbM\\x9c\\x8c\\x85v\\xd1', <jwt.api_jwk.PyJWK object>, ['HS256']) {'options': {'verify_signature': True, 'enforce_minimum_key_length': False}}",
+"length": 312,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._verify_signature",
+"arguments": "(<jwt.api_jws.PyJWS object>, b'eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhdHRhY2tlciJ9', {'alg': 'HS256'}, b'B\\x9d\\xcd?\\xdeM\\xbe\\x8c\\xf0\\x93\\x8c\\x9e\\xc3\\x98\\xb6T\\xfcpCo%P\\x97\\xfa\\x90\\xdbM\\x9c\\x8c\\x85v\\xd1', <jwt.api_jwk.PyJWK object>, ['HS256']) {'options': {'verify_signature': True, 'enforce_minimum_key_length': False}}",
+"length": 312,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._verify_signature",
+"arguments": "(<jwt.api_jws.PyJWS object>, b'eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhdHRhY2tlciJ9', {'alg': 'HS256'}, b'B\\x9d\\xcd?\\xdeM\\xbe\\x8c\\xf0\\x93\\x8c\\x9e\\xc3\\x98\\xb6T\\xfcpCo%P\\x97\\xfa\\x90\\xdbM\\x9c\\x8c\\x85v\\xd1', <jwt.api_jwk.PyJWK object>, ['HS256']) {'options': {'verify_signature': True, 'enforce_minimum_key_length': False}}",
+"length": 312,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._verify_signature",
+"arguments": "(<jwt.api_jws.PyJWS object>, b'eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhdHRhY2tlciJ9', {'alg': 'HS256'}, b'B\\x9d\\xcd?\\xdeM\\xbe\\x8c\\xf0\\x93\\x8c\\x9e\\xc3\\x98\\xb6T\\xfcpCo%P\\x97\\xfa\\x90\\xdbM\\x9c\\x8c\\x85v\\xd1', <jwt.api_jwk.PyJWK object>, ['HS256']) {'options': {'verify_signature': True, 'enforce_minimum_key_length': False}}",
+"length": 312,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._verify_signature",
+"arguments": "(<jwt.api_jws.PyJWS object>, b'eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhdHRhY2tlciJ9', {'alg': 'HS256'}, b'B\\x9d\\xcd?\\xdeM\\xbe\\x8c\\xf0\\x93\\x8c\\x9e\\xc3\\x98\\xb6T\\xfcpCo%P\\x97\\xfa\\x90\\xdbM\\x9c\\x8c\\x85v\\xd1', <jwt.api_jwk.PyJWK object>, ['HS256']) {'options': {'verify_signature': True, 'enforce_minimum_key_length': False}}",
+"length": 312,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._verify_signature",
+"arguments": "(<jwt.api_jws.PyJWS object>, b'eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhdHRhY2tlciJ9', {'alg': 'HS256'}, b'B\\x9d\\xcd?\\xdeM\\xbe\\x8c\\xf0\\x93\\x8c\\x9e\\xc3\\x98\\xb6T\\xfcpCo%P\\x97\\xfa\\x90\\xdbM\\x9c\\x8c\\x85v\\xd1', <jwt.api_jwk.PyJWK object>, ['HS256']) {'options': {'verify_signature': True, 'enforce_minimum_key_length': False, ':': ')'}}",
+"length": 322,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._verify_signature",
+"arguments": "(<jwt.api_jws.PyJWS object>, b'eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhdHRhY2tlciJ9', {'alg': 'HS256'}, b'B\\x9d\\xcd?\\xdeM\\xbe\\x8c\\xf0\\x93\\x8c\\x9e\\xc3\\x98\\xb6T\\xfcpCo%P\\x97\\xfa\\x90\\xdbM\\x9c\\x8c\\x85v\\xd1', <jwt.api_jwk.PyJWK object>, ['HS256', 'HS256']) {'options': {'verify_signature': False, 'enforce_minimum_key_length': False}}",
+"length": 322,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._verify_signature",
+"arguments": "(<jwt.api_jws.PyJWS object>, b'eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhdHRhY2tlciJ9', {'alg': 'HS256'}, b'B\\x9d\\xcd?\\xdeM\\xbe\\x8c\\xf0\\x93\\x8c\\x9e\\xc3\\x98\\xb6T\\xfcpCo%P\\x97\\xfa\\x90\\xdbM\\x9c\\x8c\\x85v\\xd1', <jwt.api_jwk.PyJWK object>, ['HS256']) {'options': {'verify_signature': True, 'enforce_minimum_key_length': False}}",
+"length": 312,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._verify_signature",
+"arguments": "(<jwt.api_jws.PyJWS object>, b'eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhdHRhY2tlciJ9', {'alg': 'HS256'}, b'B\\x9d\\xcd?\\xdeM\\xbe\\x8c\\xf0\\x93\\x8c\\x9e\\xc3\\x98\\xb6T\\xfcpCo%P\\x97\\xfa\\x90\\xdbM\\x9c\\x8c\\x85v\\xd1', <jwt.api_jwk.PyJWK object>, ['HS256', 'HS256']) {'options': {'verify_signature': True, 'enforce_minimum_key_length': False}}",
+"length": 321,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._verify_signature",
+"arguments": "(<jwt.api_jws.PyJWS object>, b'eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhdHRhY2tlciJ9', {'alg': 'HS256'}, b'B\\x9d\\xcd?\\xdeM\\xbe\\x8c\\xf0\\x93\\x8c\\x9e\\xc3\\x98\\xb6T\\xfcpCo%P\\x97\\xfa\\x90\\xdbM\\x9c\\x8c\\x85v\\xd1', <jwt.api_jwk.PyJWK object>, ['HS256']) {'options': {'verify_signature': True, 'enforce_minimum_key_length': False}}",
+"length": 312,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._verify_signature",
+"arguments": "(<jwt.api_jws.PyJWS object>, b'eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhdHRhY2tlciJ9', {'alg': 'HS256'}, b'B\\x9d\\xcd?\\xdeM\\xbe\\x8c\\xf0\\x93\\x8c\\x9e\\xc3\\x98\\xb6T\\xfcpCo%P\\x97\\xfa\\x90\\xdbM\\x9c\\x8c\\x85v\\xd1', <jwt.api_jwk.PyJWK object>, ['HS256']) {'options': {'verify_signature': True, 'enforce_minimum_key_length': False}}",
+"length": 312,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._verify_signature",
+"arguments": "(<jwt.api_jws.PyJWS object>, b'eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhdHRhY2tlciJ9', {'alg': 'HS256'}, b'B\\x9d\\xcd?\\xdeM\\xbe\\x8c\\xf0\\x93\\x8c\\x9e\\xc3\\x98\\xb6T\\xfcpCo%P\\x97\\xfa\\x90\\xdbM\\x9c\\x8c\\x85v\\xd1', <jwt.api_jwk.PyJWK object>, ['HS256']) {'options': {'verify_signature': True, 'enforce_minimum_key_length': False}}",
+"length": 312,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._verify_signature",
+"arguments": "(<jwt.api_jws.PyJWS object>, b'eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhdHRhY2tlciJ9', {'alg': 'HS256', 'javascript:': '\\\\'}, b'B\\x9d\\xcd?\\xdeM\\xbe\\x8c\\xf0\\x93\\x8c\\x9e\\xc3\\x98\\xb6T\\xfcpCo%P\\x97\\xfa\\x90\\xdbM\\x9c\\x8c\\x85v\\xd1', <jwt.api_jwk.PyJWK object>, ['HS256']) {'options': {'verify_signature': True, 'enforce_minimum_key_length': False}}",
+"length": 333,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._verify_signature",
+"arguments": "(<jwt.api_jws.PyJWS object>, b'eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhdHRhY2tlciJ9', {'alg': 'HS256'}, b'B\\x9d\\xcd?\\xdeM\\xbe\\x8c\\xf0\\x93\\x8c\\x9e\\xc3\\x98\\xb6T\\xfcpCo%P\\x97\\xfa\\x90\\xdbM\\x9c\\x8c\\x85v\\xd1', <jwt.api_jwk.PyJWK object>, ['HS256']) {'options': {'verify_signature': True, 'enforce_minimum_key_length': False}}",
+"length": 312,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._verify_signature",
+"arguments": "(<jwt.api_jws.PyJWS object>, b'eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhdHRhY2tlciJ9', {'alg': 'HS256'}, b'B\\x9d\\xcd?\\xdeM\\xbe\\x8c\\xf0\\x93\\x8c\\x9e\\xc3\\x98\\xb6T\\xfcpCo%P\\x97\\xfa\\x90\\xdbM\\x9c\\x8c\\x85v\\xd1', <jwt.api_jwk.PyJWK object>, ['HS256']) {'options': {'verify_signature': True, 'enforce_minimum_key_length': False}}",
+"length": 312,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._verify_signature",
+"arguments": "(<jwt.api_jws.PyJWS object>, b'eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhdHRhY2tlciJ9', {'alg': 'HS256'}, b'B\\x9d\\xcd?\\xdeM\\xbe\\x8c\\xf0\\x93\\x8c\\x9e\\xc3\\x98\\xb6T\\xfcpCo%P\\x97\\xfa\\x90\\xdbM\\x9c\\x8c\\x85v\\xd1', <jwt.api_jwk.PyJWK object>, ['HS256', '\"HS256']) {'options': {'verify_signature': True, 'enforce_minimum_key_length': False}}",
+"length": 322,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._verify_signature",
+"arguments": "(<jwt.api_jws.PyJWS object>, b'eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhdHRhY2tlciJ9', {'alg': 'HS256'}, b'B\\x9d\\xcd?\\xdeM\\xbe\\x8c\\xf0\\x93\\x8c\\x9e\\xc3\\x98\\xb6T\\xfcpCo%P\\x97\\xfa\\x90\\xdbM\\x9c\\x8c\\x85v\\xd1', <jwt.api_jwk.PyJWK object>, ['HS256']) {'options': {'verify_signature': True, 'enforce_minimum_key_length': False}}",
+"length": 312,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._verify_signature",
+"arguments": "(<jwt.api_jws.PyJWS object>, b'eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhdHRhY2tlciJ9', {'alg': 'HS256'}, b'B\\x9d\\xcd?\\xdeM\\xbe\\x8c\\xf0\\x93\\x8c\\x9e\\xc3\\x98\\xb6T\\xfcpCo%P\\x97\\xfa\\x90\\xdbM\\x9c\\x8c\\x85v\\xd1', <jwt.api_jwk.PyJWK object>, ['HS256']) {'options': {'verify_signature': '&', 'enforce_minimum_key_length': False}}",
+"length": 311,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._verify_signature",
+"arguments": "(<jwt.api_jws.PyJWS object>, b'eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhdHRhY2tlciJ9', {'alg': 'HS256'}, b'B\\x9d\\xcd?\\xdeM\\xbe\\x8c\\xf0\\x93\\x8c\\x9e\\xc3\\x98\\xb6T\\xfcpCo%P\\x97\\xfa\\x90\\xdbM\\x9c\\x8c\\x85v\\xd1', <jwt.api_jwk.PyJWK object>, ['HS256']) {'options': {'verify_signature': True, 'enforce_minimum_key_length': False}}",
+"length": 312,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+}
+]
+}

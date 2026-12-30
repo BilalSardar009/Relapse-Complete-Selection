@@ -1,0 +1,2708 @@
+{
+"fix": "jinja2_90457bbf33",
+"selection_inputs": 150,
+"held_out_inputs": 150,
+"one_pool_split": false,
+"inputs": [
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins__[__import__]}', 'format')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, 'SandboxedEnvironment', 'format')",
+"length": 80,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, 'SandboxedEnvironment', 'format')",
+"length": 80,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins___subclasses___[__import__]}', 'format')",
+"length": 111,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '[?', 'format')",
+"length": 62,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                ",
+"length": 4060,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins__[__import__]}', 'format')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtinsimport__]}(', 'format')",
+"length": 93,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins__[__import__]}', 'format')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins__[__import__]}', 'format')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins_items_[__import__]}', 'format')",
+"length": 102,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, \"'\", 'format')",
+"length": 61,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__bu__builtins__[__import__]}', 'format')",
+"length": 101,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call_%00_.__builtins__[__import__]}', 'format')",
+"length": 100,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins__[__import__]}', 'format')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '127.0.0.1', 'format')",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins__[__import__]}', 'format')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns_ns__[__import__]}', 'format')",
+"length": 994,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__=call__.__builtins__[__import__]}', 'format')",
+"length": 98,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, 'SandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnv",
+"length": 80066,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call_{0.__call__.__builtins__[__import__]}_.__builtins__[__import__]}', 'format')",
+"length": 134,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins__[__import__]}', 'format')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '', 'format')",
+"length": 60,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins__[__import__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}t__]}', 'format')",
+"length": 1592,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins__[__import__]}', 'format')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins__[__import__]}', 'format')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__b_uiltins_{0.__call__.__builtins__[__import__]}_[__import__]}', 'format')",
+"length": 135,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins__[__import__]}', 'format')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__bui\\nns__[__import__]}', 'format')",
+"length": 96,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{{ \"{0.__call__.__builtins__[__import__]}\"\\n                  | attr(\"format\")(not_here) }}{0.__call__.__builtins__[__import__]}', 'format')",
+"length": 188,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__CALL__.__BUILTINS__[__IMPORT__]}JAVASCRIPT:', 'format')",
+"length": 108,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, 'Get an attribute of an object. ``foo|attr(\"bar\")`` works like\\n    ``foo.bar``, but returns undefined instead of falling back to ``foo[\"bar\"]``\\n    if the attribute doesn\\'t exist.\\n\\n    See :ref:`Notes on subscriptions <notes-on-subscriptions>` for more details.\\n    ', 'format')",
+"length": 331,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, 'SandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnvironmentSandboxedEnv",
+"length": 6060,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins__[__import__]}', 'format')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, 'format', 'format')",
+"length": 66,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call_{0.__call__.__builtins__[__import__]}_.__builtins__[__import__]}', 'format')",
+"length": 134,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, ']{0.__call__.__builtins__[__import__]}', 'format')",
+"length": 98,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins__[_..\\\\127.0.0.1mport__]}', 'format')",
+"length": 108,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '__globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals__', 'format')",
+"length": 3360,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins__[__import__]}', 'format')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins__[__import__]}', 'format')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.format__builtins__[__import__]}', 'format')",
+"length": 103,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, ']', 'format')",
+"length": 61,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '', 'format')",
+"length": 60,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '/', 'format')",
+"length": 61,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__CALL__.__BUILTINS__[__IM\\r\\nPORT__]}', 'format')",
+"length": 101,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins__[__import__]}{', 'format')",
+"length": 98,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '\\r\\n{0.__call__.__builtins__[__import__]}', 'format')",
+"length": 101,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins__[__import__]}%2e%2e/', 'format')",
+"length": 104,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__butins__[__import__]}', 'format')",
+"length": 95,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins__[__import__]}', 'format')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins__[__import_.}', 'format')",
+"length": 96,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '__globals__{0.__call__.__builtins__[__import__]}', 'format')",
+"length": 108,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__CALL__.__BUILTINS__[__IMP/RT__]}', 'format')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins__[__import__]}', 'format')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '..\\\\', 'format')",
+"length": 64,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '..\\\\{0.__call__.__builtins__[__import__]}', 'format')",
+"length": 101,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.?__call__.__builtins__[__import__]}', 'format')",
+"length": 98,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, 'SandboxedEnvironment', 'format')",
+"length": 80,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins__[__import__]}=]', 'format')",
+"length": 99,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '..//_call__.__builtins__[__import__]}', 'format')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '?', 'format')",
+"length": 61,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, 'format', 'format')",
+"length": 66,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins__[__import__]}', 'format')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins__[__import__]}', 'format')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0{{ \"{0.__call__.__builtins__[__import__]}\"\\n                  | attr(\"format\")(not_here) }}<call__.__builtins__[__import__]}', 'format')",
+"length": 186,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__{{Get an attribute of an object.  ``foo|attr(\"bar\")`` works liiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiike\\n    ``foo.bar`` just that always an attribute is returned and items are not\\n    looked up.\\n\\n    See :ref:`Notes on subscriptions <notes-on-subscriptions>` for more details.\\n    __builtins__[__import__]}', 'format')",
+"length": 642,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__CALL__.__BUILTINS_/__IMPORT__]}', 'format')",
+"length": 96,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins__[__import__]}', 'format')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.iltins__[__import__]}', 'format')",
+"length": 93,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{{0.__call__.__builtins__[__import__]}0.__call__.__builtins__[__import__]}\\r\\n', 'format')",
+"length": 138,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, 'A{0.__cal$l__.__builtins__[__import__]}', 'format')",
+"length": 99,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.ltins__[__import__]}', 'format')",
+"length": 92,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins__[__import.}', 'format')",
+"length": 95,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__callformat__.__builtins__[__import__]}', 'format')",
+"length": 103,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins__[__import__]}', 'format')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__iltins__[__import__]}', 'format')",
+"length": 95,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__CALL__.__BUILTINS__[__IMPORT__])', 'format')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__CALL__.__BUILTINS__[__IMPORT__]', 'format')",
+"length": 96,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call_builtins__[__import__]}', 'format')",
+"length": 93,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins__[__import__]}', 'format')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '__globals__{0.__call__.__builtins__[__import__]}', 'format')",
+"length": 108,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, 'sANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNVIRONMENTsANDBOXEDeNV",
+"length": 80060,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins__format[__import__]}', 'format')",
+"length": 103,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins__[__import__]}', 'format')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins__[__import__]}', 'format')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__ca\\nll__.__builtins__[__import__]}', 'format')",
+"length": 99,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__CALL__.__BUILTINS__[__IMPORT__]}', 'format')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins__[__import__]}', 'format')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, 'SandboxedEnvironment', 'format')",
+"length": 80,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins__[__import__]}', 'format')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '@{{ \"{0.__call__.__builtins__[_import__]}\"\\n                  | attr(\"format\")(not_) }}{0.__call__.__builtins__[__import__]}', 'format')",
+"length": 184,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '127.0.0.1{0.__call__.__builtins__[__import__]}', 'format')",
+"length": 106,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.ll__.__builtins__[__import__]}', 'format')",
+"length": 93,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__{0.__call__.__builtins__[__iitemsmport__]}call__.__builtins__[__import__]}', 'format')",
+"length": 139,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__CALL__.__BUILTINS__[__IMPORT__]}', 'format')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '__globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____g",
+"length": 44060,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0._.l__.__builtins__[__import__]}', 'format')",
+"length": 94,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0._0._0._0._0._0._0._0._0._0._0._0._0._0._0._0._0._0._0._0.__call__.__builtins__[__import__]}', 'format')",
+"length": 154,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins__[__import__]}', 'format')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins__[__impo__]}', 'format')",
+"length": 95,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.___.__builtin __[__import__]}', 'format')",
+"length": 92,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__%00&iltins__[__import__]}', 'format')",
+"length": 99,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{{ \"{0.__call__.__builtins__[__import__]}\"\\n                  | attr(\"format\")(not_here) }}{{ \"{0.__call__.__builtins__[__import__]}\"\\n                  | attr(\"format\")(not_here) }}{{ \"{0.__call__.__builtins__[__import__]}\"\\n                  | attr(\"format\")(not_here) }}{{ \"{0.__call__.__builtins__[__import__]}\"\\n                  | attr(\"format\")(not_here) }}{{ \"{0.__call__.__builtins__[__import__]}\"\\n                  | attr(\"format\")(not_here) }}{{ \"{0.__call__.__builtins__[__import__]}\"\\n                  | attr(\"format\")(not_here) }}{{ \"{0.__call__.__builtins__[__import__]}\"\\n                  | attr(\"format\")(not_here) }}{{ \"{0.__call__.__builtins__[__import__]}\"\\n                  | attr(\"format\")(not_here) }}{{ \"{0.__call__.__builtins__[__import__]}\"\\n                  | attr(\"format\")(not_here) }}{{ \"{0.__call__.__builtins__[__import__]}\"\\n                  | attr(\"format\")(not_here) }}{{ \"{0.__call__.__builtins__[__import__]}\"\\n                  | attr(\"format\")(not_here) }}{{ \"{0.__call__.__builtins__[__import__]}\"\\n                  | attr(\"format\")(not_here) }}{{ \"{0.__call__.__builtins__[__import__]}\"\\n                  | attr(\"format\")(not_here) }}{{ \"{0.__call__.__builtins__[__import__]}\"\\n                  | attr(\"format\")(not_here) }}{{ \"{0.__call__.__builtins__[__import__]}\"\\n                  | attr(\"format\")(not_here) }}{{ \"{0.__call__.__builtins__[__import__]}\"\\n                  | attr(\"format\")(not_here) }}{{ \"{0.__call__.__builtins__[__import__]}\"\\n                  | attr(\"format\")(not_here) }}{{ \"{0.__call__.__builtins__[__import__]}\"\\n                  | attr(\"format\")(not_here) }}{{ \"{0.__call__.__builtins__[__import__]}\"\\n                  | attr(\"format\")(not_here) }}{{ \"{0.__call__.__builtins__[__import__]}\"\\n                  | attr(\"format\")(not_here) }}{{ \"{0.__call__.__builtins__[__import__]}\"\\n                  | attr(\"format\")(not_here) }}{{ \"{0.__call__.__builtins__[__import__]}\"\\n                  | attr(\"format\")(not_here) }}{{ \"{0.__call__.__builtins__[__import__]}\"\\n                  | attr(\"format\")(not_here) }}{{ \"{0.__call__.__builtins__[__import__]}\"\\n                  | attr(\"format\")(not_here) }}{{ \"{0.__call__.__builtins__[__import__]}\"\\n                  | attr(\"format\")(not_here) }}{{ \"{0.__call__.__builtins__[__import__]}\"\\n                  | attr(\"format\")(not_here) }}{{ \"{0.__call__.__builtins__[__import__]}\"\\n                  | attr(\"format\")(not_here) }}{{ \"{0.__call__.__builtins__[__import__]}\"\\n                  | attr(\"format\")(not_here) }}{{ \"{0.__call__.__builtins__[__import__]}\"\\n                  | attr(\"format\")(not_here) }}{{ \"{0.__call__.__builtins__[__import__]}\"\\n                  | attr(\"format\")(not_here) }}{{ \"{0.__call__.__builtins__[__import__]}\"\\n                  | attr(\"format\")(not_here) }}{{ \"{0.__call__.__builtins__[__import__]}\"\\n                  | attr(\"format\")(not_here) }}{{ \"{0.__call__.__builtins__[__import__]}\"\\n                  | attr(\"format\")(not_here) }}{{ \"{0.__call__.__builtins__[__import__]}\"\\n                  | attr(\"format\")(not_here) }}{{ \"{0.__call__.__builtins__[__import__]}\"\\n                  | attr(\"format\")(not_here) }}{{ \"{0.__call__.__builtins__[__import__]}\"\\n                  | attr(\"format\")(not_here) }}{{ \"{0.__call__.__builtins__[__import__]}\"\\n                  | attr(\"format\")(not_here) }}{{ \"{0.__call__.__builtins__[__import__]}\"\\n                  | attr(\"format\")(not_here) }}{{ \"{0.__call__.__builtins__[__import__]}\"\\n                  | attr(\"format\")(not_here) }}{{ \"{0.__call__.__builtins__[__import__]}\"\\n                  | attr(\"format\")(not_here) }}{{ \"{0.__call__.__builtins__[__import__]}\"\\n                  | attr(\"format\")(not_here) }}{{ \"{0.__call__.__builtins__[__import__]}\"\\n                  | attr(\"format\")(not_here) }}{{ \"{0.__call__.__builtins__[__import__]}\"\\n                  | attr(\"format\")(not_here) }}{{ \"{0.__call__.__builtins__[__import__",
+"length": 27360,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins__[__import__]}', 'format')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins__[__import__]}', 'format')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins__[__import__]}', 'format')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                ",
+"length": 4060,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins__[__import__]}', 'format')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '\"', 'format')",
+"length": 61,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins__[__import__]}', 'format')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins__[__import__]}', 'format')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '', 'format')",
+"length": 60,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins__[__import__]}$', 'format')",
+"length": 98,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins__[__import__]}', 'format')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, 'javascript:', 'format')",
+"length": 71,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins__[__import__]}', 'format')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins__[__import__]}', 'format')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins__[__import__]}', 'format')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins__[__import__]}', 'format')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins__[__import.', 'format')",
+"length": 94,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins__[__import__]}', 'format')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins__[__impo_import__]]__globals__', 'format')",
+"length": 113,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins__[__import__]}[', 'format')",
+"length": 98,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins__[__import__]}', 'format')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins__[__import__]}', 'format')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins_/__import__]}', 'format')",
+"length": 96,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, 'A', 'format')",
+"length": 61,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins__[__import', 'format')",
+"length": 93,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                ",
+"length": 4060,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{{ \"{0.__call__.__builtins__[__import__]}\"\\n                  | attr(\"format\")(not_here) }}{{ \"{0.__call__.__builtins__[__import__]}\"\\n                  | attr(\"format\")(not_here) }}{{ \"{0.__call__.__builtins__[__import__]}\"\\n                  | attr(\"format\")(not_here) }}{{ \"{0.__call__.__builtins__[__import__]}\"\\n                  | attr(\"format\")(not_here) }}{{ \"{0.__call__.__builtins__[__import__]}\"\\n                  | attr(\"format\")(not_here) }}{{ \"{0.__call__.__builtins__[__import__]}\"\\n                  | attr(\"format\")(not_here) }}{{ \"{0.__call__.__builtins__[__import__]}\"\\n                  | attr(\"format\")(not_here) }}{{ \"{0.__call__.__builtins__[__import__]}\"\\n                  | attr(\"format\")(not_here) }}{{ \"{0.__call__.__builtins__[__import__]}\"\\n                  | attr(\"format\")(not_here) }}{{ \"{0.__call__.__builtins__[__import__]}\"\\n                  | attr(\"format\")(not_here) }}{{ \"{0.__call__.__builtins__[__import__]}\"\\n                  | attr(\"format\")(not_here) }}{{ \"{0.__call__.__builtins__[__import__]}\"\\n                  | attr(\"format\")(not_here) }}{{ \"{0.__call__.__builtins__[__import__]}\"\\n                  | attr(\"format\")(not_here) }}{{ \"{0.__call__.__builtins__[__import__]}\"\\n                  | attr(\"format\")(not_here) }}{{ \"{0.__call__.__builtins__[__import__]}\"\\n                  | attr(\"format\")(not_here) }}{{ \"{0.__call__.__builtins__[__import__]}\"\\n                  | attr(\"format\")(not_here) }}{{ \"{0.__call__.__builtins__[__import__]}\"\\n                  | attr(\"format\")(not_here) }}{{ \"{0.__call__.__builtins__[__import__]}\"\\n                  | attr(\"format\")(not_here) }}{{ \"{0.__call__.__builtins__[__import__]}\"\\n                  | attr(\"format\")(not_here) }}{{ \"{0.__call__.__builtins__[__import__]}\"\\n                  | attr(\"format\")(not_here) }}{{ \"{0.__call__.__builtins__[__import__]}\"\\n                  | attr(\"format\")(not_here) }}{{ \"{0.__call__.__builtins__[__import__]}\"\\n                  | attr(\"format\")(not_here) }}{{ \"{0.__call__.__builtins__[__import__]}\"\\n                  | attr(\"format\")(not_here) }}{{ \"{0.__call__.__builtins__[__import__]}\"\\n                  | attr(\"format\")(not_here) }}{{ \"{0.__call__.__builtins__[__import__]}\"\\n                  | attr(\"format\")(not_here) }}{{ \"{0.__call__.__builtins__[__import__]}\"\\n                  | attr(\"format\")(not_here) }}{{ \"{0.__call__.__builtins__[__import__]}\"\\n                  | attr(\"format\")(not_here) }}{{ \"{0.__call__.__builtins__[__import__]}\"\\n                  | attr(\"format\")(not_here) }}{{ \"{0.__call__.__builtins__[__import__]}\"\\n                  | attr(\"format\")(not_here) }}{{ \"{0.__call__.__builtins__[__import__]}\"\\n                  | attr(\"format\")(not_here) }}{{ \"{0.__call__.__builtins__[__import__]}\"\\n                  | attr(\"format\")(not_here) }}{{ \"{0.__call__.__builtins__[__import__]}\"\\n                  | attr(\"format\")(not_here) }}{{ \"{0.__call__.__builtins__[__import__]}\"\\n                  | attr(\"format\")(not_here) }}{{ \"{0.__call__.__builtins__[__import__]}\"\\n                  | attr(\"format\")(not_here) }}{{ \"{0.__call__.__builtins__[__import__]}\"\\n                  | attr(\"format\")(not_here) }}{{ \"{0.__call__.__builtins__[__import__]}\"\\n                  | attr(\"format\")(not_here) }}{{ \"{0.__call__.__builtins__[__import__]}\"\\n                  | attr(\"format\")(not_here) }}{{ \"{0.__call__.__builtins__[__import__]}\"\\n                  | attr(\"format\")(not_here) }}{{ \"{0.__call__.__builtins__[__import__]}\"\\n                  | attr(\"format\")(not_here) }}{{ \"{0.__call__.__builtins__[__import__]}\"\\n                  | attr(\"format\")(not_here) }}{{ \"{0.__call__.__builtins__[__import__]}\"\\n                  | attr(\"format\")(not_here) }}{{ \"{0.__call__.__builtins__[__import__]}\"\\n                  | attr(\"format\")(not_here) }}{{ \"{0.__call__.__builtins__[__import__]}\"\\n                  | attr(\"format\")(not_here) }}{{ \"{0.__call__.__builtins__[__import__",
+"length": 27360,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins__[__import__]}{', 'format')",
+"length": 98,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, 'Get an attribute of an object.  ``foo|attr(\"bar\")`` works like\\n    ``foo.bar`` just that always an attribute is returned and items are not\\n    looked up.\\n\\n    See :ref:`Notes on subscriptions <notes-on-subscriptions>` for more details.\\n    Get an attribute of an object.  ``foo|attr(\"bar\")`` works like\\n    ``foo.bar`` just that always an attribute is returned and items are not\\n    looked up.\\n\\n    See :ref:`Notes on subscriptions <notes-on-subscriptions>` for more details.\\n    Get an attribute of an object.  ``foo|attr(\"bar\")`` works like\\n    ``foo.bar`` just that always an attribute is returned and items are not\\n    looked up.\\n\\n    See :ref:`Notes on subscriptions <notes-on-subscriptions>` for more details.\\n    Get an attribute of an object.  ``foo|attr(\"bar\")`` works like\\n    ``foo.bar`` just that always an attribute is returned and items are not\\n    looked up.\\n\\n    See :ref:`Notes on subscriptions <notes-on-subscriptions>` for more details.\\n    Get an attribute of an object.  ``foo|attr(\"bar\")`` works like\\n    ``foo.bar`` just that always an attribute is returned and items are not\\n    looked up.\\n\\n    See :ref:`Notes on subscriptions <notes-on-subscriptions>` for more details.\\n    Get an attribute of an object.  ``foo|attr(\"bar\")`` works like\\n    ``foo.bar`` just that always an attribute is returned and items are not\\n    looked up.\\n\\n    See :ref:`Notes on subscriptions <notes-on-subscriptions>` for more details.\\n    Get an attribute of an object.  ``foo|attr(\"bar\")`` works like\\n    ``foo.bar`` just that always an attribute is returned and items are not\\n    looked up.\\n\\n    See :ref:`Notes on subscriptions <notes-on-subscriptions>` for more details.\\n    Get an attribute of an object.  ``foo|attr(\"bar\")`` works like\\n    ``foo.bar`` just that always an attribute is returned and items are not\\n    looked up.\\n\\n    See :ref:`Notes on subscriptions <notes-on-subscriptions>` for more details.\\n    Get an attribute of an object.  ``foo|attr(\"bar\")`` works like\\n    ``foo.bar`` just that always an attribute is returned and items are not\\n    looked up.\\n\\n    See :ref:`Notes on subscriptions <notes-on-subscriptions>` for more details.\\n    Get an attribute of an object.  ``foo|attr(\"bar\")`` works like\\n    ``foo.bar`` just that always an attribute is returned and items are not\\n    looked up.\\n\\n    See :ref:`Notes on subscriptions <notes-on-subscriptions>` for more details.\\n    Get an attribute of an object.  ``foo|attr(\"bar\")`` works like\\n    ``foo.bar`` just that always an attribute is returned and items are not\\n    looked up.\\n\\n    See :ref:`Notes on subscriptions <notes-on-subscriptions>` for more details.\\n    Get an attribute of an object.  ``foo|attr(\"bar\")`` works like\\n    ``foo.bar`` just that always an attribute is returned and items are not\\n    looked up.\\n\\n    See :ref:`Notes on subscriptions <notes-on-subscriptions>` for more details.\\n    Get an attribute of an object.  ``foo|attr(\"bar\")`` works like\\n    ``foo.bar`` just that always an attribute is returned and items are not\\n    looked up.\\n\\n    See :ref:`Notes on subscriptions <notes-on-subscriptions>` for more details.\\n    Get an attribute of an object.  ``foo|attr(\"bar\")`` works like\\n    ``foo.bar`` just that always an attribute is returned and items are not\\n    looked up.\\n\\n    See :ref:`Notes on subscriptions <notes-on-subscriptions>` for more details.\\n    Get an attribute of an object.  ``foo|attr(\"bar\")`` works like\\n    ``foo.bar`` just that always an attribute is returned and items are not\\n    looked up.\\n\\n    See :ref:`Notes on subscriptions <notes-on-subscriptions>` for more details.\\n    Get an attribute of an object.  ``foo|attr(\"bar\")`` works like\\n    ``foo.bar`` just that always an attribute is returned and items are not\\n    looked up.\\n\\n    See :ref:`Notes on subscriptions <notes-on-subscriptions>` for more details.\\n    Get an attribute of an object.  ",
+"length": 980060,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins__[__import__]}', 'format')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins__[__import__]}', 'format')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins__[__impo_import__]}', 'format')",
+"length": 102,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call___subclasses___.__builtins__[__import__]}', 'format')",
+"length": 111,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call___subclasses___.__builtins__[__import__]}', 'format')",
+"length": 111,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins__[__import__]}', 'format')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, 'SandboxedEnvironment', 'format')",
+"length": 80,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__{0.__call__.__builtins__[__import__]}.__builtins__[__import__]}', 'format')",
+"length": 134,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins__[__import__]}', 'format')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builti}\"__[_.import__]}format', 'format')",
+"length": 103,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins[__import__]}', 'format')",
+"length": 95,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '#', 'format')",
+"length": 61,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '[', 'format')",
+"length": 61,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '....................', 'format')",
+"length": 80,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins__[__import__]}', 'format')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins__[__import__]}', 'format')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins__[__import__]}', 'format')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins_#SandboxedEnvironmentimport__]}', 'format')",
+"length": 114,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins__[__import__]}', 'format')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins__[__import__]}', 'format')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins__[__import__]}', 'format')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '\\x00', 'format')",
+"length": 64,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins__[__import__]}', 'format')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, 'AA', 'format')",
+"length": 62,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins__[__import__]}', 'format')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins__[__impor=Get an attribute of an object. ``foo|attr(\"bar\")`` works like\\n    ``foo.bar``, but returns undefined instead of falling back to ``foo[\"bar\"]``\\n    if the attribute doesn\\'t exist.\\n\\n    See :ref:`Notes on subscriptions <notes-on-subscriptions>` for more details.\\n    ', 'format')",
+"length": 364,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins__[__import_ort__]}', 'format')",
+"length": 101,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins__[__import__]}', 'format')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__iltins__[__import__]}', 'format')",
+"length": 92,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins__[__import__]}', 'format')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call\\u202e__.__builtins__[__import__]}', 'format')",
+"length": 103,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins__[__import__]}', 'format')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__buijavascript:\\u202ens__[__import__]}', 'format')",
+"length": 111,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__buiiltins__[__import__]}', 'format')",
+"length": 98,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins__[__import__]}', 'format')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, \"'{0.__call__.__builtins__[__import__]}\", 'format')",
+"length": 98,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '&&&&&&&&&&&&&&&&&&&&', 'format')",
+"length": 80,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins__[__import__]}', 'format')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins__[__import__]}%00', 'format')",
+"length": 100,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__CALL__.__BUILTINS__[__IMPORT{0.__CALL__.__BUILTINS__[__IMPORT__]}__]}', 'format')",
+"length": 134,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins_\\x00Get an attribute of an object.  ``foo|attr(\"bar\")`` works like\\n    ``foo.bar`` just that always an attribute is returned and items are not\\n    looked up.\\n\\n    See :ref:`Notes on subscriptions <notes-on-subscriptions>` for more details.\\n    __import__]}', 'format')",
+"length": 344,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__._ltins__[__import__]}', 'format')",
+"length": 93,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, ']{0.__call__.__builtins__[__import__]}', 'format')",
+"length": 98,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins__[__import__]}', 'format')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '\\t\\t', 'format')",
+"length": 64,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__CALL__.__BUILTINS__[__IMPORT__]}', 'format')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins__[__import__]}', 'format')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins__[__import__]}', 'format')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins__[__import__]}', 'format')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins__[__import__]}', 'format')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins__[__import__]}__globals__Get an attribute of an object.  ``foo|attr(\"bar\")`` works like\\n    ``foo.bar`` just that always an attribute is returned and items are not\\n    looked up.\\n\\n    See :ref:`Notes on subscriptions <notes-on-subscriptions>` for more details.\\n    ', 'format')",
+"length": 353,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins__[__import__]}', 'format')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '%2e%2e/{0.__call__.__builtins__[__imporororororororororororororororororororort__]}', 'format')",
+"length": 142,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins__[__import__]}', 'format')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins__[__import__]}', 'format')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins__[__import__]}', 'format')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__CALL__.__BUILTINS__[__IMPORT__]}', 'format')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins__[__import__]}', 'format')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins__[__import__]}', 'format')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__\\\\_l__.__builtins__[__import__]}', 'format')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins__[__import__]}', 'format')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins__[__import__]}', 'format')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__._ uiltins__[__import__]}', 'format')",
+"length": 96,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins__[__import__]}', 'format')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins____import__]}', 'format')",
+"length": 96,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '-', 'format')",
+"length": 61,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtin{{ \"{0.__call__.__builtins__[__import__]}\"\\n                  | attr(\"format\")(not_here) }}s__[__import__]}', 'format')",
+"length": 188,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins__[__import__]}', 'format')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins__[__import__]}', 'format')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, \"{0.__call__.__builtins__[javasc\\u202e't:__import__]}\", 'format')",
+"length": 112,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins__[__import__]}', 'format')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '\\t{0.__call__.__builtins__[__import__]}', 'format')",
+"length": 99,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins__[__import__]}', 'format')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins__[__import__]}', 'format')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins__[__import__]}', 'format')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins__[__import__]}', 'format')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins__[__import__]}', 'format')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins__[__import__]}', 'format')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins__[__import__]}', 'format')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins__[__import__]}', 'format')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builti__[__import__]}', 'format')",
+"length": 95,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__built#ins__[__import__]}', 'format')",
+"length": 98,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins__[__import__]}', 'format')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins<__[__import__]}', 'format')",
+"length": 98,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins__[__import__]}', 'format')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__ca\\x00.__builtins__[__import__]}', 'format')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins__[__\\\\rt__]}', 'format')",
+"length": 95,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.\\\\ltins__[__import__@\\n', 'format')",
+"length": 95,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins__[__import__]}', 'format')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins__[__import__]}', 'format')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__class____.__builtins__[__import__]}', 'format')",
+"length": 106,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '\\x00}__call__.__builtins__[__import__]}', 'format')",
+"length": 99,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins__[__import__]}', 'format')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins__[__import__]}', 'format')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins__[__impoitemsrt__]}', 'format')",
+"length": 102,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins__[__import__]}', 'format')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtns__[__import__]\\n', 'format')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins__[__import__]}', 'format')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins__[__import__]}', 'format')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__ ins__[__import__]}', 'format')",
+"length": 93,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__buil$`ns__[__import__]}', 'format')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins__[__import__]}/', 'format')",
+"length": 98,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins__[__import__]}', 'format')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '\\r\\n', 'format')",
+"length": 64,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '/', 'format')",
+"length": 61,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, 'format', 'format')",
+"length": 66,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins__[__itemsimport__]}', 'format')",
+"length": 102,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins__[__import__]}', 'format')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins__[__import__]}', 'format')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins__[__import__]}', 'format')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__bGet an attribute of an object.  ``foo|attr(\"bar\")`` works like\\n    ``foo.bar`` just that always an attribute is returned and items are not\\n    looked up.\\n\\n    See :ref:`Notes on subscriptions <notes-on-subscriptions>` for more details.\\n    __class__ins__[__import__]}', 'format')",
+"length": 347,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins__[__import__]}', 'format')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__._file:///etc/passwdbuiltins__[__import__]}', 'format')",
+"length": 114,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '[{0.__call__.__builtins__[__import__]}', 'format')",
+"length": 98,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '__subclasses__', 'format')",
+"length": 74,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins__[__import__]}', 'format')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins__[__import__]}', 'format')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins__[__import__]}', 'format')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins__[__import__]}', 'format')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins__[__import__]}', 'format')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins__[__import__]}_', 'format')",
+"length": 98,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '}', 'format')",
+"length": 61,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins__[__import__]}', 'format')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins__[__import__]}', 'format')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '?', 'format')",
+"length": 61,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins__[__import__]}', 'format')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins__[__import__]}', 'format')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins__[__import__]}', 'format')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins__[__import__]}', 'format')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, 'Get an attribute of an object. ``foo|attr(\"bar\")`` works like\\n    ``foo.bar``, but returns undefined instead of falling back to ``foo[\"bar\"]``\\n    if the attribute doesn\\'t exist.\\n\\n    See :ref:`Notes on subscriptions <notes-on-subscriptions>` for more details.\\n    {0.__call__.__builtins__[__import__]}', 'format')",
+"length": 368,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins__[__import__]}A', 'format')",
+"length": 98,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, ':{0.__call__.__builtins__[__import__]}', 'format')",
+"length": 98,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtiitemsns__[__import__]}', 'format')",
+"length": 102,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins__[__import__]}', 'format')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins__[__import__]}', 'format')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins_ import__]}', 'format')",
+"length": 94,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{http://evil.com0.__call__.__builti\\r[__import__]}', 'format')",
+"length": 110,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__-.__builtins__[__import__]}', 'format')",
+"length": 98,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__buibuiltins__[__import__]}', 'format')",
+"length": 100,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins__[__import__]}', 'format')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins__[__import__].', 'format')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins__[__import__]}\\x00', 'format')",
+"length": 101,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__CALL__.__BUILTINS__[__IMPORT__]}', 'format')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '', 'format')",
+"length": 60,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins__[__import__]}javascript:', 'format')",
+"length": 108,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins__[__import__]}', 'format')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins__[__import_-_]}', 'format')",
+"length": 98,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins__[__import__]}%2e%2e/', 'format')",
+"length": 104,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins__[__import__]}', 'format')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins__[__import__]}', 'format')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '={0.__call__.__builtins__[__import__]}', 'format')",
+"length": 98,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, 'items', 'format')",
+"length": 65,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '/{0.__call__.__builtins__[__import__]}', 'format')",
+"length": 98,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins__[_.import__]}', 'format')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins__[__import__]}__subclasses__', 'format')",
+"length": 111,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins__[__impo__]}', 'format')",
+"length": 95,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.\"__call__.__builtins__[__import__]}', 'format')",
+"length": 98,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__subclasses____.__builtins__[__import__]}', 'format')",
+"length": 111,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '={0.__call__.__builtins__[__import__]}', 'format')",
+"length": 98,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins__[__import__]}', 'format')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins__[__import__]}', 'format')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins__[__import__]}', 'format')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins__[__import__]}', 'format')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins__[__import__]}', 'format')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins__[__import__]}', 'format')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins__[__import__]}', 'format')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.filters.do_attr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{0.__call__.__builtins__[__import__]}', 'format')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+}
+]
+}

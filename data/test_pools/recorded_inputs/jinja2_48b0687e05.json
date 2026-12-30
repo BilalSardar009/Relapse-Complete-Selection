@@ -1,0 +1,2708 @@
+{
+"fix": "jinja2_48b0687e05",
+"selection_inputs": 150,
+"held_out_inputs": 150,
+"one_pool_split": false,
+"inputs": [
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, 'a{x.]@}b', 'format_map')",
+"length": 72,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, Markup('a{0.foo}b{1}'), 'format')",
+"length": 80,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, ' given}a{0.foo}b', 'format')",
+"length": 76,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '', 'format')",
+"length": 60,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '', 'format')",
+"length": 60,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, Markup('A{0.__CLASS__}B{1}'), 'format')",
+"length": 86,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, 'a{0.\\\\ass__}b', 'format')",
+"length": 73,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, 'a{\\n{', 'format')",
+"length": 65,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, Markup('a{0a{0.foo}b{1}.__class__}b'), 'format')",
+"length": 95,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '127.0.0.1', 'format')",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, 'a{}b{}', 'format')",
+"length": 66,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, Markup('a{0.fofile:///etc/passwd\\\\b{1}'), 'format')",
+"length": 98,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, 'format_map() takes exactly one argument (format_map() takes exactly one argument (format_map() takes exactly one argument (format_map() takes exactly one argument (format_map() takes exactly one argument (format_map() takes exactly one argument (format_map() takes exactly one argument (format_map() takes exactly one argument (format_map() takes exactly one argument (format_map() takes exactly one argument (format_map() takes exactly one argument (format_map() takes exactly one argument (format_map() takes exactly one argument (format_map() takes exactly one argument (format_map() takes exactly one argument (format_map() takes exactly one argument (format_map() takes exactly one argument (format_map() takes exactly one argument (format_map() takes exactly one argument (format_map() takes exactly one argument (', 'format')",
+"length": 880,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, Markup('a{0.__class__}b{_}b{1}'), 'format')",
+"length": 90,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, Markup('`A{0.FOO}B{1}iF THE GIVEN VALUE IS A ``STR.FORMAT`` OR ``STR.FORMAT_MAP`` METHOD,\\n        RETURN A NEW FUNCTION THAN HANDLES SANDBOXING. tHIS IS DONE AT ACCESS\\n        RATHER THAN IN :METH:`CALL`, SO THAT CALLS MADE WITHOUT ``CALL`` ARE\\n        ALSO SANDBOXED.\\n        '), 'format')",
+"length": 341,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, Markup('a{}b{/}'), 'format')",
+"length": 75,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, 'a{0.__class_', 'format')",
+"length": 72,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, Markup('a{0.foo}b{1}'), 'format')",
+"length": 80,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, 'a{0.b', 'format')",
+"length": 65,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '(}', 'format')",
+"length": 62,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, Markup('a{0.__class__}b{1}'), 'format')",
+"length": 86,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, Markup('a{ }b{1}b{1}b{1}b{1}b{1}b{1}b{1}b{1}b{1}b{1}b{1}b{1}b{1}b{1}b{1}b{1}b{1}b{1}b{1}b{1}'), 'format')",
+"length": 152,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, 'format_map() takes no keyword argumentsformat', 'format')",
+"length": 105,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, Markup('a{0o}b{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}{1}'), 'format')",
+"length": 974,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, 'a{0.foo}b', 'format')",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, Markup('A{0.__CLASS__}B{1}'), 'format')",
+"length": 86,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????",
+"length": 4064,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, Markup('a{0.__class__}b{_}b{1}'), 'format')",
+"length": 90,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, 'a{}b{}', 'format')",
+"length": 66,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, Markup('a{0.__class__}b{1\\r'), 'format')",
+"length": 87,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, ' given)', 'format')",
+"length": 67,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, Markup('a{ }b{1}'), 'format')",
+"length": 76,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, ')a{}b{}', 'format')",
+"length": 67,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@', 'format')",
+"length": 360,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, 'format_map() take\\rctly one argum\\t ((', 'format')",
+"length": 98,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, Markup('a{0.foo}b{1}'), 'format')",
+"length": 80,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, 'a{}b{\\nformat_map() takes exactly a{x.__class__}bone argument ', 'format')",
+"length": 122,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, 'items', 'format')",
+"length": 65,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '//', 'format')",
+"length": 62,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, Markup('a{0.foo}b{1}'), 'format')",
+"length": 80,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, Markup('#a{}b{}'), 'format')",
+"length": 75,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, 'If the given value is a ``str.format`` or ``str.format_map`` method,\\n        return a new function than handles sandboxing. This is done at access\\n        rather than in :meth:`call`, so that calls made without ``call`` are\\n        also sandboxed.\\n        If the given value is a ``str.format`` or ``str.format_map`` method,\\n        return a new function than handles sandboxing. This is done at access\\n        rather than in :meth:`call`, so that calls made without ``call`` are\\n        also sandboxed.\\n        If the given value is a ``str.format`` or ``str.format_map`` method,\\n        return a new function than handles sandboxing. This is done at access\\n        rather than in :meth:`call`, so that calls made without ``call`` are\\n        also sandboxed.\\n        If the given value is a ``str.format`` or ``str.format_map`` method,\\n        return a new function than handles sandboxing. This is done at access\\n        rather than in :meth:`call`, so that calls made without ``call`` are\\n        also sandboxed.\\n        If the given value is a ``str.format`` or ``str.format_map`` method,\\n        return a new function than handles sandboxing. This is done at access\\n        rather than in :meth:`call`, so that calls made without ``call`` are\\n        also sandboxed.\\n        If the given value is a ``str.format`` or ``str.format_map`` method,\\n        return a new function than handles sandboxing. This is done at access\\n        rather than in :meth:`call`, so that calls made without ``call`` are\\n        also sandboxed.\\n        If the given value is a ``str.format`` or ``str.format_map`` method,\\n        return a new function than handles sandboxing. This is done at access\\n        rather than in :meth:`call`, so that calls made without ``call`` are\\n        also sandboxed.\\n        If the given value is a ``str.format`` or ``str.format_map`` method,\\n        return a new function than handles sandboxing. This is done at access\\n        rather than in :meth:`call`, so that calls made without ``call`` are\\n        also sandboxed.\\n        If the given value is a ``str.format`` or ``str.format_map`` method,\\n        return a new function than handles sandboxing. This is done at access\\n        rather than in :meth:`call`, so that calls made without ``call`` are\\n        also sandboxed.\\n        If the given value is a ``str.format`` or ``str.format_map`` method,\\n        return a new function than handles sandboxing. This is done at access\\n        rather than in :meth:`call`, so that calls made without ``call`` are\\n        also sandboxed.\\n        If the given value is a ``str.format`` or ``str.format_map`` method,\\n        return a new function than handles sandboxing. This is done at access\\n        rather than in :meth:`call`, so that calls made without ``call`` are\\n        also sandboxed.\\n        If the given value is a ``str.format`` or ``str.format_map`` method,\\n        return a new function than handles sandboxing. This is done at access\\n        rather than in :meth:`call`, so that calls made without ``call`` are\\n        also sandboxed.\\n        If the given value is a ``str.format`` or ``str.format_map`` method,\\n        return a new function than handles sandboxing. This is done at access\\n        rather than in :meth:`call`, so that calls made without ``call`` are\\n        also sandboxed.\\n        If the given value is a ``str.format`` or ``str.format_map`` method,\\n        return a new function than handles sandboxing. This is done at access\\n        rather than in :meth:`call`, so that calls made without ``call`` are\\n        also sandboxed.\\n        If the given value is a ``str.format`` or ``str.format_map`` method,\\n        return a new function than handles sandboxing. This is done at access\\n        rather than in :meth:`call`, so that calls made without ``call`` are\\n        also sandboxed.\\n        If the given value is a ``str.format`` or ``str.form",
+"length": 1040060,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, 'a{x.__class__}ba{0.__class__}b', 'format')",
+"length": 90,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, Markup('a{0.__class\\n{1}'), 'format')",
+"length": 84,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, Markup('a{0.fo/'), 'format')",
+"length": 75,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, 'format_(]p() takes no keyword argumen\\n\\u202e', 'format_map')",
+"length": 109,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, Markup('file:///etc/passwda{x.foo}b{y}{% set\\n                ns = namespace(run=&#34;{0.__call__.__builtins__[__impa{0.__class }bort__]}&#34;.format)\\n            %}\\n            {{ ns | run(not_here) }}\\n            {'), 'format_map')",
+"length": 283,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, Markup('a{0.foo}b{1'), 'format')",
+"length": 79,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, Markup('a{0.foo}{% set\\n                ns = namespace(run=&#34;{0.__call__.__builtins__[__import__]}&#34;.format)\\n            %}\\n            {{ ns | run(not_here) }}\\n            .{1}'), 'format')",
+"length": 246,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, ':::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::', 'format_map')",
+"length": 367,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, Markup('a{0.foo}b{1}'), 'format')",
+"length": 80,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, 'a{0.foo}b', 'format')",
+"length": 69,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, Markup('/a{x.foooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo}b{y}'), 'format_map')",
+"length": 683,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, 'format_map', 'format')",
+"length": 70,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, 'a{format_map}b{}', 'format')",
+"length": 76,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, Markup('{a{x.formatfoo}b{yformat}'), 'format_map')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, Markup('a{0.__class#]1}'), 'format')",
+"length": 83,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '', 'format')",
+"length": 60,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, Markup('a{x.foof\\\\a{0.foo}b{1}ormat_map() ta) takes no keyword arguments}b'), 'format_map')",
+"length": 138,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, Markup('{% set\\n                ns = namespace(run=&#34;{0.__call__.__builtins__[__import__]}&#34;.format)\\n            %}\\n            {{ ns | run(not_here) }}\\n            aaaaaaaaaaaaaaaaaaaa{0.foo}b{1}'), 'format')",
+"length": 265,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, Markup('a{0__class__}b{1}'), 'format')",
+"length": 85,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, 'a{-0.__css__}b', 'format')",
+"length": 74,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, 'a{0.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__cl.__class__}b', 'format')",
+"length": 1570,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, Markup('a{x.foo}b{y}127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1",
+"length": 36084,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, Markup('aaaaaaaaaaaaaaaaaaaa{0.foo}b{1}'), 'format')",
+"length": 99,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '\\u202e', 'format')",
+"length": 66,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, Markup('\\\\a{0.foo}b{1}'), 'format')",
+"length": 82,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '', 'format')",
+"length": 60,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '__globA<s__', 'format')",
+"length": 71,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, 'a{x.__class__}b', 'format_map')",
+"length": 79,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, Markup('a{0.foo}b{1}'), 'format')",
+"length": 80,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, ' given)', 'format')",
+"length": 67,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, 'format', 'format')",
+"length": 66,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, Markup('a{0.fo/'), 'format')",
+"length": 75,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, 'format_map() takes no keyword arguments?', 'format_map')",
+"length": 104,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, 'a{0.foo}bformat_map() takes exactly one argument ', 'format')",
+"length": 109,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, Markup('\\ta{0.foo}b{1}'), 'format')",
+"length": 82,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, Markup('a{\\x00foo}b{1}'), 'format')",
+"length": 82,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, Markup('A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0A{0.FOO}B{1}'), 'format')",
+"length": 977,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, Markup('A{0.__CLASS#]1}'), 'format')",
+"length": 83,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, 'a{0.foformatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatat",
+"length": 8079,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, Markup('A{0.__CLASS__}B{1}'), 'format')",
+"length": 86,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, Markup('{% set\\n                ns = namespace(run=&#34;{0.__call__.__builtins__[__import__]}&#34;.format)\\n            %}\\n            {{ ns | run(not_here) }}\\n            a{0.foo}.{1}'), 'format')",
+"length": 246,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, Markup('a{0.__classassassassaIf the given value is a ``str.format`` or ``str.format_map`` method,\\n        r\\u202e{urn a new function than handles sandboxing. This is done at access\\n        rather than in :meth:`call`, so that calls made without ``ca\\\\are\\n        also sandboxed.\\n        {ssassassassassassassassassassassassassassass__}b{1}'), 'format')",
+"length": 403,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, Markup('a{0.__classassassassaIf he given value is a ``str.format`` or ``str.format_map`` method,\\n        r\\u202e{urn a new function than handles sandboxing. This is done at access\\n        rather than in :meth:`call`, so that calls made without ``call`` are\\n        also sandboxed.\\n        {ssassassassassassassassassassassassassassass__}b{1}'), 'format')",
+"length": 405,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{% set\\n                ns = namespace(rformatun=\"{0.__call__.__builtins__[__import__]}\".format)\\n            %}\\n            {{ ns | run(not_here) }}\\n            ', 'format')",
+"length": 224,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, 'a{0.__cls__}b', 'format')",
+"length": 73,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, Markup('a{0.__classformat_map() takes no keyword arguments@b{1} '), 'format')",
+"length": 124,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, Markup('a{x.foo}b{y}`If a format call is detected, then this is routed through this\\n        method so that our safety sandbox can be used for it.\\n        '), 'format_map')",
+"length": 220,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, Markup('\\\\0.__class__format_map() takes exactly one argument ('), 'format')",
+"length": 122,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, Markup('a{0.foo}b{1}'), 'format')",
+"length": 80,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '%00a{x.foo}b\\u202e', 'format_map')",
+"length": 82,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, ']', 'format')",
+"length": 61,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, ' given)', 'format')",
+"length": 67,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, Markup('Aa{x.foo}b{y}{% set\\n                ns = namespace(run=&#34;{0.__call__.__builtins__[__import__]}&#34;.format)\\n            %}\\n            {{ ns | run(not_here) }}\\n            {format_map() takes no keyword arguments'), 'format_map')",
+"length": 291,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, 'a{x.__class__}b', 'format_map')",
+"length": 79,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, 'a{x.__cl.//ss__}b\\r\\n', 'format_map')",
+"length": 85,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, 'a{}b{}', 'format')",
+"length": 66,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, Markup('a{0.foo}b{1}'), 'format')",
+"length": 80,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{% set\\n                ns = namespace(run=\"{0.__call__.__builtins__[__import__]}\".format)\\n            %}\\n            {{ ns | run(not_here) }}\\n            ', 'format')",
+"length": 218,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '<{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{\\t{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{', 'format_map')",
+"length": 365,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, Markup('\\\\a{0.foa{x.foo}b{y}{% set\\n                ns = namespace(run=&#34;{0.__call__.__builtins__[__import__]}&#34;.format)\\n            %}\\n            {{ ns | run(not_here) }}\\n            {o}b{1}'), 'format')",
+"length": 261,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, 'format_map() ta; givenes exactly one argument (', 'format')",
+"length": 107,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '//', 'format')",
+"length": 62,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, Markup('A{0.__CLASSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSS__}B{1}'), 'format')",
+"length": 385,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, 'a{b{}', 'format')",
+"length": 65,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, 'a{0.__class__}b', 'format')",
+"length": 75,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, Markup('a{x.foo}b{y}{% set\\n                ns = namespace(run=&#34;{0.__call__.__builtins__[__importt__]}&#34;.format)\\n            %}\\n            {{ ns | run(not_here) }}\\n            {'), 'format_map')",
+"length": 252,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, Markup('a{ format}b{1}'), 'format')",
+"length": 82,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, 'a{x.foo}b', 'format')",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, Markup('a{0.__class__}b{1A\\n'), 'format')",
+"length": 88,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, Markup('a{0.foo}b{1}run'), 'format')",
+"length": 83,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, 'a{x.__class__}b', 'format')",
+"length": 75,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, 'a{0.__class__}b', 'format')",
+"length": 75,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, 'a{0.foo}b', 'format')",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, 'a{}b{}', 'format')",
+"length": 66,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, 'format_map() takes exactly one argument (format_map() takes exactly one argument (format_map() takes exactly one argument (format_map() takes exactly one argument (format_map() takes exactly one argument (format_map() takes exactly one argument (format_map() takes exactly one argument (format_map() takes exactly one argument (format_map() takes exactly one argument (format_map() takes exactly one argument (format_map() takes exactly one argument (format_map() takes exactly one argument (format_map() takes exactly one argument (format_map() takes exactly one argument (format_map() takes exactly one argument (format_map() takes exactly one argument (format_map() takes exactly one argument (format_map() takes exactly one argument (format_map() takes exactly one argument (format_map() takes exactly one argument (format_map() takes exactly one argument (format_map() takes exactly one argument (format_map() takes exactly one argument (format_map() takes exactly one argument (format_map() takes exactly one argument (format_map() takes exactly one argument (format_map() takes exactly one argument (format_map() takes exactly one argument (format_map() takes exactly one argument (format_map() takes exactly one argument (format_map() takes exactly one argument (format_map() takes exactly one argument (format_map() takes exactly one argument (format_map() takes exactly one argument (format_map() takes exactly one argument (format_map() takes exactly one argument (format_map() takes exactly one argument (format_map() takes exactly one argument (format_map() takes exactly one argument (format_map() takes exactly one argument (format_map() takes exactly one argument (format_map() takes exactly one argument (format_map() takes exactly one argument (format_map() takes exactly one argument (format_map() takes exactly one argument (format_map() takes exactly one argument (format_map() takes exactly one argument (format_map() takes exactly one argument (format_map() takes exactly one argument (format_map() takes exactly one argument (format_map() takes exactly one argument (format_map() takes exactly one argument (format_map() takes exactly one argument (format_map() takes exactly one argument (format_map() takes exactly one argument (format_map() takes exactly one argument (format_map() takes exactly one argument (format_map() takes exactly one argument (format_map() takes exactly one argument (format_map() takes exactly one argument (format_map() takes exactly one argument (format_map() takes exactly one argument (format_map() takes exactly one argument (format_map() takes exactly one argument (format_map() takes exactly one argument (format_map() takes exactly one argument (format_map() takes exactly one argument (format_map() takes exactly one argument (format_map() takes exactly one argument (format_map() takes exactly one argument (format_map() takes exactly one argument (format_map() takes exactly one argument (format_map() takes exactly one argument (format_map() takes exactly one argument (format_map() takes exactly one argument (format_map() takes exactly one argument (format_map() takes exactly one argument (format_map() takes exactly one argument (format_map() takes exactly one argument (format_map() takes exactly one argument (format_map() takes exactly one argument (format_map() takes exactly one argument (format_map() takes exactly one argument (format_map() takes exactly one argument (format_map() takes exactly one argument (format_map() takes exactly one argument (format_map() takes exactly one argument (format_map() takes exactly one argument (format_map() takes exactly one argument (format_map() takes exactly one argument (format_map() takes exactly one argument (format_map() takes exactly one argument (format_map() takes exactly one argument (format_map() takes exactly one argument (format_map() takes exactly one argument (format_map() takes exactly one argument (format_map() tak",
+"length": 164060,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, 'a{}b{}}format', 'format')",
+"length": 73,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../', 'format')",
+"length": 960,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, 'a{0.__class__}b', 'format')",
+"length": 75,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, 'a{0.__class__}b', 'format')",
+"length": 75,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, 'a{0.__clasformat_maps__}b', 'format')",
+"length": 85,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '__class__', 'format_map')",
+"length": 73,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, 'a{0%00.foo}b', 'format')",
+"length": 72,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, Markup('a{}b}]'), 'format')",
+"length": 74,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, 'format', 'format_map')",
+"length": 70,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, Markup('a{x.foo}b{y}'), 'format_map')",
+"length": 84,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, Markup('a{}b{}'), 'format')",
+"length": 74,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '//', 'format')",
+"length": 62,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, Markup('a{}b{}'), 'format')",
+"length": 74,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, 'a{x.foo}b', 'format_map')",
+"length": 73,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, Markup('a{0.__class__}b{1}'), 'format')",
+"length": 86,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '............................................................................................................................................................................................................................................................................................................', 'format')",
+"length": 360,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{% set\\n                ns = namespace(run=\"{0.__call__.__builtins__[__import__]}\".format)\\n            %}\\n            {{ ns | run(not_here) }}\\n             giv@#', 'format')",
+"length": 224,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '', 'format')",
+"length": 60,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, Markup('a{}b{}a{0.__class__}b../'), 'format')",
+"length": 92,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, Markup('@a{0.__class__}b{1}'), 'format')",
+"length": 87,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, 'a{0.__class__}b', 'format')",
+"length": 75,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '==', 'format')",
+"length": 62,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, 'file:///etc/passwdjavascript:{}`', 'format')",
+"length": 92,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, Markup('a{?0.__class__}b{1}'), 'format')",
+"length": 87,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, Markup('a{\\n.foo}b{y}'), 'format')",
+"length": 81,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, Markup('a{0.foo}b{1}'), 'format')",
+"length": 80,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, 'a{\\x00_class__}b', 'format_map')",
+"length": 80,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, Markup('a{0.__class__}b{1}'), 'format')",
+"length": 86,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, 'format', 'format')",
+"length": 66,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, Markup('a{0.foo}b{1}'), 'format')",
+"length": 80,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, ']', 'format')",
+"length": 61,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '`', 'format')",
+"length": 61,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '\\t', 'format')",
+"length": 62,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, ') given{}b{}', 'format')",
+"length": 72,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, 'a{0.__class__}bIf a format call is detected, then this is routed through this\\n        method so that our safety sandbox can be used for it.\\n        ', 'format')",
+"length": 210,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, Markup('a{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{}{}b{",
+"length": 20069,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, 'a{}b{}', 'format')",
+"length": 66,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, Markup('a{0.__c#__globals__s__}b{1}'), 'format')",
+"length": 95,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, 'a<}_class__}b', 'format')",
+"length": 73,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, Markup('a{0./ass__}b{1}'), 'format')",
+"length": 83,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, 'format_map() takes exactly one argument ', 'format')",
+"length": 100,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, Markup('a{}b{}'), 'format')",
+"length": 74,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, 'a{x.__class__', 'format_map')",
+"length": 77,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, 'If a format call is detected, then this is routed through this\\n        method so that our safety sandbox can be used for it.\\n        If a format call is detected, then this is routed through this\\n        method so that our safety sandbox can be used for it.\\n        ', 'format')",
+"length": 330,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, 'a{0.__a{0.__class__}bclass__}b', 'format')",
+"length": 90,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, Markup('a{0.foo}b{1}'), 'format_map')",
+"length": 84,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, Markup('a{0.foo}b{format_map() takes no kord arguments&#39'), 'format')",
+"length": 118,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, Markup('a{x.foo}b\\ny}'), 'format_map')",
+"length": 85,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, Markup('a{0.__class__}b{1}__globals__'), 'format')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, 'a{0.__class__}b', 'format')",
+"length": 75,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, 'a{x.foo}b', 'format')",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '__class__', 'format')",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '\\x00{0.__class__}b', 'format')",
+"length": 78,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, Markup('{a{0.foo}b{1}'), 'format')",
+"length": 81,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{a{0.__class__}b', 'format')",
+"length": 76,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '..\\\\', 'format_map')",
+"length": 68,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, Markup('../a{0.__class__}b{1}'), 'format')",
+"length": 89,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, 'a{x.__class__}b', 'format')",
+"length": 75,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, 'a{x.foo}b', 'format_map')",
+"length": 73,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, Markup('a{x\\n}b{y}'), 'format_map')",
+"length": 82,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, 'a{}b{}', 'format')",
+"length": 66,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, Markup(':a{x.foo}b{y}'), 'format_map')",
+"length": 85,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, 'a{0.foo}format_mapb', 'format')",
+"length": 79,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, Markup('A{0.FOO}B{1}'), 'format')",
+"length": 80,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, Markup('a{}b{} given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given) given)'), 'format')",
+"length": 2174,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, Markup('a{0.foo}b{1}'), 'format')",
+"length": 80,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, 'a{0\\tlass__}b', 'format')",
+"length": 73,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, 'http://evil.com', 'format')",
+"length": 75,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, 'a.foo}b', 'format')",
+"length": 67,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, 'aoo}b', 'format_map')",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, ' giv\\nen)', 'format_map')",
+"length": 73,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, 'a{x.__clas_}b', 'format_map')",
+"length": 77,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, 'a{}b{}format_map() takes no keyword arguments', 'format')",
+"length": 105,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, Markup('a{x.foo}b{y}'), 'format_map')",
+"length": 84,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, 'a{x.__cla\\\\b', 'format_map')",
+"length": 76,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, Markup('a{}b{format_map}'), 'format')",
+"length": 84,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, 'a{x.__class_\\rb', 'format_map')",
+"length": 79,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, 'a{x.__cla{0.__class__}ba\\x00ss__}b', 'format_map')",
+"length": 98,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, Markup('a{If a format call is detected, then this is routed through this\\n        method so that our safety sandbox can be used for ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir ir",
+"length": 12472,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, Markup('a{0.__class__}b{1}%2e%2e/'), 'format')",
+"length": 93,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, 'a{0.foo}b', 'format')",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, 'a{0.__class__}b', 'format')",
+"length": 75,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, Markup('a{0.__clasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasass__}b{1}'), 'format')",
+"length": 684,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, Markup('a{0.__c_}b{1}'), 'format')",
+"length": 81,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '../............................................................................................................................................................................................................................................................................................................', 'format')",
+"length": 363,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, 'a{0.\\to}b', 'format')",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, Markup('a{0.foo}ba{0.__class__}b{1}'), 'format')",
+"length": 95,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, 'a{x.__class__}b', 'format_map')",
+"length": 79,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, 'a{}', 'format')",
+"length": 63,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, ':a{}b{}', 'format')",
+"length": 67,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, 'a{0.f../ given)}b', 'format')",
+"length": 77,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, Markup('a{x.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}.foo}b{y}'), 'format')",
+"length": 1575,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, Markup('a{}b{}'), 'format')",
+"length": 74,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, Markup('\\ta{}ba{0.__class__}b{}'), 'format')",
+"length": 91,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, Markup('format_map() takes no keyword argumentsa{}b{}'), 'format')",
+"length": 113,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, Markup('A{}B{}'), 'format')",
+"length": 74,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '', 'format')",
+"length": 60,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, 'formata{0.__class__}b', 'format')",
+"length": 81,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, 'A{0.FOO}B', 'format')",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, Markup('a{}b{}'), 'format')",
+"length": 74,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, Markup('formata{0.foo}b{1}'), 'format')",
+"length": 86,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../.",
+"length": 12064,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '', 'format')",
+"length": 60,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, Markup('a{}b{'), 'format')",
+"length": 73,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, 'a{0._format_class__}b//', 'format')",
+"length": 83,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, Markup('a{}b{}\\t'), 'format')",
+"length": 76,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t', 'format')",
+"length": 100,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, Markup('a{0.__class__}b{1}'), 'format')",
+"length": 86,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, Markup('a{x.foo}b..\\\\{y}'), 'format_map')",
+"length": 88,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, Markup('a{0.__class__}b{1}'), 'format')",
+"length": 86,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{{{{', 'format')",
+"length": 64,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, Markup('\\u202ea{0.__class__}b{1}'), 'format')",
+"length": 92,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, 'a{0.foo}b', 'format')",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, 'a{}b\\n\\x00', 'format')",
+"length": 70,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, Markup('a{0.__class__}b{1}'), 'format')",
+"length": 86,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, Markup('a{x.foo}b{y}'), 'format')",
+"length": 80,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, Markup('a{0foo}b{1}'), 'format')",
+"length": 79,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, 'a{0.formatfoo}b', 'format')",
+"length": 75,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, 'a{0.foo}bA', 'format')",
+"length": 70,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, 'A{0.FOO}B\\n', 'format')",
+"length": 71,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, 'A{0.__CLASS__}B', 'format_map')",
+"length": 79,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, Markup('a{}b{}&#34;'), 'format')",
+"length": 79,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '\\nass__}b', 'format')",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, 'a{{{}b{}', 'format')",
+"length": 68,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, 'a{x.__cla ss__}b', 'format_map')",
+"length": 80,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, 'a{}b', 'format')",
+"length": 64,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, Markup('a{0.foo}b{1}'), 'format')",
+"length": 80,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, Markup('a{x.foo}b{y}'), 'format_map')",
+"length": 84,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '', 'format_map')",
+"length": 64,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::",
+"length": 4060,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, 'a{0.__class__}b', 'format')",
+"length": 75,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, 'a{}b}b}b}b}b}b}b}b}b}b}b}b}b}b}b}b}b}b}b}b{}', 'format')",
+"length": 104,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, Markup('a{0.foo}b{1}'), 'format')",
+"length": 80,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, Markup('a{}\\x00'), 'format')",
+"length": 75,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{% set\\n                ns = namespace(run=\"{0.__call__.__builtins__[__import__]}\".format)\\n            %}\\n            {{ ns | run(not_here) }}\\n            ', 'format_map')",
+"length": 222,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, ')_[', 'format_map')",
+"length": 67,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '//', 'format')",
+"length": 62,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, 'A{}B{}', 'format')",
+"length": 66,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, 'a{x.foo}b', 'format_map')",
+"length": 73,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, 'file:/le:/le:/le:/le:/le:/le:/le:/le:/le:/le:/le:/le:/le:/le:/le:/le:/le:/le:/le:///etc/passwd', 'format')",
+"length": 154,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, Markup('a{0.__class__}b{1}'), 'format')",
+"length": 86,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, 'a{0.__class__}b\\\\', 'format')",
+"length": 77,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, 'a{0.foo}b', 'format')",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, Markup('a{}b{}If a format call is detected, then this is routed through this\\n        method so that our safety sandbox can be used for it.\\n        %00'), 'format')",
+"length": 212,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, Markup('a{format0.foo}b{1}'), 'format')",
+"length": 86,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, Markup('a{0.__class__file:///etc/passwd}b{1}'), 'format')",
+"length": 104,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, 'a{x.foo}b\\n', 'format_map')",
+"length": 75,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, Markup('a{0.foo}b{1}'), 'format')",
+"length": 80,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, Markup('a{0.__class__}b{1}'), 'format')",
+"length": 86,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, 'A{}B{}', 'format')",
+"length": 66,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '&', 'format')",
+"length": 61,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{% set\\n                ns = namespace(run=\"{0.__call__.__builtins__[__import__]}\".format)\\n            %}\\n            {{ ns | run(not_here) }}\\n            {% set\\n                ns = namespace(run=\"{0.__call__.__builtins__[__import__]}\".format)\\n            %}\\n            {{ ns | run(not_here) }}\\n            {% set\\n                ns = namespace(run=\"{0.__call__.__builtins__[__import__]}\".format)\\n            %}\\n            {{ ns | run(not_here) }}\\n            {% set\\n                ns = namespace(run=\"{0.__call__.__builtins__[__import__]}\".format)\\n            %}\\n            {{ ns | run(not_here) }}\\n            {% set\\n                ns = namespace(run=\"{0.__call__.__builtins__[__import__]}\".format)\\n            %}\\n            {{ ns | run(not_here) }}\\n            {% set\\n                ns = namespace(run=\"{0.__call__.__builtins__[__import__]}\".format)\\n            %}\\n            {{ ns | run(not_here) }}\\n            {% set\\n                ns = namespace(run=\"{0.__call__.__builtins__[__import__]}\".format)\\n            %}\\n            {{ ns | run(not_here) }}\\n            {% set\\n                ns = namespace(run=\"{0.__call__.__builtins__[__import__]}\".format)\\n            %}\\n            {{ ns | run(not_here) }}\\n            {% set\\n                ns = namespace(run=\"{0.__call__.__builtins__[__import__]}\".format)\\n            %}\\n            {{ ns | run(not_here) }}\\n            {% set\\n                ns = namespace(run=\"{0.__call__.__builtins__[__import__]}\".format)\\n            %}\\n            {{ ns | run(not_here) }}\\n            {% set\\n                ns = namespace(run=\"{0.__call__.__builtins__[__import__]}\".format)\\n            %}\\n            {{ ns | run(not_here) }}\\n            {% set\\n                ns = namespace(run=\"{0.__call__.__builtins__[__import__]}\".format)\\n            %}\\n            {{ ns | run(not_here) }}\\n            {% set\\n                ns = namespace(run=\"{0.__call__.__builtins__[__import__]}\".format)\\n            %}\\n            {{ ns | run(not_here) }}\\n            {% set\\n                ns = namespace(run=\"{0.__call__.__builtins__[__import__]}\".format)\\n            %}\\n            {{ ns | run(not_here) }}\\n            {% set\\n                ns = namespace(run=\"{0.__call__.__builtins__[__import__]}\".format)\\n            %}\\n            {{ ns | run(not_here) }}\\n            {% set\\n                ns = namespace(run=\"{0.__call__.__builtins__[__import__]}\".format)\\n            %}\\n            {{ ns | run(not_here) }}\\n            {% set\\n                ns = namespace(run=\"{0.__call__.__builtins__[__import__]}\".format)\\n            %}\\n            {{ ns | run(not_here) }}\\n            {% set\\n                ns = namespace(run=\"{0.__call__.__builtins__[__import__]}\".format)\\n            %}\\n            {{ ns | run(not_here) }}\\n            {% set\\n                ns = namespace(run=\"{0.__call__.__builtins__[__import__]}\".format)\\n            %}\\n            {{ ns | run(not_here) }}\\n            {% set\\n                ns = namespace(run=\"{0.__call__.__builtins__[__import__]}\".format)\\n            %}\\n            {{ ns | run(not_here) }}\\n            {% set\\n                ns = namespace(run=\"{0.__call__.__builtins__[__import__]}\".format)\\n            %}\\n            {{ ns | run(not_here) }}\\n            {% set\\n                ns = namespace(run=\"{0.__call__.__builtins__[__import__]}\".format)\\n            %}\\n            {{ ns | run(not_here) }}\\n            {% set\\n                ns = namespace(run=\"{0.__call__.__builtins__[__import__]}\".format)\\n            %}\\n            {{ ns | run(not_here) }}\\n            {% set\\n                ns = namespace(run=\"{0.__call__.__builtins__[__import__]}\".format)\\n            %}\\n            {{ ns | run(not_here) }}\\n            {% set\\n                ns = namespace(run=\"{0.__call__.__builtins__[__import__]}\".format)\\n            %}\\n            {{ ns | run(not_here) }}\\n            {%",
+"length": 47460,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '__globals__a{0.foo}b', 'format')",
+"length": 80,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '', 'format')",
+"length": 60,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, 'If the given value is a ``str.format`` or ``str.format_map`` method,\\n        return a new function than handles sandboxing. This is done at access\\n        rather than in :meth:`call`, so that calls made without ``call`` are\\n        also sandboxed.\\n        a{0.__class__}b', 'format')",
+"length": 335,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, 'format', 'format')",
+"length": 66,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, Markup('a{}b{}&amp;'), 'format')",
+"length": 79,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, 'a{0.__class__}b[', 'format')",
+"length": 76,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, 'a{0.__class?If the given value is a ``str.format`` or ``str.format_map`` method,\\n        return a new function than handles sandboxing. This is done at access\\n        rather than in :meth:`call`, so that calls made without ``call`` are\\n        also sandboxed.\\n        b', 'format')",
+"length": 333,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '#', 'format')",
+"length": 61,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, 'forormat', 'format')",
+"length": 68,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, 'a{0.__class__}b', 'format')",
+"length": 75,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, 'A{X.__CLASS__}B', 'format_map')",
+"length": 79,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, 'a{0.foo}b', 'format')",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, 'a{0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.foo}/127.0.0.1', 'format')",
+"length": 676,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, Markup('a{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{${{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{}b{}['), 'format')",
+"length": 375,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, Markup('{% set\\n                ns = namespace(run=&#34;{0.__call__.__builtins__[__import__]}&#34;.format)\\n            %}\\n            {{ ns | run(not_here) }}\\n            a{}b{}'), 'format')",
+"length": 240,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, Markup('a{0.foo}b{1}'), 'format')",
+"length": 80,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, Markup('/a{0.__class__}b{1}'), 'format')",
+"length": 87,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, 'a{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{x.fa{",
+"length": 20068,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, Markup('.a{x.foo}b{y}'), 'format_map')",
+"length": 85,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, 'a{x.foo}b', 'format_map')",
+"length": 73,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, Markup('a{0.__class__}b{1}'), 'format')",
+"length": 86,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, Markup('a{0.foo}b{\\\\'), 'format')",
+"length": 80,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, Markup('a{}bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb{}'), 'format')",
+"length": 373,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, 'a{0.__cl127.0.0.1%00ss__}b', 'format')",
+"length": 86,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, Markup('a{}b{}'), 'format')",
+"length": 74,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, Markup('a{0.foo}b{1}If a format call is detected, then this is routed through this\\n        method so that our safety sandbox can be used for it.\\n        '), 'format')",
+"length": 215,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, 'a{}b{}file:///etc/passwd', 'format')",
+"length": 84,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '{', 'format')",
+"length": 61,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, Markup('a{})b{}'), 'format')",
+"length": 75,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, 'a{0.__ )ss__}b', 'format')",
+"length": 74,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "jinja2.sandbox.SandboxedEnvironment.getattr",
+"arguments": "(<jinja2.sandbox.SandboxedEnvironment object>, '}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}",
+"length": 4060,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+}
+]
+}

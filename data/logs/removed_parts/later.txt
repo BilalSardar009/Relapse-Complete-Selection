@@ -1,0 +1,42 @@
+authlib_48b345f29f CVE-2026-28490 2026-02-26 V later commits on the changed files 36 tested 15 | relapse at [] | not runnable today 0 / 100
+authlib_6b1813e439 CVE-2025-59420 2025-09-17 S later commits on the changed files 36 tested 15 | relapse at [] | not runnable today 0 / 100
+authlib_7974f45e4d CVE-2025-68158 2025-12-18 V later commits on the changed files 70 tested 15 | relapse at [('2026-12-19', 'd0716cf5ca', "Merge branch 'main' into pr-1068", 21, '/', 100, ("('authlib.oauth2.rfc6750.token', 'BearerTokenGenerator.get_allowed_scope')", 'str/False', 'NoneType/False')), ('2026-12-21', '2091586995', 'chore: annotate authlib.oauth2.rfc6749', 21, '/', 100, ("('authlib.oauth2.rfc6750.token', 'BearerTokenGenerator.get_allowed_scope')", 'str/False', 'NoneType/False')), ('2026-12-21', '3903792b77', 'Merge pull request #1112 from azmeuk/typing', 21, '/', 100, ("('authlib.oauth2.rfc6750.token', 'BearerTokenGenerator.get_allowed_scope')", 'str/False', 'NoneType/False'))] | not runnable today 0 / 100
+authlib_867e3f87b0 CVE-2025-61920 2025-10-02 S later commits on the changed files 36 tested 15 | relapse at [] | not runnable today 0 / 100
+authlib_95ad1f90ac CVE-2026-114614 2026-07-29 V later commits on the changed files 16 tested 15 | relapse at [] | not runnable today 0 / 100
+authlib_b9bb2b25bf CVE-2026-28498 2026-03-01 V later commits on the changed files 23 tested 15 | relapse at [] | not runnable today 0 / 100
+authlib_e0863d5129 CVE-2025-62706 2025-10-02 S later commits on the changed files 9 tested 10 | relapse at [] | not runnable today 0 / 100
+authlib_e3bd41cb29 CVE-2026-114615+ 2026-10-08 S later commits on the changed files 88 tested 15 | relapse at [] | not runnable today 0 / 100
+configobj_7c618b0bba CVE-2023-26112 2024-09-17 S later commits on the changed files 2 tested 3 | relapse at [] | not runnable today 0 / 100
+h2_035e9899f9 CVE-2025-57804 2025-08-23 S later commits on the changed files 9 tested 10 | relapse at [] | not runnable today 0 / 50
+h2_292a40829f CVE-2026-71554 2026-08-03 S later commits on the changed files 1 tested 2 | relapse at [] | not runnable today 0 / 100
+jinja2_0668239dc6 CVE-2024-34064 2024-05-05 S later commits on the changed files 22 tested 15 | relapse at [] | not runnable today 0 / 100
+jinja2_48b0687e05 CVE-2024-56326 2024-12-19 V later commits on the changed files 7 tested 8 | relapse at [] | not runnable today 0 / 100
+jinja2_716795349a CVE-2024-22195 2024-01-10 S later commits on the changed files 29 tested 15 | relapse at [] | not runnable today 0 / 100
+jinja2_90457bbf33 CVE-2025-27516 2025-03-05 V later commits on the changed files 7 tested 8 | relapse at [] | not runnable today 0 / 100
+mako_72e10c573c CVE-2026-44307 2026-04-28 S later commits on the changed files 6 tested 7 | relapse at [] | not runnable today 0 / 100
+mako_925760291d CVE-2022-40023 2022-08-29 S later commits on the changed files 14 tested 15 | relapse at [] | not runnable today 0 / 74
+mistune_c7101fcbb6 CVE-2026-59923+C 2026-06-21 V later commits on the changed files 16 tested 15 | relapse at [] | not runnable today 0 / 100
+pyjwt_0c87c8c8b1 CVE-2026-103001 2026-09-08 V later commits on the changed files 3 tested 4 | relapse at [] | not runnable today 0 / 100
+pyjwt_2798504fa2 CVE-2026-102271 2026-09-10 S later commits on the changed files 5 tested 6 | relapse at [] | not runnable today 0 / 14
+pyjwt_33022c2552 CVE-2024-53861 2024-11-27 S later commits on the changed files 16 tested 15 | relapse at [] | not runnable today 0 / 100
+pyjwt_3cd9ceec33 CVE-2026-102275 2026-09-11 S later commits on the changed files 1 tested 2 | relapse at [] | not runnable today 0 / 100
+pyjwt_5fde08a6cf CVE-2026-101918 2026-09-22 S later commits on the changed files 0 tested 1 | relapse at [] | not runnable today 0 / 100
+pyjwt_801cd12852 CVE-2026-102273 2026-09-10 S later commits on the changed files 3 tested 4 | relapse at [] | not runnable today 0 / 100
+pyjwt_8915570a0b CVE-2026-102274 2026-09-08 V later commits on the changed files 2 tested 3 | relapse at [] | not runnable today 0 / 100
+pyjwt_8b4e233a22 CVE-2026-102268+ 2026-09-09 V later commits on the changed files 1 tested 2 | relapse at [] | not runnable today 0 / 100
+pyjwt_9c528670c4 CVE-2022-29217 2022-05-12 S later commits on the changed files 56 tested 15 | relapse at [('2024-07-31', '868cf4ab2c', 'Add 2.9.0 changelog. Fixes #949 (#967)', 21, '/', 100, ("('jwt.algorithms', 'HMACAlgorithm.prepare_key')", 'exc', 'ret')), ('2024-11-16', 'b032353bd9', 'feat: surface `jwt.decode_complete(...)`', 21, '/', 100, ("('jwt.algorithms', 'HMACAlgorithm.prepare_key')", 'exc', 'ret')), ('2025-09-01', '93f187f8ea', 'doc: Document claims sub and jti (#1088)', 21, '/', 100, ("('jwt.algorithms', 'HMACAlgorithm.prepare_key')", 'exc', 'ret'))] | not runnable today 0 / 100
+pyjwt_e6f4840100 CVE-2026-102269 2026-09-09 S later commits on the changed files 3 tested 4 | relapse at [] | not runnable today 0 / 100
+pyjwt_f91ed44dd6 CVE-2026-102266 2026-09-09 S later commits on the changed files 1 tested 2 | relapse at [] | not runnable today 0 / 73
+pymdown-extensions_edce35586d CVE-2026-61632 2026-06-22 S later commits on the changed files 9 tested 10 | relapse at [] | not runnable today 0 / 100
+restrictedpython_3b47440070 CVE-2026-76825 2026-07-10 S later commits on the changed files 1 tested 2 | relapse at [] | not runnable today 0 / 13
+restrictedpython_4134aedcff CVE-2023-41039 2023-08-30 S later commits on the changed files 9 tested 10 | relapse at [] | not runnable today 0 / 100
+restrictedpython_48a92c5bb6 CVE-2025-22153 2025-01-23 S later commits on the changed files 9 tested 10 | relapse at [] | not runnable today 0 / 100
+sqlparse_53ff44b53e CVE-2026-59894 2026-08-10 V later commits on the changed files 2 tested 3 | relapse at [] | not runnable today 0 / 100
+sqlparse_d1d8060274 CVE-2026-59893 2026-08-13 V later commits on the changed files 2 tested 3 | relapse at [] | not runnable today 0 / 100
+urllib3_24d7b67eac CVE-2025-66418 2025-12-05 S later commits on the changed files 21 tested 15 | relapse at [] | not runnable today 0 / 100
+urllib3_cd770b059b CVE-2026-97689 2026-09-15 S later commits on the changed files 6 tested 7 | relapse at [] | not runnable today 0 / 100
+banks_23ed13e50b CVE-2026-107716 2026-09-10 S later commits on the changed files 0 tested 1 | relapse at [] | not runnable today 0 / 13
+scitokens_2d1cc9e42b CVE-2026-32727 2026-03-13 S later commits on the changed files 5 tested 5 | relapse at [] | not runnable today 0 / 100
+social-auth-core_1bfacdd037 CVE-2026-57178 2026-06-22 S later commits on the changed files 15 tested 15 | relapse at [] | not runnable today 0 / 100
+social-auth-core_dee7ad1785 CVE-2026-57176 2026-06-20 S later commits on the changed files 20 tested 15 | relapse at [] | not runnable today 0 / 100
+tornado_b39b892bf7 CVE-2025-47287 2025-05-15 S later commits on the changed files 252 tested 15 | relapse at [('2026-11-18', 'e22901ac01', 'Reuse header parser for content types', 12, '/', 100, ("('tornado.httputil', 'parse_body_arguments')", 'exc', 'ret')), ('2026-11-23', '25ffc01842', 'Merge pull request #3853 from ansh-rohilla/validat', 12, '/', 100, ("('tornado.httputil', 'parse_body_arguments')", 'exc', 'ret')), ('2026-11-30', '14e5cac9cf', 'Merge pull request #3951 from bdarnell/claude/proj', 12, '/', 100, ("('tornado.httputil', 'parse_body_arguments')", 'exc', 'ret'))] | not runnable today 0 / 100

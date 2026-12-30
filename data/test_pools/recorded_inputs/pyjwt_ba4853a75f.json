@@ -1,0 +1,1628 @@
+{
+"fix": "pyjwt_ba4853a75f",
+"selection_inputs": 150,
+"held_out_inputs": 30,
+"one_pool_split": false,
+"inputs": [
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, 'uCooldownunknown-kid durationnknown\\t')",
+"length": 79,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, 'uhttp://localhost/jwks.jsonnknown-kid')",
+"length": 79,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, 'matches')",
+"length": 49,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, 'unknown-kid\\tCooldown duration')",
+"length": 72,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, 'UcOOLDOWN DURATIONNKNOWN\\t')",
+"length": 68,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, 'uhttp://localhost/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst\\x00/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwt/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwst/jwks.jsonnknown-kid')",
+"length": 2774,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, 'nan&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&unwn-kidcooldown_duration')",
+"length": 370,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, \"'unknown-kidA\")",
+"length": 55,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, 'Cooldown duration must be finite, the input is \"&unwn-kid')",
+"length": 99,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, 'https://dev-87evx9ru.auth0.com/.well-known/jwks.json)')",
+"length": 95,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, 'nknown-kid')",
+"length": 52,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, '-i/')",
+"length": 45,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, '\\twn-kid')",
+"length": 50,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, 'un\\x00known-kid')",
+"length": 57,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, 'cooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_duratio",
+"length": 68110,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, 'unknown{matchesd')",
+"length": 58,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, 'unknown-kidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidki-dkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidki\\\\dkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidk",
+"length": 12070,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, 'unknown}--kid')",
+"length": 55,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, ' __globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals__')",
+"length": 3343,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, 'https://dev-87evx9ru.auth0com/.well-known/jwks.jsunknown-kidon')",
+"length": 104,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, 'file:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/pcooldown_durationasswdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwd')",
+"length": 419,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, '}unknown-kid')",
+"length": 54,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, \"{'unknown-kid\")",
+"length": 55,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, 'A{A')",
+"length": 45,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, '?Cooldown duration must be greater than or equal to 0, the input is \"')",
+"length": 111,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, 'unknow$[d\\r\\n')",
+"length": 55,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, '\\\\kno\\x00n-kid')",
+"length": 56,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, \"'unknowunknown-n-kid\")",
+"length": 62,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, 'unknown-kidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidk",
+"length": 12065,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, '\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t')",
+"length": 82,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, 'unknownin\\u202e/atchesd')",
+"length": 65,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, 'UNKNOWN-KIDjwt.jwks_client.time.monotonicCooldown duration')",
+"length": 100,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, 'ftp://example.org/keys.json\\n')",
+"length": 71,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, 'unknown-kidhttps://dev-87evx9ru.auth0.com/-inf.well-known/jwks.json')",
+"length": 109,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, \"u'unknown-kidAnown--inf\")",
+"length": 65,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, '=')",
+"length": 43,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, '}unkk-kidinf')",
+"length": 54,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, '$unknown-\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n')",
+"length": 651,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, '_unknown}--kid')",
+"length": 56,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, 'https://dev-87evx9ru=%00h0.com/.well-known/jwks.jso&unwn-kidn')",
+"length": 103,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, 'unknow$[d?')",
+"length": 52,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, 'unknown-\\x00')",
+"length": 54,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, 'jwt.jwks_client.time.monotoic\\t')",
+"length": 73,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, 'https://dev-87evx9ru.auth0.com/.wCooldown duration must be greater than or equal to 0, the input is \"<known/jwks.json')",
+"length": 159,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, '__globals__')",
+"length": 53,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, 'un\\x00known-kid')",
+"length": 57,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, '//////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////{$//////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////\\r\\ncooldown_duration/////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////",
+"length": 8082,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, 'UNKNOWN-KID')",
+"length": 53,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, '}unkk-kid')",
+"length": 51,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, 'u&unwn-kidn\\\\=n-?')",
+"length": 59,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, 'jwt.jwks_client.time.monotonic&UNWN-KID')",
+"length": 81,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, 'nannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannan",
+"length": 12042,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, 'UNKNOWN-KI`ss__')",
+"length": 57,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, 'unknown-kid')",
+"length": 53,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, 'unknown-kidhttpsunknown-kid://dev-87evx9ru.auth0.com/.well-known/jwks.json')",
+"length": 116,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, '}unkk-kid')",
+"length": 51,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, 'UNKNOWN-KIDjwt.jwks_client.time.monotonic ')",
+"length": 84,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, 'unknown-')",
+"length": 50,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, 'uhttp://localhost/jwks.jsonnknown-kid ')",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, '}un-kid')",
+"length": 49,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, 'unknown{macooldown_durati\\\\2e%2e/hesd$')",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, '\\t}unknown-kid')",
+"length": 56,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, 'http://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.com",
+"length": 4542,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, ' nknown-kid')",
+"length": 53,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, '}unknown-kid')",
+"length": 54,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, 'unknown--')",
+"length": 51,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, 'unknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknunknun",
+"length": 16647,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, 'unknow&unwn-kidn-kid')",
+"length": 62,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, 'ucooldown_durationnknown-kid')",
+"length": 70,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, '')",
+"length": 42,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, 'unknown-kidhttps://dev-87evx9ru.auth0.co\\nm/.well-known/jwks.json')",
+"length": 107,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, 'Cooldown duration must be finite, the input is \"\\\\known-kid')",
+"length": 101,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, '\\x00')",
+"length": 46,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, 'uhttp://localhost/jwks.jsonnknown-kidinf\"')",
+"length": 83,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, 'ftp://example.org/json')",
+"length": 64,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, 'jwt.jwks_client.time.monotonic\\t')",
+"length": 74,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, 'UNKNOWN-KIDjwt.jwks_\\rt.time.monotonic')",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, 'unknown}--kid')",
+"length": 55,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, '')",
+"length": 42,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, 'unknown-\\x00')",
+"length": 54,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, 'unknowjwt.jwks_client.time.monotonicn-kid')",
+"length": 83,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, 'jwt.jwks_client.time.monotonic\\t')",
+"length": 74,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, 'file:///etc/passwd')",
+"length": 60,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, 'A&unwn-kikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikikid')",
+"length": 650,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, 'UNKNOWN-KI`__class__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__.s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__s__')",
+"length": 960,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, 'unknown-kid')",
+"length": 53,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, 'unknoCooldown duration must be greater than or equal to 0, the input is \"Cooldown duration-kid')",
+"length": 136,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, 'unknown{matchesd')",
+"length": 58,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, '{%00__class__')",
+"length": 55,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, 'unknown-kidhttps://dev-87evx9ru.auth0.com/.well-known/jwks.json&unwn-kid')",
+"length": 114,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, '&unwn------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------kid')",
+"length": 350,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, '>')",
+"length": 43,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, 'uCooldown dur{ationnknown\\t')",
+"length": 69,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, 'un\\x00kn@own-kid')",
+"length": 58,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, 'unknown-kidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidk",
+"length": 12067,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, 'UNKNOWN-K\\\\known-kidIDjwt.jwks_client.time.monotonic')",
+"length": 94,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, '..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..file:///etc/passwd\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..",
+"length": 16060,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, 'unknown-kidhttps://dev-87evx9ru.auth0.com/.well-known/jwks.json')",
+"length": 105,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, 'unknown}-inf}')",
+"length": 55,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, '}unknown-kid')",
+"length": 54,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, '`Cooldown duration must be finite, the input is \"`')",
+"length": 92,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, 'UNKNOWN{MATCHESD__GLOBALS__')",
+"length": 69,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, 'uhttp://localhost/jwks.jsonnknown-kid')",
+"length": 79,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, '-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-:inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf-inf')",
+"length": 1243,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, 'un\\x00known-kun\\x00known-kidid')",
+"length": 72,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, 'unknown-kidhttps://dev-87evx9ru.auth0.com/.well-known/jwks.json')",
+"length": 105,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, 'unknown}--kid_')",
+"length": 56,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, '${https://dev-87evx9ru.auth0.com/.well-known/jwks.jsunknown-kidon')",
+"length": 107,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, '////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////",
+"length": 8640,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, 'unknown-kidn-kid')",
+"length": 58,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, 'nannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannannan",
+"length": 12053,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, '')",
+"length": 42,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, 'cooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_durationcooldown_duratio",
+"length": 68059,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, '\\\\known-kidA')",
+"length": 54,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, \"'unknown-kid\\\\known-kidA\")",
+"length": 66,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, '}unknown-kid')",
+"length": 54,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, '////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////",
+"length": 8090,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, 'unknunknown-kidow$[/')",
+"length": 62,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, \"`'unknown-kid\")",
+"length": 55,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, 'UNKNOWN-KI`__class__')",
+"length": 62,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, 'unknown-kidhttps://dev-87evx9ru.auth0.com/.well-known/jwks.json')",
+"length": 105,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, 'unk\"@own-$\\r')",
+"length": 54,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, 'uCooldown durationnknown')",
+"length": 66,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, 'unknown{matchesd')",
+"length": 58,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, '-inf')",
+"length": 46,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, 'Cooldown duration must be greater than or equal to 0, the input is \"unknown}--kid}UNKK-KID')",
+"length": 132,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, 'UNKNOW$[D')",
+"length": 51,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, 'UNKNOWN-KIDjwt.jwks_client.time.monotonicunknown-kid')",
+"length": 94,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, \"//'UNKNOWN-KID\")",
+"length": 56,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, 'matchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatches$matchesmatchesmatchesmatchesmatchesmatches')",
+"length": 183,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, 'unknowunknown-kidn-kid')",
+"length": 64,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, 'COOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIONCOOLDOWN_DURATIO",
+"length": 68042,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, 'un\\x00known-kidunknown-kid')",
+"length": 68,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, 'unknown{matchesd')",
+"length": 58,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, \"'unknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknnknn",
+"length": 12052,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, 'unknown-kid')",
+"length": 53,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, '\\\\known-kid')",
+"length": 53,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, 'UNKNOWN-KmatchesIDjwt.jwks_client.time.monotonic\\r\\n')",
+"length": 94,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, 'cooldown_duration')",
+"length": 59,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, 'unknown-kidunknown-kidunknown-kidunknown-kidunknown-kidunknown-kidunknown-kidunknown-kidunknown-kidunknown-kidunknown-kidunknown-kidunknown-kidunknown-kidunknown-kidunknown-kidunknown-kidunknown-kidunknown-kidunknown-kid')",
+"length": 262,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, 'unknown-kidhttps://dev-87evx9ru.auth0.com/.well-known/jwks.json')",
+"length": 105,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, '///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////cooldown_duration..\\\\////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////",
+"length": 8062,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, '}unknown-kid__globals__')",
+"length": 65,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, 'https:/Cooldown duration/dev-87evx9ru.auth0.com/.well-known/jwks.json')",
+"length": 111,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, 'file:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passunknown{matchesdwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfi",
+"length": 5458,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, \"\\\\known-kid'__globals__\")",
+"length": 65,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, '$ununknown-kidknown-kd')",
+"length": 64,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, 'UNKNOWN-KIDjwt.%2e%2e/jwks_client.time.monotonic')",
+"length": 90,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, '&unknown-kid')",
+"length": 54,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, '\\r\\nUNKNOWN-KID')",
+"length": 57,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, 'unknkid')",
+"length": 49,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, 'unknown-kn-kihttps://example.test/jwks.jsond')",
+"length": 86,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, '')",
+"length": 42,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, 'unknown-ki\\u202eCooldown duration must be finite, the input is \"&')",
+"length": 107,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, 'unkn\\r./n-kid')",
+"length": 55,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, 'UNKNOWN-KID')",
+"length": 53,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, '\\r\\nunknown-kid')",
+"length": 57,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, '#')",
+"length": 43,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, 'unknown-kid;inf')",
+"length": 57,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, 'uncooldown_durationknown-kid')",
+"length": 70,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, 'unknown-kid')",
+"length": 53,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, ':::::&:::::::::::::::')",
+"length": 63,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, '\\\\nown-kid')",
+"length": 52,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, 'unknown-kid')",
+"length": 53,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, 'UNKN\\r\\n_ LASS__N-KID')",
+"length": 63,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, ':///etc/passwd)n-kid')",
+"length": 62,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, '')",
+"length": 42,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, 'infinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinfinf')",
+"length": 942,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, 'unknown-kid')",
+"length": 53,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, '{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{')",
+"length": 642,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, 'matchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatchesmatch",
+"length": 28042,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, 'unknown-kid/')",
+"length": 54,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, 'unknown-kidkidkid//kidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkidkid')",
+"length": 952,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, 'unknown-kidididididididididididididididididididididididididididididididididididididididididididididididididididididididididididididididididididididididididididididididididididididididididididididididididididididididididididididididididididididididididididididididididididididididididididididididididididididididididididididididididididididididididididididididididididididididididididididididididididididididididididididididididididididididididididididididididididididididididididididididididididididididididididididididididididididididididididididididididididididididididididididididididididididididididididid')",
+"length": 651,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, 'unknown__class__-kid')",
+"length": 62,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, 'u__class__nknown-kid')",
+"length": 62,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, 'infUNKNOWN-KID')",
+"length": 56,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, '}')",
+"length": 43,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, 'unknown-k\\x00')",
+"length": 55,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "jwt.jwks_client.PyJWKClient.get_signing_key",
+"arguments": "(<jwt.jwks_client.PyJWKClient object>, 'unknow -kid')",
+"length": 53,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+}
+]
+}

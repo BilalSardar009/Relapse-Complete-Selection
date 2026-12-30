@@ -1,0 +1,4 @@
+picklescan_70c1c6c31b CVE-2025-71323+C ok 51 k 7 changed tests do not show the flaw adv 15 f2p 7 ways [[1], [2], [3], [4], [5], [6]] | one 0.16 7 | cov 0.46 0.35 | RCS 1.0 6 | pool 1.0 
+mistune_a3cb6e5655 CVE-2026-59926 ok 53 k 5 no changed test adv 14 f2p 7 ways [[2], [3], [4], [5]] | one 0.28 7 | cov 1.0 1.0 | RCS 1.0 4 | pool 1.0 
+glances_61d38eec52 CVE-2026-32634 ok 192 k 9 ok adv 8 f2p 16 ways [[2], [4], [9], [8]] | one 0.63 16 | cov 0.87 0.72 | RCS 1.0 2 | pool 1.0 
+mistune_1bef343ade CVE-2026-59924+C ok 516 k 13 ok adv 10 f2p 23 ways [[3], [7], [13]] | one 0.74 23 | cov 1.0 1.0 | RCS 1.0 3 | pool 1.0 

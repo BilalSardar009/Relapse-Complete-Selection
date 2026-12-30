@@ -1,0 +1,971 @@
+{
+"fix": "gitpython_f2550b65bf",
+"selection_inputs": 102,
+"held_out_inputs": 5,
+"one_pool_split": false,
+"inputs": [
+{
+"function": "git.refs.head.HEAD.reset",
+"arguments": "(<git.HEAD \"HEAD\">, '--pathspec-from-f\\rpathspec-from-file') {'index': True, 'working_tree': True}",
+"length": 98,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.refs.head.HEAD.reset",
+"arguments": "(<git.HEAD \"HEAD\">, '--pathspec-from-') {'index': False, 'working_tree': False}",
+"length": 79,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.refs.head.HEAD.reset",
+"arguments": "(<git.HEAD \"HEAD\">, '--pathspec-from-file=0--pathspec-from-file=0\\\\') {'index': True, 'working_tree': False}",
+"length": 108,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.refs.head.HEAD.reset",
+"arguments": "(<git.HEAD \"HEAD\">, '--pathspec-from-file=0\\\\--pathspec-from-file=0') {'index': True, 'working_tree': True}",
+"length": 107,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.refs.head.HEAD.reset",
+"arguments": "(<git.HEAD \"HEAD\">, '--pathspec-from-file') {'index': True, 'working_tree': False}",
+"length": 82,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.refs.head.HEAD.reset",
+"arguments": "(<git.HEAD \"HEAD\">, '--pathspec-from-file=0\\\\pathspec_from') {'index': True, 'working_tree': True}",
+"length": 98,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.refs.head.HEAD.reset",
+"arguments": "(<git.HEAD \"HEAD\">, '--pathspec-from\\te=0\\\\') {'index': True, 'working_tree': True}",
+"length": 83,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.refs.head.HEAD.reset",
+"arguments": "(<git.HEAD \"HEAD\">, '--pathspec-from-file') {'index': False, 'working_tree': False}",
+"length": 83,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.refs.head.HEAD.reset",
+"arguments": "(<git.HEAD \"HEAD\">, '--pathspec-from-file') {'index': True, 'working_tree': True}",
+"length": 81,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.refs.head.HEAD.reset",
+"arguments": "(<git.HEAD \"HEAD\">, '--pathspec-from-file=0--pathspec-from-file=0') {'index': False, 'working_tree': False}",
+"length": 107,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.refs.head.HEAD.reset",
+"arguments": "(<git.HEAD \"HEAD\">, '--pathspec-from-file=0\\\\') {'index': True, 'working_tree': True}",
+"length": 85,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.refs.head.HEAD.reset",
+"arguments": "(<git.HEAD \"HEAD\">, '--pathspec-from-file') {'index': False, 'working_tree': False}",
+"length": 83,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.refs.head.HEAD.reset",
+"arguments": "(<git.HEAD \"HEAD\">, '--pathspec- rom-file') {'index': True, 'working_tree': True}",
+"length": 81,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.refs.head.HEAD.reset",
+"arguments": "(<git.HEAD \"HEAD\">, '---pathspec-from-file=0\\\\-pathspec-from-file=0\\\\') {'index': True, 'working_tree': True}",
+"length": 109,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.refs.head.HEAD.reset",
+"arguments": "(<git.HEAD \"HEAD\">, '--pathspec-\\tfile') {'index': True, 'working_tree': False}",
+"length": 79,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.refs.head.HEAD.reset",
+"arguments": "(<git.HEAD \"HEAD\">, '--pathspec-from') {'index': True, 'working_tree': False}",
+"length": 77,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.refs.head.HEAD.reset",
+"arguments": "(<git.HEAD \"HEAD\">, '--pathspec-from-file=0\\\\--pathspec-from-file') {'index': False, 'working_tree': False}",
+"length": 107,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.refs.head.HEAD.reset",
+"arguments": "(<git.HEAD \"HEAD\">, '--pathspec-from-file=%2e%2e/CHANGES\\x00\\\\') {'index': True, 'working_tree': True}",
+"length": 102,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.refs.head.HEAD.reset",
+"arguments": "(<git.HEAD \"HEAD\">, '--pathspec-from-fi') {'index': True, 'working_tree': False}",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.refs.head.HEAD.reset",
+"arguments": "(<git.HEAD \"HEAD\">, '--pathspec-f=<-file') {'index': True, 'working_tree': False}",
+"length": 81,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.refs.head.HEAD.reset",
+"arguments": "(<git.HEAD \"HEAD\">, '--pathspec-from-file=unmatched-path-one\\nunmatched-path-two&') {'index': True, 'working_tree': True}",
+"length": 121,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.refs.head.HEAD.reset",
+"arguments": "(<git.HEAD \"HEAD\">, '--pathspec-from-file=le=0\\\\') {'index': False, 'working_tree': False}",
+"length": 90,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.refs.head.HEAD.reset",
+"arguments": "(<git.HEAD \"HEAD\">, '--pathspec-from-file=0\\\\') {'index': True, 'working_tree': False}",
+"length": 86,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.refs.head.HEAD.reset",
+"arguments": "(<git.HEAD \"HEAD\">, '--pathspec-from-file=0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\') {'index': True, 'working_tree': True}",
+"length": 142,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.refs.head.HEAD.reset",
+"arguments": "(<git.HEAD \"HEAD\">, '---------------------pathspec-from-file') {'index': False, 'working_tree': False}",
+"length": 102,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.refs.head.HEAD.reset",
+"arguments": "(<git.HEAD \"HEAD\">, '--pathspec-from') {'index': True, 'working_tree': True}",
+"length": 76,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.refs.head.HEAD.reset",
+"arguments": "(<git.HEAD \"HEAD\">, '--pat\\rpec-from-file') {'index': True, 'working_tree': True}",
+"length": 81,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.refs.head.HEAD.reset",
+"arguments": "(<git.HEAD \"HEAD\">, '--pathspec-from-file=0\\\\unmatched-path-one\\nunmatched-path-two') {'index': True, 'working_tree': False}",
+"length": 124,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.refs.head.HEAD.reset",
+"arguments": "(<git.HEAD \"HEAD\">, '--pathspec-from-file=0\\\\') {'index': True, 'working_tree': True}",
+"length": 85,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.refs.head.HEAD.reset",
+"arguments": "(<git.HEAD \"HEAD\">, '--pathspec-from-file=0\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\') {'index': True, 'working_tree': False}",
+"length": 684,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.refs.head.HEAD.reset",
+"arguments": "(<git.HEAD \"HEAD\">, '--pathspec-from-file') {'index': True, 'working_tree': False}",
+"length": 82,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.refs.head.HEAD.reset",
+"arguments": "(<git.HEAD \"HEAD\">, '--pathspec-from-file=0\\\\\\t') {'index': True, 'working_tree': True}",
+"length": 87,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.refs.head.HEAD.reset",
+"arguments": "(<git.HEAD \"HEAD\">, '--pathspec-from-file') {'index': True, 'working_tree': True}",
+"length": 81,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.refs.head.HEAD.reset",
+"arguments": "(<git.HEAD \"HEAD\">, '--pathspec-from') {'index': False, 'working_tree': False}",
+"length": 78,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.refs.head.HEAD.reset",
+"arguments": "(<git.HEAD \"HEAD\">, '--pathspec-from\\r\\n`file') {'index': True, 'working_tree': True}",
+"length": 85,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.refs.head.HEAD.reset",
+"arguments": "(<git.HEAD \"HEAD\">, '------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------pathspec-from') {'index': False, 'working_tree': False}",
+"length": 676,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.refs.head.HEAD.reset",
+"arguments": "(<git.HEAD \"HEAD\">, '--pathspec\\n') {'index': False, 'working_tree': False}",
+"length": 75,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.refs.head.HEAD.reset",
+"arguments": "(<git.HEAD \"HEAD\">, '--pathspec-from-fi\\t') {'index': False, 'working_tree': False}",
+"length": 83,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.refs.head.HEAD.reset",
+"arguments": "(<git.HEAD \"HEAD\">, '--pathspec-from-file=0\\\\') {'index': True, 'working_tree': False}",
+"length": 86,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.refs.head.HEAD.reset",
+"arguments": "(<git.HEAD \"HEAD\">, '--pathspec-from-file=0\\\\_') {'index': False, 'working_tree': False}",
+"length": 88,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.refs.head.HEAD.reset",
+"arguments": "(<git.HEAD \"HEAD\">, '--pathspec-fro') {'index': True, 'working_tree': False}",
+"length": 76,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.refs.head.HEAD.reset",
+"arguments": "(<git.HEAD \"HEAD\">, '--pathspec-from-file=0') {'index': True, 'working_tree': True}",
+"length": 83,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.refs.head.HEAD.reset",
+"arguments": "(<git.HEAD \"HEAD\">, '--pathspec-from') {'index': False, 'working_tree': False}",
+"length": 78,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.refs.head.HEAD.reset",
+"arguments": "(<git.HEAD \"HEAD\">, '--pat\\tc-from') {'index': True, 'working_tree': False}",
+"length": 75,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.refs.head.HEAD.reset",
+"arguments": "(<git.HEAD \"HEAD\">, '--pathspec-from-file=0\\\\:') {'index': True, 'working_tree': True}",
+"length": 86,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.refs.head.HEAD.reset",
+"arguments": "(<git.HEAD \"HEAD\">, '--pathspec-from-file=0\\\\;') {'index': True, 'working_tree': True}",
+"length": 86,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.refs.head.HEAD.reset",
+"arguments": "(<git.HEAD \"HEAD\">, '--pathspec-from') {'index': True, 'working_tree': False}",
+"length": 77,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.refs.head.HEAD.reset",
+"arguments": "(<git.HEAD \"HEAD\">, '--pathspec-from-file=0\\\\pathspecs') {'index': True, 'working_tree': True}",
+"length": 94,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.refs.head.HEAD.reset",
+"arguments": "(<git.HEAD \"HEAD\">, '--pathspec-\\r-file=0\\\\') {'index': False, 'working_tree': False}",
+"length": 85,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.refs.head.HEAD.reset",
+"arguments": "(<git.HEAD \"HEAD\">, '--pathspec-from\\t') {'index': False, 'working_tree': False}",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.refs.head.HEAD.reset",
+"arguments": "(<git.HEAD \"HEAD\">, '--paths=.ec-from-file') {'index': True, 'working_tree': True}",
+"length": 82,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.refs.head.HEAD.reset",
+"arguments": "(<git.HEAD \"HEAD\">, '--pathspec-from') {'index': True, 'working_tree': True}",
+"length": 76,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.refs.head.HEAD.reset",
+"arguments": "(<git.HEAD \"HEAD\">, '--pathspec=-from-file=0\\\\') {'index': True, 'working_tree': True}",
+"length": 86,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.refs.head.HEAD.reset",
+"arguments": "(<git.HEAD \"HEAD\">, '--pathspec-from-fi') {'index': True, 'working_tree': False}",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.refs.head.HEAD.reset",
+"arguments": "(<git.HEAD \"HEAD\">, '--pathspec-from-file=0\\\\@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
+"length": 4085,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.refs.head.HEAD.reset",
+"arguments": "(<git.HEAD \"HEAD\">, '--pathspec-from') {'index': True, 'working_tree': False}",
+"length": 77,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.refs.head.HEAD.reset",
+"arguments": "(<git.HEAD \"HEAD\">, '--pathspec-from-fil=pathspecs') {'index': True, 'working_tree': False}",
+"length": 91,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.refs.head.HEAD.reset",
+"arguments": "(<git.HEAD \"HEAD\">, '--paths\\tc-from-file') {'index': False, 'working_tree': False}",
+"length": 83,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.refs.head.HEAD.reset",
+"arguments": "(<git.HEAD \"HEAD\">, '--pathspec-from-\\nile') {'index': True, 'working_tree': True}",
+"length": 82,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.refs.head.HEAD.reset",
+"arguments": "(<git.HEAD \"HEAD\">, '--pathspec-from-file=0\\\\>') {'index': True, 'working_tree': True}",
+"length": 86,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.refs.head.HEAD.reset",
+"arguments": "(<git.HEAD \"HEAD\">, '--pathspec-from-fil\\n=0\\\\') {'index': True, 'working_tree': True}",
+"length": 86,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.refs.head.HEAD.reset",
+"arguments": "(<git.HEAD \"HEAD\">, '--pathspec-from-file=0\\\\') {'index': True, 'working_tree': False}",
+"length": 86,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.refs.head.HEAD.reset",
+"arguments": "(<git.HEAD \"HEAD\">, '--pathspec-from-file') {'index': True, 'working_tree': True}",
+"length": 81,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.refs.head.HEAD.reset",
+"arguments": "(<git.HEAD \"HEAD\">, '--pathspec-from-file=0\\\\') {'index': False, 'working_tree': False}",
+"length": 87,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.refs.head.HEAD.reset",
+"arguments": "(<git.HEAD \"HEAD\">, '--pathspec-from-file=0\\\\--pathspec-from') {'index': True, 'working_tree': True}",
+"length": 100,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.refs.head.HEAD.reset",
+"arguments": "(<git.HEAD \"HEAD\">, '--pathspec-from-file=0\\\\allow_unsafe_options') {'index': True, 'working_tree': True}",
+"length": 105,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.refs.head.HEAD.reset",
+"arguments": "(<git.HEAD \"HEAD\">, '--pathspec-f\\r\\nA') {'index': False, 'working_tree': False}",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.refs.head.HEAD.reset",
+"arguments": "(<git.HEAD \"HEAD\">, '--pathspec-from-file=0\\\\{') {'index': True, 'working_tree': True}",
+"length": 86,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.refs.head.HEAD.reset",
+"arguments": "(<git.HEAD \"HEAD\">, '--pathspec-from_') {'index': True, 'working_tree': False}",
+"length": 78,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.refs.head.HEAD.reset",
+"arguments": "(<git.HEAD \"HEAD\">, '--pathspe\\rrom-file') {'index': True, 'working_tree': True}",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.refs.head.HEAD.reset",
+"arguments": "(<git.HEAD \"HEAD\">, '--pathspec-from-file=0--pathspec-from-file') {'index': False, 'working_tree': False}",
+"length": 105,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.refs.head.HEAD.reset",
+"arguments": "(<git.HEAD \"HEAD\">, '--pathspec-from-file=__class__pathspecs\\\\') {'index': True, 'working_tree': True}",
+"length": 102,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.refs.head.HEAD.reset",
+"arguments": "(<git.HEAD \"HEAD\">, '--pathspec-from-fi=--pathspec-from-file=00\\\\CHANGES\\x00') {'index': True, 'working_tree': False}",
+"length": 117,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.refs.head.HEAD.reset",
+"arguments": "(<git.HEAD \"HEAD\">, '--pathspec-from-file=0\\\\\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e') {'index': True, 'working_tree': True}",
+"length": 1885,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.refs.head.HEAD.reset",
+"arguments": "(<git.HEAD \"HEAD\">, '--pathspec-f\\tfile') {'index': True, 'working_tree': True}",
+"length": 79,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.refs.head.HEAD.reset",
+"arguments": "(<git.HEAD \"HEAD\">, '--pathspec-from\\t-file') {'index': True, 'working_tree': False}",
+"length": 84,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.refs.head.HEAD.reset",
+"arguments": "(<git.HEAD \"HEAD\">, '--pathspec-from-file\\n=0\\\\') {'index': True, 'working_tree': True}",
+"length": 87,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.refs.head.HEAD.reset",
+"arguments": "(<git.HEAD \"HEAD\">, '--pathsp rom') {'index': True, 'working_tree': False}",
+"length": 74,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.refs.head.HEAD.reset",
+"arguments": "(<git.HEAD \"HEAD\">, '--pathspec-from-file=0\\\\]') {'index': True, 'working_tree': True}",
+"length": 86,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.refs.head.HEAD.reset",
+"arguments": "(<git.HEAD \"HEAD\">, '--path\\r\\n_-from-file') {'index': False, 'working_tree': False}",
+"length": 84,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.refs.head.HEAD.reset",
+"arguments": "(<git.HEAD \"HEAD\">, '--pathspec-from-file=0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0\\\\0",
+"length": 12082,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.refs.head.HEAD.reset",
+"arguments": "(<git.HEAD \"HEAD\">, '-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------",
+"length": 4076,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.refs.head.HEAD.reset",
+"arguments": "(<git.HEAD \"HEAD\">, '---pathspec-from') {'index': True, 'working_tree': False}",
+"length": 78,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.refs.head.HEAD.reset",
+"arguments": "(<git.HEAD \"HEAD\">, '--pathspec-fro\\tile=0\\\\') {'index': True, 'working_tree': True}",
+"length": 84,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.refs.head.HEAD.reset",
+"arguments": "(<git.HEAD \"HEAD\">, '--pathspec-from-file=0\\\\') {'index': False, 'working_tree': False}",
+"length": 87,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.refs.head.HEAD.reset",
+"arguments": "(<git.HEAD \"HEAD\">, '--pa\\thspec-from-file=0\\\\') {'index': True, 'working_tree': True}",
+"length": 86,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.refs.head.HEAD.reset",
+"arguments": "(<git.HEAD \"HEAD\">, '--pathspec-from-') {'index': True, 'working_tree': False}",
+"length": 78,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.refs.head.HEAD.reset",
+"arguments": "(<git.HEAD \"HEAD\">, '--pathspec-from-file=0\\\\A') {'index': True, 'working_tree': True}",
+"length": 86,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.refs.head.HEAD.reset",
+"arguments": "(<git.HEAD \"HEAD\">, '--pathspec-from-fil') {'index': False, 'working_tree': False}",
+"length": 82,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.refs.head.HEAD.reset",
+"arguments": "(<git.HEAD \"HEAD\">, '--pathspec-from-file') {'index': False, 'working_tree': False}",
+"length": 83,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.refs.head.HEAD.reset",
+"arguments": "(<git.HEAD \"HEAD\">, '--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-fil",
+"length": 6662,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.refs.head.HEAD.reset",
+"arguments": "(<git.HEAD \"HEAD\">, '--pa\\tec-from-file') {'index': True, 'working_tree': False}",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.refs.head.HEAD.reset",
+"arguments": "(<git.HEAD \"HEAD\">, '-pathspec-from-file=0\\\\') {'index': True, 'working_tree': True}",
+"length": 84,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.refs.head.HEAD.reset",
+"arguments": "(<git.HEAD \"HEAD\">, '--pathspec-from-file=0--pathspec-from-file=0\\\\') {'index': True, 'working_tree': True}",
+"length": 107,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.refs.head.HEAD.reset",
+"arguments": "(<git.HEAD \"HEAD\">, '--pathspec\\tfrom') {'index': True, 'working_tree': False}",
+"length": 78,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.refs.head.HEAD.reset",
+"arguments": "(<git.HEAD \"HEAD\">, '--pa\\r\\nthspec-from-file=0\\\\') {'index': True, 'working_tree': True}",
+"length": 89,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.refs.head.HEAD.reset",
+"arguments": "(<git.HEAD \"HEAD\">, '--pathspec-from-fil') {'index': True, 'working_tree': True}",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.refs.head.HEAD.reset",
+"arguments": "(<git.HEAD \"HEAD\">, '--pathspec-from-f\\t@=0\\\\') {'index': True, 'working_tree': True}",
+"length": 85,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.refs.head.HEAD.reset",
+"arguments": "(<git.HEAD \"HEAD\">, '--pathspec-from-fi') {'index': False, 'working_tree': False}",
+"length": 81,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.refs.head.HEAD.reset",
+"arguments": "(<git.HEAD \"HEAD\">, '--pathspec-from-file=0--pathspec-from-file') {'index': True, 'working_tree': True}",
+"length": 103,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.refs.head.HEAD.reset",
+"arguments": "(<git.HEAD \"HEAD\">, '--pathspec-from') {'index': True, 'working_tree': True}",
+"length": 76,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.refs.head.HEAD.reset",
+"arguments": "(<git.HEAD \"HEAD\">, '--pathspec-f\\rm') {'index': False, 'working_tree': False}",
+"length": 78,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.refs.head.HEAD.reset",
+"arguments": "(<git.HEAD \"HEAD\">, '--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-file=0--pathspec-from-fil",
+"length": 6661,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.refs.head.HEAD.reset",
+"arguments": "(<git.HEAD \"HEAD\">, '--pathspec-from-file=0ee9dc036527be2ba8f8f09f35775cbbd807da993') {'index': True, 'working_tree': True}",
+"length": 123,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.refs.head.HEAD.reset",
+"arguments": "(<git.HEAD \"HEAD\">, '--pathspec-from-file=0') {'index': True, 'working_tree': True}",
+"length": 83,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.refs.head.HEAD.reset",
+"arguments": "(<git.HEAD \"HEAD\">, '--pathspec-from-file') {'index': True, 'working_tree': False}",
+"length": 82,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.refs.head.HEAD.reset",
+"arguments": "(<git.HEAD \"HEAD\">, '--pathspec-from-file=060c1ce46a006a6451d49c549d97579512ac57202') {'index': True, 'working_tree': True}",
+"length": 123,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+}
+]
+}

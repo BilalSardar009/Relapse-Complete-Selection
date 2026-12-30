@@ -1,0 +1,2708 @@
+{
+"fix": "plotai_bdcfb13484",
+"selection_inputs": 150,
+"held_out_inputs": 150,
+"one_pool_split": false,
+"inputs": [
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'from matplotlib import pyplot as plt\\nplt%00.plot(1)\\n')",
+"length": 98,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, '))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))",
+"length": 4044,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'from matplotlib import\\tplot as plt\\nplt.plot(1)\\n')",
+"length": 94,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'p (a)')",
+"length": 49,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'P_R__GLOBALS__INT(A)')",
+"length": 64,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, '{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{",
+"length": 4044,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'from matplotlib import pyplpyplot as plt\\nplt.plot(1)\\nfile:///etc/passwd')",
+"length": 117,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from from fro",
+"length": 20089,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, ']%2e%2e/print(a)')",
+"length": 60,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'print(\\x00from matplotlib >#port pyplot as plt\\nplt.plot(1)\\n>')",
+"length": 106,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, '[[[[[[[[[[[[[[[[[[[[')",
+"length": 64,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, '..\\\\from matplot127.0.0.1&print(a)rt pyplot as plt\\nplt.plot(1)\\n')",
+"length": 109,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, '%2file:///etc/passwd}/')",
+"length": 66,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, '..\\\\{{')",
+"length": 50,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, \"'''''''''''''''.''''')\")",
+"length": 66,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'p.n')",
+"length": 47,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'print(a)\"')",
+"length": 53,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'FROM MAPRINT(A)TPLOTLIB IMPORT PYPLOT AS PLT\\nP{{LT.PLOT(1)\\n')",
+"length": 105,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'FROM MATPLOTL/ IMPORT PYPLOT AS PLT\\nPLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PLLT.PL",
+"length": 20089,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, '__cla[ _[}}')",
+"length": 55,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'pfro\\x00matplotlib import pyplot as plt\\nplt.plot(1)\\nrint(a):')",
+"length": 106,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'print(a)..\\\\')",
+"length": 56,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'PRINT(\\x00..\\\\')",
+"length": 58,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, '127.0.0.1from matplotlib import pyplot as plt\\nplt.plololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololo",
+"length": 8102,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'from matplotlib import pyplotototototototototototototototototototototototototototototototototototototototototototototototototototototototototototototototototototototototototototototototototototototototototototototototototototototototototototototototototototototototototototototototototototototototototototototototototototototototototototototototototototototototototototototototototototototototototototototototototototototototototototototototototototototototototototototototototototototototototototototototototototototototototototototototototototototototototototototototototototototototototototototototototototototototototototot as plt\\nplt.plot(1)\\n')",
+"length": 693,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, '$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$127.0.0.1')",
+"length": 353,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'print(a)]')",
+"length": 53,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, '__class__from matplotlib import pyplot as plt\\nplt.plot(1)\\n$')",
+"length": 105,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'print( a)')",
+"length": 53,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'print(a)>/')",
+"length": 54,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'from matplotlib import pyplot print(a)as plt\\nplt.plot(1)\\n')",
+"length": 103,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, '_print(a)')",
+"length": 53,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'from matplot%2e%2e/lib import pyplot as plt\\nplt.plot(1)\\n')",
+"length": 102,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, ')))')",
+"length": 47,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'from matplo&( import pyplot as plt\\nplt.plot(1)\\n')",
+"length": 93,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'pi\\n\\u202eafrom matplotlib import pyplot as plt\\nplt.plot(1)\\n)')",
+"length": 107,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, '&pnt(a)')",
+"length": 51,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'from matplotlib import pyplot as plt\\nplt.plot(1)\\n__class__;')",
+"length": 105,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'from mtplotlib import pyplot as plt\\nplt.plot(1)\\n')",
+"length": 94,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'from matplo&( import pyplo//t as plt\\nplt.plot(1)\\n')",
+"length": 95,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, '\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r}\"\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\'')",
+"length": 1244,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'from matplotlib import pyplot as pl]t\\nplt.plot(1)\\n')",
+"length": 96,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'from matplotlib import pyplot as plt\\nplt.plot(1))..\\\\')",
+"length": 98,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, '127.0.0.1from matplotlib import pyplot as plt\\nplt.FROM MATPLOTLIB IMPORT PYPLOT AS PLT\\nPLT.PLOT(1)\\nfrom matplotlib import pyplot as plt\\nplt.plot(1)\\nplot(1\\x00rint(a\"\\x00\\n')",
+"length": 220,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, ')print(a__clasprint(a)s__)')",
+"length": 70,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'pr\\\\)\\\\')",
+"length": 51,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, '- ')",
+"length": 46,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'from print(a)matplotlib import pyplot as plt\\nplt.lot(1)\\n')",
+"length": 102,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'prinrint(a)')",
+"length": 55,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, \";'\")",
+"length": 46,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'from matplotlib import pypl%00ot as plt\\nplt.plot(1)\\n')",
+"length": 98,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'print(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(",
+"length": 16048,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'from matplotlib i\\r pyplot print(a)as plt\\nplt.plot(1)\\n')",
+"length": 100,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'p?\"<http://evil.com')",
+"length": 63,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'from matplotlib import pyplot as plt\\nplt/%00.plot(1)\\n')",
+"length": 99,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, '=\\nt(a)')",
+"length": 51,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'printa)')",
+"length": 51,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'from matplotlib import pyplot as plprint(a)t\\nplt.plot(1)\\n')",
+"length": 103,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'print(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(",
+"length": 8050,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, ')print(a))))))))))))))))))))')",
+"length": 72,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'om m\\ntlib import pyplot as\\x00plt.plot(1)\\n')",
+"length": 88,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, '\\r\\n.-\\n')",
+"length": 52,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, '] in(t(a)')",
+"length": 53,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'prin{{t(a)\\x00')",
+"length": 58,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, ']FROM MATPLOTLIB IMPORT PYPLOT AS PLT\\nPLT.PLOT(1)\\n__globals__')",
+"length": 107,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'prin%2e%2e/..\\\\')",
+"length": 59,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'from mat.lotlib import pyplot as plt\\nplt.plot(1)\\n<')",
+"length": 96,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, '//@')",
+"length": 47,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'print\\t)')",
+"length": 52,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, '\"print{')",
+"length": 51,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'from matplotlib import pyplot as plt\\npl`t.plot(1)\\n')",
+"length": 96,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'PRINA)')",
+"length": 50,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'print(ant(a)')",
+"length": 56,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'from atplotlib import pyplot as plt\\nplt.plot(1)\\n')",
+"length": 94,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, '.print(a)')",
+"length": 53,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'printt(a)')",
+"length": 53,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'prin\\x00)[')",
+"length": 54,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'print(a)')",
+"length": 52,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'p/__globals__nt(a)')",
+"length": 62,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, '>')",
+"length": 45,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'javascript:pprint(a)rint(a#(')",
+"length": 72,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'from matplotlb import pyplot as plt\\nplt.plot(1)\\n1)\\n=')",
+"length": 99,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'from matplotlib i\\\\ pyplot as plt\\nplt.plot(1)\\n')",
+"length": 92,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'print/)')",
+"length": 51,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'from matplotlib impompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompompomport pyplot as plt\\nplt.plot(1)\\n')",
+"length": 992,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, '[\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n')",
+"length": 81,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'prinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinpr]_prinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprinprint(a)')",
+"length": 1248,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'pri127.0.0.1\\x00)')",
+"length": 61,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, '}_nt(a)&')",
+"length": 52,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'p_r__glo__c_bals__int(a)')",
+"length": 68,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, '\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\')",
+"length": 84,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, '-]http://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil",
+"length": 60046,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'print=[a){{')",
+"length": 55,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'FROM MATPLOTLIB IMPORT PYPLOT AS PLT\\nPLT.(AOT(1)\\n')",
+"length": 95,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+"length": 4044,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'prin\\x00(a):')",
+"length": 56,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'print_(a)')",
+"length": 53,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, '\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00')",
+"length": 120,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, '[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[",
+"length": 4382,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'FROM MATP/TLIB IMPORT PYPLOT AS PLT\\nPLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL",
+"length": 4093,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, '../%2e%2e/')",
+"length": 54,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.prprint(a)a)?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?.pr?..\\\\a)>')",
+"length": 1260,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'prinjavascript:\\t')",
+"length": 61,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'pt(a)a)a)a)a)a)a)a)a)a)a)a)a)a)a)a)a)a)a)a)')",
+"length": 87,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'print(a){{')",
+"length": 54,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, '/FROM MATPLOTLIB IMPORT PYPLOT AS PLT\\nPLT.PLOT(1)\\n')",
+"length": 96,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'FROM MATPLOTLIB IMPORT PYprint(a)PLOOT AS PLT\\nPLT.PLOT(1)\\n')",
+"length": 104,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'from matplotlib import pyplot as plt\\nplt.plot(1)\\n..\\\\')",
+"length": 99,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA\\x00print(a)')",
+"length": 356,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'p\\rt(a:)')",
+"length": 52,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'PRINTA)')",
+"length": 51,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'from matplotlib i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i i ",
+"length": 8089,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'from matplotlib import pyplot as plt\\nplt.pl\\n)\\n')",
+"length": 93,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, '\\x00')",
+"length": 48,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, '$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$')",
+"length": 344,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'from __globals__file:///etc/passwd=lib import pyplot as plt\\nplt\\x00.plot(1)\\n')",
+"length": 122,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, '=print(a)')",
+"length": 53,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, '../print(aprint(</')",
+"length": 62,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'from matplotlib import pyplot as plt\\nplt.plot(1)\\n.')",
+"length": 96,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'pprint(a)')",
+"length": 53,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'from matplotli/import pri:__class__t(a)pyplot as plt\\nplt.plot(1)\\n')",
+"length": 111,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, '?print(a)<nt(a)')",
+"length": 59,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'from matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matm matplotlib import pyplot as plt\\nplt.plot(1)\\n')",
+"length": 1590,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'print(ant')",
+"length": 53,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'print(a)<nt(a)')",
+"length": 58,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'print(ajavascri:)')",
+"length": 61,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, '__class__from matplotlib import pyplot as plt\\nplt.plot(1)\\n')",
+"length": 104,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, \"?from matplotlib import py}' as plt\\nplt.\\tot(1)\\n\")",
+"length": 94,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'p../rint(a\\n')",
+"length": 56,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'print(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(a:)(",
+"length": 16049,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, ']http://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.",
+"length": 60040,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, ':FROM __globals____globals__MA)))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))){$LIB I\\\\ PYPLOT AS PLT\\nPLT.PLOT(1)\\n')",
+"length": 412,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, '__class__frfrom matplotlib import pyplot as plt\\nplt.plot(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(_A(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)\\n)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)\\nom matplotlib import pyplot as plt\\nplt.plot(1)\\n')",
+"length": 1046,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, '-print(a)')",
+"length": 53,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, '../../../../../../../../../../../../../../../../../../../../')",
+"length": 104,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'from matplo]file:///etc/passwdimport pyplot as plt\\nplt.plot(1)\\n')",
+"length": 109,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, '}from matplotlib import pyplot a{;plt\\nplt.plot(1)\\n')",
+"length": 96,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, '?__class________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________ ')",
+"length": 669,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'from matplotlib import pyplot aslt\\nplt.plot(1)\\n')",
+"length": 93,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, '{')",
+"length": 45,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'from matplot__clas\\\\`ib import pyplot as plt\\nplt.plot(1)\\n\\x00')",
+"length": 107,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'fro&m matplotlib import pyplot as plt\\nplt.plot(1)\\n')",
+"length": 96,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'prin<t(a)')",
+"length": 53,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, '127.0.0.1pri127.0.0.1\\x00)')",
+"length": 70,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'p../rint(a)')",
+"length": 55,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'from matplotli\\rort pyplot as plt\\nplt.plot(1)\\n')",
+"length": 92,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'fro}m matplotlib import pyplot as plt\\nplt.plot(1)\\n')",
+"length": 96,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'from matplotlib imfrom matplotlib importyplot as plt\\nplt.plot(1)\\nport pyplot as plt\\nplt.plot(1)\\n')",
+"length": 144,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, '__cl\\n#ss__/from matplotli-}port from matplotlib import pyplot as plt\\nplt.plot(1)\\n%00pyplot as plt\\nplt.plot(1)\\n')",
+"length": 159,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'FROM MATPLOTLIB IMPORT PYPL_OT AS PLT\\nPLT.PLOT(1)\\n')",
+"length": 96,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'from matplotlib import pypl\\n as plt\\nplt.plot(1)\\n127.0.0.1')",
+"length": 104,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'print(a)127.0.0.1')",
+"length": 61,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'fro>{{atplotlib import pyplot as plt\\nplt.plot(1)\\n')",
+"length": 95,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, '?@')",
+"length": 46,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'print(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int#../int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(int(i",
+"length": 16051,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, ':print(a)')",
+"length": 53,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'print\\\\\\n)')",
+"length": 54,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, '127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1')",
+"length": 2744,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'from matplotlib impofrom matplotlib import pyplot as plt\\nplt.plot(1)\\nrt pyplot as plt\\nplt.plot(1)\\n')",
+"length": 146,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'from matplotb import pyplot as plt\\nplt.plot(1)\\n\\r\\n')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'pri}nt(a)')",
+"length": 53,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, ':-')",
+"length": 46,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, '#from matplotlib import pyplot as plt\\nplt.plot(1)\\n)')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, \"from matp\\notlib import pyplot as plt\\nplt.plot(1)\\n'\")",
+"length": 97,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, '{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{')",
+"length": 84,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'from \"matplotlib import pyplot as plt\\nplt.plot(1)\\n')",
+"length": 96,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'pri\\nt(a)')",
+"length": 53,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, ';;')",
+"length": 46,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'from \\x00matplotlib import pyplot as plt\\nplt.plot(1)\\n')",
+"length": 99,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'print(<a)')",
+"length": 53,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'from matplotlib import pyplo{t as plt\\nplt.plot()?\\n')",
+"length": 96,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'from matplotlib import pyplotttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttt as plt\\nplt.plot(1)\\n')",
+"length": 394,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'print(a/')",
+"length": 52,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'pria)')",
+"length": 49,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, '$print(a)\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\",
+"length": 10445,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'file:///etc/passwdfrom matplotlib impprint(a)ort pyplot as plt\\nplt.plot(1)\\nprint(a)')",
+"length": 129,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'pripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripripriprint(a)-%2e%2e/')",
+"length": 957,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'print(a)\\r')",
+"length": 54,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, '__globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals__?')",
+"length": 3345,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, '\\u202e.rint(a)')",
+"length": 58,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'print(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)nt(a)')",
+"length": 1547,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, '=prifrom m m m m m m m m m m m m m m m m m m m matplotlib import pyplot as plt\\nplt.plot(1)\\nnt(a)')",
+"length": 142,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'from matplotli import pyplot as plt\\nplt.plot(1)\\n')",
+"length": 94,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'from matplotprint(a)lib import pyplot as plt\\nplt.plot(1)\\n')",
+"length": 103,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'pri\\n)')",
+"length": 50,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'from matfile:///etc/passwd\\ntlib import pyplot as plt\\nplt.plot(1)\\n')",
+"length": 112,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, '<from matplotlib import pyplot as plt\\nplt.plot(1)\\n')",
+"length": 96,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'from matplo#tlib import pyplot as plt\\nplt\\x00t(1)\\n')",
+"length": 96,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'print(a)\\x00')",
+"length": 56,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'from matpl}otlib import pyplot as plt\\nplt.plot(1)\\n')",
+"length": 96,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'print(a ')",
+"length": 52,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'from matplotli\\x00b import pyplot as plt\\nplt.plot(1print(a))\\n')",
+"length": 107,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'print(a){\\t')",
+"length": 55,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, '{{print(a)print(a)')",
+"length": 62,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, '--------------------')",
+"length": 64,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, '================================================================================================================================================================================================================================================\\\\==========================================================')",
+"length": 344,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, '[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[\\\\[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[')",
+"length": 346,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'pr(/a)')",
+"length": 50,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'pri\\x00)')",
+"length": 52,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'print(a)../')",
+"length": 55,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'from matplotlib import pyplot as plt\\nplt.plo\\x00(1)\\n')",
+"length": 98,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'PRINT(>A):')",
+"length": 54,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, '%2e%2e/print(a)')",
+"length": 59,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'p t(a)')",
+"length": 50,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'prprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprprint(a)')",
+"length": 650,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, '(print\\ta)a)')",
+"length": 56,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'printntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntnprint(a)tntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntntnt(a)')",
+"length": 1256,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, \"print(a)'\")",
+"length": 53,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, '\"print(a)')",
+"length": 53,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'from matplotlib import pyplot as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as \\\\as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as $as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as plt\\nplt.plot(1)\\n')",
+"length": 995,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, '////')",
+"length": 48,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'printfrom matplotlib import pyplot as plt\\nplt.plot(1)\\n]..\\\\a)127.0.0.1')",
+"length": 116,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'FROMATPLOTLIB IMPORT PYPLOT AS PLT\\nPLT.PLOT(1)\\n')",
+"length": 93,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'from matplotlib import pyplot as plt\\nplt.plot(1`)\\n')",
+"length": 96,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:')",
+"length": 264,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'pr[__globals__(a)')",
+"length": 61,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, '__globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____glob\\\\s____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals__?')",
+"length": 3345,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, '[print(a)')",
+"length": 53,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'print(ajavascript:__globals__')",
+"length": 73,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'pri\\\\@t(a)')",
+"length": 54,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'from matpl.otlib import pyplot as plt\\nplt.plot(1)\\n')",
+"length": 96,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, '<<<<<<<<<<<<<<<<<<<<')",
+"length": 64,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'from mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm //mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm matplotlib import pyplot as plt\\nplt.plot(1)\\n')",
+"length": 991,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'from matplotlib import pyplot asA plt\\nplt.plot(1)\\n')",
+"length": 96,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'from matplotlib import pyplot as%2e%2e/ plt\\nplt.plot(1)\\n')",
+"length": 102,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, ')%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/%2/",
+"length": 12182,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, '@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
+"length": 4044,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'from matplotlib import pyplot as plt\\nplt.p(1)\\n')",
+"length": 92,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'from matplotlib127.0.0.1http://evil.comport pyplot as plt\\nplt.plot(1)\\n')",
+"length": 116,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'printprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprint(a)')",
+"length": 147,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'from matplotlib import pyplot as plt\\nplt.plo\\x00t(1)\\n')",
+"length": 99,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'from matplotlib import pyplot as plt\\nplt.plo/(;.')",
+"length": 93,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'PRINTA})')",
+"length": 52,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, '..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..",
+"length": 16044,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'pr\\t)')",
+"length": 49,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, '////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////')",
+"length": 344,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'from matplotlib import pyplot as plt\\nplt.plot(1)\\n%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/')",
+"length": 235,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'fprint(a)rom matplotlib import pyplot as plt\\nplt.plot(1)\\n')",
+"length": 103,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'PRI@NT(A)')",
+"length": 53,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'print(a)javascript://')",
+"length": 65,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'from matplotlib import pyplfrom matplotlib import pyplot as plt\\nplt.plot(1)\\not as plt\\nplt.plot(1)\\n')",
+"length": 146,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, '}}')",
+"length": 46,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'print(a)$')",
+"length": 53,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, '::')",
+"length": 46,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'prin\\\\)')",
+"length": 51,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'print(a\\r\\n)')",
+"length": 56,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'from matplotlib import pyplot as plt\\nplt.pl\\r\\n')",
+"length": 92,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'pri_file:///etc/\\rwd(a)')",
+"length": 67,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'from matplotlib import pyplot as plt\\nplfrom matplotlib import pyplot as plt\\nplt.plot(1)\\nt.plot(1)\\n')",
+"length": 146,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'from matplotlib import pyp`javascript:as plt\\nplt.plot(1)\\n')",
+"length": 103,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'PRINT(A) 127.0.0.1')",
+"length": 62,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'from matplotlib import pyplotprint(a) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as ) as plt\\nplt.plot(1)\\n')",
+"length": 1598,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'from matplotlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlitlib import pyplot as plt\\nplt.plot(1)\\n')",
+"length": 992,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'from matplotlib import pyplot as plt\\nplt.print(a)plot(1)\\n')",
+"length": 103,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'PRINT(A) ')",
+"length": 53,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'print(print(a)a)')",
+"length": 60,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'from matplotlib import pyplot as plt\\nplt.p]\\r\\n(1)\\n')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'from matib import pyplot as plt\\nplt.plot(1)\\n')",
+"length": 90,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'p#\\x00(a)')",
+"length": 53,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'A/infrom matplotlib import pyplot as plt\\nplt.plot(1)\\nt(a\\t')",
+"length": 104,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'prinfile:///etc/passwd`a)')",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'P\\x00A)')",
+"length": 51,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, '\"\"\\x00\"\"\"\"\"\"\"\"')",
+"length": 58,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'fr(//tplotlib import pyplot as plt\\nplt.plot(1)\\n')",
+"length": 93,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'printrint(a)127.0.0.1')",
+"length": 65,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, '/__class__(a)')",
+"length": 57,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'print(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(t(",
+"length": 8051,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'from mfrom matplotlib import pyplot as plt\\nplt.plot(1)\\natplotlib import pyplot as plt\\nplt.plot(1)\\n')",
+"length": 146,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, '------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------')",
+"length": 344,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'from matplotlib import pyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyplot as plt\\nplt.plot(1)\\n')",
+"length": 394,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'print(a)%00\\r\\n')",
+"length": 59,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'from (matplot_%2e%2e/import pyplot as plt\\nplt.plot(1)\\n')",
+"length": 100,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'from mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat mat matplotlib import pyplot as plt\\nplt.plot(1)\\n')",
+"length": 1291,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'from matplotlib import pyplot as plt\\nplt.plprint(a)ot(1)\\n')",
+"length": 103,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'PRINT(A)_')",
+"length": 53,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'from matplotlib impoimpoimpoimpoimpoimpoimpoimpoimpoimpoimpoimpoimpoimpoimpoimpoimpoimpoimpoimport pyplot as plt\\nplt.plot(1)\\n')",
+"length": 171,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, '../ int$(a)')",
+"length": 55,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'from matplotlib import pyplot as plt\\nplt.plot(1)\\n\\\\')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'pri\\x00')",
+"length": 51,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, '\\\\ ')",
+"length": 47,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'pr\\x00nt(a)')",
+"length": 55,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'print(a\\n)')",
+"length": 54,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'print(a)print(a)')",
+"length": 60,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, '{{:\"')",
+"length": 48,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'from matplotlib import pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pt pyplot as plt\\nplt.plot(1)\\n')",
+"length": 992,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, '127.0.0.1prprint(a)\\\\int(a)')",
+"length": 71,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'pr}int(a)')",
+"length": 53,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'from matplotlib import pyplot as plt\\nplfrom matplotlib import pyplot as plt\\nplt.plot(1)\\nt.plot(1)\\n%2e%2e/')",
+"length": 153,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'FROM MATPLOTLIB IMPORT PYPLOTPLOTPLOTPLOTPLOTPLOTPLOTPLOTPLOTPLOTPLOTPLOTPLOTPLOTPLOTPLOTPLOTPLOTPLOTPLOT AS PLT\\nPLT.PLOT(1)\\n__class__')",
+"length": 180,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, '((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((')",
+"length": 344,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'print(aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+"length": 4051,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'printttttttttttttttttttt(a)')",
+"length": 71,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, \"from matplo 'ib import pyplot as plt\\nplt.plot(1)\\n\")",
+"length": 95,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, ':file:///etc/passwd')",
+"length": 63,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'prin.t(a)%2e%2e/')",
+"length": 60,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'print)$')",
+"length": 51,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, '\\x00print(a):')",
+"length": 57,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'FROM MATPLOTLIB IMPORT PYPLOT AS PL\\t//LT.PLOT(1)\\n')",
+"length": 95,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'printprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintprintpri",
+"length": 24046,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "plotai.code.executor.Executor.run",
+"arguments": "(<plotai.code.executor.Executor object>, 'from matplotlib import pyplot as plt\\nplt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.plot(1)\\n')",
+"length": 152,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+}
+]
+}

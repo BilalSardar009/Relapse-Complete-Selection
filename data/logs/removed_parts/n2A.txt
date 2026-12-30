@@ -1,0 +1,27 @@
+## fickling fixes 8 {}
+fickling CVE-2026-22612 ok 179 k 3 {'witnesses': 25, 'orders': 6, 'runs_replay': 3, 'runs_suite': 1, 'audit': [3, 0, 3, 0], 'full_caught': 1, 'silent_distance': None} EC 1.0 silent [] weak silent 0 
+fickling CVE-2026-22608 ok 53 k 1 {'witnesses': 28, 'orders': 1, 'runs_replay': 0, 'runs_suite': 1, 'audit': [0, 0, 0, 0], 'full_caught': 1, 'silent_distance': None} EC 1.0 silent [] weak silent 0 
+fickling CVE-2026-22609 ok 60 k 1 {'witnesses': 23, 'orders': 1, 'runs_replay': 0, 'runs_suite': 1, 'audit': [0, 0, 0, 0], 'full_caught': 1, 'silent_distance': None} EC 1.0 silent [] weak silent 0 
+fickling CVE-2025-67747 ok 62 k 1 {'witnesses': 23, 'orders': 1, 'runs_replay': 0, 'runs_suite': 1, 'audit': [0, 0, 0, 0], 'full_caught': 1, 'silent_distance': None} EC 1.0 silent [] weak silent 0 
+## pysaml2 fixes 3 {'not_on_default_branch': 2}
+pysaml2 CVE-2020-5390 test_suite_unusable 15 k 7 {} EC None silent [] weak silent 0 
+pysaml2 CVE-2021-21238 test_suite_unusable 11 k 7 {} EC None silent [] weak silent 0 
+pysaml2 CVE-2021-21239 test_suite_unusable 7 k 1 {} EC None silent [] weak silent 0 
+## asyncssh fixes 3 {'no_python_source_change': 1}
+asyncssh CVE-2026-54590 ok 444 k 3 {'witnesses': 24, 'orders': 6, 'runs_replay': 1, 'runs_suite': 2, 'audit': [0, 0, 0, 0], 'full_caught': 1, 'silent_distance': None} EC 1.0 silent [] weak silent 0 
+asyncssh CVE-2026-54591 shipped_test_does_not_show_flaw 191 k 1 {} EC None silent [] weak silent 0 
+asyncssh CVE-2026-62949 test_suite_unusable 31 k 2 {} EC None silent [] weak silent 0 
+## deepdiff fixes 1 {'not_on_default_branch': 1}
+deepdiff CVE-2026-33155 vulnerable_version_unusable 32 k 8 {} EC None silent [] weak silent 0 
+## strawberry-graphql fixes 3 {'too_large_or_tangled': 1, 'no_python_source_change': 1}
+strawberry-graphql CVE-2026-107727 ok 1095 k 6 {'witnesses': 11, 'orders': 200, 'runs_replay': 9, 'runs_suite': 4, 'audit': [10, 0, 5, 0], 'full_caught': 1, 'silent_distance': None} EC 1.0 silent [] weak silent 0 
+strawberry-graphql CVE-2025-22151 test_suite_unusable 8 k 14 {} EC None silent [] weak silent 0 
+strawberry-graphql CVE-2026-107728 ok 818 k 7 {'witnesses': 41, 'orders': 200, 'runs_replay': 5, 'runs_suite': 4, 'audit': [10, 0, 10, 0], 'full_caught': 1, 'silent_distance': None} EC 1.0 silent [] weak silent 0 
+## copier fixes 5 {'same_commit_as_other_cve': 1}
+copier CVE-2025-55214 shipped_test_does_not_show_flaw 39 k 10 {} EC None silent [] weak silent 0 
+copier CVE-2025-55201 ok 719 k 8 {'witnesses': 15, 'orders': 200, 'runs_replay': 14, 'runs_suite': 7, 'audit': [10, 0, 10, 0], 'full_caught': 1, 'silent_distance': None} EC 1.0 silent [] weak silent 0 
+copier CVE-2026-34726 no_witness_test 35 k 1 {'witnesses': 0} EC None silent [] weak silent 0 
+copier CVE-2026-23986+CVE ok 485 k 1 {'witnesses': 30, 'orders': 1, 'runs_replay': 0, 'runs_suite': 1, 'audit': [0, 0, 0, 0], 'full_caught': 1, 'silent_distance': None} EC 1.0 silent [] weak silent 0 
+copier CVE-2026-34730 no_witness_test 39 k 5 {'witnesses': 0} EC None silent [] weak silent 0 
+## soupsieve fixes 2 {}
+soupsieve CVE-2026-85999 variants_unusable 507 k 3 {} EC None silent [] weak silent 0 

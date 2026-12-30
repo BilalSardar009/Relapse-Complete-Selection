@@ -1,0 +1,1421 @@
+{
+"fix": "requests_a58d7f2ffb",
+"selection_inputs": 150,
+"held_out_inputs": 7,
+"one_pool_split": false,
+"inputs": [
+{
+"function": "requests.adapters.HTTPAdapter.send",
+"arguments": "(<requests.adapters.HTTPAdapter object>, <PreparedRequest [POST]>) {'stream': True, 'verify': True, 'cert': None, 'proxies': {'(typing.Dict[str, typing.Any], typing.Dict[str, typing.Any])': '<'}}",
+"length": 195,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "requests.adapters.HTTPAdapter.send",
+"arguments": "(<requests.adapters.HTTPAdapter object>, <PreparedRequest [GET]>) {'timeout': None, 'proxies': OrderedDict({'https://invalid.badssl.com': '$'}), 'stream': True, 'verify': '/root/.ccr/ca-bundle.crt', 'cert': None}",
+"length": 212,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "requests.adapters.HTTPAdapter.send",
+"arguments": "(<requests.adapters.HTTPAdapter object>, <PreparedRequest [POST]>) {'stream': False, 'verify': True, 'cert': 0, 'proxies': {'(typing.Dict[str, typing.Any], typing.Dict[str, typing.Any])': '<'}}",
+"length": 193,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "requests.adapters.HTTPAdapter.send",
+"arguments": "(<requests.adapters.HTTPAdapter object>, <PreparedRequest [GET]>) {'timeout': None, 'proxies': OrderedDict(), 'stream': False, 'verify': '/root/.ccr/ca-bundle.crt', 'cert': None}",
+"length": 178,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "requests.adapters.HTTPAdapter.send",
+"arguments": "(<requests.adapters.HTTPAdapter object>, <PreparedRequest [GET]>) {'timeout': None, 'proxies': OrderedDict({'\\u202e': ';'}), 'stream': False, 'verify': '/root/.ccr/ca-bundle.crt', 'cert': None}",
+"length": 193,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "requests.adapters.HTTPAdapter.send",
+"arguments": "(<requests.adapters.HTTPAdapter object>, <PreparedRequest [POST]>) {'stream': False, 'verify': False, 'cert': None, 'proxies': {'(typing.Dict[str, typing.Any], typing.Dict[str, typing.Any])': '<'}}",
+"length": 197,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "requests.adapters.HTTPAdapter.send",
+"arguments": "(<requests.adapters.HTTPAdapter object>, <PreparedRequest [GET]>) {'timeout': None, 'proxies': OrderedDict(), 'stream': False, 'verify': '/root/.ccr/ca-bundle.crt', 'cert': None}",
+"length": 178,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "requests.adapters.HTTPAdapter.send",
+"arguments": "(<requests.adapters.HTTPAdapter object>, <PreparedRequest [GET]>) {'timeout': None, 'proxies': OrderedDict(), 'stream': False, 'verify': '/root/.ccr/ca-bundle.crt', 'cert': None}",
+"length": 178,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "requests.adapters.HTTPAdapter.send",
+"arguments": "(<requests.adapters.HTTPAdapter object>, <PreparedRequest [GET]>) {'timeout': None, 'proxies': OrderedDict({'\"': '../'}), 'stream': False, 'verify': '/root/.ccr/ca-bundle.crt', 'cert': None}",
+"length": 190,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "requests.adapters.HTTPAdapter.send",
+"arguments": "(<requests.adapters.HTTPAdapter object>, <PreparedRequest [POST]>) {'stream': False, 'verify': False, 'cert': None, 'proxies': {'(typing.Dict[str, typing.Any], typing.Dict[str, typing.Any])': ''}}",
+"length": 196,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "requests.adapters.HTTPAdapter.send",
+"arguments": "(<requests.adapters.HTTPAdapter object>, <PreparedRequest [POST]>) {'stream': False, 'verify': True, 'cert': None, 'proxies': {'(typing.Dict[str, typing.Any], typing.Dict[str, typing.Any])': '<'}}",
+"length": 196,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "requests.adapters.HTTPAdapter.send",
+"arguments": "(<requests.adapters.HTTPAdapter object>, <PreparedRequest [GET]>) {'timeout': None, 'proxies': OrderedDict({'../': '%2e%2e/'}), 'stream': False, 'verify': '/root/.ccr/ca-bundle.crt', 'cert': None}",
+"length": 196,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "requests.adapters.HTTPAdapter.send",
+"arguments": "(<requests.adapters.HTTPAdapter object>, <PreparedRequest [GET]>) {'timeout': None, 'proxies': OrderedDict({'>': '127.0.0.1'}), 'stream': True, 'verify': '/root/.ccr/-bundle.crt', 'cert': None}",
+"length": 193,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "requests.adapters.HTTPAdapter.send",
+"arguments": "(<requests.adapters.HTTPAdapter object>, <PreparedRequest [GET]>) {'timeout': None, 'proxies': OrderedDict(), 'stream': True, 'verify': '/root/.ccr/ca-bundle.crt', 'cert': None}",
+"length": 177,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "requests.adapters.HTTPAdapter.send",
+"arguments": "(<requests.adapters.HTTPAdapter object>, <PreparedRequest [GET]>) {'timeout': None, 'proxies': OrderedDict({'\\x00': '//'}), 'stream': False, 'verify': '/root/.ccr/ca-bundle.crt', 'cert': None}",
+"length": 192,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "requests.adapters.HTTPAdapter.send",
+"arguments": "(<requests.adapters.HTTPAdapter object>, <PreparedRequest [GET]>) {'timeout': None, 'proxies': OrderedDict(), 'stream': False, 'verify': 'schemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemeschemescheme', 'cert': None}",
+"length": 1954,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "requests.adapters.HTTPAdapter.send",
+"arguments": "(<requests.adapters.HTTPAdapter object>, <PreparedRequest [POST]>) {'stream': False, 'verify': True, 'cert': None, 'proxies': {'(typing.Dict[str, typing.Any], typing.Dict[str, typing.Any])': '<'}}",
+"length": 196,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "requests.adapters.HTTPAdapter.send",
+"arguments": "(<requests.adapters.HTTPAdapter object>, <PreparedRequest [GET]>) {'timeout': None, 'proxies': OrderedDict({'.': ')'}), 'stream': True, 'verify': '/root/.ccr/ca-bundle.crt', 'cert': None}",
+"length": 187,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "requests.adapters.HTTPAdapter.send",
+"arguments": "(<requests.adapters.HTTPAdapter object>, <PreparedRequest [POST]>) {'stream': False, 'verify': True, 'cert': None, 'proxies': {'(typing.Dict[str, typing.Any], typing.Dict[str, typing.Any])': '<'}}",
+"length": 196,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "requests.adapters.HTTPAdapter.send",
+"arguments": "(<requests.adapters.HTTPAdapter object>, <PreparedRequest [GET]>) {'timeout': None, 'proxies': OrderedDict(), 'stream': False, 'verify': '/root/.ccr/ca-bundle.crt', 'cert': None}",
+"length": 178,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "requests.adapters.HTTPAdapter.send",
+"arguments": "(<requests.adapters.HTTPAdapter object>, <PreparedRequest [GET]>) {'timeout': None, 'proxies': OrderedDict(), 'stream': False, 'verify': '/root/.ccr/ca-bundle.crt', 'cert': []}",
+"length": 176,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "requests.adapters.HTTPAdapter.send",
+"arguments": "(<requests.adapters.HTTPAdapter object>, <PreparedRequest [GET]>) {'timeout': None, 'proxies': OrderedDict({':': '-'}), 'stream': False, 'verify': '/root/.ccr/ca-bundle.crt', 'cert': None}",
+"length": 188,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "requests.adapters.HTTPAdapter.send",
+"arguments": "(<requests.adapters.HTTPAdapter object>, <PreparedRequest [GET]>) {'timeout': None, 'proxies': OrderedDict({'(typing.Dict[str, typing.Any], typing.Dict[str, typing.Any])': ';'}), 'stream': False, 'verify': '/root/.ccr/ca-bundle.crt', 'cert': None}",
+"length": 247,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "requests.adapters.HTTPAdapter.send",
+"arguments": "(<requests.adapters.HTTPAdapter object>, <PreparedRequest [GET]>) {'timeout': None, 'proxies': OrderedDict(), 'stream': True, 'verify': '%2e%2e/', 'cert': None}",
+"length": 160,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "requests.adapters.HTTPAdapter.send",
+"arguments": "(<requests.adapters.HTTPAdapter object>, <PreparedRequest [GET]>) {'timeout': None, 'proxies': OrderedDict(), 'stream': True, 'verify': '/root/.ccr/ca-bundle.crt', 'cert': None}",
+"length": 177,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "requests.adapters.HTTPAdapter.send",
+"arguments": "(<requests.adapters.HTTPAdapter object>, <PreparedRequest [GET]>) {'timeout': None, 'proxies': OrderedDict(), 'stream': False, 'verify': '/root/.ccr/ca-bundle.crt', 'cert': None}",
+"length": 178,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "requests.adapters.HTTPAdapter.send",
+"arguments": "(<requests.adapters.HTTPAdapter object>, <PreparedRequest [GET]>) {'timeout': None, 'proxies': OrderedDict({'port': '['}), 'stream': False, 'verify': '/root/.ccr/ca-bundle.crt', 'cert': None}",
+"length": 191,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "requests.adapters.HTTPAdapter.send",
+"arguments": "(<requests.adapters.HTTPAdapter object>, <PreparedRequest [POST]>) {'stream': False, 'verify': False, 'cert': None, 'proxies': {'(typing.Dict[str, typing.Any], typing.Dict[str, typing.Any])': '<'}}",
+"length": 197,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "requests.adapters.HTTPAdapter.send",
+"arguments": "(<requests.adapters.HTTPAdapter object>, <PreparedRequest [POST]>) {'stream': False, 'verify': True, 'cert': None, 'proxies': {'(typing.Dict[str, typing.Any], typing.Dict[str, typing.Any])': '<'}}",
+"length": 196,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "requests.adapters.HTTPAdapter.send",
+"arguments": "(<requests.adapters.HTTPAdapter object>, <PreparedRequest [GET]>) {'timeout': None, 'proxies': OrderedDict(), 'stream': True, 'verify': '/root/.ccr/ca-bundle.crthttps://invalid.badssl.com', 'cert': 0}",
+"length": 200,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "requests.adapters.HTTPAdapter.send",
+"arguments": "(<requests.adapters.HTTPAdapter object>, <PreparedRequest [GET]>) {'timeout': None, 'proxies': OrderedDict(), 'stream': True, 'verify': '/root/.ccr/ca-bundle.crt', 'cert': {}}",
+"length": 175,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "requests.adapters.HTTPAdapter.send",
+"arguments": "(<requests.adapters.HTTPAdapter object>, <PreparedRequest [GET]>) {'timeout': None, 'proxies': OrderedDict(), 'stream': False, 'verify': '/root/.ccr/ca-bundle.crt', 'cert': None}",
+"length": 178,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "requests.adapters.HTTPAdapter.send",
+"arguments": "(<requests.adapters.HTTPAdapter object>, <PreparedRequest [GET]>) {'timeout': None, 'proxies': OrderedDict(), 'stream': False, 'verify': '/root/.ccr/ca-bundle.crtfile:///etc/passwd\\n', 'cert': {}}",
+"length": 196,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "requests.adapters.HTTPAdapter.send",
+"arguments": "(<requests.adapters.HTTPAdapter object>, <PreparedRequest [GET]>) {'timeout': None, 'proxies': OrderedDict(), 'stream': False, 'verify': '/root/.ccr/ca-bundle.crt', 'cert': None}",
+"length": 178,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "requests.adapters.HTTPAdapter.send",
+"arguments": "(<requests.adapters.HTTPAdapter object>, <PreparedRequest [GET]>) {'timeout': None, 'proxies': OrderedDict({'#': '(typing.Dict[str, typing.Any], typing.Dict[str, typing.Any])'}), 'stream': False, 'verify': '/root/.ccr/ca-bundle.crt', 'cert': None}",
+"length": 247,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "requests.adapters.HTTPAdapter.send",
+"arguments": "(<requests.adapters.HTTPAdapter object>, <PreparedRequest [GET]>) {'timeout': None, 'proxies': OrderedDict({'\\x00': '('}), 'stream': False, 'verify': '/root/.ccr/ca-bundle.crt', 'cert': None}",
+"length": 191,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "requests.adapters.HTTPAdapter.send",
+"arguments": "(<requests.adapters.HTTPAdapter object>, <PreparedRequest [GET]>) {'timeout': None, 'proxies': OrderedDict(), 'stream': False, 'verify': '/root/.ccr/ca-bundle.crt', 'cert': b''}",
+"length": 177,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "requests.adapters.HTTPAdapter.send",
+"arguments": "(<requests.adapters.HTTPAdapter object>, <PreparedRequest [GET]>) {'timeout': None, 'proxies': OrderedDict(), 'stream': True, 'verify': 'scheme', 'cert': None}",
+"length": 159,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "requests.adapters.HTTPAdapter.send",
+"arguments": "(<requests.adapters.HTTPAdapter object>, <PreparedRequest [POST]>) {'stream': True, 'verify': True, 'cert': 0, 'proxies': {'(typing.Dict[str, typing.Any], typing.Dict[str, typing.Any])': '<'}}",
+"length": 192,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "requests.adapters.HTTPAdapter.send",
+"arguments": "(<requests.adapters.HTTPAdapter object>, <PreparedRequest [GET]>) {'timeout': None, 'proxies': OrderedDict({'\\t': '__globals__'}), 'stream': False, 'verify': '/root/.ccr/ca-bundle.crt', 'cert': None}",
+"length": 199,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "requests.adapters.HTTPAdapter.send",
+"arguments": "(<requests.adapters.HTTPAdapter object>, <PreparedRequest [GET]>) {'timeout': None, 'proxies': OrderedDict(), 'stream': False, 'verify': '/root/root/.ccr/ca-bundle.crt/.ccr/ca-bundle.crt', 'cert': None}",
+"length": 202,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "requests.adapters.HTTPAdapter.send",
+"arguments": "(<requests.adapters.HTTPAdapter object>, <PreparedRequest [GET]>) {'timeout': None, 'proxies': OrderedDict(), 'stream': False, 'verify': '/root/.ccr/ca-bundle.crt', 'cert': None}",
+"length": 178,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "requests.adapters.HTTPAdapter.send",
+"arguments": "(<requests.adapters.HTTPAdapter object>, <PreparedRequest [GET]>) {'timeout': None, 'proxies': OrderedDict(), 'stream': False, 'verify': '/root/.ccr/ca-bundle.crt', 'cert': []}",
+"length": 176,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "requests.adapters.HTTPAdapter.send",
+"arguments": "(<requests.adapters.HTTPAdapter object>, <PreparedRequest [GET]>) {'timeout': None, 'proxies': OrderedDict(), 'stream': False, 'verify': '/root/.ccr/ca-bundle.crt', 'cert': None}",
+"length": 178,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "requests.adapters.HTTPAdapter.send",
+"arguments": "(<requests.adapters.HTTPAdapter object>, <PreparedRequest [POST]>) {'stream': False, 'verify': True, 'cert': None, 'proxies': {'(typing.Dict[str, typing.Any], typing.Dict[str, typing.Any])': '<'}}",
+"length": 196,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "requests.adapters.HTTPAdapter.send",
+"arguments": "(<requests.adapters.HTTPAdapter object>, <PreparedRequest [GET]>) {'timeout': None, 'proxies': OrderedDict(), 'stream': True, 'verify': '/root/.ccr/ca-bundle.crt', 'cert': None}",
+"length": 177,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "requests.adapters.HTTPAdapter.send",
+"arguments": "(<requests.adapters.HTTPAdapter object>, <PreparedRequest [GET]>) {'timeout': None, 'proxies': OrderedDict(), 'stream': False, 'verify': '/root/.ccr/ca-bundle.crt', 'cert': {}}",
+"length": 176,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "requests.adapters.HTTPAdapter.send",
+"arguments": "(<requests.adapters.HTTPAdapter object>, <PreparedRequest [GET]>) {'timeout': None, 'proxies': OrderedDict(), 'stream': True, 'verify': '/root/.ccr/ca-bundle.crt', 'cert': None}",
+"length": 177,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "requests.adapters.HTTPAdapter.send",
+"arguments": "(<requests.adapters.HTTPAdapter object>, <PreparedRequest [POST]>) {'stream': False, 'verify': True, 'cert': None, 'proxies': {'(typing.Dict[str, typing.Any], typing.Dict[str, typing.Any])': 'bool | str | None{{'}}",
+"length": 214,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "requests.adapters.HTTPAdapter.send",
+"arguments": "(<requests.adapters.HTTPAdapter object>, <PreparedRequest [GET]>) {'timeout': None, 'proxies': OrderedDict(), 'stream': False, 'verify': '/root/.ccr/ca-bundle.crt', 'cert': None}",
+"length": 178,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "requests.adapters.HTTPAdapter.send",
+"arguments": "(<requests.adapters.HTTPAdapter object>, <PreparedRequest [GET]>) {'timeout': None, 'proxies': OrderedDict(), 'stream': False, 'verify': '/root/.ccr/ca-bundle.crt', 'cert': None}",
+"length": 178,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "requests.adapters.HTTPAdapter.send",
+"arguments": "(<requests.adapters.HTTPAdapter object>, <PreparedRequest [GET]>) {'timeout': None, 'proxies': OrderedDict({':': 'scheme'}), 'stream': False, 'verify': '/root/.ccr/ca-bundle.crt', 'cert': None}",
+"length": 193,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "requests.adapters.HTTPAdapter.send",
+"arguments": "(<requests.adapters.HTTPAdapter object>, <PreparedRequest [GET]>) {'timeout': None, 'proxies': OrderedDict(), 'stream': True, 'verify': '/root/.ccr/ca-bundle.crt', 'cert': []}",
+"length": 175,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "requests.adapters.HTTPAdapter.send",
+"arguments": "(<requests.adapters.HTTPAdapter object>, <PreparedRequest [GET]>) {'timeout': None, 'proxies': OrderedDict(), 'stream': False, 'verify': '/root/.ccr/ca-bundle.crt', 'cert': None}",
+"length": 178,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "requests.adapters.HTTPAdapter.send",
+"arguments": "(<requests.adapters.HTTPAdapter object>, <PreparedRequest [GET]>) {'timeout': None, 'proxies': OrderedDict(), 'stream': True, 'verify': '/root/.ccr/ca-bundle.crtport', 'cert': None}",
+"length": 181,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "requests.adapters.HTTPAdapter.send",
+"arguments": "(<requests.adapters.HTTPAdapter object>, <PreparedRequest [GET]>) {'timeout': None, 'proxies': OrderedDict(), 'stream': False, 'verify': '/root/.ccr/ca-bu[ndle.crt', 'cert': None}",
+"length": 179,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "requests.adapters.HTTPAdapter.send",
+"arguments": "(<requests.adapters.HTTPAdapter object>, <PreparedRequest [GET]>) {'timeout': None, 'proxies': OrderedDict({'cert_reqs': '.'}), 'stream': False, 'verify': '/root/.ccr/ca-bundle.crt', 'cert': None}",
+"length": 196,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "requests.adapters.HTTPAdapter.send",
+"arguments": "(<requests.adapters.HTTPAdapter object>, <PreparedRequest [GET]>) {'timeout': None, 'proxies': OrderedDict({'host': 'port'}), 'stream': True, 'verify': '/root/.ccr/ca-bundle.crt', 'cert': None}",
+"length": 193,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "requests.adapters.HTTPAdapter.send",
+"arguments": "(<requests.adapters.HTTPAdapter object>, <PreparedRequest [GET]>) {'timeout': None, 'proxies': OrderedDict(), 'stream': True, 'verify': '/root/.ccr/ca-bundle.crt', 'cert': None}",
+"length": 177,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "requests.adapters.HTTPAdapter.send",
+"arguments": "(<requests.adapters.HTTPAdapter object>, <PreparedRequest [GET]>) {'timeout': None, 'proxies': OrderedDict(), 'stream': False, 'verify': '/root/.ccr/ca-bundle.crt', 'cert': None}",
+"length": 178,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "requests.adapters.HTTPAdapter.send",
+"arguments": "(<requests.adapters.HTTPAdapter object>, <PreparedRequest [POST]>) {'stream': False, 'verify': False, 'cert': None, 'proxies': {'(typing.Dict[str, typing.Any], typing.Dict[str, typing.Any])': '<'}}",
+"length": 197,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "requests.adapters.HTTPAdapter.send",
+"arguments": "(<requests.adapters.HTTPAdapter object>, <PreparedRequest [POST]>) {'stream': False, 'verify': True, 'cert': None, 'proxies': {'(typing.Dict[str, typing.Any], typing.Dict[str, typing.Any])': '<__globals__'}}",
+"length": 207,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "requests.adapters.HTTPAdapter.send",
+"arguments": "(<requests.adapters.HTTPAdapter object>, <PreparedRequest [GET]>) {'timeout': None, 'proxies': OrderedDict(), 'stream': False, 'verify': 'scheme', 'cert': None}",
+"length": 160,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "requests.adapters.HTTPAdapter.send",
+"arguments": "(<requests.adapters.HTTPAdapter object>, <PreparedRequest [GET]>) {'timeout': None, 'proxies': OrderedDict(), 'stream': False, 'verify': '/root/.ccr/ca-bundle.crt', 'cert': None}",
+"length": 178,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "requests.adapters.HTTPAdapter.send",
+"arguments": "(<requests.adapters.HTTPAdapter object>, <PreparedRequest [POST]>) {'stream': False, 'verify': False, 'cert': None, 'proxies': {'(typing.Dict[str, typing.Any], typing.Dict[str, typing.Any])': '<'}}",
+"length": 197,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "requests.adapters.HTTPAdapter.send",
+"arguments": "(<requests.adapters.HTTPAdapter object>, <PreparedRequest [POST]>) {'stream': False, 'verify': True, 'cert': None, 'proxies': {'(typing.Dict[str, typing.Any], typing.Dict[str, typing.Any])': '<'}}",
+"length": 196,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "requests.adapters.HTTPAdapter.send",
+"arguments": "(<requests.adapters.HTTPAdapter object>, <PreparedRequest [GET]>) {'timeout': None, 'proxies': OrderedDict(), 'stream': False, 'verify': '/root/.ccr/ca-bundle.crt', 'cert': None}",
+"length": 178,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "requests.adapters.HTTPAdapter.send",
+"arguments": "(<requests.adapters.HTTPAdapter object>, <PreparedRequest [GET]>) {'timeout': None, 'proxies': OrderedDict({'127.0.0.1': 'bool | str | None'}), 'stream': True, 'verify': '/root/.ccr/ca-bundle.crt', 'cert': {}}",
+"length": 209,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "requests.adapters.HTTPAdapter.send",
+"arguments": "(<requests.adapters.HTTPAdapter object>, <PreparedRequest [GET]>) {'timeout': None, 'proxies': OrderedDict({'\\r\\n': 'host'}), 'stream': False, 'verify': '/root/.ccr/ca-bundle.crt', 'cert': None}",
+"length": 194,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "requests.adapters.HTTPAdapter.send",
+"arguments": "(<requests.adapters.HTTPAdapter object>, <PreparedRequest [GET]>) {'timeout': None, 'proxies': OrderedDict({'(typing.Dict[str, typing.Any], typing.Dict[str, typing.Any])': 'scheme'}), 'stream': False, 'verify': 'ca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certsca_certs', 'cert': None}",
+"length": 2628,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "requests.adapters.HTTPAdapter.send",
+"arguments": "(<requests.adapters.HTTPAdapter object>, <PreparedRequest [GET]>) {'timeout': None, 'proxies': OrderedDict(), 'stream': False, 'verify': '/root/.ccr/ca-bundle.crt', 'cert': None}",
+"length": 178,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "requests.adapters.HTTPAdapter.send",
+"arguments": "(<requests.adapters.HTTPAdapter object>, <PreparedRequest [GET]>) {'timeout': None, 'proxies': OrderedDict(), 'stream': False, 'verify': '/root/.ccr/ca-bundle.crt', 'cert': None}",
+"length": 178,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "requests.adapters.HTTPAdapter.send",
+"arguments": "(<requests.adapters.HTTPAdapter object>, <PreparedRequest [GET]>) {'timeout': None, 'proxies': OrderedDict(), 'stream': False, 'verify': 'bool | str | None', 'cert': None}",
+"length": 171,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "requests.adapters.HTTPAdapter.send",
+"arguments": "(<requests.adapters.HTTPAdapter object>, <PreparedRequest [GET]>) {'timeout': None, 'proxies': OrderedDict({'(': '('}), 'stream': False, 'verify': '/root/.ccr/ca-bundle.crt', 'cert': None}",
+"length": 188,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "requests.adapters.HTTPAdapter.send",
+"arguments": "(<requests.adapters.HTTPAdapter object>, <PreparedRequest [GET]>) {'timeout': None, 'proxies': OrderedDict(), 'stream': False, 'verify': '/root/.ccr/ca-bundle.cle.crt', 'cert': None}",
+"length": 182,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "requests.adapters.HTTPAdapter.send",
+"arguments": "(<requests.adapters.HTTPAdapter object>, <PreparedRequest [GET]>) {'timeout': None, 'proxies': OrderedDict({'PreparedRequest': '`', 'ca_certs': 'host'}), 'stream': False, 'verify': '/ROOT/.CCR/CA-BUNDLE.CRT', 'cert': None}",
+"length": 222,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "requests.adapters.HTTPAdapter.send",
+"arguments": "(<requests.adapters.HTTPAdapter object>, <PreparedRequest [GET]>) {'timeout': None, 'proxies': OrderedDict({\"'\": '__globals__'}), 'stream': False, 'verify': '/root/.ccr/ca-bundle.crt', 'cert': None}",
+"length": 198,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "requests.adapters.HTTPAdapter.send",
+"arguments": "(<requests.adapters.HTTPAdapter object>, <PreparedRequest [GET]>) {'timeout': None, 'proxies': OrderedDict(), 'stream': False, 'verify': '\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t",
+"length": 8154,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "requests.adapters.HTTPAdapter.send",
+"arguments": "(<requests.adapters.HTTPAdapter object>, <PreparedRequest [GET]>) {'timeout': None, 'proxies': OrderedDict({'\\r\\n': '>'}), 'stream': False, 'verify': '/root/.ccr/ca-bundle.crt', 'cert': None}",
+"length": 191,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "requests.adapters.HTTPAdapter.send",
+"arguments": "(<requests.adapters.HTTPAdapter object>, <PreparedRequest [GET]>) {'timeout': None, 'proxies': OrderedDict(), 'stream': False, 'verify': '/root/.ccr/ca-bundle.crt', 'cert': None}",
+"length": 178,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "requests.adapters.HTTPAdapter.send",
+"arguments": "(<requests.adapters.HTTPAdapter object>, <PreparedRequest [GET]>) {'timeout': None, 'proxies': OrderedDict(), 'stream': False, 'verify': '/root/.ccr/ca-bundle.crt', 'cert': None}",
+"length": 178,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "requests.adapters.HTTPAdapter.send",
+"arguments": "(<requests.adapters.HTTPAdapter object>, <PreparedRequest [GET]>) {'timeout': None, 'proxies': OrderedDict({'//': 'https://invalid.badssl.com'}), 'stream': False, 'verify': '/root/.ccr/ca-bundle.crt', 'cert': None}",
+"length": 214,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "requests.adapters.HTTPAdapter.send",
+"arguments": "(<requests.adapters.HTTPAdapter object>, <PreparedRequest [GET]>) {'timeout': None, 'proxies': OrderedDict(), 'stream': False, 'verify': '/root/.ccr/ca-bundle.crt../', 'cert': None}",
+"length": 181,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "requests.adapters.HTTPAdapter.send",
+"arguments": "(<requests.adapters.HTTPAdapter object>, <PreparedRequest [POST]>) {'stream': True, 'verify': True, 'cert': None, 'proxies': {'(typing.Dict[str, typing.Any], typing.Dict[str, typing.Any])': '<', '?': 'ca_certs'}}",
+"length": 212,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "requests.adapters.HTTPAdapter.send",
+"arguments": "(<requests.adapters.HTTPAdapter object>, <PreparedRequest [POST]>) {'stream': False, 'verify': True, 'cert': [], 'proxies': {'(typing.Dict[str, typing.Any], typing.Dict[str, typing.Any])': '<'}}",
+"length": 194,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "requests.adapters.HTTPAdapter.send",
+"arguments": "(<requests.adapters.HTTPAdapter object>, <PreparedRequest [GETTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT]>) {'timeout': None, 'proxies': OrderedDict(), 'stream': False, 'verify': '/root/.ccr/ca-bundlundle.crt', 'cert': None}",
+"length": 603,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "requests.adapters.HTTPAdapter.send",
+"arguments": "(<requests.adapters.HTTPAdapter object>, <PreparedRequest [GET]>) {'timeout': None, 'proxies': OrderedDict(), 'stream': False, 'verify': '/root/.ccr/ca-bundledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledledle.crt', 'cert': None}",
+"length": 1075,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "requests.adapters.HTTPAdapter.send",
+"arguments": "(<requests.adapters.HTTPAdapter object>, <PreparedRequest [GET]>) {'timeout': None, 'proxies': OrderedDict(), 'stream': False, 'verify': '/root/.ccr/ca-bundle.crt', 'cert': None}",
+"length": 178,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "requests.adapters.HTTPAdapter.send",
+"arguments": "(<requests.adapters.HTTPAdapter object>, <PreparedRequest [GET]>) {'timeout': None, 'proxies': OrderedDict({'A': '?port'}), 'stream': False, 'verify': '/root/.ccr/ca-bundle.crt', 'cert': None}",
+"length": 192,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "requests.adapters.HTTPAdapter.send",
+"arguments": "(<requests.adapters.HTTPAdapter object>, <PreparedRequest [POST]>) {'stream': False, 'verify': True, 'cert': None, 'proxies': {'(typing.Dict[str, typing.Any], typing.Dict[str, typing.Any])': '<'}}",
+"length": 196,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "requests.adapters.HTTPAdapter.send",
+"arguments": "(<requests.adapters.HTTPAdapter object>, <PreparedRequest [GET]>) {'timeout': None, 'proxies': OrderedDict(), 'stream': False, 'verify': '/root/.ccr/ca-bundle.crt', 'cert': 0}",
+"length": 175,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "requests.adapters.HTTPAdapter.send",
+"arguments": "(<requests.adapters.HTTPAdapter object>, <PreparedRequest [GET]>) {'timeout': None, 'proxies': OrderedDict({'>': '{{'}), 'stream': True, 'verify': '/root/.ccr/ca-bundle.crt', 'cert': None}",
+"length": 188,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "requests.adapters.HTTPAdapter.send",
+"arguments": "(<requests.adapters.HTTPAdapter object>, <PreparedRequest [GET]>) {'timeout': None, 'proxies': OrderedDict(), 'stream': False, 'verify': '/root/.ccr/ca-bundle.crt', 'cert': None}",
+"length": 178,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "requests.adapters.HTTPAdapter.send",
+"arguments": "(<requests.adapters.HTTPAdapter object>, <PreparedRequest [GET]>) {'timeout': None, 'proxies': OrderedDict(), 'stream': False, 'verify': '/root/.ccr/ca-bundle.crt', 'cert': None}",
+"length": 178,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "requests.adapters.HTTPAdapter.send",
+"arguments": "(<requests.adapters.HTTPAdapter object>, <PreparedRequest [GET]>) {'timeout': None, 'proxies': OrderedDict(), 'stream': False, 'verify': '/ROOT/.CCR/CA-BUNDLE.CRT', 'cert': None}",
+"length": 178,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "requests.adapters.HTTPAdapter.send",
+"arguments": "(<requests.adapters.HTTPAdapter object>, <PreparedRequest [GET]>) {'timeout': None, 'proxies': OrderedDict({'bool | str | None': 'cert_reqs'}), 'stream': False, 'verify': '/root/.ccr/ca-bundle.crt', 'cert': None}",
+"length": 212,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "requests.adapters.HTTPAdapter.send",
+"arguments": "(<requests.adapters.HTTPAdapter object>, <PreparedRequest [GET]>) {'timeout': None, 'proxies': OrderedDict(), 'stream': False, 'verify': '/root/.ccr/ca-bundle.crt', 'cert': None}",
+"length": 178,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "requests.adapters.HTTPAdapter.send",
+"arguments": "(<requests.adapters.HTTPAdapter object>, <PreparedRequest [GET]>) {'timeout': None, 'proxies': OrderedDict(), 'stream': False, 'verify': '/root/.ccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccr/ca-bundle.crt', 'cert': 0}",
+"length": 473,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "requests.adapters.HTTPAdapter.send",
+"arguments": "(<requests.adapters.HTTPAdapter object>, <PreparedRequest [GET]>) {'timeout': None, 'proxies': OrderedDict(), 'stream': False, 'verify': '/root/.ccr/ca-bundle.crt', 'cert': None}",
+"length": 178,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "requests.adapters.HTTPAdapter.send",
+"arguments": "(<requests.adapters.HTTPAdapter object>, <PreparedRequest [GET]>) {'timeout': None, 'proxies': OrderedDict({'`': '['}), 'stream': False, 'verify': '/root/.ccr/ca-bundle.crt', 'cert': None}",
+"length": 188,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "requests.adapters.HTTPAdapter.send",
+"arguments": "(<requests.adapters.HTTPAdapter object>, <PreparedRequest [GET]>) {'timeout': None, 'proxies': OrderedDict(), 'stream': False, 'verify': '/root/.ccr/ca-bundle.crt', 'cert': None}",
+"length": 178,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "requests.adapters.HTTPAdapter.send",
+"arguments": "(<requests.adapters.HTTPAdapter object>, <PreparedRequest [GET]>) {'timeout': None, 'proxies': OrderedDict({'bool | str | None': '>'}), 'stream': False, 'verify': '/root/.ccr/ca-bundle.crt', 'cert': None}",
+"length": 204,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "requests.adapters.HTTPAdapter.send",
+"arguments": "(<requests.adapters.HTTPAdapter object>, <PreparedRequest [GET]>) {'timeout': None, 'proxies': OrderedDict({'127.0.0.1': '\\n', '[': 'scheme'}), 'stream': False, 'verify': '/root/.ccr/ca-bundle.crt', 'cert': None}",
+"length": 212,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "requests.adapters.HTTPAdapter.send",
+"arguments": "(<requests.adapters.HTTPAdapter object>, <PreparedRequest [GET]>) {'timeout': None, 'proxies': OrderedDict({'port': ' '}), 'stream': False, 'verify': '/root/.ccr/ca-bundle.crt', 'cert': None}",
+"length": 191,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "requests.adapters.HTTPAdapter.send",
+"arguments": "(<requests.adapters.HTTPAdapter object>, <PreparedRequest [GET]>) {'timeout': None, 'proxies': OrderedDict(), 'stream': False, 'verify': '/root/.ccr/ca-bundle.crt', 'cert': None}",
+"length": 178,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "requests.adapters.HTTPAdapter.send",
+"arguments": "(<requests.adapters.HTTPAdapter object>, <PreparedRequest [GET]>) {'timeout': None, 'proxies': OrderedDict(), 'stream': False, 'verify': 'cert_reqs', 'cert': None}",
+"length": 163,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "requests.adapters.HTTPAdapter.send",
+"arguments": "(<requests.adapters.HTTPAdapter object>, <PreparedRequest [GET]>) {'timeout': None, 'proxies': OrderedDict(), 'stream': False, 'verify': '/root/.ccr/ca-bundle.crt', 'cert': None}",
+"length": 178,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "requests.adapters.HTTPAdapter.send",
+"arguments": "(<requests.adapters.HTTPAdapter object>, <PreparedRequest [GET]>) {'timeout': None, 'proxies': OrderedDict(), 'stream': False, 'verify': '/root/.ccr/ca-bundle.crt', 'cert': []}",
+"length": 176,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "requests.adapters.HTTPAdapter.send",
+"arguments": "(<requests.adapters.HTTPAdapter object>, <PreparedRequest [POST]>) {'stream': False, 'verify': True, 'cert': None, 'proxies': {'(typing.Dict[str, typing.Any], typing.Dict[str, typing.Any])': '<'}}",
+"length": 196,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "requests.adapters.HTTPAdapter.send",
+"arguments": "(<requests.adapters.HTTPAdapter object>, <PreparedRequest [GET]>) {'timeout': None, 'proxies': OrderedDict(), 'stream': False, 'verify': '/ro\\\\/.ccr/ca-bundle.crt', 'cert': None}",
+"length": 178,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "requests.adapters.HTTPAdapter.send",
+"arguments": "(<requests.adapters.HTTPAdapter object>, <PreparedRequest [GET]>) {'timeout': None, 'proxies': OrderedDict(), 'stream': False, 'verify': '/root/.ccr/ca-bundle.crt', 'cert': None}",
+"length": 178,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "requests.adapters.HTTPAdapter.send",
+"arguments": "(<requests.adapters.HTTPAdapter object>, <PreparedRequest [POST]>) {'stream': False, 'verify': False, 'cert': None, 'proxies': {'(typing.Dict[str, typing.Any], typing.Dict[str, typing.Any])': '<'}}",
+"length": 197,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "requests.adapters.HTTPAdapter.send",
+"arguments": "(<requests.adapters.HTTPAdapter object>, <PreparedRequest [GET]>) {'timeout': None, 'proxies': OrderedDict({'\\t': 'PreparedRequest'}), 'stream': False, 'verify': '/root/./a-bundle.crtPreparedRequest', 'cert': None}",
+"length": 214,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "requests.adapters.HTTPAdapter.send",
+"arguments": "(<requests.adapters.HTTPAdapter object>, <PreparedRequest [GET]>) {'timeout': None, 'proxies': OrderedDict({'ca_certs': 'cert_reqs'}), 'stream': False, 'verify': '/root/.ccr/ca-bundle.crthost', 'cert': None}",
+"length": 207,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "requests.adapters.HTTPAdapter.send",
+"arguments": "(<requests.adapters.HTTPAdapter object>, <PreparedRequest [GET]>) {'timeout': None, 'proxies': OrderedDict({'ca_certs': '__class__'}), 'stream': False, 'verify': '/root/.ccr/ca-bundle.crt', 'cert': None}",
+"length": 203,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "requests.adapters.HTTPAdapter.send",
+"arguments": "(<requests.adapters.HTTPAdapter object>, <PreparedRequest [GET]>) {'timeout': None, 'proxies': OrderedDict(), 'stream': False, 'verify': '/root/.ccr/ca-bundle.crt', 'cert': None}",
+"length": 178,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "requests.adapters.HTTPAdapter.send",
+"arguments": "(<requests.adapters.HTTPAdapter object>, <PreparedRequest [GET]>) {'timeout': None, 'proxies': OrderedDict(), 'stream': False, 'verify': '', 'cert': None}",
+"length": 154,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "requests.adapters.HTTPAdapter.send",
+"arguments": "(<requests.adapters.HTTPAdapter object>, <PreparedRequest [GET]>) {'timeout': None, 'proxies': OrderedDict(), 'stream': False, 'verify': '/root/.ccr/ca-bundle.crt', 'cert': None}",
+"length": 178,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "requests.adapters.HTTPAdapter.send",
+"arguments": "(<requests.adapters.HTTPAdapter object>, <PreparedRequest [GET]>) {'timeout': None, 'proxies': OrderedDict(), 'stream': False, 'verify': '/root/.ccr/ca-bundle.crt', 'cert': None}",
+"length": 178,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "requests.adapters.HTTPAdapter.send",
+"arguments": "(<requests.adapters.HTTPAdapter object>, <PreparedRequest [POST]>) {'stream': False, 'verify': True, 'cert': None, 'proxies': {'(typing.Dict[str, typing.Any], typing.Dict[str, typing.Any])': '<'}}",
+"length": 196,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "requests.adapters.HTTPAdapter.send",
+"arguments": "(<requests.adapters.HTTPAdapter object>, <PreparedRequest [POST]>) {'stream': False, 'verify': True, 'cert': {}, 'proxies': {'(typing.Dict[str, typing.Any], typing.Dict[str, typing.Any])': '<'}}",
+"length": 194,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "requests.adapters.HTTPAdapter.send",
+"arguments": "(<requests.adapters.HTTPAdapter object>, <PreparedRequest [POST]>) {'stream': False, 'verify': True, 'cert': None, 'proxies': {'(typing.Dict[str, typing.Any], typing.Dict[str, typing.Any])': '<'}}",
+"length": 196,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "requests.adapters.HTTPAdapter.send",
+"arguments": "(<requests.adapters.HTTPAdapter object>, <PreparedRequest [GET]>) {'timeout': None, 'proxies': OrderedDict(), 'stream': False, 'verify': 'cert_reqs/root/.ccr/ca-bundle.crt', 'cert': None}",
+"length": 187,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "requests.adapters.HTTPAdapter.send",
+"arguments": "(<requests.adapters.HTTPAdapter object>, <PreparedRequest [POST]>) {'stream': False, 'verify': True, 'cert': None, 'proxies': {'(typing.Dict[str, typing.Any], typing.Dict[str, typing.Any])': '<'}}",
+"length": 196,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "requests.adapters.HTTPAdapter.send",
+"arguments": "(<requests.adapters.HTTPAdapter object>, <PreparedRequest [POST]>) {'stream': False, 'verify': False, 'cert': None, 'proxies': {'(typing.Dict[str, typing.Any], typing.Dict[str, typing.Any])': ']'}}",
+"length": 197,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "requests.adapters.HTTPAdapter.send",
+"arguments": "(<requests.adapters.HTTPAdapter object>, <PreparedRequest [GET]>) {'timeout': None, 'proxies': OrderedDict(), 'stream': False, 'verify': '/root/.ccr/ca-bundle.crt', 'cert': None}",
+"length": 178,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "requests.adapters.HTTPAdapter.send",
+"arguments": "(<requests.adapters.HTTPAdapter object>, <PreparedRequest [GET]>) {'timeout': None, 'proxies': OrderedDict(), 'stream': False, 'verify': '/root/.ccr/ca-bundle.crt', 'cert': None}",
+"length": 178,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "requests.adapters.HTTPAdapter.send",
+"arguments": "(<requests.adapters.HTTPAdapter object>, <PreparedRequest [GET]>) {'timeout': None, 'proxies': OrderedDict(), 'stream': False, 'verify': '/root/.ccr//root/.ccr/ca-bundle.crtca-bundle.crt', 'cert': None}",
+"length": 202,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "requests.adapters.HTTPAdapter.send",
+"arguments": "(<requests.adapters.HTTPAdapter object>, <PreparedRequest [GET]>) {'timeout': None, 'proxies': OrderedDict({'\\\\': 'scheme'}), 'stream': False, 'verify': '/root/.ccr/ca-bundle.crt', 'cert': None}",
+"length": 194,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "requests.adapters.HTTPAdapter.send",
+"arguments": "(<requests.adapters.HTTPAdapter object>, <PreparedRequest [GET]>) {'timeout': None, 'proxies': OrderedDict({' ': '='}), 'stream': False, 'verify': '/root/.ccr/ca-bundle.crt', 'cert': None}",
+"length": 188,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "requests.adapters.HTTPAdapter.send",
+"arguments": "(<requests.adapters.HTTPAdapter object>, <PreparedRequest [GET]>) {'timeout': None, 'proxies': OrderedDict({'\\x00': '>'}), 'stream': False, 'verify': '/root/.ccr/ca-bundle.crt', 'cert': 0}",
+"length": 188,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "requests.adapters.HTTPAdapter.send",
+"arguments": "(<requests.adapters.HTTPAdapter object>, <PreparedRequest [POST]>) {'stream': True, 'verify': True, 'cert': None, 'proxies': {' ': 'http://evil.com'}}",
+"length": 150,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "requests.adapters.HTTPAdapter.send",
+"arguments": "(<requests.adapters.HTTPAdapter object>, <PreparedRequest [POST]>) {'stream': False, 'verify': True, 'cert': None, 'proxies': {}}",
+"length": 129,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "requests.adapters.HTTPAdapter.send",
+"arguments": "(<requests.adapters.HTTPAdapter object>, <PreparedRequest [GET]>) {'timeout': None, 'proxies': OrderedDict(), 'stream': False, 'verify': '/root/.ccr/ca-bundle.crt', 'cert': None}",
+"length": 178,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "requests.adapters.HTTPAdapter.send",
+"arguments": "(<requests.adapters.HTTPAdapter object>, <PreparedRequest [POST]>) {'stream': False, 'verify': True, 'cert': None, 'proxies': {'(typing.Dict[str, typing.Any], typing.Dict[str, typing.Any])': '(typing.Dict[str, typing.Any], typing.Dict[str, typing.Any])<'}}",
+"length": 256,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "requests.adapters.HTTPAdapter.send",
+"arguments": "(<requests.adapters.HTTPAdapter object>, <PreparedRequest [GET]>) {'timeout': None, 'proxies': OrderedDict(), 'stream': False, 'verify': '/root/.ccr/ca-bundle.crt', 'cert': None}",
+"length": 178,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "requests.adapters.HTTPAdapter.send",
+"arguments": "(<requests.adapters.HTTPAdapter object>, <PreparedRequest [GET]>) {'timeout': None, 'proxies': OrderedDict(), 'stream': False, 'verify': '/root/.ccr/ca-bundle.crt', 'cert': None}",
+"length": 178,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "requests.adapters.HTTPAdapter.send",
+"arguments": "(<requests.adapters.HTTPAdapter object>, <PreparedRequest [GET]>) {'timeout': None, 'proxies': OrderedDict(), 'stream': False, 'verify': '/root/.ccr/ca-bundle.crt', 'cert': None}",
+"length": 178,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "requests.adapters.HTTPAdapter.send",
+"arguments": "(<requests.adapters.HTTPAdapter object>, <PreparedRequest [GET]>) {'timeout': None, 'proxies': OrderedDict({'bool | str | None': '\\n'}), 'stream': False, 'verify': '/root/.ccr/ca-bundle.crt', 'cert': None}",
+"length": 205,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "requests.adapters.HTTPAdapter.send",
+"arguments": "(<requests.adapters.HTTPAdapter object>, <PreparedRequest [GET]>) {'timeout': None, 'proxies': OrderedDict({'host': '#'}), 'stream': False, 'verify': '/root/.ccr/ca-bundle.crt', 'cert': []}",
+"length": 189,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "requests.adapters.HTTPAdapter.send",
+"arguments": "(<requests.adapters.HTTPAdapter object>, <PreparedRequest [GET]>) {'timeout': None, 'proxies': OrderedDict(), 'stream': False, 'verify': '/root/.ccr/ca-bundle.crt', 'cert': None}",
+"length": 178,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "requests.adapters.HTTPAdapter.send",
+"arguments": "(<requests.adapters.HTTPAdapter object>, <PreparedRequest [GET]>) {'timeout': None, 'proxies': OrderedDict(), 'stream': True, 'verify': '/root/.ccr/ca-bundle.crt', 'cert': None}",
+"length": 177,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "requests.adapters.HTTPAdapter.send",
+"arguments": "(<requests.adapters.HTTPAdapter object>, <PreparedRequest [GET]>) {'timeout': None, 'proxies': OrderedDict({'`': 'host'}), 'stream': False, 'verify': '/root/.ccr/ca-bundle.crt', 'cert': None}",
+"length": 191,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "requests.adapters.HTTPAdapter.send",
+"arguments": "(<requests.adapters.HTTPAdapter object>, <PreparedRequest [GET]>) {'timeout': None, 'proxies': OrderedDict(), 'stream': False, 'verify': '/root/.ccr/ca-bundle.crt', 'cert': None}",
+"length": 178,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "requests.adapters.HTTPAdapter.send",
+"arguments": "(<requests.adapters.HTTPAdapter object>, <PreparedRequest [GET]>) {'timeout': None, 'proxies': OrderedDict({'=': '\\u202e'}), 'stream': False, 'verify': '/root/.ccr/ca-bundle.crt', 'cert': None}",
+"length": 193,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "requests.adapters.HTTPAdapter.send",
+"arguments": "(<requests.adapters.HTTPAdapter object>, <PreparedRequest [POST]>) {'stream': False, 'verify': True, 'cert': None, 'proxies': {'(typing.Dict[str, typing.Any], typing.Dict[str, typing.Any])': '<'}}",
+"length": 196,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "requests.adapters.HTTPAdapter.send",
+"arguments": "(<requests.adapters.HTTPAdapter object>, <PreparedRequest [POST]>) {'stream': False, 'verify': True, 'cert': None, 'proxies': {'(typing.Dict[str, typing.Any], typing.Dict[str, typing.Any])': '<'}}",
+"length": 196,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "requests.adapters.HTTPAdapter.send",
+"arguments": "(<requests.adapters.HTTPAdapter object>, <PreparedRequest [GET]>) {'timeout': None, 'proxies': OrderedDict(), 'stream': False, 'verify': '/root/.ccr/ca-bundle.crt}', 'cert': None}",
+"length": 179,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "requests.adapters.HTTPAdapter.send",
+"arguments": "(<requests.adapters.HTTPAdapter object>, <PreparedRequest [GET]>) {'timeout': None, 'proxies': OrderedDict({'?': '..\\\\'}), 'stream': False, 'verify': '/root/.ccr/ca-bundle.crt', 'cert': None}",
+"length": 191,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "requests.adapters.HTTPAdapter.send",
+"arguments": "(<requests.adapters.HTTPAdapter object>, <PreparedRequest [GET]>) {'timeout': None, 'proxies': OrderedDict(), 'stream': False, 'verify': '/root/.ccr/ca-bundlschemePreparedRequestrt', 'cert': '/root/.ccr/ca-bundle.crt'}",
+"length": 218,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "requests.adapters.HTTPAdapter.send",
+"arguments": "(<requests.adapters.HTTPAdapter object>, <PreparedRequest [GET]>) {'timeout': Timeout(connect=0.1, read=0.1, total=None), 'proxies': OrderedDict(), 'stream': True, 'verify': '/root/.ccr/ca-bundle.crt', 'cert': None}",
+"length": 215,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "requests.adapters.HTTPAdapter.send",
+"arguments": "(<requests.adapters.HTTPAdapter object>, <PreparedRequest [GET]>) {'stream': False, 'timeout': None, 'verify': '/ROOT/.CCR/CA-BUNDLE.CRT', 'cert': None, 'proxies': OrderedDict()}",
+"length": 178,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "requests.adapters.HTTPAdapter.send",
+"arguments": "(<requests.adapters.HTTPAdapter object>, <PreparedRequest [GET]>) {'timeout': None, 'proxies': OrderedDict(), 'stream': False, 'verify': '/root/.ccr/ca-bundle.crt', 'cert': None}",
+"length": 178,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "requests.adapters.HTTPAdapter.send",
+"arguments": "(<requests.adapters.HTTPAdapter object>, <PreparedRequest [GET]>) {'timeout': None, 'proxies': OrderedDict(), 'stream': True, 'verify': '/home/claude/p2/work/env/requests/lib/python3.13/site-packages/pytest_httpbin/certs/client.pem', 'cert': None}",
+"length": 247,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "requests.adapters.HTTPAdapter.send",
+"arguments": "(<requests.adapters.HTTPAdapter object>, <PreparedRequest [GET]>) {'timeout': None, 'proxies': OrderedDict(), 'stream': False, 'verify': '/root/.ccr/ca-bundle.crt', 'cert': None}",
+"length": 178,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "requests.adapters.HTTPAdapter.send",
+"arguments": "(<requests.adapters.HTTPAdapter object>, <PreparedRequest [GET]>) {'stream': False, 'timeout': None, 'verify': True, 'cert': None, 'proxies': {}}",
+"length": 145,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "requests.adapters.HTTPAdapter.send",
+"arguments": "(<requests.adapters.HTTPAdapter object>, <PreparedRequest [GET]>) {'timeout': None, 'proxies': OrderedDict(), 'stream': True, 'verify': '/root/.ccr/ca-bundle.crt', 'cert': 0}",
+"length": 174,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+}
+]
+}

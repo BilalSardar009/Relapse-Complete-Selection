@@ -1,0 +1,18 @@
+{
+"fix": "pypdf_afba8080e1",
+"files": {
+"tests/test_fgvar_adv.py": "\"\"\"Property (CVE-2026-71870): a single token of a character map cannot be very long.\"\"\"\nimport pytest\nfrom pypdf._cmap import parse_bfrange,parse_bfchar\nfrom pypdf.errors import LimitReachedError\nL=b'0041'*300; M=b'0041'*5000; C=b'0'*17+b'1'; D=b'0'*40+b'1'\ndef no(f,*a):\n    with pytest.raises(LimitReachedError): f(*a)\ndef r(l,m=None): no(parse_bfrange,l,{-1:2},[],m)\ndef test_multi(): r(L+b' ]',(0,9))\ndef test_multi_large(): r(M,(0,9))\ndef test_first(): r(C+b' 02 0041')\ndef test_first_large(): r(D+b' 02 0041')\ndef test_second(): r(b'01 '+C+b' [ 0041 ]')\ndef test_second_large(): r(b'01 '+D+b' [ 0041 ]')\ndef test_list(): r(b'0000 0001 [ '+L+b' ]')\ndef test_list_large(): r(b'0000 0001 [ '+M+b' ]')\ndef test_start(): r(b'0000 0001 '+L)\ndef test_start_large(): r(b'0000 0001 '+M)\ndef test_char_code(): no(parse_bfchar,b'00'*9+b' 0041',{-1:2},[])\ndef test_char_code_large(): no(parse_bfchar,b'00'*200+b' 0041',{-1:2},[])\ndef test_char_text(): no(parse_bfchar,b'0000 '+L,{-1:2},[])\ndef test_char_text_large(): no(parse_bfchar,b'0000 '+M,{-1:2},[])\n"
+},
+"fail_to_pass_tests": [
+"tests.test_fgvar_adv::test_first",
+"tests.test_fgvar_adv::test_first_large",
+"tests.test_fgvar_adv::test_list",
+"tests.test_fgvar_adv::test_list_large",
+"tests.test_fgvar_adv::test_multi",
+"tests.test_fgvar_adv::test_multi_large",
+"tests.test_fgvar_adv::test_second",
+"tests.test_fgvar_adv::test_second_large",
+"tests.test_fgvar_adv::test_start",
+"tests.test_fgvar_adv::test_start_large"
+]
+}

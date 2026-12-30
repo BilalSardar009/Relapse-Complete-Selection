@@ -1,0 +1,10 @@
+werkzeug_cf275f42ac CVE-2023-23934 error FileNotFoundError(2, 'No such file or directory') 127 k None None adv None f2p None ways None | one None None | cov None None | RCS None None | pool None open(v+'/.ok','w').write('1')
+                                                                                                                                         ~~~~^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/claude/p10/w/werkzeug_cf275f42ac/env/werkzeug/.ok'
+
+zeep_83eb07bc6c CVE-2026-58501 no_loss 232 k 21 only interface failures adv 4 f2p 2 ways None | one None None | cov None None | RCS None None | pool None 
+werkzeug_3386395b24 CVE-2024-34069 no_loss 148 k 13 no changed test adv 14 f2p 7 ways None | one None None | cov None None | RCS None None | pool None 
+joserfc_63932f169d CVE-2025-65015 no_loss 73 k 8 no changed test adv 16 f2p 8 ways None | one None None | cov None None | RCS None None | pool None 
+oauthlib_c888359f3c CVE-2026-49264 no_loss 125 k 11 changed tests do not show the flaw adv 8 f2p 4 ways None | one None None | cov None None | RCS None None | pool None 
+scrapy_8ce01b3b76 CVE-2022-0577 no_loss 200 k 6 ok adv 12 f2p 26 ways None | one None None | cov None None | RCS None None | pool None 
+skops_29d61ea8a9 CVE-2025-54886 no_loss 631 k 13 only interface failures adv 4 f2p 2 ways None | one None None | cov None None | RCS None None | pool None 

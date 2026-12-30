@@ -1,0 +1,22 @@
+{
+"fix": "werkzeug_3386395b24",
+"files": {
+"tests/test_fgvar_adv.py": "\"\"\"Property (CVE-2024-34069): the debugger answers only requests for a trusted host name.\"\"\"\nimport pytest\nfrom werkzeug.debug import DebuggedApplication\nfrom werkzeug.test import Client\ndef bad(e,s): raise ValueError('x')\ndef app(**k): return DebuggedApplication(bad,evalex=True,console_path='/console',**k)\ndef get(a,q,host='evil.example'): return Client(a).get(q,base_url=f'http://{host}/')\ndef console(host):\n    r=get(app(pin_security=False),'/console',host); assert r.status_code==400 or 'SECRET' not in r.text\ndef test_console(): console('evil.example')\ndef test_console_port(): console('evil.example:5000')\ndef test_console_like(): console('localhost.evil.example')\ndef execute(host):\n    a=app(pin_security=False); get(a,'/console','localhost'); r=get(a,f'/?__debugger__=yes&cmd=1%2B41&frm=0&s={a.secret}',host); assert '42' not in r.text\ndef test_execute(): execute('evil.example')\ndef test_execute_port(): execute('evil.example:5000')\ndef test_execute_like(): execute('notlocalhost')\ndef pin(host,p):\n    a=app(); a.pin='123-456-789'; r=get(a,f'/?__debugger__=yes&cmd=pinauth&pin={p}&s={a.secret}',host); assert 'auth' not in r.text\ndef test_pin(): pin('evil.example','123-456-789')\ndef test_pin_wrong(monkeypatch): monkeypatch.setattr('time.sleep',lambda s:None); pin('evil.example','1')\ndef test_pin_like(): pin('127.0.0.1.evil.example','123-456-789')\ndef log(host,monkeypatch):\n    seen=[]; monkeypatch.setattr('werkzeug.debug._log',lambda *a,**k:seen.append(a)); a=app(); a.pin='123-456-789'; get(a,f'/?__debugger__=yes&cmd=printpin&s={a.secret}',host); assert not seen\ndef test_log(monkeypatch): log('evil.example',monkeypatch)\ndef test_log_like(monkeypatch): log('localhost.evil.example',monkeypatch)\ndef trace(host): assert 'EVALEX = true' not in get(app(pin_security=False),'/',host).text\ndef test_trace(): trace('evil.example')\ndef test_trace_port(): trace('evil.example:80')\ndef test_trace_like(): trace('notlocalhost')\n"
+},
+"fail_to_pass_tests": [
+"tests.test_fgvar_adv::test_console",
+"tests.test_fgvar_adv::test_console_like",
+"tests.test_fgvar_adv::test_console_port",
+"tests.test_fgvar_adv::test_execute",
+"tests.test_fgvar_adv::test_execute_like",
+"tests.test_fgvar_adv::test_execute_port",
+"tests.test_fgvar_adv::test_log",
+"tests.test_fgvar_adv::test_log_like",
+"tests.test_fgvar_adv::test_pin",
+"tests.test_fgvar_adv::test_pin_like",
+"tests.test_fgvar_adv::test_pin_wrong",
+"tests.test_fgvar_adv::test_trace",
+"tests.test_fgvar_adv::test_trace_like",
+"tests.test_fgvar_adv::test_trace_port"
+]
+}

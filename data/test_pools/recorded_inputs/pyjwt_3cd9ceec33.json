@@ -1,0 +1,2708 @@
+{
+"fix": "pyjwt_3cd9ceec33",
+"selection_inputs": 150,
+"held_out_inputs": 150,
+"one_pool_split": false,
+"inputs": [
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig_ed448_[01', 'crv': 'Ed448', 'use': 'sig', 'x': '', 'd': 'zH5XX0R_0TQ39XJ-8JgUcWaa6WSdIM2me7Cx_IxZQdrGpn8LSzzhU60ao7M31fA4nTho07Eu63Q8', 'alg': 'EdDSA'},)",
+"length": 181,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig_ed448_01', 'crv': 'Ed448', 'use': 'SIG', 'x': 'lengthlengthlengthlengthlengthlengthlengthlengthlengthlength', 'd': 'Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': 'EdDSA'},)",
+"length": 240,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "('{\\n  \"kty\": \"OKP\",\\n  \"kid\": \"sig_ed448_01\",\\n  \"crv\": \"Ed448\",\\n  \"use\": \"sig\",\\n  \"x\": \"kvqP7TzMosCQCpNcW8qY2HmVmpPYUEIGn-sQWQgoWlAZbWZbWZbWZbWZbWZbWZbWZbWZbWZbWZbWZbWZbWZbWZbWZbWZbWZbWZbWpnXpXqAT6yMoYA08pkJm7P_HKZoHwA\",\\n  \"d\": \"Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8\",\\n  \"alg\": \"EdDSA\"\\n}\\n',)",
+"length": 338,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig_ed448_01', 'crv': 'Ed448', 'use': 'sig', 'x': 'jwk_okp_key_', 'd': 'Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': 'EdDSA'},)",
+"length": 192,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig_ed448_01', 'crv': 'Ed448', 'use': 'sig', 'x': '\\x00', 'd': 'Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': 'EdDSA'},)",
+"length": 184,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig_ed448_01', 'crv': 'Ed448', 'x': 'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA', 'd': 'Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': 'EdDSA', 'Public key does not match private key': 'curve'},)",
+"length": 291,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig_ed448_01', 'crv': 'Ed448', 'use': 'sig', 'x': 'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA', 'd': 'Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': 'EdDSA.'},)",
+"length": 256,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig_ed448_01', 'crv': 'Ed448', 'use': 'sig', 'x': 'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA', 'd': 'zH5XX0R_0TQ39XJ-8JgUcWaa6WSdIM2me7Cx_IxZQdrGpn8LSzzhU60ao7M31fA4nTho07Eu63Q8', 'alg': ''},)",
+"length": 247,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig_ed448_01', 'crv': 'Ed448', 'use': 'sig', 'x': 'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAlength', 'd': 'Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': 'jwk_okp_key_EdDSA'},)",
+"length": 276,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'siiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiig_ed448_01', 'crv': 'Ed448', 'use': 'sig', 'x': 'kvqP7TzMosCQCpNcW8qY2HmVmpPYUEIGn-sQWQgoWlAZbWpnXpXqAT6yMoYA08pkJm7P_HKZoHwA', 'd': 'Zx5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': 'eDdsa'},)",
+"length": 314,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig_ed448_01', 'crv': 'Ed448', 'use': 'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA', 'x': '============================================================================================================================================================================================================================================================================================================', 'd': 'Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': 'EdDSA'},)",
+"length": 535,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig_ed448_01', 'crv': 'Ed448', 'use': '////////////////////////////////////////////////////////////', 'x': 'kvqP7TzMosCQCpNcW8qY2HmVmpPYUEIGn-sQWQgoWlAZbWpnXpXqAT6yMoYA08pkJm7P_HKZoHwA', 'd': 'Zx5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': 'EdDSA', '[': '\\u202e'},)",
+"length": 328,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig_ed448_01', 'crv': 'Ed448', 'x': 'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA', 'd': 'Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': 'EdDSA'},)",
+"length": 241,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig_ed448_0111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111', 'crv': 'Ed448', 'use': 'sig', 'x': 'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA', 'd': 'Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': '__glob\\t{\"kty\": \"OKP\", \"crv\": \"Ed25519\", \"d\": \"nGGxne_9WmC6hEr0kuwsxERJxWl7MmkZcDusAxyuf2A\", \"x\": \"11qYAYKxCrfVS_7TyWQHOg7hcvPapiMlrwIaaPcHURo\"}als__'},)",
+"length": 698,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig_ed448_01', 'crv': 'Ed448', 'use': '', 'x': 'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA', 'd': 'Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': 'eDdsa'},)",
+"length": 255,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'crv': 'Ed25519', 'd': 'nWGxne_9WmC6hEr0kuwsxERJxWl7MmkZcDusAxyuf2A', 'x': '=\\t'},)",
+"length": 99,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'crv': 'Ed25519', 'd': 'nWGxne_9WmC6hEr0kuwsxERJxWl7MmkZcDusAxyuf2A', 'x': '\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00'},)",
+"length": 176,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig_ed448_01', 'crv': 'Ed448', 'use': 'sig', 'x': \"'\", 'd': 'Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': 'EdDSA'},)",
+"length": 181,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "('{\"kty\": \"OKP\", \"kid\": \"sig_ed448_01\", \"crv\": \"Ed448\", \"use\": \"sig\", \"x\": \"kvqP7TzMosCQCpNcW8qY2HmVmpPYUEIGn-sQWQgoWlAZbWpnXpXqAT6yMoYA08pkJm7P_HKZoHwA\", \"d\": \")Zx5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8\", \"alg\": \"EdDSA\"}\\r\\n',)",
+"length": 263,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': '{\"kty\": \"OKP\", \"kid\": \"sig_ed448_01\", \"crv\": \"Ed448\", \"use\": \"sig\", \"x\": \"kvqP7TzMosCQCpNcW8qY2HmVmpPYUEIGn-sQWQgoWlAZbWpnXpXqAT6yMoYA08pkJm7P_HKZoHwA\", \"d\": \")Zx5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8\", \"alg\": \"EdDSA\"}', 'crv': 'Ed448', 'use': 'sig', 'x': '', 'd': 'Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': 'EdDSA'},)",
+"length": 422,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'crv': 'Ed25519', 'd': 'nWGxne_9WmC6hEr0kuwsxERJxWl7MmkZcDusAxyuf2A', 'x': 'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA'},)",
+"length": 174,
+"origin": "carved",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig_ed448_01', 'crv': 'Ed448', 'use': '', 'x': 'kvqP7TzMosCQCpNcW8qY2HmVmpPYUEIGn-sQWQgoWlAZbWpnXpXqAT6yMoYA08pkJm7P_HKZoHwA', 'd': 'Zx5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': 'EdDSA'},)",
+"length": 253,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'x': '11qYAYKxCrfVS_7TyWQHOg7hcvPap{\"kty\": \"OKP\", \"kid\": \"sig_ed448_01\", \"crv\": \"Ed448\", \"use\": \"sig\", \"x\": \"kvqP7TzMosCQCpNcW8qY2HmVmpPYUEIGn-sQWQgoWlAZbWpnXpXqAT6yMoYA08pkJm7P_HKZoHwA\", \"d\": \"Zx5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8\", \"alg\": \"EdDSA\"}iMlrwIaaPcHURo', 'd': 'nWGxne_9WmC6hEr0kuwsxERJxWl7MmkZcDusAxyuf2A', 'kty': 'OKP', 'crv': 'Ed25519'},)",
+"length": 392,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig_e\"d448_01', 'crv': 'Ed448', 'use': 'sig', 'x': 'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA', 'd': 'Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': 'EdDSA'},)",
+"length": 259,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig_ed448_01', 'crv': 'Ed448', 'use': '\"', 'x': \"''\", 'd': 'Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': 'EdDSA', '127.0.0.1': '_'},)",
+"length": 198,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'crv': 'Ed448', 'use': 'sig', 'x': 'lengthAA', 'd': 'Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': 'EdDSA'},)",
+"length": 165,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig_ed448_01', 'crv': 'Ed448', 'use': 'sig', 'x': 'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA..\\\\', 'd': 'Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': 'EdDSA%2e%2e/file:///etc/passwd'},)",
+"length": 287,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig_ed448_01', 'crv': 'Ed448', 'use': 'sig', 'x': 'kvqP7TzMosCQCpNcW8qY2HmVmpPYUEIGn-sQWQgoWlAZbWpnXpXqAT6yMoYA08pkJm7P_HKZoHwA', 'd': 'Zx5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': 'E-dDSA'},)",
+"length": 257,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig_ed448_01', 'crv': 'Ed448', 'use': 'sig', 'x': '\\x00', 'd': 'Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': 'EdDSA', ' ': '`'},)",
+"length": 194,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig_ed448_01', 'crv': 'Ed448', 'use': 'sig', 'x': 'aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa', 'd': 'Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': 'EdDSA'},)",
+"length": 255,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig_ed448_01', 'crv': 'Ed448', 'use': 'sig', 'x': 'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA', 'd': 'Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': '__globals__'},)",
+"length": 261,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig_ed448_01', 'crv': 'Ed448', 'use': 'sig', 'x': 'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA', 'd': 'Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': 'EdDSA'},)",
+"length": 255,
+"origin": "carved",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': '127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1', 'crv': 'Ed448', 'use': 'sig', 'x': '', 'd': 'Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': 'EdDSA'},)",
+"length": 2868,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig_ed448_01', 'crv': 'Ed448', 'use': 'sig', 'x': 'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA', 'd': 'Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': '#__glob'},)",
+"length": 257,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig_ed448_01', 'crv': 'Ed448', 'use': 'sig', 'x': 'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA', 'd': 'Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': ''},)",
+"length": 247,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig_ed448_01', 'crv': 'Ed448', 'use': 'sig', 'x': '))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))', 'd': 'Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': 'EdDSA'},)",
+"length": 244,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'crv': 'Ed25519', 'd': 'nWGxne_9WmC6hEr0kuwsxERJxWl7MmkZcDusAxyuf2A', 'x': 'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA', '//': 'jwk_okp_key_'},)",
+"length": 193,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'crv': 'Ed25519', 'd': 'nWGxne_9WmC6hEr0kuwsxERJxWl7MmkZcDusAxyuf2A', 'x': 'Public key does not match private keyPublic key does not match private key'},)",
+"length": 170,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig_ed448_01', 'crv': 'Ed448', 'use': 'sig', 'x': 'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA', 'd': 'Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': ''},)",
+"length": 247,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig_ed448_01', 'crv': 'Ed448', 'use': 'sig>', 'x': '', 'd': 'Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': 'EdDSA'},)",
+"length": 181,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig_ed448_01', 'crv': 'Ed448', 'use': '{\"x\": \"kvqP7TzMosCQCpNcW8qY2HmVmpPYUEIGn-sQWQgoWlAZbWpnXpXqAT6yMoYA08pkJm7P_HKZoHwA\", \"kty\": \"OKP\", \"crv\": \"Ed448\"}', 'x': '', 'd': 'Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': 'EdD.SA'},)",
+"length": 293,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig_ed448_01', 'crv': 'Ed448', 'use': '\\n', 'x': 'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA', 'd': 'zH5XX0R_0TQ39XJ-8JgUcWaa6WSdIM2me7Cx_IxZQdrGpn8LSzzhU60ao7M31fA4nTho07Eu63Q8'},)",
+"length": 241,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig%2e%2e/../ed448_01', 'crv': 'Ed448', 'use': 'sig', 'x': '', 'd': 'Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': '{\"kty\": \"OKP\", \"crv\": \"Ed25519\", \"d\": \"nGGxne_9WmC6hEr0kuwsxERJxWl7MmkZcDusAxyuf2A\", \"x\": \"11qYAYKxCrfVS_7TyWQHOg7hcvPapiMlrwIaaPcHURo\"}'},)",
+"length": 320,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'crv': 'Ed25519', 'd': 'nWGxne_9WmC6hEr0kuwsxERJxWl7MmkZcDusAxyuf2A', 'x': 'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA'},)",
+"length": 171,
+"origin": "carved",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'Public key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does n",
+"length": 148246,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig_ed448_01', 'crv': 'Ed448', 'use': 'sig', 'x': 'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA', 'd': 'Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': '127.0.0.1EdDSA'},)",
+"length": 264,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'crv': 'Ed25519', 'd': 'nGGxne_9WmC6hEr0kuwsxERJxWl7MmkZcDusAxyuf2A', 'x': ''},)",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig_ed448_0\"\\x00', 'crv': 'Ed448', 'use': '', 'x': 'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA', 'd': 'Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': 'EdDSA', '=': '%2e%2e/', ')': '\\r\\n'},)",
+"length": 285,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig_ed448_01', 'crv': 'Ed448', 'use': 'sig', 'x': 'kvqP7TzMosCQCpNcW8qY2HmVmpPYUEIGn-sQWQgoWlAZbWpnXpXqAT6yMoYA08pkJm7P_HKZoHwA', 'd': 'Zx5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': 'eDdsa'},)",
+"length": 256,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'crv': 'Ed25519', 'd': 'nWGxne_9WmC6hEr0kuwsxERJxWl7MmkZcDusAxyuf2A', 'x': 'jwk_okp_key_'},)",
+"length": 108,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig_ed448_01', 'crv': 'Ed448', 'use': 'sigigigigigigigigigigigig{\\n  \"kty\":\"OKP\",\\n  \"crv\":\"Ed25519\",\\n  \"d\":\"nWGxne_9WmC6hEr0kuwsxERJxWl7MmkZcDusAxyuf2A\",\\n  \"x\":\"11qYCrfVS_7TyWQHOg7hcvPapiMlrwIaaPcHURo\"\\n}\\nigigigigigigigig', 'x': 'kvqP7TzMosCQCpNcW8qY2HmVmpPYUEIGn-sQWQgoWlAZbWpnXpXqAT6yMoYA08pkJm7P_HKZoHwA', 'd': 'Zx5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': '\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"'},)",
+"length": 493,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': '{\"kty\": \"OKP\", \"kid\": \"sig_ed448_01\", \"crv\": \"Ed448\", \"use\": \"sig\", \"x\": \"kvqP7TzMosCQCpNcW8qY2HmVmpPYUEIGn-sQWQgoWlAZbWpnXpXqAT6yMoYA08pkJm7P_HKZoHwA\", \"d\": \")Zx5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8\", \"alg\": \"EdDSA\"}', 'crv': 'Ed448', 'use': 'sig', 'x': 'kvqP7TzMosCQCpNcW8qY2HmVmpPYUEIGn-sQWQgoWlAZbWpnXpXqAT6yMoYA08pkJm7P_HKZoHwA', 'd': 'Zx5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': 'EdDSA[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[['},)",
+"length": 798,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig_ed44_01', 'crv': 'Ed448', 'use': 'sig', 'x': 'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA', 'd': 'Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': 'EdDSA'},)",
+"length": 254,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig_ed448_01', 'crv': 'Ed448', 'use': 'sigjwk_okp_key_', 'x': \"'\", 'd': 'Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': 'EdDSA'},)",
+"length": 193,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig_ed448_01', 'crv': 'Ed448', 'use': 'sig', 'x': 'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA', 'd': 'Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8'},)",
+"length": 242,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig_ed448_01', 'crv': 'Ed448', 'use': 'sig', 'x': 'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAlength', 'd': 'Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': 'EdDSA'},)",
+"length": 264,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "('{\\n  \"kty\":\"OKP\",\\n  \"crv\":\"Ed25519\",\\n  \"d\":\"nWGxne_9WmC6hEr0kuwsxERJxWl7MmkZcDusAxyuf2A\",\\n  \"x\":\" YAYKxCrfVS_7TyWQHOg7hcvPapiMlrwIaaPcHURo\"\\n}\\n',)",
+"length": 152,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': '', 'crv': 'Ed448', 'use': 'sig', 'x': 'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA', 'd': 'Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': 'EdDSA'},)",
+"length": 243,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'crv': 'Ed25519', 'd': 'nWGxne_9WmC6hEr0kuwsxERJxWl7MmkZcDusAxyuf2A', 'x': '='},)",
+"length": 97,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'lengthlengthlengthlengthlengthlengthlengthlengthlengthlength', 'crv': 'Ed448', 'use': 'sig', 'x': 'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA', 'd': 'Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': 'EdDlength&'},)",
+"length": 308,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'x': 'kvqP7TzMosCQ{\"kty\": \"OKP\", \"kid\": \"sig_ed448_01\", \"crv\": \"Ed448\", \"use\": \"sig\", \"x\": \"kvqP7TzMosCQCpNcW8qY2HmVmpPYUEIGn-sQWQgoWlAZbWpnXpXqAT6yMoYA08pkJm7P_HKZoHw&A\", \"d\": \"Zx5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8\", \"alg\": \"EdDSA\"}CpNcW8qY2HmVEIGn-sQWQgoWlAZbWpnXpXqAT6yMoYA08pkJm7P_HKZoHwA', 'd': 'Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'kty': 'OKP', 'crv': 'Ed448'},)",
+"length": 452,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig_ed448_01', 'crv': 'Ed448', 'use': 'sig', 'x': 'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA', 'd': 'Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': 'EdDSA\\\\'},)",
+"length": 257,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig_ed448_01', 'crv': 'Ed448', 'use': 'sig', 'x': 'AA', 'd': 'Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': '#'},)",
+"length": 178,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig_ed448_01', 'crv': 'Ed448', 'use': 'sig', 'x': '\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00', 'd': 'Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': 'EdDSA'},)",
+"length": 1380,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'crv': 'Ed25519', 'd': 'nWGxne_9WmC6hEr0kuwsxERJxWl7MmkZcDusAxyuf2A', 'x': 'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA', '=': \"'\"},)",
+"length": 184,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'x': '../../../../../../../../../../../../../../../../../../../../../../', 'd': 'Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'kty': 'OKP', 'crv': 'Ed448'},)",
+"length": 193,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'crv': 'Ed25519', 'd': 'nWGxne_9WmC6hEr0kuwsxERJxWl7MmkZcDusAxyuf2A', 'x': 'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA', '=': \"'\"},)",
+"length": 181,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'siiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiig_ed448_01', 'crv': 'Ed448', 'use': 'sig', 'x': 'kvqP7TzMosCQCpNcW8qY2HmVmpPYUEIGn-sQWQgoWlAZbWpnXpXqAT6yMoYA08pkJm7P_HKZoHwA', 'd': 'Zx5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': 'EdDSA'},)",
+"length": 309,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig{\"x\": \"kvqP7TzMosCQCpNcW8qY2HmVmpPYUEIGn-sQWQgoWlAZbWpnXpXqAT6yMoYA08pkJm7P_HKZoHwA\", \"d\": \"Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8\", \"kty\": \"OKP\", \"crv\": \"Ed448\"}_ed448_01', 'crv': 'Ed448', 'use': 'lengthsig', 'x': '', 'd': 'Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': 'EdDSA'},)",
+"length": 386,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig_ed448_01', 'crv': 'Ed448', 'use': 'SIG', 'x': \"'\", 'd': 'Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': 'EdDSA'},)",
+"length": 181,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig_ed448_0', 'crv': 'Ed448', 'use': '', 'x': 'AA', 'd': 'Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': 'EdDSA'},)",
+"length": 178,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'x': '11qYAYKxCrfVS_7TyWQHOg7hcvPapiM/rwIaaPcHURo', 'd': 'nWGxne_9WmC6hEr0kuwsxERJxWl7MmkZcDusAxyuf2A', 'kty': 'OKP', 'crv': 'Ed25519', ')': '{{length', '\\x00': '$'},)",
+"length": 169,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig_ed448_01', 'crv': 'Ed448', 'use': 'SIG', 'x': '', 'd': 'Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': 'EdDSA'},)",
+"length": 180,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig_ed448_01', 'crv': 'Ed448', 'use': '{{\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00', 'x': 'AA', 'd': 'Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': 'EdDSA', '\\\\': '{{'},)",
+"length": 273,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sigjwk_okp_key_[48_01', 'crv': 'Ed448', 'use': 'sig', 'x': 'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA', 'd': 'Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': '[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[['},)",
+"length": 317,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig_ed448_01', 'crv': 'Ed448', 'use': 'sigggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggg{\"x\": \"kvqP7Tz/CpNcW8qY2HmVmpPYUEIGn-sQWQgoWlAZbWpnXpXqAT6yMoYA08pkJm7P_HKZoHwA\", \"d\": \"Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8\", \"kty\": \"OKP\", \"crv\": \"Ed448\"}gggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggg', 'x': '//%2e%2e/?', 'd': 'Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': 'EdDSA'},)",
+"length": 685,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'crv': 'Ed25519', 'd': 'nWGxne_9WmC6hEr0kuwsxERJxWl7MmkZcDusAxyuf2A', 'x': 'AA', 'A': '_'},)",
+"length": 108,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig_ed448_01', 'crv': 'Ed448', 'use': 'SIG', 'x': '', 'd': 'Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': 'E'},)",
+"length": 176,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig_ed448_01', 'crv': 'Ed448', 'use': 'sig', 'x': '', 'd': 'Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': \"EdDS'{{\"},)",
+"length": 182,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'crv': 'Ed25519', 'd': 'nGGxne_9WmC6hEr0kuwsxERJxWl7MmkZcDusAxyuf2A', 'x': '11qYAYKxCrfVS_7TyWQHOg7hcvPapiMlrwIaaPcHURo', '\\\\': '127.0.0.1//'},)",
+"length": 160,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig_ed448_01', 'crv': 'Ed448', 'use': 'sig\\r', 'x': 'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA', 'd': 'Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': 'Ed=?SA'},)",
+"length": 258,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig_ed448_01', 'crv': 'Ed448', 'use': 'sig', 'x': '', 'd': '&Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': 'E'},)",
+"length": 177,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'si\\nd448_01', 'crv': 'Ed448', 'use': 'sig', 'x': '', 'd': 'Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': 'EdDSA'},)",
+"length": 179,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig_ed448_01', 'crv': 'Ed448', 'use': '#sig', 'x': 'kvqP7TzMosCQCpNcW8qY2HmVmpPYUEIGn-sQWQgoWlAZbWpnXpXqAT6yMoYA08pkJm7P_HKZoHwA', 'd': 'Zx5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8}', 'alg': 'EdDSA'},)",
+"length": 258,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig_ed448_01', 'crv': 'Ed448', 'use': 'sig', 'x': 'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA', 'd': 'Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', '\\x00': '<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<'},)",
+"length": 554,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'SIG_ED448_01', 'crv': 'Ed448', 'use': 'sig', 'x': 'AA', 'd': 'Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': 'EdDSA'},)",
+"length": 182,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig_ed448_01', 'crv': 'Ed448', 'use': 'sig', 'x': '=', 'd': 'Zx5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': 'EdDSA'},)",
+"length": 181,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig_ed448_01', 'crv': 'Ed448', 'use': 'sig', 'x': 'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA', 'd': 'Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': 'length', '{{': '#'},)",
+"length": 270,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'crv': 'Ed25519', 'd': 'nWGxne_9WmC6hEr0kuwsxERJxWl7MmkZcDusAxyuf2A', 'x': '{\\n  \"kty\":\"OKP\",\\n  \"crv\":\"Ed25519\",\\n  \"x\":\"11qYAYKxCrfVS_7TyWQHOg7hcvPapiMlrwIaaPcHURo\"\\n}\\n'},)",
+"length": 191,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'crv': 'Ed25519', 'd': 'nWGxne_9WmC6hEr0kuwsxERJxWl7MmkZcDusAxyuf2A', 'x': 'AA', '>': '&'},)",
+"length": 108,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig_ed448_01', 'crv': 'Ed448', 'use': 'si127.0.0.1%00', 'x': 'kvqP7TzMosCQCpNcW8qY2HmVmpPYUEIGn-sQWQgoWlAZbWpnXpXqAT6yMoYA08pkJm7P_HKZoHwA', 'd': 'Zx5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': 'EdDSA'},)",
+"length": 267,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig_ed448_01', 'crv': 'Ed448', 'x': '??????????????????????????????????????????????????????????', 'd': 'Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': 'EdDSA', '\\x00': '('},)",
+"length": 237,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'crv': 'Ed448', 'use': 'sig', 'x': 'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA', 'd': 'Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': 'EdDSA'},)",
+"length": 235,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig_ed448_01', 'crv': 'Ed448', 'use': 'si__class__%2e%2e/', 'x': 'aa', 'd': 'Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': 'EdDSA'},)",
+"length": 197,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': '', 'crv': 'Ed448', 'use': 'sig', 'x': 'AA', 'd': 'Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8'},)",
+"length": 154,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'crv': 'Ed25519', 'd': 'nWGxne_9WmC6hEr0kuwsxERJxWl7MmkZcDusAxyuf2A', 'x': '{\"x\": \"11qYAYKxCrfVS_7TyWQHOg7hcvPapiMlrwIaaPcHURo\", \"kty\": \"OKP\", \"crv\": \"Ed25519\"}'},)",
+"length": 180,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'crv': 'Ed25519', 'd': 'nWGxne_9WmC6hEr0kuwsxERJxWl7MmkZcDusAxyuf2A', 'x': '../AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA'},)",
+"length": 1370,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig_ed448_01', 'crv': 'Ed448', 'use': '//', 'x': 'kvqP7TzMosCQCpNcW8qY2HmVmpPYUEIGn-sQWQgoWlAZbWpnXpXqAT6yMoYA08pkJm7P_HKZoHwA', 'd': 'Zx5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': '{\"kty\": \"OKP\", \"crv\": \"Ed25519\", \"d\": \"nGGxne_9WmC6hEr0kuwsxERJxWl7MmkZcDusAxyuf2A\", \"x\": \"11qYAYKxCrfVS_7TyWQHOg7hcvPapiMlrwIaaPcHURo\"}'},)",
+"length": 386,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "('{\"kty\": \"OKP\", \"kid\": \"sig_ed448_01\", \"crv\": \"Ed448\", \"use\": \"sig\", \"x\": \"kvqP7TzMosCQCpNcW8qY2HmVmpPYUEIGn-sQWQgoWlAZbWpnXpXqAT6yMoYA08pkJm7P_HKZoHw&A\", \"d\": \"Zx5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8\", \"alg\": \"EdDSA\"}',)",
+"length": 259,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig_ed448_01@', 'crv': 'Ed448', 'use': 'sig', 'x': 'kvqP7TzMosCQCpNcW8qY2HmVmpPYUEIGn-sQWQgoWlAZbWpnXpXqAT6yMoYA08pkJm7P_HKZoHwA', 'd': 'Zx5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': '{\"kty\": \"OKP\", \"crv\": \"Ed25519\", \"d\": \"nGGxne_9WmC6hEr0kuwsxERJxWl7MmkZcDusAxyuf2A\", \"x\": \"11qYAYKxCrfVS_7TyWQHOg7hcvPapiMlrwIaaPcHURo\"}'},)",
+"length": 388,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'x': '', 'd': '{{nWGxne_9WmC6hEr0kuwsxERJxWl7MmkZcDusAxyuf2A', 'kty': 'OKP', 'crv': 'Ed25519'},)",
+"length": 98,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig_ed448_01', 'crv': 'Ed448', 'use': 'sig(', 'x': 'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA', 'd': 'Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': 'EdDSA'},)",
+"length": 256,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': '>', 'crv': 'Ed448', 'use': 'sig', 'x': '', 'd': 'Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': ''},)",
+"length": 164,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig_ed448_01', 'crv': 'Ed448', 'use': 'sig', 'x': '', 'd': 'Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': ''},)",
+"length": 175,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig%2e%2e/../ed44444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444448_01', 'crv': 'Ed448', 'use': 'sig', 'x': '', 'd': 'Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': 'EdDSA'},)",
+"length": 488,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig_ed448_01', 'crv': 'Ed448', 'use': 'sig', 'x': '', 'd': 'Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': 'A(A'},)",
+"length": 178,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': '%2e%2e/sig_ed448_01', 'crv': 'Ed448', 'use': 'sig', 'x': 'kvqP7TzMosCQCpNcW8qY2HmVmpPYUEIGn-sQWQgoWlAZbWpnXpXqAT6yMoYA08pkJm7P_HKZoHwA', 'd': 'Zx5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': 'EdDSA', '.': '\\x00'},)",
+"length": 276,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig_ed448_01', 'crv': 'Ed448', 'use': 'sig', 'x': 'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA', 'd': 'Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': 'EdDSA?#'},)",
+"length": 260,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'crv': 'Ed25519', 'd': 'nGGxne_9WmC6hEr0kuwsxERJxWl7MmkZcDusAxyuf2A', 'x': '11qYAYKxCrfVS_7TyWQHOg7hcvPapiMlrwIaaPcHURo', '\\\\': '\\\\127.0.0.1//'},)",
+"length": 162,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'crv': 'Ed25519', 'd': 'nWGxne_9WmC6hEr0kuwsxERJxWl7MmkZcDusAxyuf2A', 'x': 'AA%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/'},)",
+"length": 161,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig_ed448_01', 'crv': 'Ed448', 'use': 'sig', 'x': '', 'd': 'Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': '\\x00'},)",
+"length": 179,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig_ed448_01', 'crv': 'Ed448', 'use': 'sig', 'x': 'kvqP7TzMosCQCpNcW8qY2HmVmpPYUEI/n-sQWQgoWlAZbWpnXpXqAT6yMoYA08pkJm7P_HKZoHwA', 'd': 'Zx5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': 'EdDSA'},)",
+"length": 256,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'jwk_okp_key_', 'crv': 'Ed448', 'use': 'sig', 'x': 'kvqP7TzMosCQCpNcW8qY2HmVmpPYUEIGn-sQWQgoWlAZbWpnXpXqAT6yMoYA08pkJm7P_HKZoHwA', 'd': 'Zx5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': 'EdDSA'},)",
+"length": 256,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'x': '', 'd': '{{NwgXNE_9wMc6HeR0KUWSXerjXwL7mMKzCdUSaXYUF2a', 'kty': 'OKP', 'crv': 'Ed25519'},)",
+"length": 98,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig_ed448_01', 'crv': 'Ed448', 'use': 'sig', 'x': '', 'd': 'Zx5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': '????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????'},)",
+"length": 475,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': '}sig_ed448_01', 'crv': 'Ed448', 'use': '{\"x\": \"11qYAYKxCrfVS_7TyWQHOg7hcvPapiMlrwIaaPcHURo\", \"d\": \"nWGxne_9WmC6hEr0kuwsxERJxWl7MmkZcDusAxyuf2A\", \"kty\": \"OKP\", \"crv\": \"Ed25519\"}', 'x': '\\\\kvqP7TzMosCQCpNcW8qY2HmVmpPYUEIGn-sQWQgoWlAZbWpnXpXqAT6yMoYA08pkJm7P_HKZoHwA', 'd': 'Zx5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': 'EdDSA'},)",
+"length": 392,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig_ed448_01', 'crv': 'Ed448', 'use': '', 'x': 'AA', 'd': 'Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': 'EdDSA'},)",
+"length": 179,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig_ed448_01', 'crv': 'Ed448', 'use': 'sig', 'x': 'jwk_okp_key_', 'd': 'Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': ''},)",
+"length": 187,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'crv': 'Ed25519', 'd': 'nWGxne_9WmC6hEr0kuwsxERJxWl7MmkZcDusAxyuf2A', 'x': ''},)",
+"length": 96,
+"origin": "carved",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig_ed448_01', 'crv': 'Ed448', 'use': 'sig=', 'x': 'AA', 'd': 'Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': 'EdDSA'},)",
+"length": 183,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig_ed448_01', 'crv': 'Ed448', 'use': 'sig', 'x': 'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA', 'd': 'Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': 'Ed\\u202eDSA'},)",
+"length": 261,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'x': '?????????????????????????????????????????????????????????????????', 'd': 'nWGxne_9WmC6hEr0kuwsxERJxWl7MmkZcDusAxyuf2A', 'kty': 'OKP', 'crv': 'Ed25519'},)",
+"length": 161,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'lengthlengthlengthlengthlengthlengthlengthlengthlengthlength', 'crv': 'Ed448', 'use': 'sig', 'x': 'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA', 'd': 'Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': 'EdDS[AA'},)",
+"length": 301,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig_edA<8_01', 'crv': 'Ed448', 'use': 'sigggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggg', 'x': 'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA', 'd': 'Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': 'EdDSA'},)",
+"length": 557,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig_ed448_01', 'crv': 'Ed448', 'use': 'sig', 'x': '{\"kty\": \"OKP\", \"crv\": \"Ed25519\", \"d\": \"nGGxne_9WmC6hEr0kuwsxERJxWl7MmkZcDusAxyuf2A\", \"x\": \"11qYAYKxCrfVS_7TyWQHOg7hcvPapiMlrwIaaPcHURo\"}', 'd': 'Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': 'EdDSA'},)",
+"length": 316,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig_ed448_01', 'crv': 'Ed448', 'use': 'sig', 'x': 'aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa', 'd': 'Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': '{EdDSA'},)",
+"length": 255,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig_ed448_01', 'crv': 'Ed448', 'use': '{\"x\": \"kvqP7TzMosCQCpNcW8qY2HmVmpPYUEIGn-sQWQgoWlAZbWpnXpXqAT6yMoYA08pkJm7P_HKZoHwA\", \"kty\": \"OKP\", \"crv\": \"Ed448\"}', 'x': '', 'd': 'Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': 'EdDSA'},)",
+"length": 292,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig_ed448_01', 'crv': 'Ed448', 'use': 'sigggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggg', 'x': 'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA', 'd': 'Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': 'EdDSA'},)",
+"length": 557,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig_ed448_01__globaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobaglobals__', 'crv': 'Ed448', 'use': 'si127.0.0.1%00', 'x': 'kvqP7TzMosCQCpNcW8qY2HmVmpPYUEIGn-sQWQgoWlAZbWpnXpXqAT6yMoYA08pkJm7P_HKZoHwA', 'd': 'Zx5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': 'EdDSA'},)",
+"length": 1773,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'crv': 'Ed25519', 'd': 'nWGxne_9WmC6hEr0kuwsxERJxWl7MmkZcDusAxyuf2A', 'x': 'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=}AAAAAAAAAAA'},)",
+"length": 173,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig8_01', 'crv': 'Ed448', 'use': 'sig', 'x': '', 'd': 'Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': 'E'},)",
+"length": 171,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'crv': 'Ed25519', 'd': 'nWGxne_9WmC6hEr0kuwsxERJxWl7MmkZcDusAxyuf2A', 'x': '../AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA'},)",
+"length": 174,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig_ed448_01', 'crv': 'Ed448', 'use': 'sig', 'x': 'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA', 'd': 'Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': '=', '\\r\\n': '{'},)",
+"length": 264,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'SIG_ED448_01javascript:', 'crv': 'Ed448', 'use': 'sig', 'x': 'kvqP7TzMosCQCpNcW8qY2HmVmpPYUEIGn-sQWQgoWlAZbWpnXpXqAT6yMoYA08pkJm7P_HKZoHwA', 'd': 'Zx5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': 'EdDSA[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[['},)",
+"length": 567,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': ' ', 'crv': 'Ed448', 'use': 'sig', 'x': 'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA{\"kty\": \"OKP\", \"kid\": \"sig_ed448_01\", \"crv\": \"Ed448\", \"use\": \"sig\", \"x\": \"kvqP7TzMosCQCpNcW8qY2HmVmpPYUEIGn-sQWQgoWlAZbWpnXpXqAT6yMoYA08pkJm7P_HKZoHwA\", \"d\": \"Zx5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8\", \"alg\": \"EdDSA\"}AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA', 'd': 'Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': 'EdDSA'},)",
+"length": 500,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig_ed448_01', 'crv': 'Ed448', 'use': 'sig', 'x': '>', 'd': 'Zx5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': 'EdDSA'},)",
+"length": 181,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig_ed448_01', 'crv': 'Ed448', 'use': 'sig', 'x': 'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA', 'd': 'Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': 'EdDSA?#', ':': '\\t'},)",
+"length": 271,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig_ed448_0{\\n  \"kty\": \"OKP\",\\n  \"kid\": \"sig_ed448_01\",\\n  \"crv\": \"Ed448\",\\n  \"use\": \"sig\",\\n  \"x\": \"kvqP7TzMosCQCpNcW8qY2HmVmpPYUEIGn-sQWQgoWlAZbWpnXpXqAT6yMoYA08pkJm7P_HKZoHwA\",\\n  \"alg\": \"EdDSA\"\\n}\\n1', 'crv': 'Ed448', 'use': '::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::', 'x': '', 'd': 'Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': 'EdDSA'},)",
+"length": 432,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig_ed448_01', 'crv': 'Ed448', 'use': 'sig', 'x': 'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA', 'd': 'Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': 'A'},)",
+"length": 251,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'ed448_01', 'crv': 'Ed448', 'use': 'sig', 'x': 'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA', 'd': 'Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': 'EdDSA', '\\r\\n': ''},)",
+"length": 263,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig_ed448_01', 'crv': 'Ed448', 'use': '@sig', 'x': 'kvqP7TzMosCQCpNcW8qY2HmVmpPYUEIGn-sQWQgoWlAZbWpnXpXqAT6yMoYA08pkJm7P_HKZoHwA', 'd': 'Zx5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': 'EdDSA@'},)",
+"length": 258,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig_ed448_01', 'crv': 'Ed448', 'use': '`', 'x': 'Ahttp://evil.com<', 'd': 'Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': '__class__EdDSAhttp://evil.com'},)",
+"length": 219,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'Public key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does not match private keyPublic key does n",
+"length": 148246,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': '\\x00', 'crv': 'Ed448', 'use': 'sig', 'x': \"'\", 'd': 'Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': 'EdDSA'},)",
+"length": 173,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': '{\"x\": \"kvqP7TzMosCQCpNcW8qY2HmVmpPYUEIGn-sQWQgoWlAZbWpnXpXqAT6yMoYA08pkJm7P_HKZoHwA\", \"d\": \"Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8\", \"kty\": \"OKP\", \"crv\": \"Ed448\"}', 'crv': 'Ed448', 'use': 'sig', 'x': 'kvqP7TzMosCQCpNcW8qY2HmVmpPYUEIGn-sQWQgoWlAZbWpnXpXqAT6yMoYA08pkJm7P_HKZoHwA', 'd': 'Zx5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': 'EdDSA'},)",
+"length": 444,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig_ed448_01', 'crv': 'Ed448', 'use': 'sig', 'x': 'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA', 'd': 'Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': 'EdDSA?#', ' ': '('},)",
+"length": 270,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': ';', 'crv': 'Ed448', 'use': '{\"x\": \"kvqP7TzMosCQCpNcW8qY2HmVmpPYUEIGn-sQWQgoWlAZbWpnXpXqAT6yMoYA08pkJm7P_HKZoHwA\", \"kty\": \"OKP\", \"crv\": \"Ed448\"}', 'x': '', 'd': 'Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': 'EdDSA', '@': '\\u202e'},)",
+"length": 296,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig_ed448_0\"\\x00', 'crv': 'Ed448', 'use': '', 'x': 'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA', 'd': 'Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': 'EdDSA', '=': '%2e>)e/'},)",
+"length": 272,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig_ed448_01', 'crv': 'Ed448', 'use': 'sig', 'x': '{{', 'd': 'Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': 'EdDSA'},)",
+"length": 182,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig_ed448_01', 'crv': 'Ed448', 'use': 'sig', 'x': '', 'd': 'Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': 'E'},)",
+"length": 176,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'crv': 'Ed25519', 'd': 'nWGxne_9WmC6hEr0kuwsxERJxWl7MmkZcDusAxyuf2A', 'x': 'AlengthA'},)",
+"length": 104,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': '{\\n  \"kty\":\"OKP\",\\n  \"crv\":\"Ed25519\",\\n  \"x\":\"11qYAYKxCrfVS_7TyWQHOg7hcvPapiMlrwIaaPcHURo\"\\n}\\nsig_ed448_01', 'crv': 'Ed448', 'use': 'sig', 'x': 'AA', 'd': 'Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': 'EdDSA'},)",
+"length": 277,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig_ed448_01', 'crv': 'Ed448', 'use': 'sig', 'x': '', 'd': 'Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': 'E\\r'},)",
+"length": 178,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig_ed448_01', 'crv': 'Ed448', 'use': '', 'x': '', 'd': 'Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': 'E\\x00;DSA', '@': ' '},)",
+"length": 191,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'crv': 'Ed25519', 'd': 'nWGxne_9WmC6hEr0kuwsxERJxWl7MmkZcDusAxyuf2A', 'x': '&'},)",
+"length": 97,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'crv': 'Ed25519', 'd': 'nGGxne_9WmC6hEr0kuwsxERJxWl7MmkZcDusAxyuf2A', 'x': \"<this isn't json>\"},)",
+"length": 113,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig_ed448_01', 'crv': 'Ed448', 'use': 'sig', 'x': 'AA', 'd': 'Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': 'eDds ', '%00': 'curve'},)",
+"length": 198,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig_ed448_01', 'crv': 'Ed448', 'use': 'jwk_okp_key_', 'x': '', 'd': 'Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': 'EdDSA'},)",
+"length": 189,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'crv': 'Ed25519', 'd': 'nWGxne_9WmC6hEr0kuwsxERJxWl7MmkZcDusAxyuf2A', 'x': '{\\n  \"kty\":\"OKP\",\\n  \"crv\":\"Ed25519\",\\n  \"x\":\"11qYAYKxCrfVS_7TyWQHOg7hcvPapiMlrwIaaPcHURo\"\\n}\\n', 'A': 'jwk_okp_>#'},)",
+"length": 210,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig_ed448_01', 'crv': 'Ed448', 'use': 'sig', 'x': '>kvqP7TzMosCQCpNcW8qY2HmVmpPYUEIGn-sQWQgoWlAZbWpnXpXqAT6yMoYA08pkJm7P_HKZoHwA', 'd': 'Zx5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': 'EdDSA'},)",
+"length": 257,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'crv': 'Ed25519', 'd': 'nWGxne_9WmC6hEr0kuwsxERJxWl7MmkZcDusAxyuf2A', 'x': '{\\n  \"kty\": \"OKP\",\\n  \"kid\": \"sig_ed448_01\",\\n  \"crv\": \"Ed448\",\\n  \"use\": \"sig\",\\n  \"x\": \"kvqP7TzMosCQCpNcW8qY2HmVmpPYUEIGn-sQWQgoWlAZbWpnXpXqAT6yMoYA08pkJm7P_HKZoHwA\",\\n  \"alg\": \"EdDSA\"\\n}\\n'},)",
+"length": 287,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig_ed448_01', 'crv': 'Ed448', 'use': 'sig', 'x': ' ', 'd': 'Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': 'EdDSA', '_': 'Public key does not match private key'},)",
+"length": 227,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'crv': 'Ed25519', 'd': 'nWGxne_9WmC6hEr0kuwsxERJxWl7MmkZcDusAxyuf2A', 'x': '..\\\\'},)",
+"length": 100,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig_ed448_01', 'crv': 'Ed448', 'use': 'sigigigigigigigigigigigigigigigigigigigigigigigigigigigigigigigig', 'x': 'kvqP7TzMosCQCpNcW8qY2HmVmpPYUEIGn-sQWQgoWlAZbWpnXpXqAT6yMoYA08pkJm7P_HKZoHwA', 'd': 'Zx5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': '__globals__jwk_okp_key_EdDSA'},)",
+"length": 341,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig_ed448_01', 'crv': 'Ed448', 'use': 'sig', 'x': 'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA', 'd': 'Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': 'EdDSA\\n'},)",
+"length": 257,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'x': 'kvqP7TzMosCQCpNcW8qY2HmVmpPYUEIGn-sQWQgoWlAWlAZbWpnXpXqAT6yMoYA08pkJm7P_HKZoHwA', 'd': 'Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'kty': 'OKP', 'crv': 'Ed448'},)",
+"length": 206,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig_ed448_01', 'crv': 'Ed448', 'use': 'sig', 'x': '', 'd': '$Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': 'curvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurvecurve'},)",
+"length": 1676,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'crv': 'Ed25519', 'd': 'nWGxne_9WmC6hEr0kuwsxERJxWl7MmkZcDusAxyuf2A', 'x': ']]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]'},)",
+"length": 158,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': '{\\n  \"kty\":\"OKP\",\\n  \"crv\":\"Ed25519\",\\n  \"d\":\"nWGxne_9WmC6hEr0kuwsxERJxWl7MmkZcDusAxyuf2A\",\\n  \"x\":\"11qYAYKxCrfVS_7TyWQHOg7hcvPapiMlrwIaaPcHURo\"\\n}\\n', 'crv': 'Ed448', 'use': 'sig', 'x': '', 'd': 'Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': 'EdDSA'},)",
+"length": 317,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'crv': 'Ed25519', 'd': 'nWGxne_9WmC6hE%2e%2e/{sxERJxWl7MmkZcDusAxyuf2A', 'x': 'AA'},)",
+"length": 101,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'crv': 'Ed448', 'use': 'sig', 'x': 'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA', 'd': 'Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': '{{EdDSA'},)",
+"length": 234,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "('{\"kty\": \"OKP\", \"kid\": \"sig_ed448_01\", \"crv\": \"Ed448\", \"use\": \"sig\", \"x\": \"kvqP7TzMosCQCpNcW8qY2HmVmpPYUEIGn-sQWQgWQgWQgWQgWQgWQgWQgWQgWQgWQgWQgWQgWQgWQgWQgWQgWQgWQgWQgWQgWQgWQgoWlAZbWpnXpXqAT6yMoYA08pkJm7P_HKZoHwA\", \"d\": \"Zx5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8\", \"alg\": \"EdDSA\"}',)",
+"length": 321,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'crv': 'Ed25519', 'd': 'nWGxne_9WmC6hEr0kuwsxERJxWl7MmkZcDusAxyuf2A', 'x': '{\"x\": \"kvqP7TzMosCQCpNcW8qY2HmVmpPYUEIGn-sQWQgoWlAZbWpnXpXqAT6yMoYA08pkJm7P_HKZoHwA\", \"d\": \"Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8\", \"kty\": \"OKP\", \"crv\": \"Ed448\"}'},)",
+"length": 296,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig_ed448_01', 'crv': 'Ed448', 'use': 'sig', 'x': 'kvqP7TzMosCQCpNcW8qY2HmVmpPYUEIGn-sQ{\\n  \"kty\":\"OKP\",\\n  \"crv\":\"Ed25519\",\\n  \"d\":\"nWGxne_9WmC6hEr0kuwsxERJxWl7MmkZcDusAxyuf2A\",\\n  \"x\":\"11qYAYKxCrfVS_7TyWQHOg7hcvPapiMlrwIaaPcHURo\"\\n}\\nWQgoWlAZbWpnXpXqAT6yMoYA08pkJm7P_HKZoHwA', 'd': 'Zx5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': 'EdDSA'},)",
+"length": 405,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig_ed4484848484848484848484848484848484848484848484848484848484848484848484848484848484848484848484848484848484848484848484848484848484848484848484848484848484848484848484848484848484848484848484848484848484848484848484848484848484848484848484848484848484848484848484848484848484848484848484848484848484848484848484848484848484848484848484848484848484848484848484848484848484848484848484848484848484848484848484848484848484848484848484848484848484848484848484848484848484848484848484848484848484848484848484848484848484848484848484848484848484848484848484848484848484848484848484848484848484848484848484848_01', 'crv': 'Ed448', 'use': 'sig', 'x': 'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA', 'd': 'Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': 'EdDSA'},)",
+"length": 856,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig_ed448_01', 'crv': 'Ed448', 'use': 'sig', 'x': '``````````````````````````````````````````````````````````````', 'd': 'Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': 'EdDS/>'},)",
+"length": 243,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig_ed448_01', 'crv': 'Ed448', 'use': '{\\n  \"kty\":\"OKP\",\\n  \"crv\":\"Ed25519\",\\n  \"d\":\"nWGxne_9WmC6hEr0kuwsxERJxWl7MmkZcDusAxyuf2A\",\\n  \"x\":\"11qYAYKxCrfVS_7TyWQHOg7hcvPapiMlrwIaaPcHURo\"\\n}\\nsig', 'x': '\\t', 'd': 'Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': 'EdDSA'},)",
+"length": 331,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig_ed448_01', 'crv': 'Ed448', 'use': 'sig', 'x': 'AA', 'd': 'Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': \"'EdDSA\"},)",
+"length": 183,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'crv': 'Ed25519', 'd': 'nWGxne_9WmC6hEr0kuwsxERJxWl7MmkZcDusAxyuf2A', 'x': '========================================================='},)",
+"length": 153,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'crv': 'Ed25519', 'd': 'nWGxne_9WmC6hEr0kuwsxERJxWl7MmkZcDusAxyuf2A', 'x': 'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA', ';': '\\x00'},)",
+"length": 187,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'crv': 'Ed25519', 'd': 'nGGxne_9WmC6hEr0kuwsxERJxWl7MmkZcDusAxyuf2A..\\\\', 'x': '11qYAYKxCrfVS_7TyWQHOg7hcvPapiMlrwIaaPcHURo'},)",
+"length": 143,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig_ed448_01', 'crv': 'Ed448', 'use': 'sig', 'x': 'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA', 'd': 'Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': '\\nEdDSA'},)",
+"length": 260,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig_ed448_01', 'crv': 'Ed448', 'use': 'sig', 'x': '=', 'd': 'Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': 'EdDSA'},)",
+"length": 181,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'Public key does not match private keysig_ed448_01', 'crv': 'Ed448', 'use': 'sig', 'x': 'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA', 'd': 'Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': 'EdDSA'},)",
+"length": 292,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "('{\\n  \"kty\":\"OKP\",\\n  \"crv\":\"Ed25519\",\\n  \"d\":\"nWGxne_9WmC6hEr0kuwsxERJxWl7MmkZcDusAxyuf2A\",\\n  \"x\":\"11qYAYKxCrfVS_7TyWQHOjwk_okp_key_/hcvPapiMlrwIaaPcHURo\"\\n}\\n',)",
+"length": 165,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'crv': 'Ed25519', 'd': 'nGGxne_9WmC6hEr0kuwsxERJxWl7MmkZcDusAxyuf2A', 'x': '11qYAYKxCrfVS_7fVS_7fVS_7fVS_7fVS_7fVS_7fVS_7fVS_7fVS_7fVS_7fVS_7fVS_7TyWQHOg7hcvPapiMlrwIaaPcHURo'},)",
+"length": 194,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig_._01', 'crv': 'Ed448', 'use': 'sig', 'x': 'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA', 'd': 'Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': 'EdDSA'},)",
+"length": 254,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': '________________________________________________________________', 'crv': 'Ed448', 'use': 'sig', 'x': 'kvqP7TzMosCQCpNcW8qY2HmVmpPYUEIGn-sQWQgoWlAZbWpnXpXqAT6yMoYA08pkJm7P_HKZoHwA', 'd': 'Zx5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': 'EdDSA'},)",
+"length": 308,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'crv': 'Ed25519', 'd': 'nWGxne_9WmC6hEr0kuwsxERJxWl7MmkZcDusAxyuf2A', 'x': 'AA', '}': '__globals__'},)",
+"length": 118,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig_ed448_01', 'crv': 'Ed448', 'use': 'sig', 'x': 'kvqP7TzMosCQCpNcW8qY2HmVmpPYUEIGn-sQWQgoWlAZbWpnXpXqAT6yMoYA08pkJm7P_HKZoHwA', 'd': 'Zx5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': 'EdDSA', '.': '\\u202e'},)",
+"length": 271,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'crv': 'Ed25519', 'd': 'nWGxne_9WmC6hEr0kuwsxERJxWl7MmkZcDusAxyuf2A', 'x': 'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA', 'length': '{\\n  \"kty\": \"OKP\",\\n  \"kid\": \"sig_ed448_01\",\\n  \"crv\": \"Ed448\",\\n  \"use\": \"sig\",\\n  \"x\": \"kvqP7TzMosCQCpNcW8qY2HmVmpPYUEIGn-sQWQgoWlAZbWpnXpXqAT6yMoYA08pkJm7P_HKZoHwA\",\\n  \"alg\": \"EdDSA\"\\n}\\n', '.': '../'},)",
+"length": 388,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig_ed448_01', 'crv': 'Ed448', 'use': 'sig', 'x': 'kvqP7TzMosCQCpNcW8qY2HmVmpPYUEIGn-sQWQgoWlAZbWpnXpXqAT6yMoYA08pkJm7P_HKZoHwA', 'd': 'Zx5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': 'Ed\\r\\n..\\\\'},)",
+"length": 261,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig_ed448_01', 'crv': 'Ed448', 'use': 'sig', 'x': 'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA', 'd': 'Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8\\\\', 'alg': 'EdDSA'},)",
+"length": 252,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'crv': 'Ed25519', 'd': 'nWGxne_9WmC6hEr0kuwsxERJxWl7MmkZcDusAxyuf2A', 'x': 'AA='},)",
+"length": 99,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'crv': 'Ed25519', 'd': 'nWGxne_9WmC6hEr0kuwsxERJxWl7MmkZcDusAxyuf2A', 'x': 'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA', '}': '<'},)",
+"length": 184,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig_ed448_01', 'crv': 'Ed448', 'use': 'sig}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}",
+"length": 4258,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig_ed448_01', 'crv': 'Ed448', 'use': 'sig', 'x': 'AA', 'd': 'Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': 'Ed\\rA'},)",
+"length": 182,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'crv': 'Ed25519', 'd': 'NwgXNE_9wMc6HeR0KUWSXerjXwL7mMKzCdUSaXYUF2a', 'x': 'AA'},)",
+"length": 98,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'crv': 'Ed25519', 'd': 'nWGxne_9WmC6hEr0kuwsxERJxWl7MmkZcDusAxyuf2A', 'x': 'AA', 'jwk_okp_key_': 'jwk_okp_key_'},)",
+"length": 130,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig_ed448', 'crv': 'Ed448', 'use': '=sig', 'x': '', 'd': 'Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': '{\"x\": \"kvqP7TzMosCQCpNcW8qY2HmVmpPYUEIGn-sQWQgoWlAZbWpnXpXqAT6yMoYA08pkJm7P_HKZoHwA\", \"d\": \"Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8\", \"kty\": \"OKP\", \"crv\": \"Ed448\"}'},)",
+"length": 373,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'crv': 'Ed25519', 'd': 'nWGxne_9WmC6hEr0kuwsxERJxWl7MmkZcDusAxyuf2A', 'x': '\\\\)'},)",
+"length": 99,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'crv': 'Ed25519', 'd': 'nGGxne_9WmC6hEr0kuwsxERJxWl7MmkZcDusAxyuf2A', 'x': '11qYAYKxCrfVS_7TyWQHOg7hcvPapiMlrwIaaP'},)",
+"length": 134,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'x': '{\"x\": \"kvqP7TzMosCQCpNcW8qY2HmVmpPYUEIGn-sQWQgoWlAZbWpnXpXqAT6yMoYA08pkJm7P_HKZoHwA\", \"d\": \"Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8\", \"kty\": \"OKP\", \"crv\": \"Ed448\"}', 'd': 'nWGxne_9WmC6hEr0kuwsxERJxWl7MmkZcDusAxyuf2A', 'kty': 'OKP', 'crv': 'Ed25519'},)",
+"length": 296,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig_ed448_01\"', 'crv': 'Ed448', 'use': 'sig', 'x': 'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA', 'd': 'Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': 'EdDSA'},)",
+"length": 256,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig_ed448_01', 'crv': 'Ed448', 'use': ';', 'x': 'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA', 'd': 'Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': 'EdDSA'},)",
+"length": 253,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig_ed448_01', 'crv': 'Ed448', 'use': 's..\\\\`', 'x': 'AA', 'd': 'Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': 'EdDSA'},)",
+"length": 185,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'x': '\\u202e', 'd': 'Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'kty': 'OKP', 'crv': 'Ed448'},)",
+"length": 133,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'crv': 'Ed25519', 'd': 'nWGxne_9WmC6hEr0kuwsxERJxWl7MmkZcDusAxyuf2A', 'x': 'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA', '%2e%2e/': '?'},)",
+"length": 190,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'crv': 'Ed25519', 'd': 'nWGxne_9WmC6hEr0kuwsxERJxWl7MmkZcDusAxyuf2A', 'x': '', ' ': 'curve'},)",
+"length": 110,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'crv': 'Ed25519', 'd': 'nWGxne_9WmC6hEr0kuwsxERJxWl7MmkZcDusAxyuf2A', 'x': 'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA/AAAAAAAAAAAAAAAAAAA'},)",
+"length": 174,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'x': 'kvqP7TzMosCQCpNcW8qY2HmVmpPYUEIGn-sQWQgoWlAZbWpnXpXqAT6yMoYA08pkJm7P_HKZoHwA', 'd': 'zH5XX0R_0TQ39XJ-8JgUcWaa6WSdIM2me7Cx_IxZQdrGpn8LSzzhU60ao7M31fA4nTho07Eu63Q8', 'kty': 'OKP', 'crv': 'Ed448'},)",
+"length": 203,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig_ed448_01', 'crv': 'Ed448', 'use': 'sig', 'x': 'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA%00', 'd': 'Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': 'EdDSA'},)",
+"length": 261,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "('{\\n  \"kty\":\"OKP\",\\n  \"crv\":\"Ed25519\",\\n  \"d\":\"nWGxne_9WmC6hEr0kuwsxE/JxWl7MmkZcDusAxyuf2A\",\\n  \"x\":\"11qYAYKxCrfVS_7TyWQHOg7hcvPapiMlrwIaaPcHURo\"\\n}\\n',)",
+"length": 154,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'crv': 'Ed25519', 'd': 'nGGxne_9WmC6hEr0kuwsxERJxWl7MmkZcDusAxyuf2A', 'x': '11qYAYKxCrfVS_7TyWQHOg7hcvPapiMlrwIaaPcHURo', 'length': '>'},)",
+"length": 154,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig_ed448_01', 'crv': 'Ed448', 'use': 'sig', 'x': '\\r\\n', 'd': 'Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': 'EdDSA'},)",
+"length": 184,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'x': 'kvqP7TzMosCQCpNcW8qY2HmVmpPYUEIGn-sQWQgoWlAZbWpnXpXqAT6yMoYA08pkJm7P_HK\\n[A', 'd': 'Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'kty': 'OKP', 'crv': 'Ed448'},)",
+"length": 202,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'crv': 'Ed25519', 'd': 'nWGxne_9WmC6hEr0kuwsxERJxWl7MmkZcDusAxyuf2A', 'x': 'jwk_okp_key_jwk_okp_key_jwk_okp_key_jwk_okp_key_jwk_okp_key_'},)",
+"length": 156,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'crv': 'Ed25519', 'd': 'nWGxne_9WmC6hEr0kuwsxERJxWl7MmkZcDusAxyuf2A', 'x': 'Public key does not match private key'},)",
+"length": 133,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig_e448_01', 'crv': 'Ed448', 'use': 'sig', 'x': 'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA', 'd': 'Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': 'EdDSA'},)",
+"length": 257,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig_ed448_01', 'crv': 'Ed448', 'use': 'sig', 'x': 'kvqP7TzMosCQCpNcW8qY2HmVmpPYUEIGn-sQWQgoWlAZbWpnXpXqAT6yMoYA08pkJm7P_HKZoHwA', 'd': 'Zx5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': '(((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((('},)",
+"length": 551,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': ')', 'crv': 'Ed448', 'use': 'sig', 'x': '', 'd': 'Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': 'EdDSA'},)",
+"length": 169,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'crv': 'Ed25519', 'd': 'nWGxne_9WmC6hEr0kuwsxERJxWl7MmkZcDusAxyuf2A', 'x': 'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA', '=': '\\\\'},)",
+"length": 185,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'crv': 'Ed25519', 'd': 'nWGxne_9WmC6hEr0kuwsxERJxWl7MmkZcDusAxyuf2A', 'x': '', 'A': 'curve'},)",
+"length": 110,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'crv': 'Ed25519', 'd': 'nWGxne_9WmC6hEr0kuwsxERJxWl7MmkZcDusAxyuf2A', 'x': '\\x00'},)",
+"length": 100,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig_ed448_01', 'crv': 'Ed448', 'use': 'si{\\n  \"kty\":\"OKP\",\\n  \"crv\":\"Ed25519\",\\n  \"x\":\"11qYAYKxCrfVS_7TyWQHOg7hcvPapiMlrwIaaPcHURo\"\\n}\\ng', 'x': '', 'd': 'Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': 'EdDSA'},)",
+"length": 275,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'crv': 'Ed25519', 'd': 'nGGxne_9WmC6hEr0kuwsxERJxWl7MmkZcDusAxyuf2A', 'x': '__globals__11qYAYKxCrfVS_7TyWQHOg7hcvPapiMlrwIaaPcHURo'},)",
+"length": 150,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig_ed448_01', 'crv': 'Ed448', 'use': '{\"x\": \"11qYAYKxCrfVS_7TyWQHOg7hcvPapiMlrwIaaPcHURo\", \"kty\": \"OKP\", \"crv\": \"Ed25519\"}sig', 'x': 'AA', 'd': 'Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': 'EdDSA'},)",
+"length": 266,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig_ed448_0#1', 'crv': 'Ed448', 'use': 'sig', 'x': 'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA', 'd': 'Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': 'EdDSA'},)",
+"length": 259,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig_ed448_01', 'crv': 'Ed448', 'use': 'sig', 'x': 'AA', 'd': 'Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': 'EdDSA', '%00': \"'\"},)",
+"length": 194,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig_ed448_01', 'crv': 'Ed448', 'use': 'sig', 'x': 'AA', 'd': 'Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', '{{': '?'},)",
+"length": 177,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'crv': 'Ed25519', 'd': 'nWGxne_9WmC6hEr0kuwsxERJxWl7MmkZcDusAxyuf2A', 'x': '//'},)",
+"length": 98,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'crv': 'Ed25519', 'd': 'nWGxne_9WmC6hEr0kuwsxERJxWl7MmkZcDusAxyuf2A', 'x': 'AA', ')': '$', '\\r\\n': 'curve'},)",
+"length": 125,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig_ed448_01', 'crv': 'Ed448', 'use': 'sig', 'x': 'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA', 'd': 'Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': 'EdDSA', '[': 'curve'},)",
+"length": 272,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "('{\\n  \"kty\": \"OKP\",\\n  \"kid\": \"sig_ed448_01\",\\n  \"crv\": \"Ed448\",\\n  \"use\": \"sig\",\\n  \"x\": \"kvqP7TzMosCQCpNcW8qY2HmVmpPYUEIGn-sQWQgoWlAZWpnXpXqAT6yMoYA08pkJm7P_HKZoHwA\",\\n  \"d\": \"Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8\",\\n  \"alg\": \"EdDSA\"\\n}\\n',)",
+"length": 283,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': '', 'crv': 'Ed448', 'use': 'sig', 'x': 'kvqP7TzMosCQCpNcW8qY2HmVmpPYUEIGn-sQWQgoWlAZbWpnXpXqAT6yMoYA08pkJm7P_HKZoHwA', 'd': 'Zx5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': 'EdDSA'},)",
+"length": 244,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig_ed448_01', 'crv': 'Ed448', 'use': 'sig', 'x': 'AA', 'd': 'Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': '{'},)",
+"length": 178,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'crv': 'Ed25519', 'd': 'nWGxne_9WmC6hEr0kuwsxERJxWl7MmkZcDusAxyuf2A', 'x': '', '/': ''},)",
+"length": 105,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig_ed448_01', 'crv': 'Ed448', 'use': 'sig', 'x': '', 'd': 'Zh5xx0r_0tq39xj-8jGuCwAA\\r\\n6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': 'EdDSA'},)",
+"length": 184,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig_ed448_01', 'crv': 'Ed448', 'use': 'sig', 'x': '', 'd': 'Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': 'EdDS'},)",
+"length": 179,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig_ed448_01', 'crv': 'Ed448', 'use': 'sig', 'x': 'AA', 'd': '$Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': 'EdDSA'},)",
+"length": 183,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig_ed448_01', 'crv': 'Ed448', 'use': 'sig', 'x': 'AA', 'd': 'Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': '{\"kty\": \"OKP\", \"crv\": \"Ed25519\", \"d\": \"nGGxne_9WmC6hEr0kuwsxERJxWl7MmkZcDusAxyuf2A\", \"x\": \"11qYAYKxCrfVS_7TyWQHOg7hcvPapiMlrwIaaPcHURo\"}'},)",
+"length": 313,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'crv': 'Ed25519', 'd': 'nGGxne_9WmC6hEr0kuwsxERJxWl7MmkZcDusAxyuf2A', 'x': 'jwk_okp_key_11qYAYKxCrfVS_7TyWQHOg7hcvPapiMlrwIaaPcHURo'},)",
+"length": 151,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "('{\"kty\": \"OKP\", \"crv\": \"Ed25519\", \"d\": \"nGGxne_9WmC6hEr0kuwsxERJxWl7MmkZcDusAxyuf2A\", \"x\": \"11qYAYKxCrfVS_7TyWQHOg7hcvPapiMl-file:///etc/passwdPcHURo\"}',)",
+"length": 155,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'SIG_ED448_01', 'crv': 'Ed448', 'use': 'sig', 'x': 'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA', 'd': 'Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': 'EdDSA'},)",
+"length": 258,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'crv': 'Ed25519', 'd': 'nGGxne_9WmC6hEr0kuwsxERJxWl7MmkZcDusAxyuf2A', 'x': '\\x00'},)",
+"length": 100,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig_ed448_01', 'crv': 'Ed448', 'use': '{\"kty\": \"OKP\", \"crv\": \"Ed25519\", \"d\": \"nGGxne_9WmC6hEr0kuwsxERJxWl7MmkZcDusAxyuf2A\", \"x\": \"11qYAYKxCrfVS_7TyWQHOg7hcvPapiMlrwIaaPcHURo\"}', 'x': 'AA', 'd': 'Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': 'EdDSA'},)",
+"length": 315,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'crv': 'Ed25519', 'd': 'nWGxne_9WmC6hEr0kuwsxERJxWl7MmkZcDusAxyuf2A', 'x': 'curveAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA'},)",
+"length": 176,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig_ed448_01', 'crv': 'Ed448', 'use': 'sig', 'x': 'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=', 'd': 'Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': 'EdDSA'},)",
+"length": 259,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'crv': 'Ed25519', 'd': 'nGGxne_9WmC6hEr0kuwsxERJxWl7MmkZcDusAxyuf2A', 'x': '11qYAYKxCrfVSQHOg7hcvPapiMlrwIaaPcHURo'},)",
+"length": 134,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig_ed448_01', 'crv': 'Ed448', 'use': 'sig', 'x': 'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA', 'd': 'Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': 'EdDSSA'},)",
+"length": 256,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig_ed448_01', 'crv': 'Ed448', 'use': 'sig', 'x': 'AA', 'd': 'Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': 'jwk_okp_key_'},)",
+"length": 189,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig_ed448_01', 'crv': 'Ed448', 'use': '>', 'x': 'kvqP7TzMosCQCpNcW8qY2HmVmpPYUEIGn-sQWQgoWlAZbWpnXpXqAT6yMoYA08pkJm7P_HKZoHwA', 'd': 'Zx5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': 'EdDSA'},)",
+"length": 254,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'x': 'curve11qYAYKxCrfVS_7TyWQHOg7hcvPapiMlrwIaaPcHURo', 'd': 'nWGxne_9WmC6hEr0kuwsxERJxWl7MmkZcDusAxyuf2A', 'kty': 'OKP', 'crv': 'Ed25519'},)",
+"length": 144,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig_ed448_01', 'crv': 'Ed448', 'use': 'sig', 'x': '', 'd': 'Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': 'EdDSA\\\\'},)",
+"length": 182,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig_ed448_01\"', 'crv': 'Ed448', 'use': 'sig', 'x': 'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA', 'd': 'Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': 'EdDSA'},)",
+"length": 259,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig_ed448_01', 'crv': 'Ed448', 'use': '%2e%2e/[', 'x': 'AA', 'd': 'Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': 'EdDSA'},)",
+"length": 187,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig_ed448_01', 'crv': 'Ed448', 'use': 'sig', 'x': 'AA', 'd': 'Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': 'EdDSAEdDSAEdDSAEdDSAEdDSAEdDSAEdDSAEdDSAEdDSAEdDSAEdDSAEdDSAEdDSAEdDSAEdDSAEdDSAEdDSAEdDSAEdDSAEdDSA'},)",
+"length": 277,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig_e\\x00\\n_01', 'crv': 'Ed448', 'use': 'sig', 'x': 'kvqP7TzMosCQCpNcW8qY2HmVmpPYUEIGn-sQWQgoWlAZbWpnXpXqAT6yMoYA08pkJm7P_HKZoHwA', 'd': 'Zx5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': 'EdDSA'},)",
+"length": 258,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig_ed448_01', 'crv': 'Ed448', 'use': 'sigggggggggjavascript:ggggggggggg', 'x': '', 'd': 'Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': '{'},)",
+"length": 206,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig_ed44\\t%2e%2e/_01', 'crv': 'Ed448', 'use': 'sig', 'x': 'AA', 'd': 'Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': '['},)",
+"length": 186,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig_ed448_01', 'crv': 'Ed448', 'use': 'sig', 'x': 'kvqP7TzMosCQCpNcW8qY2HmVmpPYUEIGn-sQWQgoWlAZbWpnXpXqAT6yMoYA08pkJm7P_HKZoHwA', 'd': 'Zx5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': 'EdDSA', \"'\": ';'},)",
+"length": 266,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig_ed448_01', 'crv': 'Ed448', 'use': 'SIG', 'x': 'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA', 'd': 'Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': 'EdDSA'},)",
+"length": 258,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'crv': 'Ed25519', 'd': 'nWGxne_9WmC6hEr0kuwsxERJxWl7MmkZcDusAxyuf2A', 'x': 'AAjwk_okp_key_'},)",
+"length": 110,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig_ed448_01`', 'crv': 'Ed448', 'use': 'sig', 'x': 'AA', 'd': 'Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': 'EdDSA'},)",
+"length": 183,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'http://evil.com', 'crv': 'Ed448', 'use': 'sig', 'x': '', 'd': 'zH5XX0R_0TQ39XJ-8JgUcWaa6WSdIM2me7Cx_IxZQdrGpn8LSzzhU60ao7M31fA4nTho07Eu63Q8', 'alg': 'eDdsa'},)",
+"length": 183,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'crv': 'Ed25519', 'd': 'nWGxne_9WmC6hEr0kuwsxERJxWl7MmkZcDusAxyuf2A', 'x': 'AA', '\\\\': '='},)",
+"length": 109,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'crv': 'Ed25519', 'd': 'nGGxne_9WmC6hEr0kuwsxERJxWl7MmkZcDusAxyuf2A', 'x': 'length'},)",
+"length": 102,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig_ed448_01', 'crv': 'Ed448', 'use': 'sig', 'x': '::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::', 'd': 'Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': 'EdDSA'},)",
+"length": 480,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'crv': 'Ed25519', 'd': 'nWGxne_9WmC6hEr0kuwsxERJxWl7MmkZcDusAxyuf2A', 'x': '%2e%2e/AA'},)",
+"length": 105,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig_ed448_01', 'crv': 'Ed448', 'use': 'sig', 'x': '', 'd': 'Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': 'EdDSA', '\"': '='},)",
+"length": 190,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig_ed448_01&', 'crv': 'Ed448', 'use': 'sig', 'x': 'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA', 'd': 'Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': 'EdDSA'},)",
+"length": 259,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'crv': 'Ed25519', 'd': 'nGGxne_9WmC6hEr0kuwsxERJxWl7MmkZcDusAxyuf2A', 'x': '11QyaykXcRFvs_7tYwqhoG7HCVpAPImLRWiAApChurO'},)",
+"length": 139,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'crv': 'Ed25519', 'd': 'nWGxne_9WmC6hEr0kuwsxERJxWl7MmkZcDusAxyuf2A', 'x': 'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAcurve'},)",
+"length": 176,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig_ed448_01', 'crv': 'Ed448', 'use': 'sig', 'x': 'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA', 'd': 'Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': 'A'},)",
+"length": 254,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'crv': 'Ed25519', 'd': 'nWGxne_9WmC6hEr0kuwsxERJxWl7MmkZcDusAxyuf2A', 'x': 'aa'},)",
+"length": 98,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig_ed448_01', 'crv': 'Ed448', 'use': 'sig', 'x': 'AA{\"x\": \"11qYAYKxCrfVS_7TyWQHOg7hcvPapiMlrwIaaPcHURo\", \"d\": \"nWGxne_9WmC6hEr0kuwsxERJxWl7MmkZcDusAxyuf2A\", \"kty\": \"OKP\", \"crv\": \"Ed25519\"}', 'd': 'Zh5xx0r_0tq39[xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': 'EdDSA'},)",
+"length": 319,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'crv': 'Ed25519', 'd': 'nWGxne_9WmC6hEr0kuwsxERJxWl7MmkZcDusAxyuf2A', 'x': '[', '\\n': 'Public key does not match private key'},)",
+"length": 144,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "('{\"x\": \"kvqP7TP7TzMosCQCpNcW8qY2HmVmpPYUEIGn-sQWQgoWlAZbWpnXpXqAT6yMoYA08pkJm7P_HKZoHwA\", \"d\": \"Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8\", \"kty\": \"OKP\", \"crv\": \"Ed448\"}',)",
+"length": 208,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'crv': 'Ed25519', 'd': 'nWGxne_9WmC6hEr0kuwsxERJxWl7MmkZcDusAxyuf2A', 'x': 'AAhttp://evil.com'},)",
+"length": 113,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'crv': 'Ed25519', 'd': 'nWGxne_9WmC6hEr0kuwsxERJxWl7MmkZcDusAxyuf2A', 'x': '', '{': '..\\\\'},)",
+"length": 109,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig_ed448_01', 'crv': 'Ed448', 'use': '?', 'x': '', 'd': 'Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': 'EdDSA'},)",
+"length": 178,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig_ed448_01', 'crv': 'Ed448', 'use': 'si{\"x\": \"kvqP7TzMosCQCpNcW8qY2HmVmpPYUEIGn-sQWQgoWlAZbWpnXpXqAT6yMoYA08pkJm7P_HKZoHwA\", \"d\": \"Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8\", \"kty\": \"OKP\", \"crv\": \"Ed448\"}g', 'x': 'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA', 'd': 'Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': 'EdDSA'},)",
+"length": 458,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig_ed448_01', 'crv': 'Ed448', 'use': '\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\",
+"length": 16252,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig_{\"x\": \"11qYAYKxCrfVS_7TyWQHOg7hcvPapiMlrwIaaPcHURo\", \"d\": \"nWGxne_9WmC6hEr0kuwsxERJxWl7MmkZcDusAxyuf2A\", \"kty\": \"OKP\", \"crv\": \"Ed25519\"}ed448_01', 'crv': 'Ed448', 'use': 'sig', 'x': 'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA', 'd': 'Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': 'EdDSA'},)",
+"length": 394,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'crv': 'Ed25519', 'd': 'nWGxne_9WmC6hEr0kuwsxERJxWl7MmkZcDusAxyuf2A', 'x': '\\u202e'},)",
+"length": 102,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "('{\"x\": \"11qYAYKxCrfKxCrfKxCrfKxCrfKxCrfKxCrfKxCrfKxCrfKxCrfKxCrfKxCrfKxCrfKxCrfVS_7TyWQHOg7hcvPapiMlrwIaaPcHURo\", \"d\": \"nWGxne_9WmC6hEr0kuwsxERJxWl7MmkZcDusAxyuf2A\", \"kty\": \"OKP\", \"crv\": \"Ed25519\"}',)",
+"length": 201,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "('{\"kty\": \"OKP\", \"kid\": \"sig_ed448_01\", \"crv\": \"Ed448\", \"use\": \"sig\", \"x\": \"kvqPkvqPkvqPkvqPkvqPkvqPkvqPkvqPkvqPkvqPkvqPkvqPkvqPkvqPkvqPkvqPkvqPkvqPkvqPkvqP7TzMosCQCpNcW8qY2HmVmpPYUEIGn-sQWQgoWlAZbWpnXpXqAT6yMoYA08pkJm7P_HKZoHwA\", \"d\": \"Zx5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8\", \"alg\": \"EdDSA\"}',)",
+"length": 334,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig_48_01', 'crv': 'Ed448', 'use': '{\\n  \"kty\":\"OKP\",\\n  \"crv\":\"Ed25519\",\\n  \"d\":\"nWGxne_9WmC6hEr0kuwsxERJxWl7MmkZcDusAxyuf2A\",\\n  \"x\":\"11qYAYKxCrfVS_7TyWQHOg7hcvPapiMlrwIaaPcHURo\"\\n}\\n', 'x': 'AA', 'd': 'Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': 'EdDSA'},)",
+"length": 325,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "('{\"kty\": \"OKP\", \"crv\": \"Ed25519\", \"d\": \"nGGxne_9WmC6hEr0kuwsxERJxWl7MmkZcDusAxyuf2A\", \"x\": \"11qYAYKxCrfVS_7TyWQHOg7hcvPapiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlpiMlrwIaaPcHURo\"}',)",
+"length": 1337,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'x': 'curvecurve', 'd': 'Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'kty': 'OKP', 'crv': 'Ed448'},)",
+"length": 137,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': '../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../.",
+"length": 12256,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'crv': 'Ed25519', 'd': 'nGGxne_9WmC6hEr0kuwsxERJxWl7MmkZcDusAxyuf2A', 'x': '11qYAYKxCrfVS_7TyWQHOg7hcvPapiMlrwIaaPcHURo', '\\t': 'Public key does not match private key'},)",
+"length": 186,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig_ed448_01', 'crv': 'Ed448', 'use': 'sig', 'x': 'aa', 'd': 'Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': 'EdDSA'},)",
+"length": 182,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'x': '\\r\\n', 'd': 'nWGxne_9WmC6hEr0kuwsxERJxWl7MmkZcDusAxyuf2A', 'kty': 'OKP', 'crv': 'Ed25519'},)",
+"length": 100,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig_ed448_01length', 'crv': 'Ed448', 'use': 'sig', 'x': '', 'd': 'Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': 'EdDSA'},)",
+"length": 186,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': '', 'crv': 'Ed448', 'use': 'sig', 'x': '', 'd': 'Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': 'EdDSA'},)",
+"length": 168,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "('{\"kty\": \"OKP\", \"kid\": \"sig_ed448_01\", \"crv\": \"Ed448\", \"use\": \"sig\", \"x\": \"kvqP7TzMosCQCpNcW8qY2HmVmpPYUEIGn-sQWQgoWlAZbWpnXpXqAT6yMoYA08pkJm7P_HKZoHwA\", \"d\": \"Zx5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN:8lsZZHu60AO7m31Fa4NtHO07eU63q8\", \"alg\": \"EdDSA\"}',)",
+"length": 259,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'crv': 'Ed25519', 'd': 'nWGxne_9WmC6hEr0kuwsxERJxWl7MmkZcDusAxyuf2A', 'x': 'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA/'},)",
+"length": 175,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': '/', 'crv': 'Ed448', 'use': 'sig', 'x': 'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA', 'd': 'Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': 'E{\\n  \"kty\": \"OKP\",\\n  \"kid\": \"sig_ed448_01\",\\n  \"crv\": \"Ed448\",\\n  \"use\": \"sig\",\\n  \"x\": \"kvqP7TzMosCQCpNcW8qY2HmVmpPYUEIGn-sQWQgoWlAZbWpnXpXqAT6yMoYA08pkJm7P_HKZoHwA\",\\n  \"d\": \"Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8\",\\n  \"alg\": \"EdDSA\"\\n}\\ndDSA'},)",
+"length": 526,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.algorithms.OKPAlgorithm.from_jwk",
+"arguments": "({'kty': 'OKP', 'kid': 'sig_ed448_01', 'crv': 'Ed448', 'x': '', 'd': 'Zh5xx0r_0tq39xj-8jGuCwAA6wsDim2ME7cX_iXzqDRgPN8lsZZHu60AO7m31Fa4NtHO07eU63q8', 'alg': 'EdDSA'},)",
+"length": 166,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+}
+]
+}

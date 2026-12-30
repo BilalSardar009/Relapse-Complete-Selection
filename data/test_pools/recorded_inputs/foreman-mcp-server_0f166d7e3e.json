@@ -1,0 +1,1061 @@
+{
+"fix": "foreman-mcp-server_0f166d7e3e",
+"selection_inputs": 68,
+"held_out_inputs": 49,
+"one_pool_split": false,
+"inputs": [
+{
+"function": "foreman_mcp_server.middleware.logging.LoggingMiddleware._sanitize_headers",
+"arguments": "(<foreman_mcp_server.middleware.logging.LoggingMiddleware object>, {'x-custom-secret': 'user-agentsomsomsomsomsomsomsomsomsomsomsomsomsomsomsomsomsomsomsomsome-value', 'x-api-key': 'key-123 ', '//': 'application/json'})",
+"length": 219,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "foreman_mcp_server.middleware.logging.LoggingMiddleware._sanitize_headers",
+"arguments": "(<foreman_mcp_server.middleware.logging.LoggingMiddleware object>, {'host': 'foreman.example.com', 'content-type': 'application/json', 'foreman_token': 'secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-token-123secret-",
+"length": 5017,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "foreman_mcp_server.middleware.logging.LoggingMiddleware._sanitize_headers",
+"arguments": "(<foreman_mcp_server.middleware.logging.LoggingMiddleware object>, {'x-custom-secret': 'some-value', 'x-api-key': 'Bearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBearer abcBeare",
+"length": 40136,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "foreman_mcp_server.middleware.logging.LoggingMiddleware._sanitize_headers",
+"arguments": "(<foreman_mcp_server.middleware.logging.LoggingMiddleware object>, {'foreman_token': 'secret-token-123', 'authorization': 'foreman_username'})",
+"length": 142,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "foreman_mcp_server.middleware.logging.LoggingMiddleware._sanitize_headers",
+"arguments": "(<foreman_mcp_server.middleware.logging.LoggingMiddleware object>, {'/': '_'})",
+"length": 78,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "foreman_mcp_server.middleware.logging.LoggingMiddleware._sanitize_headers",
+"arguments": "(<foreman_mcp_server.middleware.logging.LoggingMiddleware object>, {'foreman_token': 'secret-Hostjavascript:en-123', 'foreman_username': 'admin', 'authorization': 'Bearer abc'})",
+"length": 177,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "foreman_mcp_server.middleware.logging.LoggingMiddleware._sanitize_headers",
+"arguments": "(<foreman_mcp_server.middleware.logging.LoggingMiddleware object>, {'host': 'foreman.example.com', 'content-type': '', 'foreman_token': 'secret-token', 'foreman_username': 'admin', 'user-agent': 'mcp-client/1.0'})",
+"length": 213,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "foreman_mcp_server.middleware.logging.LoggingMiddleware._sanitize_headers",
+"arguments": "(<foreman_mcp_server.middleware.logging.LoggingMiddleware object>, {'x-api-key': 'key-123some-value'})",
+"length": 102,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "foreman_mcp_server.middleware.logging.LoggingMiddleware._sanitize_headers",
+"arguments": "(<foreman_mcp_server.middleware.logging.LoggingMiddleware object>, {'x-custom-secret': '[user-agent', 'x-api-key': 'key-123'})",
+"length": 126,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "foreman_mcp_server.middleware.logging.LoggingMiddleware._sanitize_headers",
+"arguments": "(<foreman_mcp_server.middleware.logging.LoggingMiddleware object>, {'x-custom-secret': 'some-_value', 'x-api-key': 'key-123'})",
+"length": 126,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "foreman_mcp_server.middleware.logging.LoggingMiddleware._sanitize_headers",
+"arguments": "(<foreman_mcp_server.middleware.logging.LoggingMiddleware object>, {'foreman_token': 'secret-token-123', 'foreman_username': 'admin', 'authorization': 'Bearer abc'})",
+"length": 165,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "foreman_mcp_server.middleware.logging.LoggingMiddleware._sanitize_headers",
+"arguments": "(<foreman_mcp_server.middleware.logging.LoggingMiddleware object>, {'host': 'foreman.example.com', 'user-agent': 'python/3.12', 'content-type': 'application/json', 'file:///etc/passwd': 'accept-encoding'})",
+"length": 205,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "foreman_mcp_server.middleware.logging.LoggingMiddleware._sanitize_headers",
+"arguments": "(<foreman_mcp_server.middleware.logging.LoggingMiddleware object>, {'x-custom-secret': 'some-value', 'x-api-key': 'accept-language'})",
+"length": 133,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "foreman_mcp_server.middleware.logging.LoggingMiddleware._sanitize_headers",
+"arguments": "(<foreman_mcp_server.middleware.logging.LoggingMiddleware object>, {'\\\\': 'Host'})",
+"length": 82,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "foreman_mcp_server.middleware.logging.LoggingMiddleware._sanitize_headers",
+"arguments": "(<foreman_mcp_server.middleware.logging.LoggingMiddleware object>, {'foreman_token': 'secret-token-123', 'foreman_username': 'admin', 'authorization': 'content-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-leng",
+"length": 4355,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "foreman_mcp_server.middleware.logging.LoggingMiddleware._sanitize_headers",
+"arguments": "(<foreman_mcp_server.middleware.logging.LoggingMiddleware object>, {'foreman_token': 'secret-token-12 ', 'foreman_username': 'admin', 'authorization': 'Bearer abc'})",
+"length": 165,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "foreman_mcp_server.middleware.logging.LoggingMiddleware._sanitize_headers",
+"arguments": "(<foreman_mcp_server.middleware.logging.LoggingMiddleware object>, {'x-custom-secret': 'some-value', 'x-api-key': '<ke\"y-123'})",
+"length": 127,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "foreman_mcp_server.middleware.logging.LoggingMiddleware._sanitize_headers",
+"arguments": "(<foreman_mcp_server.middleware.logging.LoggingMiddleware object>, {'host': 'foreman.example.com', 'content-type': 'application/json', 'foreman_token': 'secret-token', 'foreman_username': 'adminkey-123', 'user-agent': 'mcp-client/1.0'})",
+"length": 236,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "foreman_mcp_server.middleware.logging.LoggingMiddleware._sanitize_headers",
+"arguments": "(<foreman_mcp_server.middleware.logging.LoggingMiddleware object>, {'host': 'foreman.example.com', 'content-type': 'application/json', 'foreman_token': 'accept-encoding', 'foreman_username': 'admin', 'user-agent': 'mcp-client/1.0'})",
+"length": 232,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "foreman_mcp_server.middleware.logging.LoggingMiddleware._sanitize_headers",
+"arguments": "(<foreman_mcp_server.middleware.logging.LoggingMiddleware object>, {'foreman_token': '-', 'authorization': 'Bearer abc'})",
+"length": 121,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "foreman_mcp_server.middleware.logging.LoggingMiddleware._sanitize_headers",
+"arguments": "(<foreman_mcp_server.middleware.logging.LoggingMiddleware object>, {'host': 'foreman.exampcom', 'content-type': 'application/json', 'foreman_token': 'secret-token', 'foreman_username': 'admin', 'user-agent': 'mcp-secret-token-123client/1.0', 'Sanitize headers to avoid logging sensitive information.': 'content-length'})",
+"length": 320,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "foreman_mcp_server.middleware.logging.LoggingMiddleware._sanitize_headers",
+"arguments": "(<foreman_mcp_server.middleware.logging.LoggingMiddleware object>, {'foreman_username': 'admin', 'authorization': 'Bearer bc'})",
+"length": 127,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "foreman_mcp_server.middleware.logging.LoggingMiddleware._sanitize_headers",
+"arguments": "(<foreman_mcp_server.middleware.logging.LoggingMiddleware object>, {'foreman_token': 'secret-token-123', 'foreman_username': 'admin\\r\\n', 'authorization': 'Bearer abc'})",
+"length": 169,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "foreman_mcp_server.middleware.logging.LoggingMiddleware._sanitize_headers",
+"arguments": "(<foreman_mcp_server.middleware.logging.LoggingMiddleware object>, {'x-custom-secret': 'adminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadmin', 'x-api-key': 'key-123CONTENT-TYPE'})",
+"length": 1627,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "foreman_mcp_server.middleware.logging.LoggingMiddleware._sanitize_headers",
+"arguments": "(<foreman_mcp_server.middleware.logging.LoggingMiddleware object>, {'host': 'foreman.example.com', 'content-type': 'application/json', 'foreman_username': 'admi\\t', 'user-agent': 'key-123'})",
+"length": 190,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "foreman_mcp_server.middleware.logging.LoggingMiddleware._sanitize_headers",
+"arguments": "(<foreman_mcp_server.middleware.logging.LoggingMiddleware object>, {'x-custom-secret': '&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&', 'x-api-key': 'key-123'})",
+"length": 415,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "foreman_mcp_server.middleware.logging.LoggingMiddleware._sanitize_headers",
+"arguments": "(<foreman_mcp_server.middleware.logging.LoggingMiddleware object>, {'foreman_token': 'secret-token-123', 'foreman_username': 'connectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconnectionconn",
+"length": 40160,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "foreman_mcp_server.middleware.logging.LoggingMiddleware._sanitize_headers",
+"arguments": "(<foreman_mcp_server.middleware.logging.LoggingMiddleware object>, {'host': 'mcp-session-id', 'content-type': 'application/json', 'foreman_token': 'secret-token', 'foreman_username': 'admin', 'user-agent': 'mcp-client/1.0'})",
+"length": 224,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "foreman_mcp_server.middleware.logging.LoggingMiddleware._sanitize_headers",
+"arguments": "(<foreman_mcp_server.middleware.logging.LoggingMiddleware object>, {'\"': 'key-123'})",
+"length": 84,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "foreman_mcp_server.middleware.logging.LoggingMiddleware._sanitize_headers",
+"arguments": "(<foreman_mcp_server.middleware.logging.LoggingMiddleware object>, {'x-custom-secret': 'some-vforeman_passwordalue', 'x-api-key': 'key-123', 'key-123': '?'})",
+"length": 157,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "foreman_mcp_server.middleware.logging.LoggingMiddleware._sanitize_headers",
+"arguments": "(<foreman_mcp_server.middleware.logging.LoggingMiddleware object>, {'x-custom-secret': 'some-value', 'x-api-key': 'key-123', 'A': '<'})",
+"length": 135,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "foreman_mcp_server.middleware.logging.LoggingMiddleware._sanitize_headers",
+"arguments": "(<foreman_mcp_server.middleware.logging.LoggingMiddleware object>, {'foreman_token': 'SECRET-TOKEN-123', 'foreman_username': 'adminnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn', 'authorization': 'Bearer abc'})",
+"length": 464,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "foreman_mcp_server.middleware.logging.LoggingMiddleware._sanitize_headers",
+"arguments": "(<foreman_mcp_server.middleware.logging.LoggingMiddleware object>, {'host': 'accept-languageforeman.example.com', 'user-agent': 'python/3.12', 'content-type': 'application/json', 'file:///etc/passwd': 'accept-encoding'})",
+"length": 220,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "foreman_mcp_server.middleware.logging.LoggingMiddleware._sanitize_headers",
+"arguments": "(<foreman_mcp_server.middleware.logging.LoggingMiddleware object>, {'x-api-key': 'key-123mcp-session-id', 'password': 'x-custom-secret'})",
+"length": 137,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "foreman_mcp_server.middleware.logging.LoggingMiddleware._sanitize_headers",
+"arguments": "(<foreman_mcp_server.middleware.logging.LoggingMiddleware object>, {'x-custom-secret': 'some-valuetoken******', 'x-api-key': 'key-123'})",
+"length": 136,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "foreman_mcp_server.middleware.logging.LoggingMiddleware._sanitize_headers",
+"arguments": "(<foreman_mcp_server.middleware.logging.LoggingMiddleware object>, {'x-custom-secret': 'some-value', 'x-api-key': 'key-123'})",
+"length": 125,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "foreman_mcp_server.middleware.logging.LoggingMiddleware._sanitize_headers",
+"arguments": "(<foreman_mcp_server.middleware.logging.LoggingMiddleware object>, {'host': '', 'content-type': 'application/json', 'foreman_token': 'to\\tsecret-token', 'foreman_username': 'file:///etc/passwd', 'user-agent': 'mcp-client/1.0'})",
+"length": 227,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "foreman_mcp_server.middleware.logging.LoggingMiddleware._sanitize_headers",
+"arguments": "(<foreman_mcp_server.middleware.logging.LoggingMiddleware object>, {'foreman_token': 'secret-token-123', 'foreman_username': 'admin', 'authorization': 'foreman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_tokenforeman_token",
+"length": 4055,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "foreman_mcp_server.middleware.logging.LoggingMiddleware._sanitize_headers",
+"arguments": "(<foreman_mcp_server.middleware.logging.LoggingMiddleware object>, {'some-value': '%2e%2e/;'})",
+"length": 94,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "foreman_mcp_server.middleware.logging.LoggingMiddleware._sanitize_headers",
+"arguments": "(<foreman_mcp_server.middleware.logging.LoggingMiddleware object>, {'host': 'foreman.example.com', 'content-type': 'application/json', 'foreman_token': '- et-token', 'foreman_username': 'admin', 'user-agent': 'mcp-client/1.0'})",
+"length": 227,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "foreman_mcp_server.middleware.logging.LoggingMiddleware._sanitize_headers",
+"arguments": "(<foreman_mcp_server.middleware.logging.LoggingMiddleware object>, {'host': 'foreman.example.com', 'content-type': '$', 'foreman_token': 'secret-token', 'foreman_username': 'admin', 'user-agent': 'mcp-client/1.0'})",
+"length": 214,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "foreman_mcp_server.middleware.logging.LoggingMiddleware._sanitize_headers",
+"arguments": "(<foreman_mcp_server.middleware.logging.LoggingMiddleware object>, {')': '&'})",
+"length": 78,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "foreman_mcp_server.middleware.logging.LoggingMiddleware._sanitize_headers",
+"arguments": "(<foreman_mcp_server.middleware.logging.LoggingMiddleware object>, {'foreman_token': 'secret-token-123', 'foreman_username': 'adminnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn', 'authorization': 'Bearer abc'})",
+"length": 464,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "foreman_mcp_server.middleware.logging.LoggingMiddleware._sanitize_headers",
+"arguments": "(<foreman_mcp_server.middleware.logging.LoggingMiddleware object>, {'x-custom-secret': 'some-value', 'x-api-key': 'k23', '{{': '******'})",
+"length": 137,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "foreman_mcp_server.middleware.logging.LoggingMiddleware._sanitize_headers",
+"arguments": "(<foreman_mcp_server.middleware.logging.LoggingMiddleware object>, {'x-custom-secret': 'hosthosthosthosthosthosthosthosthosthosthosthosthosthosthosthosthosthosthosthost', 'x-api-key': 'key-123'})",
+"length": 195,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "foreman_mcp_server.middleware.logging.LoggingMiddleware._sanitize_headers",
+"arguments": "(<foreman_mcp_server.middleware.logging.LoggingMiddleware object>, {'secret-token-123': ')Bearer abc', 'accept-language': '../'})",
+"length": 129,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "foreman_mcp_server.middleware.logging.LoggingMiddleware._sanitize_headers",
+"arguments": "(<foreman_mcp_server.middleware.logging.LoggingMiddleware object>, {'foreman_token': 'secret-token-123', 'foreman_username': 'admin', 'authorization': 'content-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-lengthcontent-leng",
+"length": 4369,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "foreman_mcp_server.middleware.logging.LoggingMiddleware._sanitize_headers",
+"arguments": "(<foreman_mcp_server.middleware.logging.LoggingMiddleware object>, {'x-custom-secret': 'some-value', 'x-api-key': '******foreman_password23'})",
+"length": 142,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "foreman_mcp_server.middleware.logging.LoggingMiddleware._sanitize_headers",
+"arguments": "(<foreman_mcp_server.middleware.logging.LoggingMiddleware object>, {'host': 'foreman.example.com', 'content-type': 'applition/json', 'foreman_token': 'secret-token', 'foreman_username': 'admin', 'user-agent': 'mcp-client/1.0'})",
+"length": 227,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "foreman_mcp_server.middleware.logging.LoggingMiddleware._sanitize_headers",
+"arguments": "(<foreman_mcp_server.middleware.logging.LoggingMiddleware object>, {'&': 'password'})",
+"length": 85,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "foreman_mcp_server.middleware.logging.LoggingMiddleware._sanitize_headers",
+"arguments": "(<foreman_mcp_server.middleware.logging.LoggingMiddleware object>, {'Host': 'foreman.example.com', 'CONTENT-TYPE': 'application/json', 'Foreman_Token': 'secret', '=': 'content-length'})",
+"length": 185,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "foreman_mcp_server.middleware.logging.LoggingMiddleware._sanitize_headers",
+"arguments": "(<foreman_mcp_server.middleware.logging.LoggingMiddleware object>, {'foreman_token': 'secret-token-123', 'foreman_username': 'admidmin', 'authorization': 'secretBearer abc'})",
+"length": 174,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "foreman_mcp_server.middleware.logging.LoggingMiddleware._sanitize_headers",
+"arguments": "(<foreman_mcp_server.middleware.logging.LoggingMiddleware object>, {'x-custom-secret': 'adminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadminadmin', 'x-api-key': 'key-123'})",
+"length": 1615,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "foreman_mcp_server.middleware.logging.LoggingMiddleware._sanitize_headers",
+"arguments": "(<foreman_mcp_server.middleware.logging.LoggingMiddleware object>, {'foreman_token': 'secret-token-123', 'foreman_username': '{{', 'authorization': 'Bearer abc'})",
+"length": 162,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "foreman_mcp_server.middleware.logging.LoggingMiddleware._sanitize_headers",
+"arguments": "(<foreman_mcp_server.middleware.logging.LoggingMiddleware object>, {'host': 'FOREMAN.EXAMPLE.COM', 'content-type': 'application/json', 'foreman_token': 'secret-token', 'foreman_username': 'admin', 'user-agent': 'mcp-client/1.0'})",
+"length": 229,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "foreman_mcp_server.middleware.logging.LoggingMiddleware._sanitize_headers",
+"arguments": "(<foreman_mcp_server.middleware.logging.LoggingMiddleware object>, {'foreman_token': 'secret-token-123', 'foreman_username': 'ad]mcp-client/1.0', 'authorization': 'Bearer abc'})",
+"length": 177,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "foreman_mcp_server.middleware.logging.LoggingMiddleware._sanitize_headers",
+"arguments": "(<foreman_mcp_server.middleware.logging.LoggingMiddleware object>, {'foreman_token': 'secret-token-123', 'foreman_username': 'admin', 'authorization': 'Bearer abc', 'foreman.example.com': 'foreman_token'})",
+"length": 205,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "foreman_mcp_server.middleware.logging.LoggingMiddleware._sanitize_headers",
+"arguments": "(<foreman_mcp_server.middleware.logging.LoggingMiddleware object>, {'host': 'foreman.example.com', 'content-type': 'application/json', 'foreman_token': 'secret-token', 'foreman_username': 'admin', 'user-agent': 'mcp-client/1.0'})",
+"length": 229,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "foreman_mcp_server.middleware.logging.LoggingMiddleware._sanitize_headers",
+"arguments": "(<foreman_mcp_server.middleware.logging.LoggingMiddleware object>, {'secret-token-123': 'host'})",
+"length": 96,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "foreman_mcp_server.middleware.logging.LoggingMiddleware._sanitize_headers",
+"arguments": "(<foreman_mcp_server.middleware.logging.LoggingMiddleware object>, {'\\x00': '__class__'})",
+"length": 89,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "foreman_mcp_server.middleware.logging.LoggingMiddleware._sanitize_headers",
+"arguments": "(<foreman_mcp_server.middleware.logging.LoggingMiddleware object>, {'host': '', 'content-type': 'application/json', 'foreman_token': 'tokensecret-token', 'foreman_username': 'file:///etc/passwd', 'user-agent': 'mcp-client/1.0'})",
+"length": 228,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "foreman_mcp_server.middleware.logging.LoggingMiddleware._sanitize_headers",
+"arguments": "(<foreman_mcp_server.middleware.logging.LoggingMiddleware object>, {'foreman_token': 'secret-token-123', 'foreman_username': 'adminapplication/json', 'authorization': 'Bearer abc'})",
+"length": 181,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "foreman_mcp_server.middleware.logging.LoggingMiddleware._sanitize_headers",
+"arguments": "(<foreman_mcp_server.middleware.logging.LoggingMiddleware object>, {'x-custom-secret': 'some-value', 'x-api-key': 'key-123 '})",
+"length": 126,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "foreman_mcp_server.middleware.logging.LoggingMiddleware._sanitize_headers",
+"arguments": "(<foreman_mcp_server.middleware.logging.LoggingMiddleware object>, {'x-custom-secret': 'some-val', 'x-api-key': 'key-123'})",
+"length": 123,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "foreman_mcp_server.middleware.logging.LoggingMiddleware._sanitize_headers",
+"arguments": "(<foreman_mcp_server.middleware.logging.LoggingMiddleware object>, {'host': 'foreman.example.com', 'content-type': 'application/json', 'foreman_token': 'secret-token', 'foreman_username': 'admin', 'user-agent': '\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"'})",
+"length": 515,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "foreman_mcp_server.middleware.logging.LoggingMiddleware._sanitize_headers",
+"arguments": "(<foreman_mcp_server.middleware.logging.LoggingMiddleware object>, {'Host': 'foreman.example.com', 'CONTENT-TYPE': 'application/json', 'Foreman_Token': 'mcp-session-idauthorizationecret', \"'\": 'mcp-session-id'})",
+"length": 211,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "foreman_mcp_server.middleware.logging.LoggingMiddleware._sanitize_headers",
+"arguments": "(<foreman_mcp_server.middleware.logging.LoggingMiddleware object>, {'host': 'foreman.example.com', 'content-type': 'application/jsecret-tokenson', 'foreman_token': '(', 'foreman_username': 'admin', 'user-agent': 'mcp-client/1.0'})",
+"length": 230,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "foreman_mcp_server.middleware.logging.LoggingMiddleware._sanitize_headers",
+"arguments": "(<foreman_mcp_server.middleware.logging.LoggingMiddleware object>, {'foreman_token': 'secret-token-123', 'authorization': 'Bearer abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abr abc'})",
+"length": 1332,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "foreman_mcp_server.middleware.logging.LoggingMiddleware._sanitize_headers",
+"arguments": "(<foreman_mcp_server.middleware.logging.LoggingMiddleware object>, {'//': 'x-authorizationapi-key', 'accept': 'key-123'})",
+"length": 121,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "foreman_mcp_server.middleware.logging.LoggingMiddleware._sanitize_headers",
+"arguments": "(<foreman_mcp_server.middleware.logging.LoggingMiddleware object>, {'host': 'foreman.example.com', 'content-type': 'application/json', 'foreman_token': 'secret-token', 'foreman_username': '\\n', 'user-agent': 'mcp-client/1.0'})",
+"length": 226,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "foreman_mcp_server.middleware.logging.LoggingMiddleware._sanitize_headers",
+"arguments": "(<foreman_mcp_server.middleware.logging.LoggingMiddleware object>, {'x-custom-secret': 'some-value', 'x-api-key': 'KEY-123'})",
+"length": 125,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "foreman_mcp_server.middleware.logging.LoggingMiddleware._sanitize_headers",
+"arguments": "(<foreman_mcp_server.middleware.logging.LoggingMiddleware object>, {'foreman_token': 'secret-token-123', 'foreman_username': 'admin', 'authorization': 'Bearer abc', '__globals__': '-'})",
+"length": 185,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "foreman_mcp_server.middleware.logging.LoggingMiddleware._sanitize_headers",
+"arguments": "(<foreman_mcp_server.middleware.logging.LoggingMiddleware object>, {'foreman_token': 'secret-token-123', 'foreman_username': 'admin', 'authorization': 'user-agent'})",
+"length": 165,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "foreman_mcp_server.middleware.logging.LoggingMiddleware._sanitize_headers",
+"arguments": "(<foreman_mcp_server.middleware.logging.LoggingMiddleware object>, {'x-custom-secret': 'some-vaauthorization#ue', 'x-api-key': 'foreman_password', 'secret': '\\r\\n'})",
+"length": 165,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "foreman_mcp_server.middleware.logging.LoggingMiddleware._sanitize_headers",
+"arguments": "(<foreman_mcp_server.middleware.logging.LoggingMiddleware object>, {'host': 'foreman.example.com', 'content-type': 'application/json', 'foreman_token': 'secret-token', 'foreman_username': 'x-api-keyx-api-key', 'user-agent': 'mcp-client/1.0'})",
+"length": 242,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "foreman_mcp_server.middleware.logging.LoggingMiddleware._sanitize_headers",
+"arguments": "(<foreman_mcp_server.middleware.logging.LoggingMiddleware object>, {'x-custom-secret': 'accept-encoding', 'x-api-key': 'key-123'})",
+"length": 130,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "foreman_mcp_server.middleware.logging.LoggingMiddleware._sanitize_headers",
+"arguments": "(<foreman_mcp_server.middleware.logging.LoggingMiddleware object>, {'}': 'CONTENT-TYPE'})",
+"length": 89,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "foreman_mcp_server.middleware.logging.LoggingMiddleware._sanitize_headers",
+"arguments": "(<foreman_mcp_server.middleware.logging.LoggingMiddleware object>, {'x-custom-secret': 'some-value', 'x-api-key': 'key-123', 'Bearer abc': 'http://evil.com'})",
+"length": 158,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "foreman_mcp_server.middleware.logging.LoggingMiddleware._sanitize_headers",
+"arguments": "(<foreman_mcp_server.middleware.logging.LoggingMiddleware object>, {'foreman_token': 'secret-token-123', 'foreman_username': 'admin', 'authorization': 'Bearer abc\\\\'})",
+"length": 167,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "foreman_mcp_server.middleware.logging.LoggingMiddleware._sanitize_headers",
+"arguments": "(<foreman_mcp_server.middleware.logging.LoggingMiddleware object>, {'host': 'foreman.example.com', 'content-type': 'application/json', 'foreman_token': 'secret-token', 'foreman_username': '', 'user-agent': 'mcp-client/1.0', 'token': 'mcp-session-id'})",
+"length": 251,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "foreman_mcp_server.middleware.logging.LoggingMiddleware._sanitize_headers",
+"arguments": "(<foreman_mcp_server.middleware.logging.LoggingMiddleware object>, {'x-custom-secret': 'some-value', 'x-api-key': 'javascript:'})",
+"length": 129,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "foreman_mcp_server.middleware.logging.LoggingMiddleware._sanitize_headers",
+"arguments": "(<foreman_mcp_server.middleware.logging.LoggingMiddleware object>, {'x-api-key': 'key-123'})",
+"length": 92,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "foreman_mcp_server.middleware.logging.LoggingMiddleware._sanitize_headers",
+"arguments": "(<foreman_mcp_server.middleware.logging.LoggingMiddleware object>, {'x-custom-secret': 'some-value', 'x-api-key': 'Foreman_Token'})",
+"length": 131,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "foreman_mcp_server.middleware.logging.LoggingMiddleware._sanitize_headers",
+"arguments": "(<foreman_mcp_server.middleware.logging.LoggingMiddleware object>, {'host': 'foreman.example.com', 'content-type': 'application/json', 'foreman_token': 'secret-token', 'foreman_username': 'adminForeman_Tokenaccept-language', 'user-agent': 'Host'})",
+"length": 247,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "foreman_mcp_server.middleware.logging.LoggingMiddleware._sanitize_headers",
+"arguments": "(<foreman_mcp_server.middleware.logging.LoggingMiddleware object>, {'host': 'foreman.example.com', 'content-type': 'application/json', 'foreman_token': 'secret-token}', 'foreman_username': 'admin', 'user-agent': 'mcp-client/1.0'})",
+"length": 230,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "foreman_mcp_server.middleware.logging.LoggingMiddleware._sanitize_headers",
+"arguments": "(<foreman_mcp_server.middleware.logging.LoggingMiddleware object>, {'host': 'foreman.example.com', 'content-type': 'application/json', 'foreman_token': 'tokensecret-token', 'foreman_username': 'admin', 'user-agent': 'mcp-client/1.0'})",
+"length": 234,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "foreman_mcp_server.middleware.logging.LoggingMiddleware._sanitize_headers",
+"arguments": "(<foreman_mcp_server.middleware.logging.LoggingMiddleware object>, {'x-custom-secret': 'some-value', 'x-api-key': 'Sanitize headers to avoid logging sensitive information.'})",
+"length": 174,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "foreman_mcp_server.middleware.logging.LoggingMiddleware._sanitize_headers",
+"arguments": "(<foreman_mcp_server.middleware.logging.LoggingMiddleware object>, {'x-custom-secret': 'somesome-value', 'x-api-key': 'key-123'})",
+"length": 129,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "foreman_mcp_server.middleware.logging.LoggingMiddleware._sanitize_headers",
+"arguments": "(<foreman_mcp_server.middleware.logging.LoggingMiddleware object>, {'password': 'connection', '{{': 'admin'})",
+"length": 109,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "foreman_mcp_server.middleware.logging.LoggingMiddleware._sanitize_headers",
+"arguments": "(<foreman_mcp_server.middleware.logging.LoggingMiddleware object>, {'x-custom-secret': 'SOME-VALUE', 'x-api-key': 'key-123'})",
+"length": 125,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "foreman_mcp_server.middleware.logging.LoggingMiddleware._sanitize_headers",
+"arguments": "(<foreman_mcp_server.middleware.logging.LoggingMiddleware object>, {'Host': 'foreman.example.com', 'CONTENT-TYPE': 'application/json', 'Foreman_Token': 'secret', 'x-api-key': 'aut#horization', '../': '../'})",
+"length": 207,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "foreman_mcp_server.middleware.logging.LoggingMiddleware._sanitize_headers",
+"arguments": "(<foreman_mcp_server.middleware.logging.LoggingMiddleware object>, {'foreman_token': 'secret-token-123', 'authorization': 'Bearer abc'})",
+"length": 136,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "foreman_mcp_server.middleware.logging.LoggingMiddleware._sanitize_headers",
+"arguments": "(<foreman_mcp_server.middleware.logging.LoggingMiddleware object>, {'foreman_token': 'secret-token-123', 'foreman_username': 'admin', 'authorization': 'Beare'})",
+"length": 160,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "foreman_mcp_server.middleware.logging.LoggingMiddleware._sanitize_headers",
+"arguments": "(<foreman_mcp_server.middleware.logging.LoggingMiddleware object>, {'foreman_token': 'secret-token-123', 'foreman_username': 'admin', 'authorization': 'Bearer abc', 'Foreman_Token': 'foreman_username'})",
+"length": 202,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "foreman_mcp_server.middleware.logging.LoggingMiddleware._sanitize_headers",
+"arguments": "(<foreman_mcp_server.middleware.logging.LoggingMiddleware object>, {'host': 'foreman.example.com', 'content-type': 'application/json', 'foreman_token': 'secret-token', 'foreman_username': 'admin', 'user-agent': 'mcp-c-client/1.0'})",
+"length": 231,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "foreman_mcp_server.middleware.logging.LoggingMiddleware._sanitize_headers",
+"arguments": "(<foreman_mcp_server.middleware.logging.LoggingMiddleware object>, {'foreman_token': 'secret-token-123', 'foreman_username': 'adm\\tin', 'authorization': 'Bearer abc'})",
+"length": 167,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "foreman_mcp_server.middleware.logging.LoggingMiddleware._sanitize_headers",
+"arguments": "(<foreman_mcp_server.middleware.logging.LoggingMiddleware object>, {'Host': 'foreman.example.com', 'CONTENT-TYPE': 'application/json', 'Foreman_Token': 'secret', 'secret': 'mcp-client/1.0'})",
+"length": 190,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "foreman_mcp_server.middleware.logging.LoggingMiddleware._sanitize_headers",
+"arguments": "(<foreman_mcp_server.middleware.logging.LoggingMiddleware object>, {'x-api-key': 'key23'})",
+"length": 90,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "foreman_mcp_server.middleware.logging.LoggingMiddleware._sanitize_headers",
+"arguments": "(<foreman_mcp_server.middleware.logging.LoggingMiddleware object>, {'host': 'foreman.example.com', 'content-type': 'application/json', 'foreman_token': 'secret-token', 'foreman_username': 'adminforeman.example.com', 'user-agent': 'mcp-client/1.0'})",
+"length": 248,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "foreman_mcp_server.middleware.logging.LoggingMiddleware._sanitize_headers",
+"arguments": "(<foreman_mcp_server.middleware.logging.LoggingMiddleware object>, {'foreman_token': 'se\\x00t-token-123', 'authorization': 'Bearer abc'})",
+"length": 137,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "foreman_mcp_server.middleware.logging.LoggingMiddleware._sanitize_headers",
+"arguments": "(<foreman_mcp_server.middleware.logging.LoggingMiddleware object>, {'foreman_token': 'secret-token-123', 'foreman_username': 'admin', 'authorization': 'Bearer abc.'})",
+"length": 166,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "foreman_mcp_server.middleware.logging.LoggingMiddleware._sanitize_headers",
+"arguments": "(<foreman_mcp_server.middleware.logging.LoggingMiddleware object>, {'host': 'foreman.example.commmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm",
+"length": 4176,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "foreman_mcp_server.middleware.logging.LoggingMiddleware._sanitize_headers",
+"arguments": "(<foreman_mcp_server.middleware.logging.LoggingMiddleware object>, {'foreman_token': 'SECRET-TOKEN-123', 'foreman_username': 'admin', 'authorization': 'Bearer abc'})",
+"length": 165,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "foreman_mcp_server.middleware.logging.LoggingMiddleware._sanitize_headers",
+"arguments": "(<foreman_mcp_server.middleware.logging.LoggingMiddleware object>, {'foreman_token': 'secret-token-1en-1en-1en-1en-1en-1en-1en-1en-1en-1en-1en-1en-1en-1en-1en-1en-1en-1en-1en-123', 'foreman_username': 'admin', 'authorization': 'Bearer abc', 'content-type': 'secret'})",
+"length": 267,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "foreman_mcp_server.middleware.logging.LoggingMiddleware._sanitize_headers",
+"arguments": "(<foreman_mcp_server.middleware.logging.LoggingMiddleware object>, {'host': 'foreman.example.com', 'user-agent': 'python/3.12', 'content-type': 'secret', 'authorization': 'x-api-key'})",
+"length": 184,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "foreman_mcp_server.middleware.logging.LoggingMiddleware._sanitize_headers",
+"arguments": "(<foreman_mcp_server.middleware.logging.LoggingMiddleware object>, {'x-custom-secret': '', 'x-api-key': 'key-123'})",
+"length": 115,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "foreman_mcp_server.middleware.logging.LoggingMiddleware._sanitize_headers",
+"arguments": "(<foreman_mcp_server.middleware.logging.LoggingMiddleware object>, {'foreman_token': 'cret-token-123', 'foreman_username': 'adminx-custom-secret', 'authorization': 'Bearer ab'})",
+"length": 177,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "foreman_mcp_server.middleware.logging.LoggingMiddleware._sanitize_headers",
+"arguments": "(<foreman_mcp_server.middleware.logging.LoggingMiddleware object>, {'foreman_token': 'secret-token-123', 'foreman_username': 'admin', 'authorization': 'accept-languageBearer abc', '******': 'foreman_token', 'foreman.example.com': 'mcp-session-id'})",
+"length": 248,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "foreman_mcp_server.middleware.logging.LoggingMiddleware._sanitize_headers",
+"arguments": "(<foreman_mcp_server.middleware.logging.LoggingMiddleware object>, {'x-custom-secret': 'SOME-LUEBearer abcBearer abc', 'x-api-key': 'key-123'})",
+"length": 143,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "foreman_mcp_server.middleware.logging.LoggingMiddleware._sanitize_headers",
+"arguments": "(<foreman_mcp_server.middleware.logging.LoggingMiddleware object>, {'x-custom-secret': 'sovalue', 'x-api-key': 'key-123'})",
+"length": 122,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "foreman_mcp_server.middleware.logging.LoggingMiddleware._sanitize_headers",
+"arguments": "(<foreman_mcp_server.middleware.logging.LoggingMiddleware object>, {'host': 'foreman.example.com', 'content-type': 'application/json', 'foreman_token': 'secret-token', 'foreman_username': 'adminx-custom-secret', 'user-agent': 'mcp-client/1.0'})",
+"length": 244,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "foreman_mcp_server.middleware.logging.LoggingMiddleware._sanitize_headers",
+"arguments": "(<foreman_mcp_server.middleware.logging.LoggingMiddleware object>, {'host': 'foreman.example.com', 'content-type': 'application/json', 'foreman_token': 'secret-to/', 'foreman_username': 'admin', 'user-agent': 'mcp-client/1.0'})",
+"length": 227,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "foreman_mcp_server.middleware.logging.LoggingMiddleware._sanitize_headers",
+"arguments": "(<foreman_mcp_server.middleware.logging.LoggingMiddleware object>, {'foreman_token': 'secret-token-123', 'foreman_username': 'adminadmin', 'authorization': 'Bearer abc'})",
+"length": 170,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "foreman_mcp_server.middleware.logging.LoggingMiddleware._sanitize_headers",
+"arguments": "(<foreman_mcp_server.middleware.logging.LoggingMiddleware object>, {'foreman_token': 'secret-token-123', 'foreman_username': 'host', 'authorization': 'Bearer abc'})",
+"length": 164,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "foreman_mcp_server.middleware.logging.LoggingMiddleware._sanitize_headers",
+"arguments": "(<foreman_mcp_server.middleware.logging.LoggingMiddleware object>, {';': 'content-type'})",
+"length": 89,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "foreman_mcp_server.middleware.logging.LoggingMiddleware._sanitize_headers",
+"arguments": "(<foreman_mcp_server.middleware.logging.LoggingMiddleware object>, {'Host': 'foreman.example.com', 'CONTENT-TYPE': 'application/json', 'Foreman_Token': 'secret', '}': 'Sanitize hears to avoid logging sensitive information.'})",
+"length": 225,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "foreman_mcp_server.middleware.logging.LoggingMiddleware._sanitize_headers",
+"arguments": "(<foreman_mcp_server.middleware.logging.LoggingMiddleware object>, {'}': 'Sanitize headers to avoid logging sensitive information.\\n\\n        Only headers in _SAFE_HEADERS have their values logged.\\n        All other header values are masked, though keys are always visible.\\n        '})",
+"length": 287,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+}
+]
+}

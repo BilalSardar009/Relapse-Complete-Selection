@@ -1,0 +1,54 @@
+authlib_48b345f29f RA 4 made {'R': 42, 'W': 24} run 66 weaker 5 minimal 1 20 s
+authlib_6563f6f7a8 RA 0 made {'R': 122, 'W': 125} run 185 weaker 0 minimal 0 113 s
+authlib_6b1813e439 RA 150 made {'R': 92, 'W': 131} run 191 weaker 18 minimal 5 62 s
+authlib_7974f45e4d RA 150 made {'R': 84, 'W': 46} run 106 weaker 2 minimal 2 63 s
+authlib_b9bb2b25bf RA 150 made {'R': 5, 'W': 4} run 9 weaker 0 minimal 0 3 s
+banks_23ed13e50b RA 0 made {'R': 105, 'W': 124} run 184 weaker 0 minimal 0 361 s
+black_f000936726 RA 104 made {'R': 13, 'W': 17} run 30 weaker 0 minimal 0 20 s
+ERROR dparse_8c990170bb k,o,w,f,s) for k,o,w,s in ops.generate(z['news'][f],q,sorted(ch)) if k in 'WR']
+                                   ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/claude/p7/ops.py", line 114, in generate
+    V=[(k,o,y) for k,o,y in variants(x,p)]
+                            ~~~~~~~~^^^^^
+  File "/home/claude/p7/ops.py", line 73, in variants
+    if isinstance(n.args[0],ast.Constant) and isinstance(n.args[0].value,(str,bytes)):
+                  ~~~~~~^^^
+IndexError: list index out of range
+
+dulwich_57efc4aa15 RA 150 made {'R': 155, 'W': 171} run 231 weaker 23 minimal 10 153 s
+dulwich_c2446e51b4 RA 2 made {'R': 29, 'W': 49} run 78 weaker 1 minimal 1 22 s
+ecdsa_bd66899550 RA 150 made {'R': 50, 'W': 74} run 124 weaker 21 minimal 3 42 s
+fickling_41ce7cb01e RA 150 made {'R': 91, 'W': 170} run 230 weaker 0 minimal 0 61 s
+gitpython_96a888f4d7 RA 150 made {'R': 18, 'W': 47} run 65 weaker 1 minimal 1 38 s
+gitpython_9b5dcaf85d RA 150 made {'R': 49, 'W': 75} run 124 weaker 3 minimal 1 71 s
+gitpython_d9ddb55bdc RA 150 made {'R': 12, 'W': 19} run 31 weaker 6 minimal 2 18 s
+gitpython_f2550b65bf RA 102 made {'R': 46, 'W': 38} run 84 weaker 3 minimal 1 45 s
+h11_114803a29c RA 150 made {'R': 50, 'W': 24} run 74 weaker 1 minimal 1 18 s
+h2_035e9899f9 RA 50 made {'R': 25, 'W': 48} run 73 weaker 21 minimal 3 14 s
+h2_292a40829f RA 103 made {'R': 24, 'W': 12} run 36 weaker 8 minimal 1 7 s
+jinja2_48b0687e05 RA 150 made {'R': 61, 'W': 49} run 109 weaker 10 minimal 4 48 s
+jinja2_90457bbf33 RA 150 made {'R': 6, 'W': 7} run 13 weaker 0 minimal 0 5 s
+kas_5b2114becf RA 150 made {'R': 67, 'W': 100} run 160 weaker 9 minimal 2 149 s
+mako_72e10c573c RA 122 made {'R': 73, 'W': 56} run 116 weaker 8 minimal 1 68 s
+mako_925760291d RA 37 made {'R': 28, 'W': 25} run 53 weaker 0 minimal 0 40 s
+markdown-it-py_ae03c6107d RA 150 made {'R': 58, 'W': 43} run 101 weaker 0 minimal 0 32 s
+nltk_43aaca1b90 RA 135 made {'R': 237, 'W': 335} run 260 weaker 7 minimal 3 492 s
+nltk_7808692d45 RA 74 made {'R': 137, 'W': 212} run 206 weaker 7 minimal 3 900 s
+psd-tools_a3d9a53ad5 RA 10 made {'R': 137, 'W': 268} run 260 weaker 2 minimal 1 327 s
+pyasn1_25ad481c19 RA 150 made {'R': 248, 'W': 216} run 260 weaker 4 minimal 2 147 s
+pyasn1_be353d755f RA 150 made {'R': 90, 'W': 160} run 220 weaker 35 minimal 2 80 s
+pyjwt_2798504fa2 RA 7 made {'R': 31, 'W': 36} run 67 weaker 8 minimal 2 23 s
+pyjwt_3cd9ceec33 RA 150 made {'R': 38, 'W': 36} run 74 weaker 6 minimal 1 29 s
+pyjwt_5fde08a6cf RA 150 made {'R': 7, 'W': 12} run 19 weaker 1 minimal 1 16 s
+pyjwt_8915570a0b RA 150 made {'R': 52, 'W': 25} run 77 weaker 0 minimal 0 31 s
+pyjwt_ba4853a75f RA 150 made {'R': 72, 'W': 86} run 146 weaker 0 minimal 0 97 s
+pyjwt_f91ed44dd6 RA 36 made {'R': 31, 'W': 31} run 62 weaker 0 minimal 0 31 s
+pymdown-extensions_edce35586d RA 150 made {'R': 41, 'W': 72} run 113 weaker 6 minimal 1 59 s
+pypdf_0fb26eb8cd RA 150 made {'R': 8, 'W': 26} run 34 weaker 8 minimal 1 66 s
+pypdf_62338e9d36 RA 101 made {'R': 159, 'W': 220} run 260 weaker 3 minimal 1 670 s
+pypdf_648c627d26 RA 69 made {'R': 14, 'W': 11} run 25 weaker 0 minimal 0 145 s
+pypdf_e51d07807f RA 150 made {'R': 46, 'W': 44} run 90 weaker 10 minimal 3 122 s
+python-multipart_20f0ef6b4e RA 63 made {'R': 25, 'W': 29} run 54 weaker 0 minimal 0 17 s
+requests_a58d7f2ffb RA 149 made {'R': 77, 'W': 50} run 110 weaker 0 minimal 0 99 s
+restrictedpython_4134aedcff RA 150 made {'R': 13, 'W': 22} run 35 weaker 7 minimal 2 13 s
+scitokens_7a237c0f64 RA 99 made {'R': 48, 'W': 51} run 99 weaker 11 minimal 2 79 s

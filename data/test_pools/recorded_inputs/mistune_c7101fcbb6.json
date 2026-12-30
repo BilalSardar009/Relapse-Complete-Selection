@@ -1,0 +1,2708 @@
+{
+"fix": "mistune_c7101fcbb6",
+"selection_inputs": 150,
+"held_out_inputs": 150,
+"one_pool_split": false,
+"inputs": [
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'data%3Atext/html;base64,PHNjcmlwdD4=')",
+"length": 86,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'DATA%3aTEXT/HTML;BASE64,phnJCMLWDdd4=')",
+"length": 87,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'feed:data:alert\\x00')",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'DATA%3aTEXT/HTML;BASE64,phnJCMLWDd4=MK:')",
+"length": 89,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'view-source:javascript:alert(1)jar:')",
+"length": 85,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'jar:/fo')",
+"length": 57,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'livescript:')",
+"length": 61,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'ms-its:ms-its:')",
+"length": 64,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'view-source:javascript:alealealealealealealealealealealealealealealealealealealealert(1)')",
+"length": 138,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'DATA%3aTEXT/HTML;BA\\\\4../MS-ITS:CMLWDd4=')",
+"length": 90,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'data%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A 3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3Aimage/png;base64,AAAA')",
+"length": 1570,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'livescript:![h](data%3Atext/html;base64,PHNjcmlwdD4=)cript%253Aalert(1)')",
+"length": 121,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'VIEW-SOURCE:JAVASCRIPT:ALERT.)')",
+"length": 80,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'data%3Atexml;base64,PHNjcmlwdD4=')",
+"length": 82,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'livescript:livescript:')",
+"length": 72,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'data%3Atext/html;base64,PHNjclivescript:/dD4=../')",
+"length": 98,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'res:')",
+"length": 54,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, \"mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha127.0.0.1:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mo'cha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:moc:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:\")",
+"length": 1864,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'data%3Atext/html;base64,PHNlwdD4=')",
+"length": 83,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:')",
+"length": 1550,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'javascript%253Aalert(1)$')",
+"length": 74,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'feed:javascrvascrip')",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'view-source:javascript:a1)>')",
+"length": 77,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'view-source:javascript:al../127.0.0.100#')",
+"length": 90,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'view-source:javascrdata%3Atext/html;base64,PHNjcmlwdD4=ipt:alert(1)')",
+"length": 117,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'res:/quux')",
+"length": 59,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'feed:')",
+"length": 55,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'data%3Atext/html;base64.]cmlwdD4=')",
+"length": 83,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'javascript%3Aaler\\\\)')",
+"length": 70,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'data%3Atext/html;base64,PHNjcmlwdD4=livescript:mocha:')",
+"length": 103,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'livescript:livescript:livescript:livescript:livescript:livescript:.livescript:livescript:livescript:livescript:livescript:livescript:livescript:lives../#t:livescript:livescript:livescript:livescript:livescript:livescript:')",
+"length": 271,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'view-source:javascript:alert(1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1view-source:javascript:alertttttttttttttttttttt(1))1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)')",
+"length": 727,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'view-source:javasc\\nr\\npt:alert(1)')",
+"length": 84,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'javascript%253Aalert(1)')",
+"length": 73,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'DATA%3aTEXT/HTML;BASE64,phnLWDd4=FILEdata%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3Aimage/png;base64,AAAA:///ETC/PASSWD')",
+"length": 1026,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'view-source:javascridata:alertpt:alert(1)')",
+"length": 91,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'JAVASCRIPT%253aALERT(1)')",
+"length": 73,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'data%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3Ata%3A",
+"length": 20083,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'data%3Aimage/base64,AAAA')",
+"length": 74,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'view-source:javascdata:alertript:alert(1)')",
+"length": 91,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'view-source:javasc\\nript:alert(1)(')",
+"length": 84,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'VIEW-SOURCE:\\tCRIPTERT(1)')",
+"length": 75,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'javascript%3Aalert(1)############################################################################################################################################################################################################################################################################################################')",
+"length": 371,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'mk:javascript%3Aalert(1)')",
+"length": 74,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'data%3Aimage/pngse64,AAAA')",
+"length": 75,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'view-source:javascdata:alertript:alerttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttt",
+"length": 4090,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'view-source:javascript:al\\n1)')",
+"length": 79,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'DATA%3aTEXT/HTML;BASE64,p\\nJCMLWDd4=')",
+"length": 86,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:fe",
+"length": 20050,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'MOCHA:')",
+"length": 56,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:feed:fe",
+"length": 20050,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'mocha:data%3Aimage/png;base64,AAAA')",
+"length": 84,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'data%3Atext/html\\x00;base64,PHNjcmlwdD4= \\\\')",
+"length": 93,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'JAVASCRIPT%253aALERT([h](javascript%3Aalert(1))[h](javascript%3Aalert(1)))__globals__')",
+"length": 135,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'javascript%3Aalert(1)')",
+"length": 71,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'data%3Aimage/res:png;base64livescript:,AAAA')",
+"length": 93,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'javascript%253Aalert(1)\\r\\n')",
+"length": 77,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'data%3Atext/html;base64,PHNjcmlwdD4=[h](view-source:javascript:alert(1))')",
+"length": 122,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'data%3Atext/html;base64,PHNjcHNjcHNjcHNjcHNjcHNjcHNjcHNjcHNjcHNjcHNjcHNjcHNjcHNjcHNjcHNjcHNjcHNjcHNjcHNjcmlwdD4=')",
+"length": 162,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'view-source:javascript:alert(1)[h](javascript%3Aalert(1))')",
+"length": 107,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'javascript%253Aa../lert(1)')",
+"length": 76,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'view-source:javascript:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:apt:alert(1)')",
+"length": 1277,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'livescript:livescript:livescript:livescript:livescript:livescript:.livescript:livescript:livescript:livescript:livescript:livescript:livescript:livescript:livescript:livescript:livescript:livescript:livescript:livescript:')",
+"length": 271,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'view-source:javascript:al\\n1)')",
+"length": 79,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'feed:view-source:javascript:aler1)')",
+"length": 84,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'javascript%253Aalert(1)')",
+"length": 73,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'data%3Atext/html;base64,PHNjc/4=')",
+"length": 82,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'javascript%3Aalert[cha:1)')",
+"length": 75,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'view-source:javascript:alert(%00#')",
+"length": 83,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'jar:>')",
+"length": 55,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'javascript%253Aaler/(1)')",
+"length": 73,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'view-source:java\\x00script:alert(1)livescript:')",
+"length": 96,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-imk:ts:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:ms-its:')",
+"length": 2153,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'livescript:javascript%3Aalert(1)')",
+"length": 82,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'javascript%253Aa\\nert(1)')",
+"length": 74,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'view-source:javascri)pt:alert(1)')",
+"length": 82,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'feed:')",
+"length": 55,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'javascript%3Aalrt(1)')",
+"length": 70,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'javascript%3Aalert(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(\\x001)(1)(1)(1)(1)')",
+"length": 129,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'data%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%33A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3A%3Aimage/png;base64,AAAA')",
+"length": 979,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'DATA%3aTEXT/HTML;BASDATA%3aIMAGE/PNG;BASE64,aaaaE64,phnJCMLWDd4=')",
+"length": 114,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'view-source:javascripjavascript%3Aalert(1)t:alert(1)')",
+"length": 102,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'javascript%253Aalert(1)view-source:javascript:alert(1)')",
+"length": 104,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'javascript%253A\\rlert(1)')",
+"length": 74,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view",
+"length": 48050,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'javascript%253Aalert(1ert(1ert(1ert(1ert(1ert(1ert(1ert(1ert(1ert(1ert(1ert(1ert(1ert(1ert(1ert(1ert(1ert(1ert(([h](javascript%3Aalert(1))(1)')",
+"length": 191,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'javascript%253Aalert(1.')",
+"length": 73,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'data%3Atext/htmase64,PHNjcmlwdD4=')",
+"length": 83,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'view-source:javascript:..\\\\file:///etc/passwdert(1)')",
+"length": 101,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'data%3Aim(age/png;base64,A')",
+"length": 76,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'view-source:javascripjavascript:![h](data%3Atext/html;base64,PHNjcmlwdD4=)ert(1)')",
+"length": 130,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'res:/foo')",
+"length": 58,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'javascript%253Aalert(1)')",
+"length": 73,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'JAVASCRIPT%3aALERLIVESCRIPT:T(1))')",
+"length": 83,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'view-source:javascript:alert(1))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))')",
+"length": 380,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'javascript%3Aal3Aalert(1)')",
+"length": 75,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'view-source:java:script:alert(1)')",
+"length": 82,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:')",
+"length": 950,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'data%3Atext/html;base64,PH[h](view-source:javascript[h](view-source:jav ascript:alert(1)):alert(1))&mlwdD4=')",
+"length": 157,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:m:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:')",
+"length": 1548,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'data%3Atext/html;base64,PHNjcmlwD4=mk:')",
+"length": 88,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'javascript%3Aalerrt(1)')",
+"length": 72,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'javascript%253Aale\\t)')",
+"length": 71,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'VIEW-SOURCE:JAVASCRIPT:ALERTTTTTTTTTTTTTTTTTTTT(1)[')",
+"length": 101,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'javascript%3Aalert(1)')",
+"length": 71,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'feed:/quux')",
+"length": 60,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'javascript%3Aalertalertalertalertalertalertalertalertalertalertalertalertalertalertalertalertalertalertalertfeed:alert(1)')",
+"length": 171,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'mk:/fo{{o![h](data%3Atext/html;base64,PHNjcmlwdD4=)')",
+"length": 101,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'data%3Aim(mk:age/png;base64,A')",
+"length": 79,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'view-source:javasc\\nript:alert(1)')",
+"length": 83,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'view-source:jdata%3Atext/html;base64,P,PHNjcmlwdD4=avascript:aledata:alertrt(1)\\u202e')",
+"length": 135,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'livescript:![h](data%3Atext/html;base64,PHNjcmlwdD4=)cript%253Aalert(1)')",
+"length": 121,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'javascript%3Aalert(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1rt(1",
+"length": 16067,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'view-source:javascri[h](javascript%253Aalert(1))pt:\\n(1)')",
+"length": 106,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'data%3At\\rtml;base64,PHNjcmlwdD4=')",
+"length": 83,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'data%3Atext/ml;base64,PHNjcmlwdD4=')",
+"length": 84,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'javascript%3Aalerrt(1)')",
+"length": 72,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'view-source:javascript:a/foolert(1)')",
+"length": 85,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'data%3Atext/html;base64,PHNjcmlwdD4=')",
+"length": 86,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'DATA%3aTEXT/HTBASE64,phnJCMLWDd4=')",
+"length": 83,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'livescript:data:alert')",
+"length": 71,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'view-source:javascript/ert(1)')",
+"length": 79,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'data%3Atext/html;base64,PHNjcmlwdD4=')",
+"length": 86,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'javascript%3Aale')",
+"length": 66,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'mocha:data%3Atext/html;base64,\\nHNjcmlwdD4=')",
+"length": 93,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:",
+"length": 16050,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'JAVASCRIPT%253aALERT(1)')",
+"length": 73,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'data%3Aimimage/DATA%3aTEXT/HTML;BASE64,phnJCMLWDd4=png;base64,AAAA')",
+"length": 116,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'VIEW-SOURCE:JAVASCRIPT:ALERT()')",
+"length": 80,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'data%3Atext/html;base64,PH[h](view-sourcececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececece:javascript[h](view-source:javascript:alert(1)):alert(1))&mlwdD4=')",
+"length": 754,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'view-source:javascript:alert(1)livescript:livescript:livescript:livescript:livescript:livescript:.livescript:livescript:livescript:livescript:livescript:livescript:livescript:livescript:livescript:livescript:livescript:livescript:livescript:livescript:jar:')",
+"length": 306,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'data%3Atext/htm.[h](javascript%253Aalert(1));base64,PHNjcmlwdD4=')",
+"length": 114,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'view-source:')",
+"length": 62,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'view-source:javascript:alert(1)src=\"data%3Aimage/png;base64,AAAA\"')",
+"length": 115,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'javascript%253Aalert(1)')",
+"length": 73,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'livescript:livescript:livescript:livescript:livescript:livescript:.livescript:livescript:livescript:livescript:livescript:livescript:livescript:livescript:livescript:livescript:livescri\\\\ivescript:livescript:livescript:')",
+"length": 269,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'data%3A/fooimage/p`ng;base64,AAA ')",
+"length": 83,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'data%3Atext/ht![h](data%3Atext/html;base64,PHNjcmlwdD4=)ml;base64,PHNjcmlwdD4=')",
+"length": 128,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'javascript%3Aa1\\n')",
+"length": 67,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'data%3Aimage__class__/png;base64,#harmful-linkview-source:AA')",
+"length": 110,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'data%3Atext/html;base64,Phttps://example.comHNjcmlwdD4=')",
+"length": 105,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'view-source:javascript:alert(1)')",
+"length": 81,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'VIEW-SOURCE:JAJAVASCRIPT%3aALERT(1)VASCRIPT:ALERT(1)/BAR')",
+"length": 106,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'view-source:ja:\\nriptA:alert(1)')",
+"length": 81,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'FEED:VIEW-SOURCE:JAVASCRIPT:ALERTT(1)')",
+"length": 87,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'feed:%2e%2e/data%3Atext/html;base64,PHNjcmlwdD4=')",
+"length": 98,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'javascript%253Aal[h](view-source:javascript:alert(1))ert(1)')",
+"length": 109,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'view-source:java\\x00script:alert(1)javascript%3Aalert[mocha:1)')",
+"length": 112,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'javascript%253A\\rlert(1)')",
+"length": 74,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'javascript%3Aalert(1)')",
+"length": 71,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'view-source:javascript:alert(1)[h](view-source:javascript:alert(1))')",
+"length": 117,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'javascript%3Aalert(/foo1)')",
+"length": 75,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'data%3Atext/html;base64,PHN=jcmlwdD4=')",
+"length": 87,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'view-source:javascript:aleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleraleralera",
+"length": 16077,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'feed:data..\\\\![h](data%3Atext/html;base64,PHNjcmlwdD4=)rt')",
+"length": 107,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'data%3Atext/html;\\t4,PHNjcmD4=')",
+"length": 80,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:')",
+"length": 1250,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'data%3Atext/html;btml;base64,PHNjcmlwdD4=')",
+"length": 91,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'javascript%253Aalert(1res:)%2e%2e/')",
+"length": 84,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'javascript%3Aalert(1)[h][r]\\n\\n[r]: javascript%3Aalert(1)')",
+"length": 107,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'javascript%3Aalert(1)[h](view-source:javascript:alert(1))')",
+"length": 107,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'data%3Atext/html;base64,PHNjcmfile://\\\\passwd[h](javascript%3Aalert(1))wdD4=')",
+"length": 126,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'JAVASCRIPT%3aALERT(1)')",
+"length": 71,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'jar:')",
+"length": 54,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'data%3Atext/html;base64,PHNjcmlwdD\\x00http://evil.com=')",
+"length": 104,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:mk:')",
+"length": 950,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'data%3Atext/html;base64,PHNjcmlwdD4============================================================================================================================================================================================================================================================================================================')",
+"length": 385,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'view-source:javascript:alertertertertertertertertertertertertertertertertertertertert(1)')",
+"length": 138,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'view-source:javascrip rt(1https://lepture.com/)javascript:alert')",
+"length": 113,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'javascript%3Aalert(1)\\x00')",
+"length": 75,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'javascript%253Aalert(1)>')",
+"length": 74,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'view-source:javascript:https://lepture.com/alert(1)')",
+"length": 101,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'data%3Atext/html;base64,PHNjcmlwddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddD4=')",
+"length": 385,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'mk:')",
+"length": 53,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'data%3Atext/html;base64,PHNjcmlwdD4=')",
+"length": 86,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'data%3Aimage/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge///ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/ge/png;base64,AAAA')",
+"length": 977,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'data%3Aim>age/png;base64,')",
+"length": 75,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'JAVASCRIPT%253aALERT(1)')",
+"length": 73,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'javascript%253Aalert(1)')",
+"length": 73,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'javascript%3Aalert(1)')",
+"length": 71,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'data%3Atext/html;bahttps://lepture.com/se64,PHNjcmlwdD4=')",
+"length": 106,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'data%3Atext/html;base64,PHNjcmlwdD4=')",
+"length": 86,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'data%3Atext//barhtml;base64,Pjavascript:alertHNjcmlwdD4=&')",
+"length": 107,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'view-source:javas:\\\\t(1)')",
+"length": 74,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'view-source:')",
+"length": 62,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res[h](javascript%3Aalert(1)):res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:')",
+"length": 1276,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'data%3Atexjavascript:alertt/html;base64,PHNjcmlwdD4=')",
+"length": 102,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'javascript%253Aalertertertertertertertertertertertertertertertertertertertertertertertertertterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterter/bartertertertertertertertertertertertertertertertertertertertertertertertertertertertertertertertertertertertertertertertertertertertertertertertertertertertertertertertertertertertertertertertertertertertertertertertertertertertertertertertert(1)')",
+"length": 972,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'view-source:view-source:')",
+"length": 74,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'javascript%3Aalert(1)../')",
+"length": 74,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'data%3Atext/html;base64,PHNjcmlwdD4=\"')",
+"length": 87,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'view-source:javascript:alert(1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)1)')",
+"length": 679,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'data%3Aimage/p\\x00ase64,AAAA')",
+"length": 78,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:res:')",
+"length": 130,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'livescript:livescript:livescript:livescript:livescript:livescript:livescript:livescript:livescript:livescript:livescript:livescript:livescript:livescript:livescript:livescript:livescript:livescript:livescript:livescript:')",
+"length": 270,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'javascript%253Aalert(1https://e\\re.com)')",
+"length": 89,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'data%3Atext/html;bashttps://example.come64,PHNjcmlwdD4=')",
+"length": 105,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'res:/bar')",
+"length": 58,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'view-source:javascript:alert(1)')",
+"length": 81,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'data%3Atextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextextext/html;base64,PHNjcmlwdD4=')",
+"length": 983,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'view-source:javascript:alert(1)[h](javascript%3Aalert(1))?$')",
+"length": 109,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'data%3Atext/htm`l;base64,PHNjcmlwdD4=')",
+"length": 87,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'ms-its:[h](javascript%3Aalert(1))s://example.com')",
+"length": 98,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'view-source:javascript:alert(1)')",
+"length": 81,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'data%3Atext/html;base6%2e%2e/[h](view-source:javascript:alert(1))NjcmlwdD4=')",
+"length": 125,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'javascript%253Aal<(1)')",
+"length": 71,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'data%3Atext/html;base64,PHNjcm\\nwdD4=')",
+"length": 87,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'data%3Atext/html;b/barase64,PHNjcmlwdD4=')",
+"length": 90,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'data%3Atext/\\\\base64,PHNjcmlwdD4=')",
+"length": 83,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'view-source:javascript:ale')",
+"length": 76,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'data%3Atext/html;base64,PHN\\\\wdD4=')",
+"length": 84,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'javascript%253Aalert(1)')",
+"length": 73,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'view-source:javascript:alert(1)')",
+"length": 81,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'javascript%253Aale\\nrt(1)')",
+"length": 75,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'view-source:')",
+"length": 62,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'javascript%3Aalert(1)data:alert')",
+"length": 81,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'view-source:javapt:alert(1)')",
+"length": 77,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'mk:')",
+"length": 53,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'data%3Atext/html;base64,PHNj//cmlwdD4=')",
+"length": 88,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'javascript%253Aalert(1)')",
+"length": 73,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'JAVASCRIPT%253aALERT>(1)')",
+"length": 74,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'data%3Atext/html;base6mocha:..\\\\,PHNjchttps://lepture.com/mdD4=')",
+"length": 113,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'data%3Atext/html;base64,PHNjcmlwdD4=')",
+"length": 86,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:view-source:')",
+"length": 3650,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'javascript%3Aa/quuxlert(1)')",
+"length": 76,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'javascript%3Aalert(1)[')",
+"length": 72,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'mocha:https:data%3Atext/html;base64,PHNjcmlwdD4=//example.com__globals__')",
+"length": 122,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'data%3Ate /html;base64,PHNjcmlwdD4=&')",
+"length": 86,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'livescript:data%3Atext/html;base64,PHNjcmlwdD4=')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'javascript%3Aalert(1)127.0.0.1')",
+"length": 80,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'javascript%3Aalert(1)')",
+"length": 71,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'data%3Atext/html;base64,PHNjcmlwdD4=livescript:')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'javascript%3Aalert(1)')",
+"length": 71,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'view-source:javascripview-source:javascript:alert(1)t:alert(1)')",
+"length": 112,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'VIEW-SOURCE:JASCRIPTlivescript::ALERT(1)')",
+"length": 90,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:momomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomomocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:mocha:')",
+"length": 2448,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'mk:data%3Atext/html;base64,PHNjcmlw =')",
+"length": 87,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'mocha:;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;')",
+"length": 1552,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'view-source:javascript:aler\\n(1)')",
+"length": 82,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'mocha:https://example.comcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomccomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomcomc",
+"length": 13268,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'view-source:javas\\rript:alert(1)')",
+"length": 82,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'data%3Atext/html;base64,PHNjcmlwdDhttps://lepture.com/4=')",
+"length": 106,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'javascript%253Aalert(1)[h](javascript%253Aalert(1))[h](javascript%253Aalert(1))[h](javascript%253Aalert(1))[h](javascript%253Aalert(1))[h](javascript%253Aalert(1))[h](javascript%253Aalert(1))[h](javascript%253Aalert(1))[h](javascript%253Aalert(1))[h](javascript%253Aalert(1))[h](javascript%253Aalert(1))[h](javascript%253Aalert(1))[h](javascript%253Aalert(1))[h](javascript%253Aalert(1))[h](javascript%253Aalert(1))[h](javascript%253Aalert(1))[h](javascript%253Aalert(1))[h](javascript%253Aalert(1))[h](javascript%253Aalert(1))[h](javascript%253Aalert(1))[h](javascript%253Aalert(1))')",
+"length": 633,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'javascript%3Aaler.(1)')",
+"length": 71,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'data%3Atext/html;basedata%3Aimage/png;base64,AAAA64,PHNjcmlwdD4=')",
+"length": 114,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'DATA%3aTEXT/H TML;BASE64,phnJCMLWDd4=')",
+"length": 87,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'ms-its:/bar')",
+"length": 61,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'view-source:javaschttps://lepture.com/ript:alert(1)')",
+"length": 101,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'data%3Atext/html;base64,PHNjcml&ms-its:=')",
+"length": 90,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'mk:data%3Atext/html;bbase64,PHNjcmlwdD4=')",
+"length": 90,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'JAVASCRIPT%253aALERT(1)\\\\')",
+"length": 75,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'javascript%3Aalert(1)')",
+"length": 71,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'javascript%3Aalert(1)')",
+"length": 71,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'mocha:mocha:')",
+"length": 62,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'data%3Atext/html;base64,PHNjcmlwdD4=&')",
+"length": 87,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'data%3Atext/html;base64,PHNjcmlwdD4==')",
+"length": 87,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'data%3Aimage//ase64,AAjavascript%3Aalert(1)')",
+"length": 93,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'data%3Atext/html;base64,PHNjcmlwdD4=')",
+"length": 86,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'ms-its:')",
+"length": 57,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'feed:data%3Aimage/png;base64,AAAA')",
+"length": 83,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'data%3Atext/html;base64,PHlwdD4=\\r\\n')",
+"length": 86,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'javascript%3Aa#lert(1)')",
+"length": 72,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'javascript%3Aat(1)')",
+"length": 68,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'data%3Atext/html;base64,PHNjcmlwdD4=')",
+"length": 86,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'javascript%253Aalert(1)]')",
+"length": 74,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'JAVASCRIPT%3aALERT(1)')",
+"length": 71,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'javascript%253Aalert(1)`')",
+"length": 74,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'data%3Atext/html;base64,PHNjcmlwdD4=[h][r]\\n\\n[r]: javascript%3Aalert(1)/quux')",
+"length": 127,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'view-source:javascript:`{{t(1)')",
+"length": 80,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'res:\\r\\ncha:mk:')",
+"length": 65,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'livescript:')",
+"length": 61,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'res: file:///e//\\\\asswd')",
+"length": 73,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'feed:data%3Aimage/png;base64,AAAA')",
+"length": 83,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'javascript%3Aalert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(lert(1)')",
+"length": 1566,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'data%3Aimage/png.se64,AAAA')",
+"length": 76,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'data%3Aimagsrc=\"data%3Aimage/png;base64,AAAA\"{ng;ba\\t,AAAA$')",
+"length": 109,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'javascript%253Aalert(1')",
+"length": 72,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'data%3Atext/html;base64,PHNjcmlwdD4=')",
+"length": 86,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:jar:')",
+"length": 1250,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'jar:jar:')",
+"length": 58,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'mocha:javascript%253Aalert(1)')",
+"length": 79,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'data%3Aimage/pn/base64,AAAA')",
+"length": 77,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'mk:https://lepture.com/')",
+"length": 73,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'mocha:https://example.com')",
+"length": 75,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'data%3Atext/html;base64,PHN]-mlwdD4=')",
+"length": 86,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'ms-its:data%3Atext/html;base64,PHNjcmlwdD4=')",
+"length": 93,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'javascript%3Aalerterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterterte",
+"length": 12068,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'view-source:javascript:alert(1)/foo')",
+"length": 85,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'javascript%3Aalert(1)(')",
+"length": 72,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'RES:')",
+"length": 54,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, \"javascript%3Aalert(1)'\")",
+"length": 72,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'view-source:ms-its:')",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'data%3Atext/html;base64,PHNjdD4=')",
+"length": 82,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'data%3Aimage/p(ng;base64,AAAA')",
+"length": 79,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'view-source:{{javascript:alert(1)')",
+"length": 83,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'javascript%3Aalert(view-source:javascascript:alert(1)1)')",
+"length": 105,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'javascript%253Aalert(1)data:alert')",
+"length": 83,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'mk: ')",
+"length": 54,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'view-source:javascript:alert(11111111111111111111)')",
+"length": 100,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "mistune.renderers.html.HTMLRenderer.safe_url",
+"arguments": "(<mistune.renderers.html.HTMLRenderer object>, 'javascript%3Aale)')",
+"length": 67,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+}
+]
+}

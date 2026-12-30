@@ -1,0 +1,2708 @@
+{
+"fix": "authlib_b9bb2b25bf",
+"selection_inputs": 150,
+"held_out_inputs": 150,
+"one_pool_split": false,
+"inputs": [
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('', 'VVuNu5cfsK6jozK40fU38WD9v61WhVkolYCjzBjEmQ', '')",
+"length": 54,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('ypeBEsobvcr6wjGzmiPcTQ', 'ypeBEsobvcr6wjGzmiPTQ', 'RS25')",
+"length": 59,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('HKNg_zLvG\\r\\n(S7x8\\rV-cRw', 'y4FWxL\\rU9RcDCkWLz6xsLxZcQ2whSpJf45iA1eM3qELLn', 'HS25666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666",
+"length": 4086,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('\\x00\\\\', 'a', 'HS222')",
+"length": 24,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('a', 'aa@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@', 'HS256//')",
+"length": 322,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('EX_MV65xfYktUHh6Jpv9WA:', 'vvUnU5CFSk6JOZk40Fu38wd9V61wHvKOLycJZbJeMq/', 'HS256..\\\\')",
+"length": 87,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('ypeBEsobvcr6wjGzmiP\\t', 'a', '`)')",
+"length": 36,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('YKNSWBZZu9lEr4mCSK4wcQ', 'CxDtIKFmR2kfGmajfM2rByOWoqJRy2wmiL7OnGUFEMbSf8Vi', 'HS25')",
+"length": 86,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('CLoiR%00xxLW@2bww0uVu8ZfBA', '5D0KgbSDzWv6yidJ0UgB08MHcgC0Q8vJOspejGjj21', '=.HS25\\n')",
+"length": 88,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('YKNSWBZZu9lEr4mCSK4wcQ', 'CxDtIKFmR2kfGmajfM2rByOWoqJRy2wmiL7OnGUFEMbSf8Vi', 'HSa256')",
+"length": 88,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('HKNg_zLvG5NVS7x8kV-cRw', 'y4FWxLeRe8U9RcDCkWLz6xsLxZcQ2whSpJf45iA1eM3qELLn', 'HS256\\n')",
+"length": 89,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('CLoiRxxLW2bww0uVu8ZfBA', '5d0kGBsdZwV6YIDj0uGb08mhCGc0q8VjoSPEJgJJ21', '$HS256')",
+"length": 82,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('a[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[",
+"length": 4020,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('CLoiRxxLW2baww0uVu8ZfBA', '5d0kGBsdZwV6YIDj0uGb0a8mhCGc0q8VjoSPEJgJJ21', 'HS256///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////",
+"length": 8083,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('vvUnU5CFSk6JOZk40Fu38wd9V61wHvKOLycJZbJeMq', 'a\\t', 'HSCxDtIKFmR2kfGmajfM2rByOWoqJRy2wmiL7OnGUFEMbSf8Vi256')",
+"length": 110,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('aaA\\t', ';@', 'javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:')",
+"length": 3319,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('CxDtIKFmR2kfGmajfM2rByOWoqJRy2wmiL7OnGUFEMbSf8Vi', '5d0kGBsdZwV6YIDj0uGb08mhCGc0q8VjoSPEJgJJ21', '{{a')",
+"length": 105,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('a', 'a', 'HSa222')",
+"length": 20,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('ypeBEsobvcr6wjGzmiPcTQ', 'a', 'RS25')",
+"length": 39,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('@YKNSWBZZu9lEr4mCSK4wcQ', 'HS256256', '&')",
+"length": 44,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('a', 'y4FWxLeRe8U9RcDCkWLz6xsLxZcQ2whSpJf45iA1eM3qELLn', 'CLoiRxx%00ypeBEsobvcr6wjGzmiGzmiGzmiGmiGzmiGzmiGzmiGzmiGzmiGzmiGzmiGzmiGzmiGzmiGzmiGzmiGzmiGzmiGzmiPcTQLW2bww0uVu8ZfBA')",
+"length": 179,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "(\"'\", 'a', '{{HS222')",
+"length": 21,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "(\"'ypeBEsobvcr6wjGzmiPcTQ\", 'a', '____________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________')",
+"length": 336,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('a', '/a', 'HS222')",
+"length": 20,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('a', 'a', 'HS22=2')",
+"length": 20,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('CLoiRxxLW2bww0uVu8ZfBA', '                                                                                                                                                                                                                                                                                                            ', 'a')",
+"length": 335,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('__globals____globals__http://evil.com', 'a}', 'HS222')",
+"length": 56,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('ypeBEsobvcr6wjGzmiPcTQ', 'a', 'HS256.')",
+"length": 41,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('HKNg_zLvG5NVS7x8kVw', 'y4FWxLeRe8U9RcDCkWLz6xsLxZcQ2whSpJf45iA1eM3qELLn', 'http://evil.com..\\\\256')",
+"length": 101,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('YKNypeBEsobvcr6wjGzmiPcT127.0.0.1QSWBZZu9lEr4mCSK4wcQ', 'CxDtIKFmR2kfGmajfM2rByOWoqJRy2wmiL7OnUFEMbSf8Vi', '__class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class__')",
+"length": 2812,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('YKNSWBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBZZu9lEr4mCSK4wcQ', 'CxDtIKFmR2kfGmajfM2rByOWoqJRy2wmiL7OnGUFEMbSf8Vi', 'H S256')",
+"length": 387,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('CLoiRxxLW2bww0uVu8ZfBA', '5d0kGBsdZwV6YIDj0uGb08mhCGc0q8VjoSPEJgJJ21', 'HS25##')",
+"length": 82,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('http:/</evil.com-', 'a//', 'HS222')",
+"length": 37,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('CLoiR2bww0uVu8ZfBA', '5d0kGBsdZwV6YIDj0uGb08mhCGc0q8VjoSPEJgJJ21', 'http://evil.comhttp://e:vil.com')",
+"length": 103,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('-a', '\\x00', 'HS222')",
+"length": 23,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('/', '                    ', '')",
+"length": 33,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('YKNSWBZZu9lEr4mCSK4wcQ', 'CxDtIKFmR2kfGmajfM2rByOWoqJRy2wmiL7OnGUFEMbSf8Vi', 'HS256--')",
+"length": 89,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('RS256', 'CxDtIKFmR2kfGmaj yOWoqJRy2wmiL7OnGUFEMbSf8Vi', ']')",
+"length": 62,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('HKNg_zLvG5NVS7x8kV-cRw', 'Y4fwXlErE8u9rCdcKwlZ6XSlXzCq2WHsPjF45Ia1Em3QellN', 'HS256((((((((((((((((((((')",
+"length": 107,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('a', 'y4FWxLeRe8U9RcDCkWLz6xsLxZcQ2whSpJf45iA1eM3qELLna', '[')",
+"length": 63,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('FILE:///ETC/PASSWD', 'CxDtIKFmR2kfGmajfM2rByOWoqJRy2wmiL7OnGUFEMbSf8Vi', 'HS256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S256S25",
+"length": 16079,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('(a', 'a', 'HS222')",
+"length": 20,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('ypeBEsobvcr6wjGzmiPcTQ', 'a', 'H56..\\\\')",
+"length": 42,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('a', 'a', ']]]]]]]]]]]]]]]]]]]]')",
+"length": 34,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('A\\\\HTTP://EVIL.COM\\n', 'a', 'HS222\\u202e@')",
+"length": 45,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('http://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://e",
+"length": 60017,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('YKNSWBZZu9lEr4mCSK4wcQ', 'a', '&HS222')",
+"length": 41,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('ypeBEsobvcr6wjGzmiPcTQ', '../a%00', 'RS')",
+"length": 43,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('http://evil.co', 'a//', 'HS222')",
+"length": 34,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('EX_MV65xfYktUHh6Jpv9WA', 'vvUnU5CFSk6JOZk40Fu38wd9V61wHvKOLycJZbJeMq', 'HS\\n256.[')",
+"length": 85,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('', 'y4FWxLeRe8U9RcDCkWLz6xsLxZcQ2whSpJf45iA1eM3qELLn', 'CLoiRxxLW2bww0uVu8ZfBA')",
+"length": 82,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('ypeBEsobvcr6wjGzmiPcTQ]', 'a', 'HS2a56')",
+"length": 42,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('hknG_ZlVg5nvs7X8Kv-CrW', 'y4FWxLeRe8U9RcDCkWLz6xsLxZcQ2whSpJf45iA1eM3qELLn', 'HS256%00')",
+"length": 90,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('ypeBEsobvcr6wj; iPcTQ', 'a', 'RS256__globals__')",
+"length": 50,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('a', '\\naa ', '}HS222')",
+"length": 24,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "(';CLoiRxxLW2bww0uVu8ZfBA/', '5d0kGBsdZwV6YIDj0uGb08mhCGc0q8VjoSPEJgJJ21', '')",
+"length": 78,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<', '5d0kGBsdZwV6YIDj0uGb08mhCGc0q8VjoSPEJgJJ21', '\\\\a')",
+"length": 357,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('', 'vvUnU5CFSk6JOZk40Fu38wd9V61wHvKOLycJZbJeMq', 'HS256%00%00')",
+"length": 65,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('a', '', 'HS222')",
+"length": 18,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('YKNSWBZZu9lEr4mCSK4wcQ', '#', '%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00')",
+"length": 935,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('ypeBEsobvcr6wjGzmiPcTQ ', 'a', 'H{S256')",
+"length": 42,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('YKNSWBZZu9lEr?\\r\\nSK4wcQ', 'CxDtIKFmR2kfGmajfMhttp://evil.com2rByOWoqJRy2wmiL7OnGUFEMbSf8Vi', '.&\"/HS256\\u202e')",
+"length": 114,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('\\t', 'a\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n', 'hs222')",
+"length": 100,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('-a', '=', 'HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS22HS222')",
+"length": 1216,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('YKNSWBZZu9lEr4mCSK4wcQ', 'CxDtIKFmR2kfGmajfM2rByOWoqJRy2wmiL7OnGUFEMbSf8Vi', 'HS25a6\\\\')",
+"length": 90,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('ypeBEsobvcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcrcr6wjGzmiPcTQ', 'a', 'RS2CxDtIKFmR2kfGmajfM2rByOWoqJRy2wmiL7OnGUFEMbSf8Vi56')",
+"length": 686,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('A', 'A', 'file:///etc/passwdHS222')",
+"length": 37,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////', 'a%2e%2e/', 'HS222')",
+"length": 325,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('\\u202eHKNg_zLvG5NVS7x8kV-cRw', 'y4FWxLeRe8U9RcDCkWLz6xsLxZcQ2whSpJf45iA1eM3qELLn', '')",
+"length": 88,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('HvvUnU5CFSk6JOZk40Fu38wd9V61wHvKOLycJZbJeMqS256a', 'a', 'HS222')",
+"length": 66,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('ypeBEsobvcrrrrrrrrrrrrrrrrrrrr6wjGzmiPcTQ', '', '%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2vvUnU5CFSk6JOZk40Fu38wd9V61wHvKOLycJZbJeMqe/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/')",
+"length": 2195,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('CLoiRxxLW2bww0uVu8ZfBA', 'HS25RS2566', '/')",
+"length": 45,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('a', 'a', '\\x0022')",
+"length": 20,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('EX_MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV65MV6",
+"length": 16078,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('YKNSWBlEr4mCSK4wcQ', 'CxDtIKFmR2kfGmajfM2rByOWoqJRy2wmiL7OnGUFEMbSf8Vi.\\r\\n', '_______________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________",
+"length": 4083,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('ypeBEsobvcr6wjGzmiPcTQ<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<', '', 'http://evi\\romHS256')",
+"length": 353,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('ypeBEsobvcr6wjGzmiPcTQ', 'a', 'HS256../')",
+"length": 43,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('#aa', 'a', 'ypeBEsobvcr6wjGzmiPcTQ')",
+"length": 38,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('clOIrXXlw2BWW0UvUFba', '5d0kGBsdZwV6YIDj0uGb08mhCGc0q8VjoSPEJgJJ21', '\\u202eHS}256')",
+"length": 86,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('ypeBEsobvcr6wjGzmiPcTQ', 'a', 'HS256.?')",
+"length": 42,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('a', 'a', '{HS222')",
+"length": 20,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('CLoiRxxLW2bww0uVu8ZfBA', '5d0kGBsdZwV6YIDj0uGb08mhCGc0q8VjoSPEJgJJ21', 'HS25$\"')",
+"length": 82,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('file:///etc/passwdypeBEsobvc127.0.0.1r6wjPcTQa', 'a\\r', 'ypeBEsobvcr6wjGzmiPcTQHS256')",
+"length": 88,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('ypeBEssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssobvcr6wjG %2e%2e/PcTQ', 'a', 'REX_MV65xfYktUHh6Jpv9WAS\\\\;')",
+"length": 366,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('CLoiRxxLW2bww0uVu8ZfBA', '5d0kGBsdZwV6YIDj0uGb08mhC/q8;VjoSPEJgJJ21', 'HS25')",
+"length": 79,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('http://evil.comhttp://evil.com', 'RS256a', '??')",
+"length": 50,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('ypeBEsobvcr6wjGzmiPcTQ', 'a', '<HS256')",
+"length": 41,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('YKNSWBZZu9lEr4mCSK4wcQ', 'CxDtIKFmR2kfGmajfM2rByOWoqJRy2wmiL7OnGUFEMbSf8Vi', '../HS256')",
+"length": 90,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('a', '\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r}\"\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n', 'EX_MV65xfYktUHh6Jpv9WA')",
+"length": 1233,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('-', 'vvUnU5CFSk6JOZk40Fu38wd9V61wHvKOLycJZbJeMq', '&')",
+"length": 56,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('EX_MV65xfYktUHh6Jpv9WA', 'vvUnU5CFSk6JOZk40Fu38wd9V61wHvKOLycJZbJeMq', '))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))')",
+"length": 376,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('YKNSWBZZuEX_MV65xfYktUHh6Jpv9WA9lEr4mCSK4wcQ', 'CxDtIKFmR2kfGmajfM2rByOWoqJRy2wmiL7OnGUFEMbSf8Vi', '....................')",
+"length": 124,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('ex_mv65AXFyKTuhH6]jPV9wa', '', '__globals__H')",
+"length": 48,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('a', '//', 'HS222')",
+"length": 20,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('CLoiRxxLW2bww0uVu8ZfBA', '5d0kGBsdZwV6YIDj0uGb08mhCGc0q8VjoSPEJgJJ21', 'HS256HS256')",
+"length": 86,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('a', 'a%2e%2e/', 'HS2\"__class__2')",
+"length": 35,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('a', '}ay4FWxLeRe8U9RcDCkWLz6x\\tcQ2whSpJf45iA1eM3qELLn', 'HS222')",
+"length": 66,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('ypeBEsobvcr6wjGzmiPcTQ', 'a', 'ypeBEsobvcr6wjGzmiPcTQ')",
+"length": 57,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('ypeBEsobvcr6CLoiRxxLW2bww0uVu8ZfBAwjGzmiPc@\"', 'a', 'RS2525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525256')",
+"length": 660,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('EX_MV65xfYktUHh6Jpv9WA', 'vvUnU5CFSk6JOZk4u38wd9V61wHvKOLycJZbJeMq#', 'HS25../6')",
+"length": 83,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('ypeBEsobvcr6wjGzmiPcTQ', 'HKNg_zLvG5NVS7x8kV-cRw', 'RS256]')",
+"length": 62,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('a', 'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA', '//')",
+"length": 315,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('a', '#########################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################",
+"length": 4317,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('hknG_ZlVg5nvs7X8Kv-CrW', 'y4FWxLeRe8U9RcDCkWLz6xsLxZcQ2whSpJf45iA1eM3qELLn', 'http://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.com')",
+"length": 382,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('\"CLoiRxxLW2bww0uVu8ZfBA', '5dGBsdZwV6YIDj0uGb08mhCGc0q8\\\\[EJgJJ21', 'HS256\\\\')",
+"length": 80,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('CLoiRxxLW2bww0uVu8ZfBA', '5d0kGBsdZwV6YIDj0uGb08mhCGc0q8VjoSPEJgJJ21', 'HS256%2e%2e/')",
+"length": 88,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "(' ', 'a', '/')",
+"length": 15,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('EX_MV65xfYktUHh6Jpv9WA', 'vvUnU5CFSk6JOZk40Fu38wd9V61wHvKOLycJZbJeMq', 'HS\\n256')",
+"length": 83,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('a', ':a', 'HS222')",
+"length": 20,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('HKNg_zLvGCLoiR2bww0uVu8ZfBA5NVS7x8kV-cRw', '\\r\\n', 'HS25666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666')",
+"length": 360,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('\\x00X_MV65xfYktUHh6Jpv9WA', 'VVuNu5cfsK6jozK40fU38WD9v61WhVkolYCjzBjEmQ', '\\t')",
+"length": 81,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "(' ', ']a]', '\\r\\n\\r\\n')",
+"length": 24,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('ypeBEsobvcr6wjGzmiPcTQ', 'a', 'RS\\t256')",
+"length": 42,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('CLoiRxxLW2bww0uVu8ZfBA', '5D0KgbSDzWv6yidJ0UgB08MHcgC0Q8vJOspejGjj21', '\\\\a')",
+"length": 79,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('CLoiRxxLW2bww0uVu8ZfBA', '5d0kGBsdZwV6YIDj0uGb08mhCGc0q8VjoSPEJgJJ21', '--')",
+"length": 78,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('a', 'CxDtIKFmR2kfGmajfM2rByOWoqJRy2wmiL7OnGUFEMbSf8Vi', 'HKNg_zHS256LvG5NVS7x8kV-cRw')",
+"length": 88,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('CLoiRxxLW2bww0uVu8ZfBA', '5d0kGBsdZwV6YIDj0uGb08mhCGc0q8VjoSPEJgJJ21', '\\\\HS256')",
+"length": 83,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('ypeBEsobvcr6wjcTQ..\\\\', 'a', 'HSHKNg_zLvG5NVS7x8kV-cRw256')",
+"length": 61,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('YKNSWBZZu9lEr4mCSK4wcQ', 'CxDtIKFmR2kfGmajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajajfM2rByOWoqJRy2wmiL7OnGUFEMbSf8Vi', 'HS2A%2e%2e/')",
+"length": 691,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('\\\\', ' ', 'hs222')",
+"length": 20,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('a', '\\na', \"'HS222\")",
+"length": 22,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('CLoiRxxLW2bww0uVu8ZfBA', '5d0kGBsdZwV6YIDj0uGb08mhCGc0q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q80q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q880q",
+"length": 16972,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('', '$y4[=eRe8U9RcDCkWLz6xsLxZcQ2whSpJf45iA1eM3qELLn', 'HS25')",
+"length": 63,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('HKNg_zLvG5NVS7x8kV-cRw', 'a', 'HSa222')",
+"length": 41,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('aa#', 'a', '?HS2;56')",
+"length": 23,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('', '<', 'HS222')",
+"length": 18,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('a', 'a', '=HS222')",
+"length": 20,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('\"', '5d0kGBsdZwV6YIDj0uGb08mhCGc0q8VjoSPEJgJJ21', \"'\")",
+"length": 56,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('ypeBEcr6wjcTQ..\\\\', 'a', 'HSHKNg_zLvG5NVS7x8kV-cRw256')",
+"length": 57,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('ypeBEsobvcr6wjGzmiPcTQjavascript:', 'a', 'RS')",
+"length": 48,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "(\"'\", 'aaaaaaaaaaaaaaaaaaaa', '(')",
+"length": 34,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('EX_MV65xfYktUHh6Jpv9WA', '=', '\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e')",
+"length": 155,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('a', 'R127.0.0.1S256', '127.0.0.1127.0.0.1')",
+"length": 45,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('hknG_ZlVg5nvs7X88888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888",
+"length": 4039,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('ypeBEsob;vcr6wjGzmiPcTQa', '\\t', 'HS222')",
+"length": 43,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('YKNSWBZZu9lEr4mCSK4wcQ', '=', 'H%2e%2e/127.0.0.1')",
+"length": 52,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('ex_mv65XFyKTuhH6jPV9wa', 'vvUnU5CFSk6JOZk40Fu38wd9V61wHvKOLycJZbJeMq', '__globals__')",
+"length": 87,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('<CLoiRxxLW2bww0uVu8ZfBA', '5d0kGBsdZwV6YIDjCLoiRxxLW2bww0uVu8ZfBA0uGb08mhCGc0q8VjoSPEJgJJ21', '\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"')",
+"length": 399,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('', 'a', 'HS2\"__class__2')",
+"length": 27,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('a', 'a', 'RS2%2e%2e/56')",
+"length": 26,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('CLoiRxxLW2bww0uVu8ZfBA', '5d0kGBsdZwV6YIDj0uGb08mhCGc0q8VjoSPEJgJJ21', '{{')",
+"length": 78,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('CLoiRxxLW2bww0uVu8ZfBA', '5d0kGBsdZwV6YIDj0uGb08mhCGc0q8VjoSPEJgJJ21', 'HS25\\x006')",
+"length": 85,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('a', '`aa@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@<', 'HS256//')",
+"length": 324,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('/ypeBEsobvcr6wjGzmiPcTQ', ']a', 'RS256a')",
+"length": 43,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('.A', 'A', 'file:///etc/passwdHS222')",
+"length": 38,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "(\"'\", '', '.')",
+"length": 14,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('a(', 'a', 'HS25d0kGBsdZwV6YIDj0uGb08mhCGc0q8VjoSPEJgJJ2122')",
+"length": 62,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('a', 'file:///etc/passwda', 'HS222')",
+"length": 37,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('ypeBEsobvcr6wjGzmiPcTQ..\\\\', 'a', 'R56')",
+"length": 42,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('', 'vvUnU5CFSk%006JOZk40Fu38wd9V61wHvKOLycJZbJeMq', '\\u202eHS256')",
+"length": 68,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('EX_MV65xfYktUHh6Jpv9WA', 'vvUnU5CFSk6JOZk40Fu38wd9V61wHvKOLycJZbJeMq', 'HS256_')",
+"length": 82,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('\\u202eYKNSWBZZu9lEr4mCSK4wcQ', '\\u202eCxDtIKFmR2kfGmajfM2rByOWoqJRy2wmiL7OnGUFEMbSf8Vi', '\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\')",
+"length": 134,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('`HKNg_zLvG5NVS7x8kV-cRw', '=', 'HS25A6')",
+"length": 42,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('a', '5d0kGBsdZwV6YIDj0uGb08mhCGc0q8VjoSPEJgJJ21', 'a')",
+"length": 56,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('EX_MV65xfYktUHh6Jpv(\\x00A', 'vvUnU5CFSk6JOZk40Fu38wd9V61wHvKOLycJZbJeMq{{', '\\t6')",
+"length": 84,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('ypeBEsobvcr6wjGzmiPcTQ', 'a', '\"RS256')",
+"length": 41,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('%00a', 'a', '../')",
+"length": 20,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('YKNSWBZZu9lEr4mCSK4wcQ', 'CxDtIKFmR2kfGmajfM2rByOWoqJRy2wmiL7OnGUFEMbSf8Vi', '.56')",
+"length": 85,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('CLoiRxxLW2bww0uVu8ZfBA', '5d0kGBsdZwV6YIDj0uGb08mhCGc0q8VjoSPEJgJJ21', 'a')",
+"length": 77,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "(' ', '\\t', 'HS222')",
+"length": 20,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('HKNg_zLvG5NVS7x8kV-cRw', 'y4FWxLeRe8U9RcDCkWLz6xsLxZcQ2whSpJf45iA1eM3qELLn', '$')",
+"length": 83,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('ypeBE\\tr6wjGzmiPcTQ', 'a', \"H'S256A\")",
+"length": 39,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('[', 'a', 'HS222')",
+"length": 19,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('aHS256.', 'a', 'HS256/')",
+"length": 26,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('ypeBEsobv.cr6wjGzmiPcTQ', '', '????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????')",
+"length": 335,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "(' _', 'a', 'HS222')",
+"length": 20,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('CLoiRxxLW2bww0uVu8ZfBA', '5d0kGBsdZwV6YIDj0uGb08mhCGc0q8VjoSPEJgJJ21', '[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[')",
+"length": 376,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('a', 'aa', 'hs222')",
+"length": 20,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('a', 'a', '\\n6')",
+"length": 17,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('\\r\\nypeBEsobvcr6wjGzmiPcTQ', 'a', 'RS256..\\\\')",
+"length": 48,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('a', 'a  ', 'HS2\\r27.0.0.156')",
+"length": 31,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('a', '`.', 'HS222')",
+"length": 20,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('CLoiRxxLW2bww0uVu8ZfBA', '5d0kGBsdZwV6YIDj0uGb08mhCGc0q8VjoSPEJgJJ21', '__class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class__')",
+"length": 2776,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('EX_MV65xfYktUHh6Jpv9WA', 'a', 'HS256\\\\')",
+"length": 42,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('clOIrXXlw2BWW0UvU8zFba', '5d0kGBsdZw_{6YIDj0uGb08mhCGc0q8VjoSPEJgJJ21', 'HS256````````````````````')",
+"length": 102,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('[[', 'a', 'H..\\\\S2\\n56')",
+"length": 26,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------",
+"length": 4015,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('clOIrXXlw2BWW0UvU8zFba', '//5d0kGBsdZwV6YIDj0uGb08mhCGc0q8VjoSPEJgJJ21', 'HS256127.0.0.1 ')",
+"length": 93,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('a', 'a', '&&&&&&&&&&&&&&&&&&&&')",
+"length": 34,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('y4FWxLeRe8U9RcDCkWLz6xsLxZcQ2whSpJf45iA1eM3qELLn', '5d0kGBsdZwV6YIDj0uGb08mhCGc0q8VjoSPEJgJJ21', 'javascript:')",
+"length": 113,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('<<', 'a', '%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00')",
+"length": 915,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('EX_MV65xfYktUHh6Jpv9WA', 'vvUnU5CFSk6JOZk40Fu38wd9V61wHvKOLyHS256cJZbJeMq', 'HS256\\\\')",
+"length": 88,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('ypeBEsobvcr6wjGzmiPcTQ', 'CLoiRxxLW2bww0uVu8ZfBAa', ']..\\\\RS256')",
+"length": 67,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/', 'http://evil.com', '\\\\')",
+"length": 2129,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('YKNSWBZZu9lEr4mCSK4wcQ', 'CxDtIKFmR2kfGmajfM2rByOWoqJRy2wmiL7OnGUFEMbSf8Vi', 'H>S256')",
+"length": 88,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('-a', 'a', 'HS222')",
+"length": 20,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('ypeBEsobvcr6wjGzmiPcTQ', 'a', 'HS2')",
+"length": 38,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('%2e%2e/', 'a', 'HS222')",
+"length": 25,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('ypeBEsobvcr6wjGzmiPcTQ', 'a', 'HS222')",
+"length": 40,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('/a', 'a', 'HS222')",
+"length": 20,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('_', 'a', '{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{')",
+"length": 614,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('((((((((((((((((((((', 'y4FWxLeRe8U9RcDCkWLz6xsLxZcQ2whSpJf45iA1eM3qELLn', '')",
+"length": 80,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('a', 'a', 'HS22222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222",
+"length": 8017,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('..\\\\\"', 'a', 'HS222')",
+"length": 23,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('a', 'ahttp://evil.com', 'HS222')",
+"length": 34,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00', 'HS256', 'HS222')",
+"length": 1222,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('a', 'a', 'HHS256S222')",
+"length": 24,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('YKNSWBZZu9lEr4mCSK4wcQ', 'CxDtIKFmR2kfGmajfM2rByOWoqJRy2wmiL7OnGUFEMbSf8Vi', 'HS2a56')",
+"length": 88,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('ypeBEsobvcr6wjGzmiPcTQ', 'a', 'R@\\x00')",
+"length": 41,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('a', 'a', 'a')",
+"length": 15,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('ypeBEsobvcr6wjiPcTQ', 'http://evil.coma', '(file:///etc/passwd')",
+"length": 66,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('YKNSWBZZu9lEr4mCSK4wcQ', '__globals__CxDtIKFmR2kfGmajfM2rByOWoqJRy2wmiL7OnGUFEMbSf8Vi', ':')",
+"length": 94,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('EX_MV65xfYktUHh6Jpv9WA', 'vvUnU5CFSk6JOZk40Fu38wd9V61wHvKOLycJZbJeMq', 'a')",
+"length": 77,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('EX_MV65xfYktUHh6Jpv9WA', 'vvUnU5CFSk6JOZk40Fu38wd9V61wHvKOLycJZbJeMq', 'YKNSWBZZu9lEr4mCSK4wcQHS256')",
+"length": 103,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('file:///etc/passwdypey4FWxLeRe8U9RcDCkWLz6xsLxZcQ2whSpJf45iA1eM3qELLnBEsobvcr6wjGzmiPcTQ', 'a', 'R//http://evil.com')",
+"length": 119,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('CLoiRxxLW2bww0uVu8ZfBA', '5d0kGBsdZwV6YIDj0uGb08mhCGc0q8VjoSPEJgJJ21', 'HaS256')",
+"length": 82,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[', 'a', 'HS222')",
+"length": 318,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('a', 'aa', 'vvUnU5CFSk6JOZk40Fu38wd9V61wHvKOLycJZbJeMq')",
+"length": 57,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('a', 'a', 'HS222EX_MV65xfYktUHh6Jpv9WA')",
+"length": 41,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('ypeBEsobvcr6wjGzmiPcTQ', 'a', 'HS25a6')",
+"length": 41,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('A', 'aa', 'javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javas",
+"length": 44015,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('ypeBEsobvcr6wjGzmiPcTQ', 'A', '__class__.')",
+"length": 45,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('YKNSWBZZu9lEr4mCSK4wcQ', 'CxDtIKFmR2kfGmajfM2rByOWoqJRy2wmiL7On\\x00EMbSf8Vi', 'HSHS256256\\t')",
+"length": 95,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('a', '=a', 'HS222')",
+"length": 20,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('YKNSWBZZu9lEr4mCSK4wcQ', 'CxDtIKFmR2kfGmajfM2rByOWoqJRy2wmiL7OnGUFEMbSf8Vi', '`HS256')",
+"length": 88,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('ypeBEsobvcr6wjGzmiPcTQ', 'a', 'HS25}6')",
+"length": 41,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('a_', 'a', 'HS222')",
+"length": 20,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('HKNYKNSWBZZu9lEr4mCSK4wcQg_zLvG5NVS7x8kV-cRw', 'y4FWxLeRe8U9RcDCkWLz6xsLxZcQ2whSpJf45iA1eM3qELLn', '//HS256')",
+"length": 111,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('clOIrXXlw2BWW0UvU8zFba', '5d0kGBsdZwV6YIDj0uGb08mhCGc0q8VjoSPEJgJJ21', 'HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS2HS",
+"length": 12079,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('CLoiRxxLW2bww0uVu8ZfBA', '5d0kGBsdZwV6YIDj0uGb08mhCGc0q8VjoSPEJgJJ21', 'hs256]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]')",
+"length": 381,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('', '', 'aRS256')",
+"length": 18,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('ypeBEsobvcr6wjGzmiPcTQ', 'a', '}')",
+"length": 36,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('a&HS222', 'a', '>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>')",
+"length": 320,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>",
+"length": 4018,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('YKNSWBZZu9lEr4mCSK4wcQ', 'CxDtIKFmR2kfGmajfM2rByOWoqJRy2wmiL7OnGUFEMbSf8V', '\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e\\u202e')",
+"length": 201,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('&&', 'afile:///etc/passwd', 'RS2`56')",
+"length": 39,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('ypeBEsobvHS256cr6wjGzmiPcTQ', 'a', '')",
+"length": 40,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('ypeBEsobvcr6wjGzmiPcTQ', 'a', '@')",
+"length": 36,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('a&', 'a', 'HS222')",
+"length": 20,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('CLoiRxxLW2bww0uVu8ZfBA', '5d0kGBsdZwV6YIDj0uGb08mhCGc0q8VjoSPEJgJJ21', 'http://evil.comhttp://evil.com')",
+"length": 106,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('HKNg_zLvG5NVS7x8kV-cRw', 'y4FWxLeRe8U9RcDCkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLzkWLz",
+"length": 16088,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('ypeBEsobvcr6wjGzmiPcTQ<', 'HKNg_zLvG5NVS7x8kV-cRw', '/HS256')",
+"length": 63,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('a', 'a', 'javascript:')",
+"length": 25,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('a', 'a@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@', 'HS222')",
+"length": 319,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('a', '$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$', 'HS222')",
+"length": 318,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('YKNSWBZZu9lEr4mCSK4wcQ', 'CxDtIKFmR2kfGmajfM2rByOWoqJRy2wmiL7OnGUFEMbSf8Vi', '-')",
+"length": 83,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('a;', 'a', 'HS222')",
+"length": 20,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('a', '', '127.0.0.1\\\\HS222')",
+"length": 29,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('YKNSWBZZu9lEr4mCSK4wcQ', '\"', 'HS256HS256=')",
+"length": 46,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('ypeBEsobvcr6wjGzmiPcTQ', 'a', 'HS2566')",
+"length": 41,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('a', 'a\\n', 'HS222')",
+"length": 21,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('YKNSWBZZu9lEr4mCSK4wcQ', 'C]//KFmR2kfGmajfM2rByOWoqJRy2wmiL7OnGUFEMbSf8Vi', '[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[')",
+"length": 381,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('file:///etc/passwdypeBEsobvcr6wjGzmiPcTQ', '\\\\', 'HS25file:///etc/passwd6')",
+"length": 77,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('YKNSWBZZu9lEr4mCSK4wcQ', 'CxDtIKFmR2kfGmajfM2rByOWoqJRy2wmiL7OnGUFEMbSf8Vi', 'HS2&56')",
+"length": 88,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('HKNg_zLvG5NVS7x8kVV-cRw', 'y4FWxLeRe8U9RcDCkWLz6xsLxZcQ2whSpJf45iA1eM3qELLn', ']HS256')",
+"length": 89,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('a', 'a', '')",
+"length": 14,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('a', 'a', 'HS222\"')",
+"length": 20,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('aaaaaaaaaaaaaaaaaaaa', 'A', '\\u202eHS256')",
+"length": 44,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('a', 'a', 'HS\\n')",
+"length": 18,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('ypeBEsobvcr6wjGzmiPcTQ', 'A', '')",
+"length": 35,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('::', 'a', 'HS222')",
+"length": 20,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('HKNg_zLvG5NVS7x8kV-cRw', 'y4FWxLeRe8U9RcDCkWLz6xsLxZcQ2whSpJf45iA1eM3qELLn', 'file:///etc/passwdHS256')",
+"length": 105,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('EX_MV65xfYktUHh6Jpv9WA', 'vvUnU5CFSk6JOZk40Fu38wd9V61wHvKOLycJZbJeMq', 'HS2../56')",
+"length": 84,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('', 'aa', 'hs222')",
+"length": 19,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('a', 'a', 'H56')",
+"length": 17,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('//////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////",
+"length": 4015,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('EX_MV65xfYktUHh6Jpv9WA', 'vvUnU5CFSk6JOZk40Fu38wd9V61wHvKOLycJZbJeMq', 'HS25a6')",
+"length": 82,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('$', 'a', '')",
+"length": 14,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('EX_MV65xfYktUHh6Jpv9WA', 'vvUnU5CFSk6JOZk40Fu38wd9V61wHvKOLycJZbJeMq', '')",
+"length": 76,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('CLoiRxxLW2bww0uVu8ZfBA', 'ypeBEsobvcr6wjGzmiPcTQ', 'aHS256')",
+"length": 62,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('a', 'a', '@')",
+"length": 15,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('CLoiRxxLW2bww0uVu8ZfBA', '5d0kGBsdZwV6YIDj0uGb08mhCGc0q8VjoSPEJgJJ21', '`')",
+"length": 77,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('HKNg_zLvG5NVS7x8kV-cRwA', 'y4FWxLeRe8U9RcDCkWLz6xsLxZcQ2whSpJf45iA1eM3qELLn', '[127.0.0.16')",
+"length": 94,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('ypeBEsob\\rcr6wjGzmiPcTQ', 'a', '')",
+"length": 36,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('a', 'a', '////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////')",
+"length": 314,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('ypeBEsobvcr6wjGzmiPcTQ', 'a127.0.0.1', 'R56')",
+"length": 47,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('CLoiRxxLW2bww0uVu8ZfBA', '5d0kGBsdZwV6YIDj0uGb08mhCGc0q8VjoSPEJgJJ21', 'HS256_')",
+"length": 82,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('a', 'a', 'hs222')",
+"length": 19,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('CLoiRxxLW2bww0uVu8ZfBA', '5d0kGBsdZwV6YIDj0uGb08mhCGc0q8VjoSPEJgJJ21', '..\\\\')",
+"length": 80,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('a%00&', 'Aa', 'HS222')",
+"length": 24,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('EX_MV65xfYktUHh6Jpv9WA', '&&', 'HS/56')",
+"length": 41,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('CLoiRxxLW2bww0uVu8ZfBA', '5d0kGBsdZwV6YIDj0uGb08mhCGc0q8VjoSPEJgJJ21', '{HS256')",
+"length": 82,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "(')', 'a__class__javascript:', 'HS22=\"')",
+"length": 40,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('\\n', 'a', 'http://evil.comHS222')",
+"length": 35,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('a', 'a', '../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../')",
+"length": 914,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('CLoiRxxLW2bww0uVu8ZfBA', '5d0kGBsdZwV6YIDj0uGb08mhCGc0q8VjoSPEJgJJ21', 'CxDtIKFmR2kfGmajfM2rByOWoqJRy2wmiL7OnGUFEMbSf8ViHS256')",
+"length": 129,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('__globals__a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a', 'a', 'HS.')",
+"length": 626,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('YKNSWBZZu9lEr4mCSK4wcQ', '', 'HypeBEsobvcr6wjGzmiPcTQS256')",
+"length": 61,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('EX_MV65xfYktUHhJpv9WA', 'vvUnU5CFSk6JOZk40Fu38wd9V61wHvKOLycJZbJeMq', '\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"')",
+"length": 95,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('CLoiRxxLW2bww0uVu8ZfBA', '5d0kGBsdZwV6YIDj0uGb08mhCGc0q8VjoSPEJgJJ21', 'HS25HS2566')",
+"length": 86,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('ypeBEsobvcr6wjGzmiPcTQ', ' ', '::')",
+"length": 37,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('CLoiRiRiRiRiRiRiRiRiRiRiRiRiRiRiRiRiRiRiRiRxxLW2bww0uVu8ZfBA', ':5d0kGBsdZwV6YIDj0uGb08mhCGc0q8VjoSPEJgJJ21', 'HS:256')",
+"length": 121,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('A', 'a', '\\tH=)')",
+"length": 19,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('a', '////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////', 'HS222')",
+"length": 618,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('a', 'a', 'HS56')",
+"length": 18,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('EX_MV65xfYktUHh6Jpv9WA', 'vvUnU5CFSk6JOZk40Fu38wd9V61wHvKOLycJZbJeMq', 'H`;')",
+"length": 79,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('YKNSWBZZu9lEr4mCSK4wcQ', 'CxDtIKFmR2kfGmajfM2rByOWoqJRy2wmiL7OnGUFEMbSf8Vi', '__c/ss__')",
+"length": 90,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('CLoiRxxLW2bww0uVu8ZuVu8ZfBAa', 'a', 'HS222')",
+"length": 46,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('a<', 'a', 'HS222')",
+"length": 20,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "(\"''(\", 'a', 'RS256/')",
+"length": 22,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('ypeBEsobvcr6wjGzmiPcTQ', 'a', '@@')",
+"length": 37,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('A]$', 'a', 'HS222')",
+"length": 21,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('CLoiRxxLW2bww0uVu8ZfBA', '\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n', '<')",
+"length": 115,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "(\"''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''\", 'a', '')",
+"length": 313,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('ypeBEsobvcr6wjGzmiPcTQ', 'a', '\\r\\n\\r\\n')",
+"length": 43,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('HKNg_zLvG5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5NVS5",
+"length": 16092,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "(\"HKNg_zLvG5NVS7x':-cRw\", 'y4FWxLeRe8U9RcDCkWLz6xsLxZcQ2whSpJf45iA1eM3qELLn', '/> 56')",
+"length": 86,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "(']]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]', 'aa', 'HS2%2e%2e/{{')",
+"length": 326,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('YKNSWBZZu9lEr4mCSK4wcQ', 'CxDtIKFmR2kfGmajfM2rByOWoqJRy2wmiL7OnGUFEMbSf8Vi', 'H\\x006')",
+"length": 88,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oidc.core.claims._verify_hash",
+"arguments": "('\\r\\n', 'a', 'HS222')",
+"length": 22,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+}
+]
+}

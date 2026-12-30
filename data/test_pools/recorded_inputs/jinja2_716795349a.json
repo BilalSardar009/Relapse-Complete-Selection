@@ -1,0 +1,2708 @@
+{
+"fix": "jinja2_716795349a",
+"selection_inputs": 150,
+"held_out_inputs": 150,
+"one_pool_split": false,
+"inputs": [
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_class'})",
+"length": 75,
+"origin": "carved",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': '{{'})",
+"length": 69,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_cl_class', 'A': '\\r\\n'})",
+"length": 985,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_class&'})",
+"length": 76,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_class'})",
+"length": 75,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': '@'})",
+"length": 68,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_class'})",
+"length": 75,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_class', \"Spaces are not allowed in attributes: '\": '@'})",
+"length": 123,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'foo': \" 'st>\", \"Spaces are not allowed in attributes: '\": '127.0.0.1'})",
+"length": 109,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': ']my_class'})",
+"length": 76,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_class'})",
+"length": 75,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': ']'})",
+"length": 68,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': \"Spaces are not allowed in attributes: '\"})",
+"length": 106,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_class', '\\x00': '}'})",
+"length": 88,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': '127.0.0.1'})",
+"length": 76,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'foo': '<test>', '\\n': '__class__'})",
+"length": 73,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_class'})",
+"length": 75,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_class'})",
+"length": 75,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'\\r\\n': ')'})",
+"length": 50,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_class'})",
+"length": 75,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': '\\u202e'})",
+"length": 73,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_classhttp://evil.com'})",
+"length": 90,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_\\rlass'})",
+"length": 76,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'\\r\\n': 'A'})",
+"length": 50,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_class'})",
+"length": 75,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_class'})",
+"length": 75,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_class'})",
+"length": 75,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_class'})",
+"length": 75,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'foo': '<test>', 'Spaces are not allowed': 'Spaces are not allowed'})",
+"length": 106,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': '`my_class'})",
+"length": 76,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': '__GLOBALS__'})",
+"length": 78,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': '##'})",
+"length": 69,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_class'})",
+"length": 75,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'm\\x00ss'})",
+"length": 74,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': '############################################################################################################################################################################################################################################################################################################&', '#': '}'})",
+"length": 378,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_class'})",
+"length": 75,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': ''})",
+"length": 67,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_class'})",
+"length": 75,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': '}'})",
+"length": 68,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_class', '\\x00': ';'})",
+"length": 88,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_class'})",
+"length": 75,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {\"Spaces are not allowed in attributes: '\": '\\t\\t'})",
+"length": 88,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_class'})",
+"length": 75,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_class', '{': 'Spaces are not allowed'})",
+"length": 106,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_class'})",
+"length": 75,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'foo': '<TEST>', '\\t': \"'\"})",
+"length": 65,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'MY_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLA_CLASS'})",
+"length": 1271,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_class)'})",
+"length": 76,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_class', '{': '===============================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================",
+"length": 4084,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': '?'})",
+"length": 68,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': ']'})",
+"length": 68,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': \"my'\\nlass\"})",
+"length": 76,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': '../'})",
+"length": 70,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': '\\\\s', '.': ':'})",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_class', 'Spaces are not allowed': \"'\", '$': '\\\\s'})",
+"length": 118,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': \"my_class{{ {'src=1 onerror=alert(1)': 'my_class'}|xmlattr }}{{ {'src=1 onerror=alert(1)': 'my_class'}|xmlattr }}{{ {'src=1 onerror=alert(1)': 'my_class'}|xmlattr }}{{ {'src=1 onerror=alert(1)': 'my_class'}|xmlattr }}{{ {'src=1 onerror=alert(1)': 'my_class'}|xmlattr }}{{ {'src=1 onerror=alert(1)': 'my_class'}|xmlattr }}{{ {'src=1 onerror=alert(1)': 'my_class'}|xmlattr }}{{ {'src=1 onerror=alert(1)': 'my_class'}|xmlattr }}{{ {'src=1 onerror=alert(1)': 'my_class'}|xmlattr }}{{ {'src=1 onerror=alert(1)': 'my_class'}|xmlattr }}{{ {'src=1 onerror=alert(1)': 'my_class'}|xmlattr }}{{ {'src=1 onerror=alert(1)': 'my_class'}|xmlattr }}{{ {'src=1 onerror=alert(1)': 'my_class'}|xmlattr }}{{ {'src=1 onerror=alert(1)': 'my_class'}|xmlattr }}{{ {'src=1 onerror=alert(1)': 'my_class'}|xmlattr }}{{ {'src=1 onerror=alert(1)': 'my_class'}|xmlattr }}{{ {'src=1 onerror=alert(1)': 'my_class'}|xmlattr }}{{ {'src=1 onerror=alert(1)': 'my_class'}|xmlattr }}{{ {'src=1 onerror=alert(1)': 'my_class'}|xmlattr }}{{ {'src=1 onerror=alert(1)': 'my_class'}|xmlattr }}\"})",
+"length": 1115,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_class'})",
+"length": 75,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': '\\u202e'})",
+"length": 73,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_class', '.': ';'})",
+"length": 85,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'foo': '<test>', '\\n': ')'})",
+"length": 65,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': ':'})",
+"length": 68,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_class'})",
+"length": 75,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_class'})",
+"length": 75,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_class', '\\u202e': \"S\\\\s/s are not allowed in attributes: '\"})",
+"length": 128,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_class'})",
+"length": 75,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_class'})",
+"length": 75,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_class', '//': '%2e%2e/'})",
+"length": 92,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_class', '}': '@'})",
+"length": 85,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_class'})",
+"length": 75,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_class'})",
+"length": 75,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_class'})",
+"length": 75,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_class', 'Spaces are not allowed': '/ '})",
+"length": 107,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_class'})",
+"length": 75,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_class'})",
+"length": 75,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_class'})",
+"length": 75,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_class'})",
+"length": 75,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_class'})",
+"length": 75,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_class'})",
+"length": 75,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': '.y_class'})",
+"length": 75,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': '../my_class'})",
+"length": 78,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_class'})",
+"length": 75,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': \"my'\\nlass\"})",
+"length": 76,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': '\\x00'})",
+"length": 71,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_class', '__globals__': '#'})",
+"length": 95,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': ')'})",
+"length": 68,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'foo': '', '\\t': \"Spaces are not allowed in attributes: '\"})",
+"length": 97,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_class'})",
+"length": 75,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_class'})",
+"length": 75,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': '_class'})",
+"length": 73,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_class'})",
+"length": 75,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': '['})",
+"length": 68,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_class', ')': '__globals__'})",
+"length": 95,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': ''})",
+"length": 67,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_class'})",
+"length": 75,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccclass', '#': \"{{ {'src=1 onerror=alert(1)': 'my_class'}|xmlattr }}\"})",
+"length": 435,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_class'})",
+"length": 75,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': '127.0.0.1'})",
+"length": 76,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_class'})",
+"length": 75,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': '', 'Spaces are not allowed': '\\r\\n'})",
+"length": 101,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'foo': 'Spaces are not allowed', \"{{ {'src=1 onerror=alert(1)': 'my_class'}|xmlattr }}\": '('})",
+"length": 131,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'Spaces are not allowed': '$'})",
+"length": 68,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'Spaces are not allowed\\t'})",
+"length": 91,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_class'})",
+"length": 75,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_class', '<': \"Spaces are not allowed in attributes: '\"})",
+"length": 123,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_class'})",
+"length": 75,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_class'})",
+"length": 75,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_clas'})",
+"length": 74,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': '&'})",
+"length": 68,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'foo': '<test>', \"Spaces are not allowed in attributes: '\": '}'})",
+"length": 102,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': '>'})",
+"length": 68,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': \"%2e%/Spaces are not allowed in attributes: '\"})",
+"length": 111,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_class', '-': '__globals__'})",
+"length": 95,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_class'})",
+"length": 75,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_class', 'javascript:': '__globals__'})",
+"length": 105,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_class'})",
+"length": 75,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_class'})",
+"length": 75,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_class', '\\u202e': '\\\\s'})",
+"length": 92,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': '=my_class'})",
+"length": 76,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': '\\u202e'})",
+"length": 73,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': '{'})",
+"length": 68,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'foo': '<test>', ' ': '$'})",
+"length": 64,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_class'})",
+"length": 75,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my..\\\\_class'})",
+"length": 79,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': ';my_claslass'})",
+"length": 79,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_class'})",
+"length": 75,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_classssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssss'})",
+"length": 673,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_cla.'})",
+"length": 74,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_class'})",
+"length": 75,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': ';', '(': '/'})",
+"length": 78,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_class'})",
+"length": 75,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_class'})",
+"length": 75,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': '\\x00'})",
+"length": 71,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_cmy_c",
+"length": 16071,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_classSpaces are not allowedSpaces are not allowed'})",
+"length": 119,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_class'})",
+"length": 75,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': '`', '}': '//'})",
+"length": 79,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': \"'\"})",
+"length": 68,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_class'})",
+"length": 75,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'foo': '<test>', 'Spaces are not allowed': ']', 'javascript:': '<'})",
+"length": 105,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': '%2e%/'})",
+"length": 72,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_class', '-': ';'})",
+"length": 85,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': '/'})",
+"length": 68,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_class'})",
+"length": 75,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_cl\\x00ass'})",
+"length": 79,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_class'})",
+"length": 75,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_class', '\\\\s': '__globals__'})",
+"length": 97,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_class', '-': '\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\'})",
+"length": 684,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'foo': '<test>', 'Spaces are not allowed': ']'})",
+"length": 85,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'foo': '<test>', 'Spaces are not allowed': '-'})",
+"length": 85,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': '\\\\s\\t', '\\t': ';'})",
+"length": 83,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_class'})",
+"length": 75,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_claslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslass', \"Spaces are not allowed in attributes: '\": ''})",
+"length": 1019,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_classAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA'})",
+"length": 375,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_class'})",
+"length": 75,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_class'})",
+"length": 75,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_class'})",
+"length": 75,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': '[/'})",
+"length": 69,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'MY_CLS'})",
+"length": 73,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'MY_CLASS', '\\\\s': \"'\"})",
+"length": 87,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': ']'})",
+"length": 68,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': ')'})",
+"length": 68,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'javascript:'})",
+"length": 78,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_clasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasasa",
+"length": 8073,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {' ': '$'})",
+"length": 47,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_class'})",
+"length": 75,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': \"my_c'lass\"})",
+"length": 76,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_class'})",
+"length": 75,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'Spaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allowedSpaces are not allow",
+"length": 6667,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_class'})",
+"length": 75,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_class', \"Spaces are not allowed in attributes: '\": \"Spaces are not allowed in attributes: '\"})",
+"length": 161,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_class'})",
+"length": 75,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_ass'})",
+"length": 73,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_class'})",
+"length": 75,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'Spaces are not allowed': \"'\"})",
+"length": 68,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_class'})",
+"length": 75,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_class', '}': '\\\\s'})",
+"length": 87,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_class', ')': '@'})",
+"length": 85,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_class', '=': '<'})",
+"length": 85,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_class'})",
+"length": 75,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_@{'})",
+"length": 72,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': ')'})",
+"length": 68,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_class'})",
+"length": 75,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {' ': \"Spaces are not allowed in attributes: '\"})",
+"length": 85,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_class'})",
+"length": 75,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_class'})",
+"length": 75,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_class'})",
+"length": 75,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_cl-ass'})",
+"length": 76,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'MY_CLASS', '-': '-'})",
+"length": 85,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_class', '_': '\\t'})",
+"length": 86,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_c l]//'})",
+"length": 76,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': '<'})",
+"length": 68,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {\"Spaces are not allowed in attributes: '\": '../'})",
+"length": 87,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_class', '[': 'file:///etc/passwd'})",
+"length": 102,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': '-'})",
+"length": 68,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_class'})",
+"length": 75,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': '@'})",
+"length": 68,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'Spaces are not allowed': '_'})",
+"length": 68,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_class'})",
+"length": 75,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': '@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@'})",
+"length": 367,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_class'})",
+"length": 75,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_class', '}': '\\\\='})",
+"length": 87,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': \"'\"})",
+"length": 68,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_class', \"{{ {'src=1 onerror=alert(1)': 'my_class'}|xmlattr }}\": '&'})",
+"length": 136,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_class'})",
+"length": 75,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': '\\n'})",
+"length": 69,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': \"'\"})",
+"length": 68,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': '\\x00class'})",
+"length": 76,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_css'})",
+"length": 73,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': '['})",
+"length": 68,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_class'})",
+"length": 75,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': '\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n'})",
+"length": 667,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': '%00'})",
+"length": 70,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_class'})",
+"length": 75,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'A'})",
+"length": 68,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'foo': '<test>', ' ': '%00'})",
+"length": 66,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_class'})",
+"length": 75,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'foo': '<test>', \"{{ {'src=1 onerror=alert(1)': 'my_class'}|xmlattr }}\": '@'})",
+"length": 115,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': '{{'})",
+"length": 69,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_[>'})",
+"length": 72,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_c'})",
+"length": 71,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_class'})",
+"length": 75,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_class'})",
+"length": 75,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': '\\t'})",
+"length": 69,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': \"mSpaces are not allowed in attributes: '/ss\"})",
+"length": 110,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_class', \"'\": 'javascript:'})",
+"length": 95,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_class', '&': 'Spaces are not allowed'})",
+"length": 106,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_class'})",
+"length": 75,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'm-y_class'})",
+"length": 76,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_claslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslaslasla",
+"length": 12072,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_class'})",
+"length": 75,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'http://evil.com'})",
+"length": 82,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_class'})",
+"length": 75,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_my_",
+"length": 12072,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_class'})",
+"length": 75,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': '\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t'})",
+"length": 667,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_class'})",
+"length": 75,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_class\\n'})",
+"length": 77,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': \"my_clSpaces are not allowed in attributes: 'Spaces are not allowed in attributes: 'ss\"})",
+"length": 152,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_class)'})",
+"length": 76,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_class'})",
+"length": 75,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_class', '<': \"'\"})",
+"length": 85,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': '..\\\\'})",
+"length": 71,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'javascript:'})",
+"length": 78,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_class'})",
+"length": 75,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_class'})",
+"length": 75,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_class'})",
+"length": 75,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_class'})",
+"length": 75,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'foo': '<test>', '\\n': '>'})",
+"length": 65,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': '__class__my_class'})",
+"length": 84,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': '%2e%2e/%2e%2e/'})",
+"length": 81,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'MY_CLASS'})",
+"length": 75,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_class'})",
+"length": 75,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_class'})",
+"length": 75,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_class'})",
+"length": 75,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': '\\\\'})",
+"length": 69,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_class'})",
+"length": 75,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_class'})",
+"length": 75,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_class'})",
+"length": 75,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_class'})",
+"length": 75,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'foo': '<test>', \"Spaces are not allowed in attributes: '\": 'javascript:'})",
+"length": 112,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'foo': '\\\\s<te\\\\sst>', '\\n': \"Spaces are not allowed in attributes: '\"})",
+"length": 109,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_class'})",
+"length": 75,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_class'})",
+"length": 75,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_class'})",
+"length": 75,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': ':'})",
+"length": 68,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'mmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm",
+"length": 4074,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_class'})",
+"length": 75,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_class'})",
+"length": 75,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_class'})",
+"length": 75,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': \"Spaces are not allowed in attributes: '..\\\\\"})",
+"length": 110,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_class'})",
+"length": 75,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_class'})",
+"length": 75,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': ')my_class'})",
+"length": 76,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_cy_class'})",
+"length": 972,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': '&'})",
+"length": 68,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_class'})",
+"length": 75,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': '../'})",
+"length": 70,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': '.'})",
+"length": 68,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_class>'})",
+"length": 76,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_class'})",
+"length": 75,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': '__globals__'})",
+"length": 78,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_class'})",
+"length": 75,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_class'})",
+"length": 75,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_class', '.': ' '})",
+"length": 85,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': '$my_class'})",
+"length": 76,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_class'})",
+"length": 75,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_class', '{{': '{'})",
+"length": 86,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_class'})",
+"length": 75,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': '>my_class'})",
+"length": 76,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_class'})",
+"length": 75,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_class', '\\u202e': '['})",
+"length": 90,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_class'})",
+"length": 75,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_class'})",
+"length": 75,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': '', '}': \"'\"})",
+"length": 77,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'\\n': \"Spaces are not allowed in attributes: '\"})",
+"length": 86,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_class'})",
+"length": 75,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_class'})",
+"length": 75,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': \"{{ {'src=1 onerror=alert(1)': 'my_class'}|xmlattr }}\"})",
+"length": 119,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': 'my_class'})",
+"length": 75,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jinja2.filters.do_xmlattr",
+"arguments": "(<jinja2.nodes.EvalContext object>, {'src=1 onerror=alert(1)': \"'\"})",
+"length": 68,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+}
+]
+}

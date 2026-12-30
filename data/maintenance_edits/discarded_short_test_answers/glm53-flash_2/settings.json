@@ -1,0 +1,22 @@
+{
+ "model": "zai-org/GLM-5.3-Flash",
+ "snapshot": "/scratch/project_2022302/spd/hf/models--zai-org--GLM-5.3-Flash/snapshots/46a050bec13002ad29ee795c16e61cf4fa3c4a9c",
+ "vllm": "0.33.0",
+ "max_model_len": 32768,
+ "temperature": 0.7,
+ "top_p": 0.95,
+ "seeds": [
+  0,
+  1,
+  2
+ ],
+ "longest_answer": {
+  "tests": 20000,
+  "edits": 16000
+ },
+ "engine": {
+  "max_num_seqs": 64
+ },
+ "gpus": 4,
+ "thinking": "off"
+}

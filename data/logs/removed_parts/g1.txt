@@ -1,0 +1,80 @@
+## gitpython fixes 10 {'same_commit_as_other_cve': 1}
+gitpython CVE-2024-22190 record_no_witness k None None f2p None min None | one None None None | cov None None size None | RCS None size None | random None | pool None
+gitpython CVE-2026-76218 record_test_suite_unusable k None None f2p None min None | one None None None | cov None None size None | RCS None size None | random None | pool None
+gitpython CVE-2023-40267 record_no_witness k None None f2p None min None | one None None None | cov None None size None | RCS None size None | random None | pool None
+gitpython CVE-2026-67325 ok k 6 refusal f2p 150 min [[6]] | one 1.0 1.0 0 | cov 1.0 1.0 size 1.98 | RCS 1.0 size 1 | random 1.0 | pool 1.0
+gitpython CVE-2026-67322+C record_no_witness k None None f2p None min None | one None None None | cov None None size None | RCS None size None | random None | pool None
+## gitpython timeout
+## pypdf2 fixes 3 {}
+pypdf2 CVE-2023-36807 error TypeError("'NoneType' object is not iterable") k None None f2p None min None | one None None None | cov None None size None | RCS None size None | random None | pool None
+pypdf2 CVE-2023-36464 record_no_witness k None None f2p None min None | one None None None | cov None None size None | RCS None size None | random None | pool None
+pypdf2 CVE-2023-36810 record_test_suite_unusable k None None f2p None min None | one None None None | cov None None size None | RCS None size None | random None | pool None
+## virtualenv fixes 15 {'no_python_source_change': 4, 'too_large_or_tangled': 3}
+virtualenv CVE-2026-102930 record_no_witness k None None f2p None min None | one None None None | cov None None size None | RCS None size None | random None | pool None
+virtualenv CVE-2026-115586 record_test_suite_unusable k None None f2p None min None | one None None None | cov None None size None | RCS None size None | random None | pool None
+virtualenv CVE-2026-102937 record_test_suite_unusable k None None f2p None min None | one None None None | cov None None size None | RCS None size None | random None | pool None
+virtualenv CVE-2026-22702 record_test_suite_unusable k None None f2p None min None | one None None None | cov None None size None | RCS None size None | random None | pool None
+Exception ignored in: <_io.TextIOWrapper name='/home/claude/p5/rcs_fresh2/virtualenv_554d9f9d4f.json' mode='w' encoding='utf-8'>
+Traceback (most recent call last):
+  File "/home/claude/p5/newrec.py", line 18, in <module>
+    except Exception as e: x=dict(project=p,cve=r['cve'],fix=r['fix'],status='error '+repr(e)[:120]); json.dump(x,open(f,'w'))
+OSError: [Errno 28] No space left on device
+virtualenv CVE-2026-113716 error OSError(28, 'No space left on device') k None None f2p None min None | one None None None | cov None None size None | RCS None size None | random None | pool None
+Exception ignored in: <_io.TextIOWrapper name='/home/claude/p5/rcs_fresh2/virtualenv_e3cea6fa10.json' mode='w' encoding='utf-8'>
+Traceback (most recent call last):
+  File "/home/claude/p5/newrec.py", line 18, in <module>
+    except Exception as e: x=dict(project=p,cve=r['cve'],fix=r['fix'],status='error '+repr(e)[:120]); json.dump(x,open(f,'w'))
+OSError: [Errno 28] No space left on device
+virtualenv CVE-2026-113719 error OSError(28, 'No space left on device') k None None f2p None min None | one None None None | cov None None size None | RCS None size None | random None | pool None
+Exception ignored in: <_io.TextIOWrapper name='/home/claude/p5/rcs_fresh2/virtualenv_b81995c3fe.json' mode='w' encoding='utf-8'>
+Traceback (most recent call last):
+  File "/home/claude/p5/newrec.py", line 18, in <module>
+    except Exception as e: x=dict(project=p,cve=r['cve'],fix=r['fix'],status='error '+repr(e)[:120]); json.dump(x,open(f,'w'))
+OSError: [Errno 28] No space left on device
+virtualenv CVE-2026-113713 error OSError(28, 'No space left on device') k None None f2p None min None | one None None None | cov None None size None | RCS None size None | random None | pool None
+virtualenv CVE-2026-113732 record_no_common_function k None None f2p None min None | one None None None | cov None None size None | RCS None size None | random None | pool None
+Exception ignored in: <_io.TextIOWrapper name='/home/claude/p5/rcs_fresh2/virtualenv_2bfdc0230d.json' mode='w' encoding='utf-8'>
+Traceback (most recent call last):
+  File "/home/claude/p5/newrec.py", line 18, in <module>
+    except Exception as e: x=dict(project=p,cve=r['cve'],fix=r['fix'],status='error '+repr(e)[:120]); json.dump(x,open(f,'w'))
+OSError: [Errno 28] No space left on device
+virtualenv CVE-2026-113724 error OSError(28, 'No space left on device') k None None f2p None min None | one None None None | cov None None size None | RCS None size None | random None | pool None
+Exception ignored in: <_io.TextIOWrapper name='/home/claude/p5/rcs_fresh2/virtualenv_602b26623a.json' mode='w' encoding='utf-8'>
+Traceback (most recent call last):
+  File "/home/claude/p5/newrec.py", line 18, in <module>
+    except Exception as e: x=dict(project=p,cve=r['cve'],fix=r['fix'],status='error '+repr(e)[:120]); json.dump(x,open(f,'w'))
+OSError: [Errno 28] No space left on device
+virtualenv CVE-2026-113776 error OSError(28, 'No space left on device') k None None f2p None min None | one None None None | cov None None size None | RCS None size None | random None | pool None
+Exception ignored in: <_io.TextIOWrapper name='/home/claude/p5/rcs_fresh2/virtualenv_2519941bed.json' mode='w' encoding='utf-8'>
+Traceback (most recent call last):
+  File "/home/claude/p5/newrec.py", line 18, in <module>
+    except Exception as e: x=dict(project=p,cve=r['cve'],fix=r['fix'],status='error '+repr(e)[:120]); json.dump(x,open(f,'w'))
+OSError: [Errno 28] No space left on device
+virtualenv CVE-2026-113722 error OSError(28, 'No space left on device') k None None f2p None min None | one None None None | cov None None size None | RCS None size None | random None | pool None
+Exception ignored in: <_io.TextIOWrapper name='/home/claude/p5/rcs_fresh2/virtualenv_35f0b33562.json' mode='w' encoding='utf-8'>
+Traceback (most recent call last):
+  File "/home/claude/p5/newrec.py", line 18, in <module>
+    except Exception as e: x=dict(project=p,cve=r['cve'],fix=r['fix'],status='error '+repr(e)[:120]); json.dump(x,open(f,'w'))
+OSError: [Errno 28] No space left on device
+virtualenv CVE-2026-113720 error OSError(28, 'No space left on device') k None None f2p None min None | one None None None | cov None None size None | RCS None size None | random None | pool None
+virtualenv CVE-2026-102938 record_test_suite_unusable k None None f2p None min None | one None None None | cov None None size None | RCS None size None | random None | pool None
+Exception ignored in: <_io.TextIOWrapper name='/home/claude/p5/rcs_fresh2/virtualenv_b0008a5888.json' mode='w' encoding='utf-8'>
+Traceback (most recent call last):
+  File "/home/claude/p5/newrec.py", line 18, in <module>
+    except Exception as e: x=dict(project=p,cve=r['cve'],fix=r['fix'],status='error '+repr(e)[:120]); json.dump(x,open(f,'w'))
+OSError: [Errno 28] No space left on device
+virtualenv CVE-2026-113715 error OSError(28, 'No space left on device') k None None f2p None min None | one None None None | cov None None size None | RCS None size None | random None | pool None
+Exception ignored in: <_io.TextIOWrapper name='/home/claude/p5/rcs_fresh2/virtualenv_e5fc2e6e18.json' mode='w' encoding='utf-8'>
+Traceback (most recent call last):
+  File "/home/claude/p5/newrec.py", line 18, in <module>
+    except Exception as e: x=dict(project=p,cve=r['cve'],fix=r['fix'],status='error '+repr(e)[:120]); json.dump(x,open(f,'w'))
+OSError: [Errno 28] No space left on device
+virtualenv CVE-2026-113718 error OSError(28, 'No space left on device') k None None f2p None min None | one None None None | cov None None size None | RCS None size None | random None | pool None
+## hydra-core fixes 0 {'clone_failed': 4}
+## cbor2 fixes 0 {'clone_failed': 3}
+## vyper fixes 0 {'clone_failed': 17}
+## glances fixes 0 {'clone_failed': 21}
+## wagtail fixes 0 {'clone_failed': 12}
+## changedetection-io fixes 0 {'clone_failed': 13}
+## compliance-trestle fixes 0 {'clone_failed': 9}
+## octoprint f

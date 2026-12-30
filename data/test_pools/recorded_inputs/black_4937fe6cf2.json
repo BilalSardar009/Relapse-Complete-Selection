@@ -1,0 +1,2708 @@
+{
+"fix": "black_4937fe6cf2",
+"selection_inputs": 150,
+"held_out_inputs": 150,
+"one_pool_split": false,
+"inputs": [
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions={<TargetVersion.PY36: 6>, <TargetVersion.PY39: 9>, <TargetVersion.PY38: 8>, <TargetVersion.PY37: 7>}, line_length=88, string_normalization=False, is_pyi=False, is_ipynb=False, skip_source_first_line=True, magic_trailing_comma=False, python_cell_magics=set(), preview=False, unstable=False, enabled_features=set()),)",
+"length": 337,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=88, string_normalization=True, is_pyi=False, is_ipynb=False, skip_source_first_line=False, magic_trailing_comma=True, python_cell_magics={'../../../tmp/pwned'}, preview=False, unstable=True, enabled_features=set()),)",
+"length": 257,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=87, string_normalization=True, is_pyi=False, is_ipynb=True, skip_source_first_line=True, magic_trailing_comma=False, python_cell_magics=set(), preview=True, unstable=False, enabled_features=set()),)",
+"length": 239,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=1000000, string_normalization=False, is_pyi=False, is_ipynb=False, skip_source_first_line=False, magic_trailing_comma=False, python_cell_magics=set(), preview=False, unstable=False, enabled_features=set()),)",
+"length": 248,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions={<TargetVersion.PY36: 6>, <TargetVersion.PY39: 9>, <TargetVersion.PY38: 8>, <TargetVersion.PY37: 7>}, line_length=88, string_normalization=False, is_pyi=True, is_ipynb=False, skip_source_first_line=False, magic_trailing_comma=True, python_cell_magics=set(), preview=False, unstable=True, enabled_features=set()),)",
+"length": 335,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions={<TargetVersion.PY38: 8>, <TargetVersion.PY34: 4>, <TargetVersion.PY314: 14>, <TargetVersion.PY36: 6>, <TargetVersion.PY35: 5>, <TargetVersion.PY39: 9>, <TargetVersion.PY312: 12>, <TargetVersion.PY37: 7>, <TargetVersion.PY310: 10>, <TargetVersion.PY33: 3>, <TargetVersion.PY311: 11>, <TargetVersion.PY313: 13>}, line_length=1088, string_normalization=False, is_pyi=True, is_ipynb=True, skip_source_first_line=False, magic_trailing_comma=True, python_cell_magics=set(), preview=False, unstable=False, enabled_features=set()),)",
+"length": 547,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=88, string_normalization=False, is_pyi=False, is_ipynb=True, skip_source_first_line=False, magic_trailing_comma=True, python_cell_magics=set(), preview=True, unstable=False, enabled_features=set()),)",
+"length": 240,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=2, string_normalization=True, is_pyi=False, is_ipynb=False, skip_source_first_line=True, magic_trailing_comma=True, python_cell_magics=set(), preview=False, unstable=True, enabled_features=set()),)",
+"length": 238,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=2147483648, string_normalization=True, is_pyi=False, is_ipynb=False, skip_source_first_line=False, magic_trailing_comma=True, python_cell_magics=set(), preview=False, unstable=False, enabled_features=set()),)",
+"length": 249,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=87, string_normalization=True, is_pyi=True, is_ipynb=False, skip_source_first_line=False, magic_trailing_comma=True, python_cell_magics=set(), preview=False, unstable=False, enabled_features=set()),)",
+"length": 240,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions={<TargetVersion.PY313: 13>}, line_length=-1, string_normalization=True, is_pyi=False, is_ipynb=True, skip_source_first_line=False, magic_trailing_comma=True, python_cell_magics=set(), preview=False, unstable=False, enabled_features=set()),)",
+"length": 262,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=88, string_normalization=True, is_pyi=False, is_ipynb=False, skip_source_first_line=True, magic_trailing_comma=False, python_cell_magics={'../../../tmp/pwned'}, preview=True, unstable=True, enabled_features=set()),)",
+"length": 256,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=88, string_normalization=False, is_pyi=False, is_ipynb=False, skip_source_first_line=False, magic_trailing_comma=False, python_cell_magics=set(), preview=False, unstable=False, enabled_features=set()),)",
+"length": 243,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=-1, string_normalization=True, is_pyi=False, is_ipynb=False, skip_source_first_line=False, magic_trailing_comma=True, python_cell_magics=set(), preview=False, unstable=False, enabled_features=set()),)",
+"length": 241,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions={<TargetVersion.PY37: 7>}, line_length=88, string_normalization=False, is_pyi=False, is_ipynb=True, skip_source_first_line=False, magic_trailing_comma=False, python_cell_magics=set(), preview=False, unstable=False, enabled_features=set()),)",
+"length": 262,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions={<TargetVersion.PY312: 12>}, line_length=88, string_normalization=False, is_pyi=False, is_ipynb=True, skip_source_first_line=False, magic_trailing_comma=True, python_cell_magics=set(), preview=True, unstable=True, enabled_features=set()),)",
+"length": 261,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions={<TargetVersion.PY37: 7>}, line_length=88, string_normalization=True, is_pyi=False, is_ipynb=True, skip_source_first_line=False, magic_trailing_comma=True, python_cell_magics=set(), preview=False, unstable=True, enabled_features=set()),)",
+"length": 259,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions={<TargetVersion.PY37: 7>}, line_length=88, string_normalization=True, is_pyi=False, is_ipynb=False, skip_source_first_line=False, magic_trailing_comma=True, python_cell_magics=set(), preview=True, unstable=False, enabled_features=set()),)",
+"length": 260,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=88, string_normalization=True, is_pyi=False, is_ipynb=False, skip_source_first_line=True, magic_trailing_comma=False, python_cell_magics=set(), preview=False, unstable=True, enabled_features=set()),)",
+"length": 240,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=87, string_normalization=True, is_pyi=True, is_ipynb=False, skip_source_first_line=False, magic_trailing_comma=False, python_cell_magics=set(), preview=True, unstable=False, enabled_features=set()),)",
+"length": 240,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions={<TargetVersion.PY37: 7>}, line_length=-1, string_normalization=True, is_pyi=False, is_ipynb=True, skip_source_first_line=False, magic_trailing_comma=True, python_cell_magics=set(), preview=False, unstable=False, enabled_features=set()),)",
+"length": 260,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions={<TargetVersion.PY36: 6>, <TargetVersion.PY39: 9>, <TargetVersion.PY38: 8>, <TargetVersion.PY37: 7>}, line_length=4, string_normalization=False, is_pyi=False, is_ipynb=False, skip_source_first_line=False, magic_trailing_comma=False, python_cell_magics=set(), preview=True, unstable=False, enabled_features=set()),)",
+"length": 336,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions={<TargetVersion.PY37: 7>}, line_length=88, string_normalization=True, is_pyi=False, is_ipynb=False, skip_source_first_line=True, magic_trailing_comma=False, python_cell_magics=set(), preview=True, unstable=False, enabled_features=set()),)",
+"length": 260,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=1087, string_normalization=False, is_pyi=False, is_ipynb=False, skip_source_first_line=False, magic_trailing_comma=False, python_cell_magics=set(), preview=False, unstable=False, enabled_features=set()),)",
+"length": 245,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions={<TargetVersion.PY313: 13>}, line_length=1, string_normalization=False, is_pyi=True, is_ipynb=True, skip_source_first_line=False, magic_trailing_comma=True, python_cell_magics=set(), preview=False, unstable=False, enabled_features=set()),)",
+"length": 261,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=88, string_normalization=False, is_pyi=False, is_ipynb=False, skip_source_first_line=True, magic_trailing_comma=True, python_cell_magics={'../../../tmp/pwned'}, preview=False, unstable=True, enabled_features=set()),)",
+"length": 257,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=88, string_normalization=False, is_pyi=False, is_ipynb=False, skip_source_first_line=True, magic_trailing_comma=False, python_cell_magics=set(), preview=False, unstable=False, enabled_features=set()),)",
+"length": 242,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=65536, string_normalization=True, is_pyi=False, is_ipynb=False, skip_source_first_line=False, magic_trailing_comma=True, python_cell_magics=set(), preview=False, unstable=False, enabled_features=set()),)",
+"length": 244,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=88, string_normalization=True, is_pyi=True, is_ipynb=False, skip_source_first_line=False, magic_trailing_comma=False, python_cell_magics=set(), preview=True, unstable=False, enabled_features=set()),)",
+"length": 240,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=-88, string_normalization=True, is_pyi=True, is_ipynb=False, skip_source_first_line=False, magic_trailing_comma=True, python_cell_magics=set(), preview=False, unstable=False, enabled_features=set()),)",
+"length": 241,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions={<TargetVersion.PY313: 13>}, line_length=1, string_normalization=False, is_pyi=False, is_ipynb=False, skip_source_first_line=True, magic_trailing_comma=True, python_cell_magics=set(), preview=False, unstable=False, enabled_features=set()),)",
+"length": 262,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions={<TargetVersion.PY38: 8>, <TargetVersion.PY34: 4>, <TargetVersion.PY314: 14>, <TargetVersion.PY36: 6>, <TargetVersion.PY35: 5>, <TargetVersion.PY39: 9>, <TargetVersion.PY312: 12>, <TargetVersion.PY37: 7>, <TargetVersion.PY310: 10>, <TargetVersion.PY33: 3>, <TargetVersion.PY311: 11>, <TargetVersion.PY313: 13>}, line_length=1088, string_normalization=True, is_pyi=False, is_ipynb=True, skip_source_first_line=False, magic_trailing_comma=True, python_cell_magics=set(), preview=True, unstable=False, enabled_features=set()),)",
+"length": 546,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions={<TargetVersion.PY38: 8>, <TargetVersion.PY34: 4>, <TargetVersion.PY314: 14>, <TargetVersion.PY36: 6>, <TargetVersion.PY35: 5>, <TargetVersion.PY39: 9>, <TargetVersion.PY312: 12>, <TargetVersion.PY37: 7>, <TargetVersion.PY310: 10>, <TargetVersion.PY33: 3>, <TargetVersion.PY311: 11>, <TargetVersion.PY313: 13>}, line_length=255, string_normalization=True, is_pyi=False, is_ipynb=True, skip_source_first_line=False, magic_trailing_comma=True, python_cell_magics=set(), preview=True, unstable=False, enabled_features=set()),)",
+"length": 545,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=255, string_normalization=False, is_pyi=False, is_ipynb=False, skip_source_first_line=False, magic_trailing_comma=False, python_cell_magics={'../../../tmp/pwned'}, preview=False, unstable=False, enabled_features=set()),)",
+"length": 261,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions={<TargetVersion.PY36: 6>, <TargetVersion.PY39: 9>, <TargetVersion.PY38: 8>, <TargetVersion.PY37: 7>}, line_length=4, string_normalization=False, is_pyi=True, is_ipynb=False, skip_source_first_line=False, magic_trailing_comma=True, python_cell_magics=set(), preview=True, unstable=False, enabled_features=set()),)",
+"length": 334,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions={<TargetVersion.PY312: 12>}, line_length=4, string_normalization=True, is_pyi=True, is_ipynb=False, skip_source_first_line=False, magic_trailing_comma=True, python_cell_magics=set(), preview=True, unstable=False, enabled_features=set()),)",
+"length": 260,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions={<TargetVersion.PY37: 7>}, line_length=88, string_normalization=False, is_pyi=False, is_ipynb=True, skip_source_first_line=False, magic_trailing_comma=True, python_cell_magics=set(), preview=False, unstable=True, enabled_features=set()),)",
+"length": 260,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions={<TargetVersion.PY36: 6>, <TargetVersion.PY39: 9>, <TargetVersion.PY38: 8>, <TargetVersion.PY37: 7>}, line_length=88, string_normalization=False, is_pyi=False, is_ipynb=False, skip_source_first_line=True, magic_trailing_comma=False, python_cell_magics=set(), preview=True, unstable=False, enabled_features=set()),)",
+"length": 336,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions={<TargetVersion.PY313: 13>}, line_length=2, string_normalization=True, is_pyi=False, is_ipynb=False, skip_source_first_line=False, magic_trailing_comma=True, python_cell_magics=set(), preview=True, unstable=False, enabled_features=set()),)",
+"length": 261,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions={<TargetVersion.PY37: 7>}, line_length=1, string_normalization=True, is_pyi=False, is_ipynb=True, skip_source_first_line=False, magic_trailing_comma=False, python_cell_magics=set(), preview=True, unstable=False, enabled_features=set()),)",
+"length": 259,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=88, string_normalization=True, is_pyi=True, is_ipynb=False, skip_source_first_line=True, magic_trailing_comma=True, python_cell_magics={'../../../tmp/pwned'}, preview=False, unstable=False, enabled_features=set()),)",
+"length": 256,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=65536, string_normalization=True, is_pyi=False, is_ipynb=False, skip_source_first_line=False, magic_trailing_comma=True, python_cell_magics={'../../../tmp/pwned'}, preview=False, unstable=False, enabled_features=set()),)",
+"length": 261,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions={<TargetVersion.PY36: 6>, <TargetVersion.PY39: 9>, <TargetVersion.PY38: 8>, <TargetVersion.PY37: 7>}, line_length=5, string_normalization=True, is_pyi=True, is_ipynb=True, skip_source_first_line=True, magic_trailing_comma=True, python_cell_magics=set(), preview=False, unstable=False, enabled_features=set()),)",
+"length": 332,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=5, string_normalization=True, is_pyi=False, is_ipynb=False, skip_source_first_line=False, magic_trailing_comma=False, python_cell_magics={'../../../tmp/pwned'}, preview=False, unstable=False, enabled_features=set()),)",
+"length": 258,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=2147483648, string_normalization=True, is_pyi=False, is_ipynb=False, skip_source_first_line=False, magic_trailing_comma=True, python_cell_magics=set(), preview=True, unstable=False, enabled_features=set()),)",
+"length": 248,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions={<TargetVersion.PY37: 7>}, line_length=65536, string_normalization=False, is_pyi=True, is_ipynb=False, skip_source_first_line=False, magic_trailing_comma=True, python_cell_magics=set(), preview=False, unstable=False, enabled_features=set()),)",
+"length": 264,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=65536, string_normalization=False, is_pyi=True, is_ipynb=False, skip_source_first_line=True, magic_trailing_comma=True, python_cell_magics=set(), preview=False, unstable=False, enabled_features=set()),)",
+"length": 243,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions={<TargetVersion.PY36: 6>, <TargetVersion.PY39: 9>, <TargetVersion.PY38: 8>, <TargetVersion.PY37: 7>}, line_length=88, string_normalization=False, is_pyi=True, is_ipynb=False, skip_source_first_line=True, magic_trailing_comma=True, python_cell_magics=set(), preview=False, unstable=True, enabled_features=set()),)",
+"length": 334,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=17, string_normalization=True, is_pyi=False, is_ipynb=True, skip_source_first_line=False, magic_trailing_comma=True, python_cell_magics=set(), preview=False, unstable=False, enabled_features=set()),)",
+"length": 240,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=4, string_normalization=False, is_pyi=True, is_ipynb=False, skip_source_first_line=False, magic_trailing_comma=True, python_cell_magics=set(), preview=False, unstable=False, enabled_features=set()),)",
+"length": 240,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=88, string_normalization=True, is_pyi=False, is_ipynb=False, skip_source_first_line=False, magic_trailing_comma=True, python_cell_magics=set(), preview=False, unstable=False, enabled_features=set()),)",
+"length": 241,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions={<TargetVersion.PY312: 12>}, line_length=176, string_normalization=True, is_pyi=False, is_ipynb=False, skip_source_first_line=True, magic_trailing_comma=True, python_cell_magics=set(), preview=False, unstable=False, enabled_features=set()),)",
+"length": 263,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=-1, string_normalization=False, is_pyi=False, is_ipynb=False, skip_source_first_line=True, magic_trailing_comma=False, python_cell_magics=set(), preview=False, unstable=False, enabled_features=set()),)",
+"length": 242,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions={<TargetVersion.PY312: 12>}, line_length=88, string_normalization=True, is_pyi=True, is_ipynb=False, skip_source_first_line=False, magic_trailing_comma=True, python_cell_magics=set(), preview=False, unstable=False, enabled_features=set()),)",
+"length": 262,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions={<TargetVersion.PY36: 6>, <TargetVersion.PY39: 9>, <TargetVersion.PY38: 8>, <TargetVersion.PY37: 7>}, line_length=88, string_normalization=False, is_pyi=False, is_ipynb=False, skip_source_first_line=True, magic_trailing_comma=True, python_cell_magics=set(), preview=True, unstable=True, enabled_features=set()),)",
+"length": 334,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=88, string_normalization=True, is_pyi=False, is_ipynb=False, skip_source_first_line=True, magic_trailing_comma=True, python_cell_magics=set(), preview=True, unstable=True, enabled_features=set()),)",
+"length": 238,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions={<TargetVersion.PY313: 13>}, line_length=88, string_normalization=True, is_pyi=True, is_ipynb=True, skip_source_first_line=False, magic_trailing_comma=True, python_cell_magics=set(), preview=False, unstable=False, enabled_features=set()),)",
+"length": 261,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions={<TargetVersion.PY36: 6>, <TargetVersion.PY39: 9>, <TargetVersion.PY38: 8>, <TargetVersion.PY37: 7>}, line_length=5, string_normalization=True, is_pyi=True, is_ipynb=False, skip_source_first_line=False, magic_trailing_comma=True, python_cell_magics=set(), preview=False, unstable=True, enabled_features=set()),)",
+"length": 333,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=255, string_normalization=True, is_pyi=True, is_ipynb=False, skip_source_first_line=False, magic_trailing_comma=False, python_cell_magics=set(), preview=False, unstable=False, enabled_features=set()),)",
+"length": 242,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=-1, string_normalization=False, is_pyi=True, is_ipynb=False, skip_source_first_line=True, magic_trailing_comma=True, python_cell_magics=set(), preview=False, unstable=False, enabled_features=set()),)",
+"length": 240,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions={<TargetVersion.PY38: 8>, <TargetVersion.PY34: 4>, <TargetVersion.PY314: 14>, <TargetVersion.PY36: 6>, <TargetVersion.PY35: 5>, <TargetVersion.PY39: 9>, <TargetVersion.PY312: 12>, <TargetVersion.PY37: 7>, <TargetVersion.PY310: 10>, <TargetVersion.PY33: 3>, <TargetVersion.PY311: 11>, <TargetVersion.PY313: 13>}, line_length=1000000, string_normalization=False, is_pyi=False, is_ipynb=False, skip_source_first_line=True, magic_trailing_comma=False, python_cell_magics=set(), preview=False, unstable=True, enabled_features=set()),)",
+"length": 551,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions={<TargetVersion.PY312: 12>}, line_length=87, string_normalization=True, is_pyi=False, is_ipynb=False, skip_source_first_line=False, magic_trailing_comma=True, python_cell_magics=set(), preview=True, unstable=False, enabled_features=set()),)",
+"length": 262,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=-88, string_normalization=False, is_pyi=False, is_ipynb=False, skip_source_first_line=False, magic_trailing_comma=True, python_cell_magics=set(), preview=False, unstable=False, enabled_features=set()),)",
+"length": 243,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=4, string_normalization=True, is_pyi=True, is_ipynb=False, skip_source_first_line=False, magic_trailing_comma=False, python_cell_magics=set(), preview=False, unstable=False, enabled_features=set()),)",
+"length": 240,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions={<TargetVersion.PY36: 6>, <TargetVersion.PY39: 9>, <TargetVersion.PY38: 8>, <TargetVersion.PY37: 7>}, line_length=1, string_normalization=True, is_pyi=False, is_ipynb=True, skip_source_first_line=False, magic_trailing_comma=True, python_cell_magics=set(), preview=True, unstable=False, enabled_features=set()),)",
+"length": 333,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=1088, string_normalization=True, is_pyi=False, is_ipynb=True, skip_source_first_line=False, magic_trailing_comma=True, python_cell_magics=set(), preview=False, unstable=False, enabled_features=set()),)",
+"length": 242,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions={<TargetVersion.PY38: 8>, <TargetVersion.PY34: 4>, <TargetVersion.PY314: 14>, <TargetVersion.PY36: 6>, <TargetVersion.PY35: 5>, <TargetVersion.PY39: 9>, <TargetVersion.PY312: 12>, <TargetVersion.PY37: 7>, <TargetVersion.PY310: 10>, <TargetVersion.PY33: 3>, <TargetVersion.PY311: 11>, <TargetVersion.PY313: 13>}, line_length=88, string_normalization=False, is_pyi=False, is_ipynb=True, skip_source_first_line=False, magic_trailing_comma=True, python_cell_magics=set(), preview=False, unstable=True, enabled_features=set()),)",
+"length": 545,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions={<TargetVersion.PY37: 7>}, line_length=88, string_normalization=True, is_pyi=False, is_ipynb=True, skip_source_first_line=True, magic_trailing_comma=False, python_cell_magics=set(), preview=False, unstable=True, enabled_features=set()),)",
+"length": 259,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions={<TargetVersion.PY312: 12>}, line_length=88, string_normalization=False, is_pyi=True, is_ipynb=False, skip_source_first_line=False, magic_trailing_comma=False, python_cell_magics=set(), preview=False, unstable=False, enabled_features=set()),)",
+"length": 264,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=88, string_normalization=True, is_pyi=True, is_ipynb=False, skip_source_first_line=False, magic_trailing_comma=True, python_cell_magics=set(), preview=True, unstable=False, enabled_features=set()),)",
+"length": 239,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions={<TargetVersion.PY38: 8>, <TargetVersion.PY34: 4>, <TargetVersion.PY314: 14>, <TargetVersion.PY36: 6>, <TargetVersion.PY35: 5>, <TargetVersion.PY39: 9>, <TargetVersion.PY312: 12>, <TargetVersion.PY37: 7>, <TargetVersion.PY310: 10>, <TargetVersion.PY33: 3>, <TargetVersion.PY311: 11>, <TargetVersion.PY313: 13>}, line_length=1000000, string_normalization=True, is_pyi=False, is_ipynb=False, skip_source_first_line=True, magic_trailing_comma=True, python_cell_magics=set(), preview=False, unstable=False, enabled_features=set()),)",
+"length": 550,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=2, string_normalization=False, is_pyi=False, is_ipynb=False, skip_source_first_line=False, magic_trailing_comma=True, python_cell_magics={'../../../tmp/pwned'}, preview=False, unstable=False, enabled_features=set()),)",
+"length": 258,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=-1, string_normalization=False, is_pyi=False, is_ipynb=True, skip_source_first_line=True, magic_trailing_comma=True, python_cell_magics=set(), preview=False, unstable=False, enabled_features=set()),)",
+"length": 240,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=89, string_normalization=True, is_pyi=True, is_ipynb=True, skip_source_first_line=False, magic_trailing_comma=True, python_cell_magics={'../../../tmp/pwned'}, preview=True, unstable=False, enabled_features=set()),)",
+"length": 255,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions={<TargetVersion.PY36: 6>, <TargetVersion.PY39: 9>, <TargetVersion.PY38: 8>, <TargetVersion.PY37: 7>}, line_length=89, string_normalization=True, is_pyi=False, is_ipynb=False, skip_source_first_line=True, magic_trailing_comma=True, python_cell_magics=set(), preview=False, unstable=True, enabled_features=set()),)",
+"length": 334,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions={<TargetVersion.PY313: 13>}, line_length=88, string_normalization=True, is_pyi=False, is_ipynb=True, skip_source_first_line=False, magic_trailing_comma=False, python_cell_magics=set(), preview=False, unstable=True, enabled_features=set()),)",
+"length": 262,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions={<TargetVersion.PY37: 7>}, line_length=88, string_normalization=True, is_pyi=True, is_ipynb=False, skip_source_first_line=True, magic_trailing_comma=True, python_cell_magics=set(), preview=True, unstable=True, enabled_features=set()),)",
+"length": 257,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions={<TargetVersion.PY36: 6>, <TargetVersion.PY39: 9>, <TargetVersion.PY38: 8>, <TargetVersion.PY37: 7>}, line_length=88, string_normalization=False, is_pyi=True, is_ipynb=True, skip_source_first_line=False, magic_trailing_comma=True, python_cell_magics=set(), preview=False, unstable=False, enabled_features=set()),)",
+"length": 335,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions={<TargetVersion.PY36: 6>, <TargetVersion.PY39: 9>, <TargetVersion.PY38: 8>, <TargetVersion.PY37: 7>}, line_length=88, string_normalization=True, is_pyi=True, is_ipynb=False, skip_source_first_line=False, magic_trailing_comma=True, python_cell_magics=set(), preview=False, unstable=True, enabled_features=set()),)",
+"length": 334,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions={<TargetVersion.PY313: 13>}, line_length=88, string_normalization=False, is_pyi=False, is_ipynb=False, skip_source_first_line=False, magic_trailing_comma=False, python_cell_magics=set(), preview=True, unstable=False, enabled_features=set()),)",
+"length": 264,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=255, string_normalization=True, is_pyi=False, is_ipynb=False, skip_source_first_line=False, magic_trailing_comma=False, python_cell_magics=set(), preview=False, unstable=False, enabled_features=set()),)",
+"length": 243,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=2147483648, string_normalization=True, is_pyi=True, is_ipynb=False, skip_source_first_line=False, magic_trailing_comma=True, python_cell_magics=set(), preview=False, unstable=False, enabled_features=set()),)",
+"length": 248,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions={<TargetVersion.PY38: 8>, <TargetVersion.PY34: 4>, <TargetVersion.PY314: 14>, <TargetVersion.PY36: 6>, <TargetVersion.PY35: 5>, <TargetVersion.PY39: 9>, <TargetVersion.PY312: 12>, <TargetVersion.PY37: 7>, <TargetVersion.PY310: 10>, <TargetVersion.PY33: 3>, <TargetVersion.PY311: 11>, <TargetVersion.PY313: 13>}, line_length=88, string_normalization=True, is_pyi=True, is_ipynb=True, skip_source_first_line=True, magic_trailing_comma=False, python_cell_magics=set(), preview=False, unstable=False, enabled_features=set()),)",
+"length": 544,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=17, string_normalization=True, is_pyi=True, is_ipynb=False, skip_source_first_line=False, magic_trailing_comma=False, python_cell_magics=set(), preview=False, unstable=False, enabled_features=set()),)",
+"length": 241,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=4, string_normalization=True, is_pyi=False, is_ipynb=False, skip_source_first_line=True, magic_trailing_comma=False, python_cell_magics=set(), preview=True, unstable=True, enabled_features=set()),)",
+"length": 238,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions={<TargetVersion.PY38: 8>, <TargetVersion.PY34: 4>, <TargetVersion.PY314: 14>, <TargetVersion.PY36: 6>, <TargetVersion.PY35: 5>, <TargetVersion.PY39: 9>, <TargetVersion.PY312: 12>, <TargetVersion.PY37: 7>, <TargetVersion.PY310: 10>, <TargetVersion.PY33: 3>, <TargetVersion.PY311: 11>, <TargetVersion.PY313: 13>}, line_length=5, string_normalization=True, is_pyi=False, is_ipynb=False, skip_source_first_line=False, magic_trailing_comma=False, python_cell_magics=set(), preview=False, unstable=False, enabled_features=set()),)",
+"length": 546,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=0, string_normalization=False, is_pyi=False, is_ipynb=False, skip_source_first_line=False, magic_trailing_comma=False, python_cell_magics=set(), preview=False, unstable=False, enabled_features=set()),)",
+"length": 242,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=17, string_normalization=True, is_pyi=True, is_ipynb=False, skip_source_first_line=False, magic_trailing_comma=True, python_cell_magics=set(), preview=False, unstable=False, enabled_features=set()),)",
+"length": 240,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions={<TargetVersion.PY313: 13>}, line_length=-88, string_normalization=True, is_pyi=True, is_ipynb=False, skip_source_first_line=True, magic_trailing_comma=True, python_cell_magics=set(), preview=False, unstable=False, enabled_features=set()),)",
+"length": 262,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions={<TargetVersion.PY38: 8>, <TargetVersion.PY34: 4>, <TargetVersion.PY314: 14>, <TargetVersion.PY36: 6>, <TargetVersion.PY35: 5>, <TargetVersion.PY39: 9>, <TargetVersion.PY312: 12>, <TargetVersion.PY37: 7>, <TargetVersion.PY310: 10>, <TargetVersion.PY33: 3>, <TargetVersion.PY311: 11>, <TargetVersion.PY313: 13>}, line_length=88, string_normalization=True, is_pyi=False, is_ipynb=False, skip_source_first_line=True, magic_trailing_comma=True, python_cell_magics=set(), preview=False, unstable=False, enabled_features=set()),)",
+"length": 545,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=88, string_normalization=True, is_pyi=True, is_ipynb=False, skip_source_first_line=False, magic_trailing_comma=True, python_cell_magics=set(), preview=False, unstable=False, enabled_features=set()),)",
+"length": 240,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions={<TargetVersion.PY38: 8>, <TargetVersion.PY34: 4>, <TargetVersion.PY314: 14>, <TargetVersion.PY36: 6>, <TargetVersion.PY35: 5>, <TargetVersion.PY39: 9>, <TargetVersion.PY312: 12>, <TargetVersion.PY37: 7>, <TargetVersion.PY310: 10>, <TargetVersion.PY33: 3>, <TargetVersion.PY311: 11>, <TargetVersion.PY313: 13>}, line_length=1088, string_normalization=True, is_pyi=True, is_ipynb=False, skip_source_first_line=False, magic_trailing_comma=True, python_cell_magics=set(), preview=False, unstable=False, enabled_features=set()),)",
+"length": 547,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=88, string_normalization=True, is_pyi=True, is_ipynb=False, skip_source_first_line=False, magic_trailing_comma=False, python_cell_magics=set(), preview=True, unstable=True, enabled_features=set()),)",
+"length": 239,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=255, string_normalization=True, is_pyi=True, is_ipynb=False, skip_source_first_line=True, magic_trailing_comma=True, python_cell_magics=set(), preview=True, unstable=False, enabled_features=set()),)",
+"length": 239,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=2, string_normalization=True, is_pyi=False, is_ipynb=True, skip_source_first_line=True, magic_trailing_comma=True, python_cell_magics={'../../../tmp/pwned'}, preview=False, unstable=False, enabled_features=set()),)",
+"length": 255,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions={<TargetVersion.PY36: 6>, <TargetVersion.PY39: 9>, <TargetVersion.PY38: 8>, <TargetVersion.PY37: 7>}, line_length=88, string_normalization=True, is_pyi=False, is_ipynb=True, skip_source_first_line=True, magic_trailing_comma=False, python_cell_magics=set(), preview=False, unstable=True, enabled_features=set()),)",
+"length": 334,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions={<TargetVersion.PY36: 6>, <TargetVersion.PY39: 9>, <TargetVersion.PY38: 8>, <TargetVersion.PY37: 7>}, line_length=88, string_normalization=True, is_pyi=True, is_ipynb=False, skip_source_first_line=True, magic_trailing_comma=True, python_cell_magics=set(), preview=True, unstable=False, enabled_features=set()),)",
+"length": 333,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions={<TargetVersion.PY312: 12>}, line_length=5, string_normalization=True, is_pyi=True, is_ipynb=False, skip_source_first_line=False, magic_trailing_comma=False, python_cell_magics=set(), preview=False, unstable=False, enabled_features=set()),)",
+"length": 262,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=-1, string_normalization=True, is_pyi=True, is_ipynb=False, skip_source_first_line=False, magic_trailing_comma=False, python_cell_magics={'../../../tmp/pwned'}, preview=False, unstable=False, enabled_features=set()),)",
+"length": 258,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions={<TargetVersion.PY313: 13>}, line_length=255, string_normalization=True, is_pyi=False, is_ipynb=True, skip_source_first_line=False, magic_trailing_comma=True, python_cell_magics=set(), preview=False, unstable=True, enabled_features=set()),)",
+"length": 262,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions={<TargetVersion.PY38: 8>, <TargetVersion.PY34: 4>, <TargetVersion.PY314: 14>, <TargetVersion.PY36: 6>, <TargetVersion.PY35: 5>, <TargetVersion.PY39: 9>, <TargetVersion.PY312: 12>, <TargetVersion.PY37: 7>, <TargetVersion.PY310: 10>, <TargetVersion.PY33: 3>, <TargetVersion.PY311: 11>, <TargetVersion.PY313: 13>}, line_length=-1, string_normalization=True, is_pyi=False, is_ipynb=False, skip_source_first_line=False, magic_trailing_comma=False, python_cell_magics=set(), preview=False, unstable=True, enabled_features=set()),)",
+"length": 546,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions={<TargetVersion.PY36: 6>, <TargetVersion.PY39: 9>, <TargetVersion.PY38: 8>, <TargetVersion.PY37: 7>}, line_length=17, string_normalization=True, is_pyi=False, is_ipynb=False, skip_source_first_line=True, magic_trailing_comma=True, python_cell_magics=set(), preview=False, unstable=False, enabled_features=set()),)",
+"length": 335,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions={<TargetVersion.PY312: 12>}, line_length=88, string_normalization=True, is_pyi=False, is_ipynb=False, skip_source_first_line=True, magic_trailing_comma=False, python_cell_magics=set(), preview=False, unstable=False, enabled_features=set()),)",
+"length": 263,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=2, string_normalization=False, is_pyi=False, is_ipynb=False, skip_source_first_line=True, magic_trailing_comma=False, python_cell_magics={'../../../tmp/pwned'}, preview=False, unstable=False, enabled_features=set()),)",
+"length": 258,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=1000000, string_normalization=True, is_pyi=True, is_ipynb=True, skip_source_first_line=False, magic_trailing_comma=True, python_cell_magics={'../../../tmp/pwned'}, preview=False, unstable=False, enabled_features=set()),)",
+"length": 261,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=88, string_normalization=False, is_pyi=False, is_ipynb=False, skip_source_first_line=True, magic_trailing_comma=False, python_cell_magics={'../../../tmp/pwned'}, preview=False, unstable=False, enabled_features=set()),)",
+"length": 259,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions={<TargetVersion.PY313: 13>}, line_length=5, string_normalization=True, is_pyi=False, is_ipynb=False, skip_source_first_line=False, magic_trailing_comma=True, python_cell_magics=set(), preview=False, unstable=True, enabled_features=set()),)",
+"length": 261,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions={<TargetVersion.PY312: 12>}, line_length=255, string_normalization=True, is_pyi=False, is_ipynb=False, skip_source_first_line=False, magic_trailing_comma=True, python_cell_magics=set(), preview=False, unstable=False, enabled_features=set()),)",
+"length": 264,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions={<TargetVersion.PY36: 6>, <TargetVersion.PY39: 9>, <TargetVersion.PY38: 8>, <TargetVersion.PY37: 7>}, line_length=88, string_normalization=True, is_pyi=False, is_ipynb=False, skip_source_first_line=False, magic_trailing_comma=True, python_cell_magics=set(), preview=False, unstable=False, enabled_features=set()),)",
+"length": 336,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions={<TargetVersion.PY37: 7>}, line_length=-88, string_normalization=True, is_pyi=False, is_ipynb=True, skip_source_first_line=False, magic_trailing_comma=True, python_cell_magics=set(), preview=False, unstable=False, enabled_features=set()),)",
+"length": 261,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=2000000, string_normalization=False, is_pyi=False, is_ipynb=False, skip_source_first_line=False, magic_trailing_comma=True, python_cell_magics=set(), preview=False, unstable=True, enabled_features=set()),)",
+"length": 246,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions={<TargetVersion.PY36: 6>, <TargetVersion.PY39: 9>, <TargetVersion.PY38: 8>, <TargetVersion.PY37: 7>}, line_length=2147483648, string_normalization=False, is_pyi=False, is_ipynb=False, skip_source_first_line=False, magic_trailing_comma=True, python_cell_magics=set(), preview=False, unstable=False, enabled_features=set()),)",
+"length": 345,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=2176, string_normalization=True, is_pyi=True, is_ipynb=False, skip_source_first_line=True, magic_trailing_comma=True, python_cell_magics=set(), preview=False, unstable=True, enabled_features=set()),)",
+"length": 240,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=89, string_normalization=True, is_pyi=True, is_ipynb=False, skip_source_first_line=True, magic_trailing_comma=True, python_cell_magics=set(), preview=False, unstable=False, enabled_features=set()),)",
+"length": 239,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions={<TargetVersion.PY36: 6>, <TargetVersion.PY39: 9>, <TargetVersion.PY38: 8>, <TargetVersion.PY37: 7>}, line_length=65536, string_normalization=True, is_pyi=False, is_ipynb=True, skip_source_first_line=False, magic_trailing_comma=True, python_cell_magics=set(), preview=False, unstable=False, enabled_features=set()),)",
+"length": 338,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=1, string_normalization=False, is_pyi=False, is_ipynb=False, skip_source_first_line=False, magic_trailing_comma=True, python_cell_magics=set(), preview=False, unstable=True, enabled_features=set()),)",
+"length": 240,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=2, string_normalization=True, is_pyi=True, is_ipynb=True, skip_source_first_line=True, magic_trailing_comma=True, python_cell_magics=set(), preview=True, unstable=False, enabled_features=set()),)",
+"length": 236,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions={<TargetVersion.PY313: 13>}, line_length=0, string_normalization=True, is_pyi=False, is_ipynb=False, skip_source_first_line=False, magic_trailing_comma=True, python_cell_magics=set(), preview=True, unstable=True, enabled_features=set()),)",
+"length": 260,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=255, string_normalization=True, is_pyi=True, is_ipynb=False, skip_source_first_line=False, magic_trailing_comma=False, python_cell_magics={'../../../tmp/pwned'}, preview=False, unstable=False, enabled_features=set()),)",
+"length": 259,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=17, string_normalization=True, is_pyi=False, is_ipynb=False, skip_source_first_line=False, magic_trailing_comma=True, python_cell_magics=set(), preview=True, unstable=False, enabled_features=set()),)",
+"length": 240,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions={<TargetVersion.PY37: 7>}, line_length=88, string_normalization=True, is_pyi=False, is_ipynb=False, skip_source_first_line=False, magic_trailing_comma=True, python_cell_magics=set(), preview=True, unstable=True, enabled_features=set()),)",
+"length": 259,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=-1, string_normalization=True, is_pyi=False, is_ipynb=False, skip_source_first_line=True, magic_trailing_comma=False, python_cell_magics=set(), preview=True, unstable=False, enabled_features=set()),)",
+"length": 240,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions={<TargetVersion.PY38: 8>, <TargetVersion.PY34: 4>, <TargetVersion.PY314: 14>, <TargetVersion.PY36: 6>, <TargetVersion.PY35: 5>, <TargetVersion.PY39: 9>, <TargetVersion.PY312: 12>, <TargetVersion.PY37: 7>, <TargetVersion.PY310: 10>, <TargetVersion.PY33: 3>, <TargetVersion.PY311: 11>, <TargetVersion.PY313: 13>}, line_length=88, string_normalization=True, is_pyi=False, is_ipynb=True, skip_source_first_line=True, magic_trailing_comma=True, python_cell_magics=set(), preview=False, unstable=False, enabled_features=set()),)",
+"length": 544,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=89, string_normalization=False, is_pyi=False, is_ipynb=False, skip_source_first_line=True, magic_trailing_comma=False, python_cell_magics=set(), preview=False, unstable=False, enabled_features=set()),)",
+"length": 242,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions={<TargetVersion.PY313: 13>}, line_length=88, string_normalization=False, is_pyi=False, is_ipynb=True, skip_source_first_line=True, magic_trailing_comma=False, python_cell_magics=set(), preview=False, unstable=False, enabled_features=set()),)",
+"length": 263,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=5, string_normalization=False, is_pyi=False, is_ipynb=True, skip_source_first_line=True, magic_trailing_comma=True, python_cell_magics=set(), preview=True, unstable=False, enabled_features=set()),)",
+"length": 238,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=5, string_normalization=True, is_pyi=False, is_ipynb=False, skip_source_first_line=False, magic_trailing_comma=True, python_cell_magics={'../../../tmp/pwned'}, preview=True, unstable=True, enabled_features=set()),)",
+"length": 255,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=88, string_normalization=True, is_pyi=True, is_ipynb=False, skip_source_first_line=True, magic_trailing_comma=False, python_cell_magics=set(), preview=True, unstable=True, enabled_features=set()),)",
+"length": 238,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=17, string_normalization=True, is_pyi=False, is_ipynb=True, skip_source_first_line=False, magic_trailing_comma=False, python_cell_magics=set(), preview=False, unstable=False, enabled_features=set()),)",
+"length": 241,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions={<TargetVersion.PY313: 13>}, line_length=1088, string_normalization=True, is_pyi=True, is_ipynb=False, skip_source_first_line=False, magic_trailing_comma=True, python_cell_magics=set(), preview=False, unstable=True, enabled_features=set()),)",
+"length": 263,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=88, string_normalization=True, is_pyi=False, is_ipynb=True, skip_source_first_line=False, magic_trailing_comma=True, python_cell_magics={'../../../tmp/pwned'}, preview=True, unstable=True, enabled_features=set()),)",
+"length": 255,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=1, string_normalization=False, is_pyi=True, is_ipynb=False, skip_source_first_line=False, magic_trailing_comma=True, python_cell_magics=set(), preview=True, unstable=True, enabled_features=set()),)",
+"length": 238,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=88, string_normalization=True, is_pyi=True, is_ipynb=True, skip_source_first_line=False, magic_trailing_comma=True, python_cell_magics=set(), preview=True, unstable=False, enabled_features=set()),)",
+"length": 238,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=65536, string_normalization=False, is_pyi=False, is_ipynb=False, skip_source_first_line=True, magic_trailing_comma=True, python_cell_magics=set(), preview=True, unstable=True, enabled_features=set()),)",
+"length": 242,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=88, string_normalization=False, is_pyi=False, is_ipynb=True, skip_source_first_line=False, magic_trailing_comma=True, python_cell_magics={'../../../tmp/pwned'}, preview=False, unstable=False, enabled_features=set()),)",
+"length": 258,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=88, string_normalization=False, is_pyi=True, is_ipynb=True, skip_source_first_line=True, magic_trailing_comma=True, python_cell_magics=set(), preview=False, unstable=False, enabled_features=set()),)",
+"length": 239,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=87, string_normalization=True, is_pyi=True, is_ipynb=False, skip_source_first_line=False, magic_trailing_comma=True, python_cell_magics=set(), preview=True, unstable=False, enabled_features=set()),)",
+"length": 239,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=2, string_normalization=False, is_pyi=True, is_ipynb=False, skip_source_first_line=False, magic_trailing_comma=True, python_cell_magics=set(), preview=False, unstable=True, enabled_features=set()),)",
+"length": 239,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=0, string_normalization=True, is_pyi=True, is_ipynb=False, skip_source_first_line=False, magic_trailing_comma=True, python_cell_magics=set(), preview=False, unstable=False, enabled_features=set()),)",
+"length": 239,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=-1, string_normalization=True, is_pyi=False, is_ipynb=False, skip_source_first_line=False, magic_trailing_comma=False, python_cell_magics=set(), preview=False, unstable=True, enabled_features=set()),)",
+"length": 241,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=88, string_normalization=False, is_pyi=False, is_ipynb=False, skip_source_first_line=False, magic_trailing_comma=True, python_cell_magics=set(), preview=False, unstable=False, enabled_features=set()),)",
+"length": 242,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions={<TargetVersion.PY38: 8>, <TargetVersion.PY34: 4>, <TargetVersion.PY314: 14>, <TargetVersion.PY36: 6>, <TargetVersion.PY35: 5>, <TargetVersion.PY39: 9>, <TargetVersion.PY312: 12>, <TargetVersion.PY37: 7>, <TargetVersion.PY310: 10>, <TargetVersion.PY33: 3>, <TargetVersion.PY311: 11>, <TargetVersion.PY313: 13>}, line_length=88, string_normalization=True, is_pyi=False, is_ipynb=False, skip_source_first_line=False, magic_trailing_comma=True, python_cell_magics=set(), preview=False, unstable=False, enabled_features=set()),)",
+"length": 546,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions={<TargetVersion.PY313: 13>}, line_length=255, string_normalization=True, is_pyi=True, is_ipynb=False, skip_source_first_line=False, magic_trailing_comma=True, python_cell_magics=set(), preview=False, unstable=False, enabled_features=set()),)",
+"length": 263,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=88, string_normalization=False, is_pyi=False, is_ipynb=True, skip_source_first_line=True, magic_trailing_comma=True, python_cell_magics=set(), preview=True, unstable=False, enabled_features=set()),)",
+"length": 239,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=87, string_normalization=True, is_pyi=False, is_ipynb=False, skip_source_first_line=False, magic_trailing_comma=False, python_cell_magics=set(), preview=False, unstable=False, enabled_features=set()),)",
+"length": 242,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions={<TargetVersion.PY313: 13>}, line_length=88, string_normalization=True, is_pyi=False, is_ipynb=False, skip_source_first_line=False, magic_trailing_comma=True, python_cell_magics=set(), preview=False, unstable=False, enabled_features=set()),)",
+"length": 263,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions={<TargetVersion.PY38: 8>, <TargetVersion.PY34: 4>, <TargetVersion.PY314: 14>, <TargetVersion.PY36: 6>, <TargetVersion.PY35: 5>, <TargetVersion.PY39: 9>, <TargetVersion.PY312: 12>, <TargetVersion.PY37: 7>, <TargetVersion.PY310: 10>, <TargetVersion.PY33: 3>, <TargetVersion.PY311: 11>, <TargetVersion.PY313: 13>}, line_length=88, string_normalization=True, is_pyi=True, is_ipynb=False, skip_source_first_line=False, magic_trailing_comma=True, python_cell_magics=set(), preview=False, unstable=False, enabled_features=set()),)",
+"length": 545,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions={<TargetVersion.PY37: 7>}, line_length=2, string_normalization=True, is_pyi=False, is_ipynb=True, skip_source_first_line=False, magic_trailing_comma=False, python_cell_magics=set(), preview=True, unstable=False, enabled_features=set()),)",
+"length": 259,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=176, string_normalization=False, is_pyi=False, is_ipynb=False, skip_source_first_line=False, magic_trailing_comma=True, python_cell_magics=set(), preview=False, unstable=False, enabled_features=set()),)",
+"length": 243,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=88, string_normalization=False, is_pyi=False, is_ipynb=False, skip_source_first_line=False, magic_trailing_comma=True, python_cell_magics={'../../../tmp/pwned'}, preview=False, unstable=False, enabled_features=set()),)",
+"length": 259,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=4, string_normalization=False, is_pyi=False, is_ipynb=False, skip_source_first_line=False, magic_trailing_comma=True, python_cell_magics=set(), preview=False, unstable=True, enabled_features=set()),)",
+"length": 240,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=88, string_normalization=True, is_pyi=False, is_ipynb=True, skip_source_first_line=True, magic_trailing_comma=False, python_cell_magics=set(), preview=True, unstable=False, enabled_features=set()),)",
+"length": 239,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=88, string_normalization=False, is_pyi=False, is_ipynb=False, skip_source_first_line=True, magic_trailing_comma=True, python_cell_magics=set(), preview=False, unstable=True, enabled_features=set()),)",
+"length": 240,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions={<TargetVersion.PY37: 7>}, line_length=5, string_normalization=True, is_pyi=False, is_ipynb=False, skip_source_first_line=True, magic_trailing_comma=True, python_cell_magics=set(), preview=False, unstable=False, enabled_features=set()),)",
+"length": 259,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=2, string_normalization=False, is_pyi=False, is_ipynb=False, skip_source_first_line=True, magic_trailing_comma=True, python_cell_magics=set(), preview=True, unstable=False, enabled_features=set()),)",
+"length": 239,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=65536, string_normalization=True, is_pyi=True, is_ipynb=False, skip_source_first_line=False, magic_trailing_comma=True, python_cell_magics=set(), preview=False, unstable=False, enabled_features=set()),)",
+"length": 243,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=88, string_normalization=True, is_pyi=False, is_ipynb=False, skip_source_first_line=True, magic_trailing_comma=False, python_cell_magics=set(), preview=False, unstable=False, enabled_features=set()),)",
+"length": 241,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=1088, string_normalization=False, is_pyi=False, is_ipynb=False, skip_source_first_line=True, magic_trailing_comma=True, python_cell_magics={'../../../tmp/pwned'}, preview=False, unstable=False, enabled_features=set()),)",
+"length": 260,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=1088, string_normalization=True, is_pyi=True, is_ipynb=False, skip_source_first_line=False, magic_trailing_comma=True, python_cell_magics=set(), preview=False, unstable=False, enabled_features=set()),)",
+"length": 242,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions={<TargetVersion.PY312: 12>}, line_length=88, string_normalization=True, is_pyi=True, is_ipynb=True, skip_source_first_line=False, magic_trailing_comma=True, python_cell_magics=set(), preview=False, unstable=False, enabled_features=set()),)",
+"length": 261,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=-88, string_normalization=False, is_pyi=False, is_ipynb=False, skip_source_first_line=False, magic_trailing_comma=False, python_cell_magics={'../../../tmp/pwned'}, preview=False, unstable=False, enabled_features=set()),)",
+"length": 261,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=89, string_normalization=True, is_pyi=False, is_ipynb=False, skip_source_first_line=False, magic_trailing_comma=True, python_cell_magics=set(), preview=True, unstable=False, enabled_features=set()),)",
+"length": 240,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions={<TargetVersion.PY36: 6>, <TargetVersion.PY39: 9>, <TargetVersion.PY38: 8>, <TargetVersion.PY37: 7>}, line_length=88, string_normalization=False, is_pyi=False, is_ipynb=True, skip_source_first_line=False, magic_trailing_comma=False, python_cell_magics=set(), preview=False, unstable=False, enabled_features=set()),)",
+"length": 337,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions={<TargetVersion.PY38: 8>, <TargetVersion.PY34: 4>, <TargetVersion.PY314: 14>, <TargetVersion.PY36: 6>, <TargetVersion.PY35: 5>, <TargetVersion.PY39: 9>, <TargetVersion.PY312: 12>, <TargetVersion.PY37: 7>, <TargetVersion.PY310: 10>, <TargetVersion.PY33: 3>, <TargetVersion.PY311: 11>, <TargetVersion.PY313: 13>}, line_length=88, string_normalization=True, is_pyi=False, is_ipynb=False, skip_source_first_line=False, magic_trailing_comma=False, python_cell_magics=set(), preview=False, unstable=True, enabled_features=set()),)",
+"length": 546,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=1088, string_normalization=False, is_pyi=False, is_ipynb=False, skip_source_first_line=False, magic_trailing_comma=True, python_cell_magics={'../../../tmp/pwned'}, preview=True, unstable=False, enabled_features=set()),)",
+"length": 260,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=4, string_normalization=True, is_pyi=True, is_ipynb=False, skip_source_first_line=False, magic_trailing_comma=True, python_cell_magics=set(), preview=True, unstable=False, enabled_features=set()),)",
+"length": 238,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=87, string_normalization=True, is_pyi=False, is_ipynb=False, skip_source_first_line=False, magic_trailing_comma=True, python_cell_magics={'../../../tmp/pwned'}, preview=False, unstable=False, enabled_features=set()),)",
+"length": 258,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions={<TargetVersion.PY37: 7>}, line_length=1, string_normalization=True, is_pyi=False, is_ipynb=False, skip_source_first_line=False, magic_trailing_comma=True, python_cell_magics=set(), preview=False, unstable=True, enabled_features=set()),)",
+"length": 259,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=65536, string_normalization=False, is_pyi=False, is_ipynb=False, skip_source_first_line=True, magic_trailing_comma=False, python_cell_magics=set(), preview=False, unstable=False, enabled_features=set()),)",
+"length": 245,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=1, string_normalization=False, is_pyi=True, is_ipynb=False, skip_source_first_line=False, magic_trailing_comma=True, python_cell_magics=set(), preview=False, unstable=True, enabled_features=set()),)",
+"length": 239,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=88, string_normalization=True, is_pyi=False, is_ipynb=False, skip_source_first_line=False, magic_trailing_comma=False, python_cell_magics={'../../../tmp/pwned'}, preview=False, unstable=False, enabled_features=set()),)",
+"length": 259,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=1088, string_normalization=True, is_pyi=False, is_ipynb=False, skip_source_first_line=False, magic_trailing_comma=True, python_cell_magics={'../../../tmp/pwned'}, preview=False, unstable=False, enabled_features=set()),)",
+"length": 260,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions={<TargetVersion.PY38: 8>, <TargetVersion.PY34: 4>, <TargetVersion.PY314: 14>, <TargetVersion.PY36: 6>, <TargetVersion.PY35: 5>, <TargetVersion.PY39: 9>, <TargetVersion.PY312: 12>, <TargetVersion.PY37: 7>, <TargetVersion.PY310: 10>, <TargetVersion.PY33: 3>, <TargetVersion.PY311: 11>, <TargetVersion.PY313: 13>}, line_length=88, string_normalization=True, is_pyi=False, is_ipynb=True, skip_source_first_line=False, magic_trailing_comma=True, python_cell_magics=set(), preview=False, unstable=True, enabled_features=set()),)",
+"length": 544,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=2, string_normalization=False, is_pyi=False, is_ipynb=False, skip_source_first_line=True, magic_trailing_comma=True, python_cell_magics=set(), preview=False, unstable=False, enabled_features=set()),)",
+"length": 240,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions={<TargetVersion.PY313: 13>}, line_length=88, string_normalization=True, is_pyi=True, is_ipynb=True, skip_source_first_line=True, magic_trailing_comma=True, python_cell_magics=set(), preview=False, unstable=False, enabled_features=set()),)",
+"length": 260,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions={<TargetVersion.PY312: 12>}, line_length=-88, string_normalization=True, is_pyi=False, is_ipynb=False, skip_source_first_line=False, magic_trailing_comma=True, python_cell_magics=set(), preview=True, unstable=False, enabled_features=set()),)",
+"length": 263,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions={<TargetVersion.PY313: 13>}, line_length=5, string_normalization=True, is_pyi=False, is_ipynb=False, skip_source_first_line=False, magic_trailing_comma=True, python_cell_magics=set(), preview=True, unstable=False, enabled_features=set()),)",
+"length": 261,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions={<TargetVersion.PY313: 13>}, line_length=88, string_normalization=False, is_pyi=True, is_ipynb=True, skip_source_first_line=False, magic_trailing_comma=True, python_cell_magics=set(), preview=False, unstable=False, enabled_features=set()),)",
+"length": 262,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions={<TargetVersion.PY38: 8>, <TargetVersion.PY34: 4>, <TargetVersion.PY314: 14>, <TargetVersion.PY36: 6>, <TargetVersion.PY35: 5>, <TargetVersion.PY39: 9>, <TargetVersion.PY312: 12>, <TargetVersion.PY37: 7>, <TargetVersion.PY310: 10>, <TargetVersion.PY33: 3>, <TargetVersion.PY311: 11>, <TargetVersion.PY313: 13>}, line_length=88, string_normalization=True, is_pyi=True, is_ipynb=True, skip_source_first_line=False, magic_trailing_comma=True, python_cell_magics=set(), preview=True, unstable=False, enabled_features=set()),)",
+"length": 543,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=0, string_normalization=True, is_pyi=False, is_ipynb=False, skip_source_first_line=False, magic_trailing_comma=True, python_cell_magics=set(), preview=True, unstable=False, enabled_features=set()),)",
+"length": 239,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions={<TargetVersion.PY313: 13>}, line_length=-1, string_normalization=True, is_pyi=False, is_ipynb=False, skip_source_first_line=False, magic_trailing_comma=False, python_cell_magics=set(), preview=False, unstable=False, enabled_features=set()),)",
+"length": 264,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=2, string_normalization=True, is_pyi=False, is_ipynb=False, skip_source_first_line=False, magic_trailing_comma=True, python_cell_magics=set(), preview=True, unstable=False, enabled_features=set()),)",
+"length": 239,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=88, string_normalization=False, is_pyi=True, is_ipynb=False, skip_source_first_line=False, magic_trailing_comma=False, python_cell_magics=set(), preview=True, unstable=False, enabled_features=set()),)",
+"length": 241,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=2, string_normalization=True, is_pyi=True, is_ipynb=True, skip_source_first_line=False, magic_trailing_comma=True, python_cell_magics=set(), preview=False, unstable=True, enabled_features=set()),)",
+"length": 237,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=88, string_normalization=False, is_pyi=True, is_ipynb=False, skip_source_first_line=False, magic_trailing_comma=False, python_cell_magics=set(), preview=False, unstable=True, enabled_features=set()),)",
+"length": 241,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions={<TargetVersion.PY313: 13>}, line_length=88, string_normalization=True, is_pyi=False, is_ipynb=False, skip_source_first_line=True, magic_trailing_comma=True, python_cell_magics=set(), preview=False, unstable=False, enabled_features=set()),)",
+"length": 262,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions={<TargetVersion.PY36: 6>, <TargetVersion.PY39: 9>, <TargetVersion.PY38: 8>, <TargetVersion.PY37: 7>}, line_length=88, string_normalization=True, is_pyi=True, is_ipynb=True, skip_source_first_line=False, magic_trailing_comma=True, python_cell_magics=set(), preview=True, unstable=False, enabled_features=set()),)",
+"length": 333,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions={<TargetVersion.PY312: 12>}, line_length=88, string_normalization=True, is_pyi=False, is_ipynb=False, skip_source_first_line=False, magic_trailing_comma=True, python_cell_magics=set(), preview=True, unstable=False, enabled_features=set()),)",
+"length": 262,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=88, string_normalization=True, is_pyi=False, is_ipynb=True, skip_source_first_line=True, magic_trailing_comma=False, python_cell_magics={'../../../tmp/pwned'}, preview=False, unstable=False, enabled_features=set()),)",
+"length": 257,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=4, string_normalization=False, is_pyi=False, is_ipynb=False, skip_source_first_line=False, magic_trailing_comma=True, python_cell_magics={'../../../tmp/pwned'}, preview=True, unstable=False, enabled_features=set()),)",
+"length": 257,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions={<TargetVersion.PY312: 12>}, line_length=1000000, string_normalization=True, is_pyi=False, is_ipynb=False, skip_source_first_line=True, magic_trailing_comma=True, python_cell_magics=set(), preview=False, unstable=False, enabled_features=set()),)",
+"length": 267,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=88, string_normalization=False, is_pyi=False, is_ipynb=False, skip_source_first_line=True, magic_trailing_comma=True, python_cell_magics={'../../../tmp/pwned'}, preview=False, unstable=False, enabled_features=set()),)",
+"length": 258,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions={<TargetVersion.PY312: 12>}, line_length=88, string_normalization=True, is_pyi=False, is_ipynb=False, skip_source_first_line=False, magic_trailing_comma=True, python_cell_magics=set(), preview=False, unstable=True, enabled_features=set()),)",
+"length": 262,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=1000000, string_normalization=False, is_pyi=False, is_ipynb=False, skip_source_first_line=False, magic_trailing_comma=True, python_cell_magics=set(), preview=False, unstable=False, enabled_features=set()),)",
+"length": 247,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=-1, string_normalization=True, is_pyi=False, is_ipynb=True, skip_source_first_line=False, magic_trailing_comma=True, python_cell_magics=set(), preview=True, unstable=False, enabled_features=set()),)",
+"length": 239,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions={<TargetVersion.PY38: 8>, <TargetVersion.PY34: 4>, <TargetVersion.PY314: 14>, <TargetVersion.PY36: 6>, <TargetVersion.PY35: 5>, <TargetVersion.PY39: 9>, <TargetVersion.PY312: 12>, <TargetVersion.PY37: 7>, <TargetVersion.PY310: 10>, <TargetVersion.PY33: 3>, <TargetVersion.PY311: 11>, <TargetVersion.PY313: 13>}, line_length=0, string_normalization=True, is_pyi=True, is_ipynb=False, skip_source_first_line=False, magic_trailing_comma=True, python_cell_magics=set(), preview=False, unstable=False, enabled_features=set()),)",
+"length": 544,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions={<TargetVersion.PY312: 12>}, line_length=88, string_normalization=True, is_pyi=False, is_ipynb=True, skip_source_first_line=False, magic_trailing_comma=False, python_cell_magics=set(), preview=False, unstable=False, enabled_features=set()),)",
+"length": 263,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=1000000, string_normalization=True, is_pyi=False, is_ipynb=False, skip_source_first_line=False, magic_trailing_comma=True, python_cell_magics=set(), preview=False, unstable=False, enabled_features=set()),)",
+"length": 246,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions={<TargetVersion.PY312: 12>}, line_length=-88, string_normalization=True, is_pyi=False, is_ipynb=False, skip_source_first_line=False, magic_trailing_comma=True, python_cell_magics=set(), preview=True, unstable=True, enabled_features=set()),)",
+"length": 262,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions={<TargetVersion.PY37: 7>}, line_length=88, string_normalization=True, is_pyi=False, is_ipynb=True, skip_source_first_line=False, magic_trailing_comma=False, python_cell_magics=set(), preview=False, unstable=True, enabled_features=set()),)",
+"length": 260,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=-88, string_normalization=True, is_pyi=False, is_ipynb=True, skip_source_first_line=True, magic_trailing_comma=True, python_cell_magics=set(), preview=False, unstable=False, enabled_features=set()),)",
+"length": 240,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions={<TargetVersion.PY313: 13>}, line_length=88, string_normalization=True, is_pyi=False, is_ipynb=False, skip_source_first_line=True, magic_trailing_comma=True, python_cell_magics=set(), preview=True, unstable=True, enabled_features=set()),)",
+"length": 260,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions={<TargetVersion.PY313: 13>}, line_length=89, string_normalization=True, is_pyi=False, is_ipynb=False, skip_source_first_line=True, magic_trailing_comma=True, python_cell_magics=set(), preview=False, unstable=True, enabled_features=set()),)",
+"length": 261,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=-88, string_normalization=True, is_pyi=False, is_ipynb=False, skip_source_first_line=True, magic_trailing_comma=False, python_cell_magics=set(), preview=False, unstable=True, enabled_features=set()),)",
+"length": 241,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions={<TargetVersion.PY312: 12>}, line_length=88, string_normalization=False, is_pyi=False, is_ipynb=True, skip_source_first_line=False, magic_trailing_comma=True, python_cell_magics=set(), preview=True, unstable=False, enabled_features=set()),)",
+"length": 262,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions={<TargetVersion.PY312: 12>}, line_length=88, string_normalization=False, is_pyi=False, is_ipynb=False, skip_source_first_line=True, magic_trailing_comma=False, python_cell_magics=set(), preview=False, unstable=False, enabled_features=set()),)",
+"length": 264,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions={<TargetVersion.PY312: 12>}, line_length=88, string_normalization=True, is_pyi=False, is_ipynb=True, skip_source_first_line=False, magic_trailing_comma=True, python_cell_magics=set(), preview=False, unstable=True, enabled_features=set()),)",
+"length": 261,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=5, string_normalization=True, is_pyi=True, is_ipynb=False, skip_source_first_line=True, magic_trailing_comma=True, python_cell_magics={'../../../tmp/pwned'}, preview=False, unstable=False, enabled_features=set()),)",
+"length": 255,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=-1, string_normalization=True, is_pyi=False, is_ipynb=False, skip_source_first_line=True, magic_trailing_comma=True, python_cell_magics=set(), preview=False, unstable=False, enabled_features=set()),)",
+"length": 240,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=176, string_normalization=True, is_pyi=True, is_ipynb=False, skip_source_first_line=False, magic_trailing_comma=True, python_cell_magics=set(), preview=False, unstable=False, enabled_features=set()),)",
+"length": 241,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=88, string_normalization=False, is_pyi=False, is_ipynb=True, skip_source_first_line=True, magic_trailing_comma=True, python_cell_magics=set(), preview=False, unstable=True, enabled_features=set()),)",
+"length": 239,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=1, string_normalization=False, is_pyi=False, is_ipynb=False, skip_source_first_line=False, magic_trailing_comma=True, python_cell_magics=set(), preview=True, unstable=False, enabled_features=set()),)",
+"length": 240,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=65536, string_normalization=True, is_pyi=True, is_ipynb=False, skip_source_first_line=False, magic_trailing_comma=True, python_cell_magics=set(), preview=True, unstable=False, enabled_features=set()),)",
+"length": 242,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=88, string_normalization=False, is_pyi=False, is_ipynb=False, skip_source_first_line=False, magic_trailing_comma=False, python_cell_magics=set(), preview=False, unstable=True, enabled_features=set()),)",
+"length": 242,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=2147483648, string_normalization=True, is_pyi=False, is_ipynb=False, skip_source_first_line=True, magic_trailing_comma=False, python_cell_magics=set(), preview=True, unstable=False, enabled_features=set()),)",
+"length": 248,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions={<TargetVersion.PY37: 7>}, line_length=88, string_normalization=False, is_pyi=True, is_ipynb=False, skip_source_first_line=True, magic_trailing_comma=True, python_cell_magics=set(), preview=False, unstable=False, enabled_features=set()),)",
+"length": 260,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=1000000, string_normalization=True, is_pyi=False, is_ipynb=False, skip_source_first_line=True, magic_trailing_comma=True, python_cell_magics=set(), preview=False, unstable=False, enabled_features=set()),)",
+"length": 245,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=255, string_normalization=True, is_pyi=False, is_ipynb=False, skip_source_first_line=True, magic_trailing_comma=True, python_cell_magics=set(), preview=False, unstable=True, enabled_features=set()),)",
+"length": 240,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions={<TargetVersion.PY38: 8>, <TargetVersion.PY34: 4>, <TargetVersion.PY314: 14>, <TargetVersion.PY36: 6>, <TargetVersion.PY35: 5>, <TargetVersion.PY39: 9>, <TargetVersion.PY312: 12>, <TargetVersion.PY37: 7>, <TargetVersion.PY310: 10>, <TargetVersion.PY33: 3>, <TargetVersion.PY311: 11>, <TargetVersion.PY313: 13>}, line_length=88, string_normalization=True, is_pyi=True, is_ipynb=False, skip_source_first_line=False, magic_trailing_comma=False, python_cell_magics=set(), preview=False, unstable=False, enabled_features=set()),)",
+"length": 546,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=1088, string_normalization=True, is_pyi=False, is_ipynb=False, skip_source_first_line=False, magic_trailing_comma=True, python_cell_magics=set(), preview=False, unstable=False, enabled_features=set()),)",
+"length": 243,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=176, string_normalization=True, is_pyi=True, is_ipynb=False, skip_source_first_line=True, magic_trailing_comma=True, python_cell_magics=set(), preview=False, unstable=False, enabled_features=set()),)",
+"length": 240,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions={<TargetVersion.PY312: 12>}, line_length=1, string_normalization=True, is_pyi=True, is_ipynb=False, skip_source_first_line=False, magic_trailing_comma=True, python_cell_magics=set(), preview=False, unstable=True, enabled_features=set()),)",
+"length": 260,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=88, string_normalization=True, is_pyi=True, is_ipynb=True, skip_source_first_line=True, magic_trailing_comma=True, python_cell_magics=set(), preview=False, unstable=False, enabled_features=set()),)",
+"length": 238,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=2, string_normalization=False, is_pyi=False, is_ipynb=True, skip_source_first_line=False, magic_trailing_comma=False, python_cell_magics=set(), preview=False, unstable=False, enabled_features=set()),)",
+"length": 241,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=89, string_normalization=True, is_pyi=False, is_ipynb=False, skip_source_first_line=True, magic_trailing_comma=True, python_cell_magics=set(), preview=False, unstable=False, enabled_features=set()),)",
+"length": 240,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=2, string_normalization=False, is_pyi=False, is_ipynb=False, skip_source_first_line=False, magic_trailing_comma=True, python_cell_magics=set(), preview=True, unstable=False, enabled_features=set()),)",
+"length": 240,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=176, string_normalization=True, is_pyi=True, is_ipynb=False, skip_source_first_line=False, magic_trailing_comma=False, python_cell_magics=set(), preview=False, unstable=False, enabled_features=set()),)",
+"length": 242,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions={<TargetVersion.PY37: 7>}, line_length=0, string_normalization=True, is_pyi=False, is_ipynb=False, skip_source_first_line=False, magic_trailing_comma=True, python_cell_magics=set(), preview=False, unstable=False, enabled_features=set()),)",
+"length": 260,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions={<TargetVersion.PY38: 8>, <TargetVersion.PY34: 4>, <TargetVersion.PY314: 14>, <TargetVersion.PY36: 6>, <TargetVersion.PY35: 5>, <TargetVersion.PY39: 9>, <TargetVersion.PY312: 12>, <TargetVersion.PY37: 7>, <TargetVersion.PY310: 10>, <TargetVersion.PY33: 3>, <TargetVersion.PY311: 11>, <TargetVersion.PY313: 13>}, line_length=4, string_normalization=True, is_pyi=True, is_ipynb=False, skip_source_first_line=True, magic_trailing_comma=True, python_cell_magics=set(), preview=False, unstable=False, enabled_features=set()),)",
+"length": 543,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions={<TargetVersion.PY38: 8>, <TargetVersion.PY34: 4>, <TargetVersion.PY314: 14>, <TargetVersion.PY36: 6>, <TargetVersion.PY35: 5>, <TargetVersion.PY39: 9>, <TargetVersion.PY312: 12>, <TargetVersion.PY37: 7>, <TargetVersion.PY310: 10>, <TargetVersion.PY33: 3>, <TargetVersion.PY311: 11>, <TargetVersion.PY313: 13>}, line_length=88, string_normalization=True, is_pyi=False, is_ipynb=False, skip_source_first_line=False, magic_trailing_comma=False, python_cell_magics=set(), preview=False, unstable=False, enabled_features=set()),)",
+"length": 547,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=2, string_normalization=True, is_pyi=True, is_ipynb=False, skip_source_first_line=False, magic_trailing_comma=True, python_cell_magics=set(), preview=False, unstable=False, enabled_features=set()),)",
+"length": 239,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=-88, string_normalization=True, is_pyi=False, is_ipynb=False, skip_source_first_line=True, magic_trailing_comma=True, python_cell_magics=set(), preview=False, unstable=False, enabled_features=set()),)",
+"length": 241,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions={<TargetVersion.PY38: 8>, <TargetVersion.PY34: 4>, <TargetVersion.PY314: 14>, <TargetVersion.PY36: 6>, <TargetVersion.PY35: 5>, <TargetVersion.PY39: 9>, <TargetVersion.PY312: 12>, <TargetVersion.PY37: 7>, <TargetVersion.PY310: 10>, <TargetVersion.PY33: 3>, <TargetVersion.PY311: 11>, <TargetVersion.PY313: 13>}, line_length=88, string_normalization=True, is_pyi=True, is_ipynb=True, skip_source_first_line=True, magic_trailing_comma=True, python_cell_magics=set(), preview=False, unstable=False, enabled_features=set()),)",
+"length": 543,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=88, string_normalization=True, is_pyi=False, is_ipynb=True, skip_source_first_line=True, magic_trailing_comma=True, python_cell_magics=set(), preview=True, unstable=False, enabled_features=set()),)",
+"length": 238,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions={<TargetVersion.PY36: 6>, <TargetVersion.PY39: 9>, <TargetVersion.PY38: 8>, <TargetVersion.PY37: 7>}, line_length=4, string_normalization=True, is_pyi=False, is_ipynb=False, skip_source_first_line=False, magic_trailing_comma=False, python_cell_magics=set(), preview=False, unstable=False, enabled_features=set()),)",
+"length": 336,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions={<TargetVersion.PY312: 12>}, line_length=88, string_normalization=True, is_pyi=True, is_ipynb=False, skip_source_first_line=False, magic_trailing_comma=True, python_cell_magics=set(), preview=True, unstable=False, enabled_features=set()),)",
+"length": 261,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=1, string_normalization=True, is_pyi=False, is_ipynb=False, skip_source_first_line=False, magic_trailing_comma=True, python_cell_magics=set(), preview=True, unstable=False, enabled_features=set()),)",
+"length": 239,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions={<TargetVersion.PY37: 7>}, line_length=88, string_normalization=True, is_pyi=False, is_ipynb=False, skip_source_first_line=False, magic_trailing_comma=False, python_cell_magics=set(), preview=False, unstable=True, enabled_features=set()),)",
+"length": 261,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions={<TargetVersion.PY312: 12>}, line_length=88, string_normalization=True, is_pyi=False, is_ipynb=False, skip_source_first_line=False, magic_trailing_comma=True, python_cell_magics=set(), preview=True, unstable=True, enabled_features=set()),)",
+"length": 261,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions={<TargetVersion.PY36: 6>, <TargetVersion.PY39: 9>, <TargetVersion.PY38: 8>, <TargetVersion.PY37: 7>}, line_length=88, string_normalization=False, is_pyi=False, is_ipynb=False, skip_source_first_line=True, magic_trailing_comma=True, python_cell_magics=set(), preview=False, unstable=False, enabled_features=set()),)",
+"length": 336,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=0, string_normalization=False, is_pyi=False, is_ipynb=False, skip_source_first_line=False, magic_trailing_comma=True, python_cell_magics=set(), preview=False, unstable=False, enabled_features=set()),)",
+"length": 241,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions={<TargetVersion.PY37: 7>}, line_length=1000000, string_normalization=True, is_pyi=False, is_ipynb=False, skip_source_first_line=False, magic_trailing_comma=True, python_cell_magics=set(), preview=False, unstable=False, enabled_features=set()),)",
+"length": 266,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=2, string_normalization=True, is_pyi=False, is_ipynb=True, skip_source_first_line=False, magic_trailing_comma=True, python_cell_magics=set(), preview=False, unstable=False, enabled_features=set()),)",
+"length": 239,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions={<TargetVersion.PY37: 7>}, line_length=88, string_normalization=False, is_pyi=True, is_ipynb=False, skip_source_first_line=False, magic_trailing_comma=True, python_cell_magics=set(), preview=False, unstable=False, enabled_features=set()),)",
+"length": 261,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=88, string_normalization=True, is_pyi=True, is_ipynb=False, skip_source_first_line=True, magic_trailing_comma=False, python_cell_magics=set(), preview=False, unstable=False, enabled_features=set()),)",
+"length": 240,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=1000000, string_normalization=True, is_pyi=True, is_ipynb=False, skip_source_first_line=False, magic_trailing_comma=True, python_cell_magics=set(), preview=False, unstable=False, enabled_features=set()),)",
+"length": 245,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions={<TargetVersion.PY313: 13>}, line_length=88, string_normalization=False, is_pyi=True, is_ipynb=False, skip_source_first_line=False, magic_trailing_comma=True, python_cell_magics=set(), preview=False, unstable=False, enabled_features=set()),)",
+"length": 263,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=88, string_normalization=True, is_pyi=False, is_ipynb=False, skip_source_first_line=True, magic_trailing_comma=False, python_cell_magics=set(), preview=True, unstable=False, enabled_features=set()),)",
+"length": 240,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions={<TargetVersion.PY38: 8>, <TargetVersion.PY34: 4>, <TargetVersion.PY314: 14>, <TargetVersion.PY36: 6>, <TargetVersion.PY35: 5>, <TargetVersion.PY39: 9>, <TargetVersion.PY312: 12>, <TargetVersion.PY37: 7>, <TargetVersion.PY310: 10>, <TargetVersion.PY33: 3>, <TargetVersion.PY311: 11>, <TargetVersion.PY313: 13>}, line_length=88, string_normalization=True, is_pyi=True, is_ipynb=False, skip_source_first_line=False, magic_trailing_comma=True, python_cell_magics=set(), preview=True, unstable=True, enabled_features=set()),)",
+"length": 543,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=88, string_normalization=True, is_pyi=True, is_ipynb=True, skip_source_first_line=True, magic_trailing_comma=True, python_cell_magics=set(), preview=False, unstable=True, enabled_features=set()),)",
+"length": 237,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions={<TargetVersion.PY36: 6>, <TargetVersion.PY39: 9>, <TargetVersion.PY38: 8>, <TargetVersion.PY37: 7>}, line_length=255, string_normalization=True, is_pyi=True, is_ipynb=False, skip_source_first_line=False, magic_trailing_comma=True, python_cell_magics=set(), preview=False, unstable=False, enabled_features=set()),)",
+"length": 336,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=0, string_normalization=True, is_pyi=False, is_ipynb=False, skip_source_first_line=False, magic_trailing_comma=True, python_cell_magics={'../../../tmp/pwned'}, preview=False, unstable=True, enabled_features=set()),)",
+"length": 256,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=88, string_normalization=True, is_pyi=True, is_ipynb=False, skip_source_first_line=False, magic_trailing_comma=False, python_cell_magics={'../../../tmp/pwned'}, preview=False, unstable=True, enabled_features=set()),)",
+"length": 257,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions={<TargetVersion.PY37: 7>}, line_length=88, string_normalization=True, is_pyi=False, is_ipynb=False, skip_source_first_line=True, magic_trailing_comma=True, python_cell_magics=set(), preview=True, unstable=False, enabled_features=set()),)",
+"length": 259,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions={<TargetVersion.PY38: 8>, <TargetVersion.PY34: 4>, <TargetVersion.PY314: 14>, <TargetVersion.PY36: 6>, <TargetVersion.PY35: 5>, <TargetVersion.PY39: 9>, <TargetVersion.PY312: 12>, <TargetVersion.PY37: 7>, <TargetVersion.PY310: 10>, <TargetVersion.PY33: 3>, <TargetVersion.PY311: 11>, <TargetVersion.PY313: 13>}, line_length=912, string_normalization=True, is_pyi=False, is_ipynb=True, skip_source_first_line=False, magic_trailing_comma=True, python_cell_magics=set(), preview=False, unstable=False, enabled_features=set()),)",
+"length": 546,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions={<TargetVersion.PY312: 12>}, line_length=88, string_normalization=True, is_pyi=False, is_ipynb=True, skip_source_first_line=False, magic_trailing_comma=True, python_cell_magics=set(), preview=True, unstable=False, enabled_features=set()),)",
+"length": 261,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=255, string_normalization=True, is_pyi=False, is_ipynb=False, skip_source_first_line=True, magic_trailing_comma=True, python_cell_magics={'../../../tmp/pwned'}, preview=True, unstable=False, enabled_features=set()),)",
+"length": 257,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=89, string_normalization=True, is_pyi=True, is_ipynb=False, skip_source_first_line=False, magic_trailing_comma=False, python_cell_magics=set(), preview=False, unstable=False, enabled_features=set()),)",
+"length": 241,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=2, string_normalization=True, is_pyi=True, is_ipynb=False, skip_source_first_line=False, magic_trailing_comma=True, python_cell_magics=set(), preview=False, unstable=True, enabled_features=set()),)",
+"length": 238,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions={<TargetVersion.PY36: 6>, <TargetVersion.PY39: 9>, <TargetVersion.PY38: 8>, <TargetVersion.PY37: 7>}, line_length=88, string_normalization=True, is_pyi=True, is_ipynb=False, skip_source_first_line=True, magic_trailing_comma=True, python_cell_magics=set(), preview=False, unstable=False, enabled_features=set()),)",
+"length": 334,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=88, string_normalization=False, is_pyi=False, is_ipynb=False, skip_source_first_line=False, magic_trailing_comma=False, python_cell_magics=set(), preview=True, unstable=False, enabled_features=set()),)",
+"length": 242,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions={<TargetVersion.PY313: 13>}, line_length=2147483648, string_normalization=True, is_pyi=False, is_ipynb=False, skip_source_first_line=False, magic_trailing_comma=True, python_cell_magics=set(), preview=False, unstable=False, enabled_features=set()),)",
+"length": 271,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=1, string_normalization=False, is_pyi=False, is_ipynb=False, skip_source_first_line=False, magic_trailing_comma=True, python_cell_magics=set(), preview=False, unstable=False, enabled_features=set()),)",
+"length": 241,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=88, string_normalization=True, is_pyi=False, is_ipynb=True, skip_source_first_line=False, magic_trailing_comma=False, python_cell_magics=set(), preview=True, unstable=True, enabled_features=set()),)",
+"length": 239,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=1, string_normalization=False, is_pyi=False, is_ipynb=True, skip_source_first_line=False, magic_trailing_comma=True, python_cell_magics=set(), preview=True, unstable=False, enabled_features=set()),)",
+"length": 239,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=1088, string_normalization=False, is_pyi=False, is_ipynb=False, skip_source_first_line=False, magic_trailing_comma=True, python_cell_magics=set(), preview=True, unstable=False, enabled_features=set()),)",
+"length": 243,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions={<TargetVersion.PY312: 12>}, line_length=88, string_normalization=False, is_pyi=True, is_ipynb=False, skip_source_first_line=False, magic_trailing_comma=True, python_cell_magics=set(), preview=True, unstable=False, enabled_features=set()),)",
+"length": 262,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions={<TargetVersion.PY38: 8>, <TargetVersion.PY34: 4>, <TargetVersion.PY314: 14>, <TargetVersion.PY36: 6>, <TargetVersion.PY35: 5>, <TargetVersion.PY39: 9>, <TargetVersion.PY312: 12>, <TargetVersion.PY37: 7>, <TargetVersion.PY310: 10>, <TargetVersion.PY33: 3>, <TargetVersion.PY311: 11>, <TargetVersion.PY313: 13>}, line_length=88, string_normalization=True, is_pyi=False, is_ipynb=False, skip_source_first_line=True, magic_trailing_comma=True, python_cell_magics=set(), preview=False, unstable=True, enabled_features=set()),)",
+"length": 544,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=65536, string_normalization=False, is_pyi=False, is_ipynb=False, skip_source_first_line=True, magic_trailing_comma=True, python_cell_magics=set(), preview=False, unstable=False, enabled_features=set()),)",
+"length": 244,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=88, string_normalization=True, is_pyi=False, is_ipynb=False, skip_source_first_line=False, magic_trailing_comma=False, python_cell_magics=set(), preview=True, unstable=True, enabled_features=set()),)",
+"length": 240,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=88, string_normalization=False, is_pyi=False, is_ipynb=False, skip_source_first_line=False, magic_trailing_comma=True, python_cell_magics={'../../../tmp/pwned'}, preview=True, unstable=False, enabled_features=set()),)",
+"length": 258,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions={<TargetVersion.PY313: 13>}, line_length=1, string_normalization=True, is_pyi=False, is_ipynb=False, skip_source_first_line=False, magic_trailing_comma=True, python_cell_magics=set(), preview=False, unstable=True, enabled_features=set()),)",
+"length": 261,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions={<TargetVersion.PY36: 6>, <TargetVersion.PY39: 9>, <TargetVersion.PY38: 8>, <TargetVersion.PY37: 7>}, line_length=2, string_normalization=True, is_pyi=False, is_ipynb=False, skip_source_first_line=False, magic_trailing_comma=True, python_cell_magics=set(), preview=False, unstable=False, enabled_features=set()),)",
+"length": 335,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions={<TargetVersion.PY38: 8>, <TargetVersion.PY34: 4>, <TargetVersion.PY314: 14>, <TargetVersion.PY36: 6>, <TargetVersion.PY35: 5>, <TargetVersion.PY39: 9>, <TargetVersion.PY312: 12>, <TargetVersion.PY37: 7>, <TargetVersion.PY310: 10>, <TargetVersion.PY33: 3>, <TargetVersion.PY311: 11>, <TargetVersion.PY313: 13>}, line_length=88, string_normalization=True, is_pyi=True, is_ipynb=False, skip_source_first_line=True, magic_trailing_comma=True, python_cell_magics=set(), preview=True, unstable=False, enabled_features=set()),)",
+"length": 543,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions={<TargetVersion.PY312: 12>}, line_length=88, string_normalization=False, is_pyi=False, is_ipynb=False, skip_source_first_line=False, magic_trailing_comma=False, python_cell_magics=set(), preview=False, unstable=True, enabled_features=set()),)",
+"length": 264,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=2, string_normalization=False, is_pyi=False, is_ipynb=False, skip_source_first_line=False, magic_trailing_comma=True, python_cell_magics=set(), preview=False, unstable=False, enabled_features=set()),)",
+"length": 241,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=88, string_normalization=True, is_pyi=True, is_ipynb=True, skip_source_first_line=False, magic_trailing_comma=True, python_cell_magics={'../../../tmp/pwned'}, preview=False, unstable=False, enabled_features=set()),)",
+"length": 256,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=17, string_normalization=True, is_pyi=True, is_ipynb=False, skip_source_first_line=False, magic_trailing_comma=False, python_cell_magics=set(), preview=False, unstable=True, enabled_features=set()),)",
+"length": 240,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions={<TargetVersion.PY313: 13>}, line_length=88, string_normalization=False, is_pyi=False, is_ipynb=False, skip_source_first_line=True, magic_trailing_comma=True, python_cell_magics=set(), preview=True, unstable=False, enabled_features=set()),)",
+"length": 262,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions={<TargetVersion.PY313: 13>}, line_length=88, string_normalization=False, is_pyi=False, is_ipynb=False, skip_source_first_line=False, magic_trailing_comma=False, python_cell_magics=set(), preview=False, unstable=True, enabled_features=set()),)",
+"length": 264,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions={<TargetVersion.PY312: 12>}, line_length=4, string_normalization=False, is_pyi=False, is_ipynb=False, skip_source_first_line=False, magic_trailing_comma=True, python_cell_magics=set(), preview=False, unstable=True, enabled_features=set()),)",
+"length": 262,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions={<TargetVersion.PY37: 7>}, line_length=1088, string_normalization=True, is_pyi=True, is_ipynb=False, skip_source_first_line=True, magic_trailing_comma=True, python_cell_magics=set(), preview=False, unstable=False, enabled_features=set()),)",
+"length": 261,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions={<TargetVersion.PY313: 13>}, line_length=88, string_normalization=True, is_pyi=False, is_ipynb=False, skip_source_first_line=False, magic_trailing_comma=True, python_cell_magics=set(), preview=True, unstable=False, enabled_features=set()),)",
+"length": 262,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=2, string_normalization=True, is_pyi=False, is_ipynb=False, skip_source_first_line=True, magic_trailing_comma=False, python_cell_magics=set(), preview=False, unstable=False, enabled_features=set()),)",
+"length": 240,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=1, string_normalization=True, is_pyi=False, is_ipynb=True, skip_source_first_line=False, magic_trailing_comma=True, python_cell_magics=set(), preview=True, unstable=False, enabled_features=set()),)",
+"length": 238,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=88, string_normalization=False, is_pyi=True, is_ipynb=False, skip_source_first_line=True, magic_trailing_comma=True, python_cell_magics=set(), preview=True, unstable=False, enabled_features=set()),)",
+"length": 239,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions={<TargetVersion.PY312: 12>}, line_length=2147483648, string_normalization=True, is_pyi=False, is_ipynb=False, skip_source_first_line=False, magic_trailing_comma=True, python_cell_magics=set(), preview=False, unstable=False, enabled_features=set()),)",
+"length": 271,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions={<TargetVersion.PY312: 12>}, line_length=88, string_normalization=True, is_pyi=True, is_ipynb=False, skip_source_first_line=False, magic_trailing_comma=True, python_cell_magics=set(), preview=True, unstable=True, enabled_features=set()),)",
+"length": 260,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions={<TargetVersion.PY313: 13>}, line_length=88, string_normalization=True, is_pyi=False, is_ipynb=False, skip_source_first_line=True, magic_trailing_comma=False, python_cell_magics=set(), preview=True, unstable=False, enabled_features=set()),)",
+"length": 262,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=176, string_normalization=True, is_pyi=False, is_ipynb=True, skip_source_first_line=True, magic_trailing_comma=True, python_cell_magics=set(), preview=False, unstable=False, enabled_features=set()),)",
+"length": 240,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions={<TargetVersion.PY313: 13>}, line_length=2, string_normalization=True, is_pyi=False, is_ipynb=False, skip_source_first_line=False, magic_trailing_comma=True, python_cell_magics=set(), preview=False, unstable=False, enabled_features=set()),)",
+"length": 262,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions={<TargetVersion.PY36: 6>, <TargetVersion.PY39: 9>, <TargetVersion.PY38: 8>, <TargetVersion.PY37: 7>}, line_length=88, string_normalization=True, is_pyi=False, is_ipynb=True, skip_source_first_line=False, magic_trailing_comma=True, python_cell_magics=set(), preview=True, unstable=True, enabled_features=set()),)",
+"length": 333,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=88, string_normalization=True, is_pyi=True, is_ipynb=False, skip_source_first_line=False, magic_trailing_comma=False, python_cell_magics={'../../../tmp/pwned'}, preview=True, unstable=False, enabled_features=set()),)",
+"length": 257,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=1, string_normalization=True, is_pyi=False, is_ipynb=True, skip_source_first_line=False, magic_trailing_comma=False, python_cell_magics=set(), preview=True, unstable=False, enabled_features=set()),)",
+"length": 239,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=1000000, string_normalization=True, is_pyi=False, is_ipynb=False, skip_source_first_line=False, magic_trailing_comma=False, python_cell_magics={'../../../tmp/pwned'}, preview=False, unstable=False, enabled_features=set()),)",
+"length": 264,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=87, string_normalization=True, is_pyi=False, is_ipynb=False, skip_source_first_line=True, magic_trailing_comma=True, python_cell_magics=set(), preview=False, unstable=False, enabled_features=set()),)",
+"length": 240,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=17, string_normalization=False, is_pyi=True, is_ipynb=False, skip_source_first_line=False, magic_trailing_comma=True, python_cell_magics=set(), preview=False, unstable=True, enabled_features=set()),)",
+"length": 240,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions=set(), line_length=65536, string_normalization=False, is_pyi=False, is_ipynb=True, skip_source_first_line=False, magic_trailing_comma=False, python_cell_magics=set(), preview=False, unstable=False, enabled_features=set()),)",
+"length": 245,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions={<TargetVersion.PY36: 6>, <TargetVersion.PY39: 9>, <TargetVersion.PY38: 8>, <TargetVersion.PY37: 7>}, line_length=255, string_normalization=True, is_pyi=False, is_ipynb=False, skip_source_first_line=True, magic_trailing_comma=True, python_cell_magics=set(), preview=True, unstable=False, enabled_features=set()),)",
+"length": 335,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "black.mode.Mode.get_cache_key",
+"arguments": "(Mode(target_versions={<TargetVersion.PY313: 13>}, line_length=2, string_normalization=False, is_pyi=True, is_ipynb=False, skip_source_first_line=False, magic_trailing_comma=True, python_cell_magics=set(), preview=False, unstable=False, enabled_features=set()),)",
+"length": 262,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+}
+]
+}

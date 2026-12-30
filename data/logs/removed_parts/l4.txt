@@ -1,0 +1,6 @@
+piccolo_82679eb8cd CVE-2023-47128 too_few_f2p_tests 14 k 11 changed tests do not run adv 0 f2p None ways None | one None None | cov None None | RCS None None | pool None 
+glances_63b7da2889 CVE-2026-32611 ok 246 k 11 changed tests do not show the flaw adv 12 f2p 6 ways [[4], [8], [10], [11]] | one 0.59 6 | cov 0.92 0.88 | RCS 1.0 4 | pool 1.0 
+pypdf_77d7b8d7cf CVE-2026-27025 ok 782 k 13 ok adv 12 f2p 28 ways [[3], [5], [6], [8], [11], [13]] | one 0.47 28 | cov 0.85 0.85 | RCS 1.0 5 | pool 1.0 
+pypdf_afba8080e1 CVE-2026-71870 ok 130 k 21 changed tests do not show the flaw adv 10 f2p 5 ways [[7], [13], [14], [16], [11]] | one 0.87 5 | cov 0.94 0.93 | RCS 1.0 4 | pool 1.0 
+glances_ea4cf2f54f CVE-2026-62982 ok 64 k 6 changed tests do not show the flaw adv 10 f2p 5 ways [[1]] | one 0.89 3 | cov 1.0 1.0 | RCS 1.0 1 | pool 1.0 
+psd-tools_6c0a78f195 CVE-2026-27809 too_few_f2p_tests 12 k 30 changed tests do not run adv 0 f2p None ways None | one None None | cov None None | RCS None None | pool None 

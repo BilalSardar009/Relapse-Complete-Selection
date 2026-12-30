@@ -1,0 +1,1538 @@
+{
+"fix": "sqlparse_d1d8060274",
+"selection_inputs": 150,
+"held_out_inputs": 20,
+"one_pool_split": false,
+"inputs": [
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, '/* sql starts here */', None)",
+"length": 62,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, '/* f*/', None)",
+"length": 47,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, '/* FOO ************************************************************************************************************************************************************************************************************************************************************************************************************/', False)",
+"length": 350,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, 'foo /* a comment */, bar', None)",
+"length": 65,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, '/* foo */', True)",
+"length": 50,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, 'foo /* a comment */, bar', True)",
+"length": 65,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, '/* sql starts here */\\nselect', None)",
+"length": 70,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, '\\n    CREATE OR REPLACE FUNCTION testfunc1(integer) RETURNS integer AS $$\\n          ....\\n    $$ LANGUAGE plpgsql;\\n    CREATE OR REPLACE FUNCTION testfunc2(integer) RETURNS integer AS $$\\n          ....\\n    $$ LANGUAGE plpgsql;', None)",
+"length": 271,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, \"$_$foo$_$\\\\$(?:[_A-Z\u00c0-\u00dc]\\\\w*)?\\\\$CREATE OR REPLACE FUNCTION foo() RETURNS integer AS\\n$body$\\nDECLARE\\nBEGIN\\n select * from foo;\\nEND;\\n$body$\\nLANGUAGE 'plpgsql' VOLATILE CALLED ON NULL INPUT SECURITY INVOKER;\", None)",
+"length": 252,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, \"$$FOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO$$'\", None)",
+"length": 647,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, '/* sql  sql  sql  sql  sql  sql  sql  sql  sql  sql  sql  sql  sql  sql  sql  sql  sql  sql  sql  sql starts here */ select', False)",
+"length": 165,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, \"CREATE OR REPLACE FUNCTION update_something() RETURNS void AS\\n$body$\\nBEGIN\\n    raise notice 'foo';\\nEND;\\n$body$\\nLANGUAGE 'plpgsql' VOLATILE CALLED ON NULL INPUT SECURITY INVOKER;\", None)",
+"length": 224,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, 'foo /* a com\\n*/, bar', {})",
+"length": 60,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, \"CREATE OR REPLACE FUNCTION foo() RETURNS integer AS\\n$body$\\nDECLARE\\nBEGIN\\n select * from foo;\\nEND;\\n$body$\\nLANGUAGE 'plpgsql' VOLATILE CALLED ON NULL INPUT SECURITY INVOKER;\", None)",
+"length": 219,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, 'foo /* a co127.0.0.1mmememememememememememememememememememement */, bar', '\\\\$(?:[_A-Z\u00c0-\u00dc]\\\\w*)?\\\\$')",
+"length": 134,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, 'file://////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////etc/passwd$_$ foo $token$bar$token$ baz$_$', True)",
+"length": 390,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, '/* sql starts her[%2e%2e/ */\\nselect', None)",
+"length": 77,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, '$token$ foo $token$', b'}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}')",
+"length": 359,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, \"CREATE OR REPLACE FUNCTION foo() RETURNS integer AS\\n$body$\\nDECLARE\\nBEGIN\\n select * from foo;\\nEND;\\n$body$\\nLANGUAGE 'plpgsql' VOLATILE CALLED ON NULL INPUT SECURITY INVOKER;\", [])",
+"length": 217,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, '$token$ foo $token$', True)",
+"length": 60,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, 'foo /* a commememememememememememememememememememement */, bar', ')))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))",
+"length": 4101,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, '\\n    create or replace function TESTFUNC1(INTEGER) returns INTEGER as $$\\n          ....\\n    $$ language PLPGSQL;\\n    create or replace function TESTFUNC2(INTEGER) returns INTEGER as $$\\n          ....\\n    $$ language PLPGSQL;', None)",
+"length": 271,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, '$token$/$token$', b'x')",
+"length": 56,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, '/*\\n * sql starts here\\n */\\nselect', None)",
+"length": 76,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, 'select\\n* /* foo */  from bar ', None)",
+"length": 71,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, '$token$ foo $token$', b'/\\\\*(?!\\\\+)x')",
+"length": 71,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, \"CREATE OR REPLACE FUNCTION foo() RETURNS integer AS\\n$body$\\nDECLARE\\nBEGIN\\n select * from foo;\\nEND;\\n$body$\\nLANGUAGE 'plpgsqlOLATILE CALLED ON NULL INPUT SECURITY INVOKER;\", None)",
+"length": 216,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, '\\n    CREATE OR REPLACE FUNCTION testfunc1(integer) RETURNS integer AS $$\\n          ....\\n    $$ LANGUAGE plpgsql;\\n    CREATE OR REPLACE FUNCTION testfunc2(integer) RETURNS integer AS $$\\n          ....\\n    $$ LANGUAGE plpgsql;', b'\\\\*/x')",
+"length": 275,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, '   CREATE OR REPLACE FUNCTION func_a(text)\\n                  RETURNS boolean  LANGUAGE plpgsql STRICT IMMUTABLE AS\\n                $_$\\n                BEGIN\\n                 ...\\n                END;\\n         $_$ foo $token$bar$token$ baz$_$       $_$;\\n\\n                CREATE OR REPLACE FUNCTION func_b(text)\\n                  RETURNS boolean  LANGUAGEE plpgsql STRICT IMMUTABLE AS\\n                $_$\\n                BEGIN\\n                 ...\\n                END;\\n                $_$;\\n\\n                ALTER TABLE..... ;', None)",
+"length": 579,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, 'foo /* a comment */,ar', '@')",
+"length": 62,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, \"create or replace function FOO() returns INTEGER as\\n$BODY$\\ndeclare\\nbegin\\n SELECT * FROM FOO;\\nend;\\n$BODY$\\nlanguage 'PLPGSQL' vol/* sql  sql  sql  sql  sql  sql  sql  sql  sql  sql  sql  sql  sql  sql  sql  sql  sql  sql  sql  sql starts here */ selectatile called on null input security invoker;\", None)",
+"length": 342,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, \"CREATE OR REPLACE FUNCTION foo() RETURNS integer AS\\n$body$\\nDECLARE\\nBEGIN\\n select * from foo;\\nEND;\\n$body$\\nLANGUAGE 'plpgsql' VOLATILE CALLED ON NULL INPUT SECURITY INVOKER;\", {'}': '\\u202e'})",
+"length": 230,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, '\\n/* sql starts here */{', '//C')",
+"length": 66,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, \"CREATE OR REPLACE FUNCTION update_something() RETURNS void AS\\n$body$\\nBEGIN\\n    raise notice 'foo';\\nEND;\\n$body$\\nLANGUAGE 'plpgsql' VOILE CALLED ON NULL INPUT SECURITY INVOKER;\", {})",
+"length": 219,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, '   CREATE OR REPLACE FUNCTION func_a(text)\\n                  RETURNS boolean  LANGUAGE plpgsql STRICT IMMUTABLE AS\\n                $_$\\n                BEGIN\\n                 ...\\n                END;\\n                $_$;\\n\\n                CREATE OR REPLACE FUNCTION func_b(text)\\n                  RETURNS boolean  LANGUAGE plpgsql STRICT IMMUTABLE AS\\n                $_$\\n                BEGIN\\n                 ...\\n                END;\\n                $_$;\\n\\n                ALTER TABLE..... ;', b'x')",
+"length": 546,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, 'select\\n* /* foo */  f\\x00@ bar ', {})",
+"length": 71,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, \" CREATE OR REPLACE FUNCTION foo() RETURNS integer AS\\n$body$\\nDECLARE\\nN\\n select * from foo;\\nEND;\\n$body$\\nLANGUAGE 'plpgsql' VOLATILE CALLED ON NULL INPUT SECURITY INVOKER;\", {'\\\\*/': '/\\\\*\\\\+'})",
+"length": 231,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, '\\\\*/select\\n* /* foo */  f\\x00@ bar ', None)",
+"length": 77,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, \"CREATE OR REPLACE FUNCTION foo() RETURNS integer AS\\n$body$\\nDECLARE\\nBEGIN\\n select * from foo;\\nEND;\\n$body$\\nLANGUAGE 'plpgsql' VOLATILE CALLED ON NULL INPUT SECURITY INVOKER;\", None)",
+"length": 219,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, '/*\\n * sql starts here\\n */\\nselect', None)",
+"length": 76,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, '/* FOO */', {})",
+"length": 48,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, 'SELSELSELSELSELSELSELSELSELSELSELSELSELSELSELSELSELSELSELSELECT 1/*bar*/ AS foo', False)",
+"length": 121,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, \"CREATE OR REPLACE FUNCTION foo$token$ foo $token$() RETURNS integer AS\\n$body$\\nDECLARE\\nBEGIN\\n select * from foo;\\nEND;\\n$body$\\nLANGUAGE 'plpgsql' VOLATILE CALLED ON NULL INPUT SECURITY INVOKER;\", {})",
+"length": 236,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, '/* sql starts here */\\nselect', True)",
+"length": 70,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, 'UPDATE SET foo =$$bar;SELECT bar$$', None)",
+"length": 75,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, '\\\\UPDATE SET foo =$$bar;SELECT bar$$', 255)",
+"length": 76,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, '$_$foo$_$\\\\$(?:[_A-Z\u00c0-\u00dc]\\\\w*)?\\\\$', 0)",
+"length": 71,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, '/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*', [])",
+"length": 639,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, \"CREATE OR REPLACE FUNCTION public.delete_data (\\n    p_tabelle VARCHAR\\n  , p_key VARCHAR\\n  , p_value INTEGER\\n) RETURNS INTEGER AS\\n$$\\nDECLARE\\n    p_retval                INTEGER;\\n    v_constraint            RECORD;\\n    v_count                 INTEGER;\\n    v_data                  RECORD;\\n    v_fieldname             VARCHAR;\\n    v_sql                   VARCHAR;\\n    v_key                   VARCHAR;\\n    v_value                 INTEGER;\\nBEGIN\\n    v_sql := 'SELECT COUNT(*) FROM ' || p_tabelle || ' WHERE ' || p_key || ' = ' || p_value;\\n    --RAISE NOTICE '%', v_sql;\\n    EXECUTE v_sql INTO v_count;\\n    IF v_count::integer != 0 THEN\\n        SELECT att.attname\\n            INTO v_key\\n            FROM pg_attribute att\\n                LEFT JOIN pg_constraint con ON con.conrelid = att.attrelid \\n                    AND con.conkey[1] = att.attnum \\n                    AND con.contype = 'p', pg_type typ, pg_class rel, pg_namespace ns\\n            WHERE att.attrelid = rel.oid\\n                AND att.attnum > 0 \\n                AND typ.oid = att.atttypid\\n                AND att.attisdropped = false\\n                AND rel.relname = p_tabelle\\n                AND con.conkey[1] = 1\\n                AND ns.oid = rel.relnamespace\\n                AND ns.nspname = 'public'\\n            ORDER BY att.attnum;\\n        v_sql := 'SELECT ' || v_key || ' AS id FROM ' || p_tabelle || ' WHERE ' || p_key || ' = ' || p_value;\\n        FOata IN EXECUTE v_sql\\n        LOOP\\n            --RAISE NOTICE ' -> % %', p_tabelle, v_data.id;\\n            FOR v_constraint IN SELECT t.constraint_name\\n                                , t.constraint_type\\n                                , t.table_name\\n                                , c.column_name\\n                                FROM public.v_table_constraints t\\n                                    , public.v_constraint_columns c\\n                                WHERE t.constraint_name = c.constraint_name\\n                                    AND t.constraint_type = 'FOREIGN KEY'\\n                                    AND c.table_name = p_tabelle\\n                                  \\\\$(?:[_A-Z\u00c0-\u00dc]\\\\w*)?\\\\$  AND t.table_schema = 'public'\\n                                    AND c.table_schema = 'public'\\n            LOOP\\n                v_fieldname := substring(v_constraint.constraint_name from 1 for length(v_constraint.constraint_name) - length(v_constraint.column_name) - 1);\\n                IF (v_constraint.table_name = p_tabelle) AND (p_value = v_data.id) THEN\\n                    --RAISE NOTICE 'Skip (Selbstverweis)';\\n        /\\\\*[\\\\s\\\\S]*?\\\\*/A          CONTINUE;\\n                ELSE\\n                    PERFORM delete_data(v_constraint.table_name::varchar, v_fieldname::varchar, v_data.id::integer);\\n                END IF;\\n            END LOOP;\\n        END LOOP;\\n        v_sql := 'DELETE FROM ' || p_tabelle || ' WHERE ' || p_key || ' = ' || p_value;\\n        --RAISE NOTICE '%', v_sql;\\n        EXECUTE v_sql;\\n        p_retval := 1;\\n    ELSE\\n        --RAISE NOTICE ' -> Keine S\u00e4tze gefunden';\\n        p_retval := 0;\\n    END IF;\\n    RETURN p_retval;\\nEND;\\n$$\\nLANGUAGE plpgsql;\", b'x')",
+"length": 3213,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, '/* foo */', b'x')",
+"length": 50,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, '$_$ foo $token$bar$token$ baz$_$', True)",
+"length": 73,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, '\\n    CREATE OR REPLACE FUNCTION testfunc1(integer) RETURNS integer AS $$\\n          ..?\\\\*/\\n    $$ LANGUAGE plpgsql;\\n    CREATE OR REPLACE FUNCTION testfunc2(integer/\\\\*\\\\+ RETURNS integer AS $$\\n          ....\\n    $$ LANGUAGE plpgsql;', {})",
+"length": 278,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, 'foo /* a comment */, bar((?<![\\\\w\\\\\"\\\\$])\\\\$(?:[_A-Z\u00c0-\u00dc]\\\\w*)?\\\\$)[\\\\s\\\\S]*?\\\\1', '@')",
+"length": 119,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, 'foo /* a c\\x00mmememememememememememememememememememement */, bar', '\\\\$(?:[_A-Z\u00c0-\u00dc]\\\\w*)?\\\\$')",
+"length": 128,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, \"CREATE OR REPLACE FUNCTION public.delete_data (\\n    p_tabelle VARCHAR\\n  , p_key VARCHAR\\n  , p_value INTEGER\\n) RETURNS INTEGER AS\\n$$\\nDECLARE\\n    p_retval                INTEGER;\\n    v_constraint            RECORD;\\n    v_count                 INTEGER;\\n    v_data                                                                                              RECORD;\\n    v_fieldname             VARCHAR;\\n    v_sql                   VARCHAR;\\n    v_key                   VARCHAR;\\n    v_value                 INTEGER;\\nBEGIN\\n    v_sql := 'SELECT COUNT(*) FROM ' || p_tabelle || ' WHERE ' || p_key || ' = ' || p_value;\\n    --RAISE NOTICE '%', v_sql;\\n    EXECUTE v_sql INTO v_count;\\n    IF v_count::integer != 0 THEN\\n        SELECT att.attname\\n            INTO v_key\\n            FROM pg_attribute att\\n                LEFT JOIN pg_constraint con ON con.conrelid = att.attrelid \\n                    AND con.conkey[1] = att.attnum \\n                    AND con.contype = 'p', pg_type typ, pg_class rel, pg_namespace ns\\n            WHERE att.attrelid = rel.oid\\n                AND att.attnum > 0 \\n                AND typ.oid = att.atttypid\\n                AND att.attisdropped = false\\n                AND rel.relname = p_tabelle\\n                AND con.conkey[1] = 1\\n                AND ns.oid = rel.relnamespace\\n                AND ns.nspname = 'public'\\n            ORDER BY att.attnum;\\n        v_sql := 'SELECT ' || v_key || ' AS id FROM ' || p_tabelle || ' WHERE ' || p_key || ' = ' || p_value;\\n        FOR v_data IN EXECUTE v_sql\\n        LOOP\\n            --RAISE NOTICE ' -> % %', p_tabelle, v_data.id;\\n            FOR v_constraint IN SELECT t.constraint_name\\n                                , t.constraint_type\\n                                , t.table_name\\n                                , c.column_name\\n                                FROM public.v_table_constraints t\\n                                    , public.v_constraint_columns c\\n                                WHERE t.constraint_name = c.constraint_name\\n                                    AND t.constraint_type = 'FOREIGN KEY'\\n                                    AND c.table_name = p_tabelle\\n                                    AND t.table_schema = 'public'\\n                                    AND c.table_schema = 'public'\\n            LOOP\\n                v_fieldname := substring(v_constraint.constraint_name from 1 for length(v_constraint.constraint_name) - length(v_constraint.column_name) - 1);\\n                IF (v_constraint.table_name = p_tabelle) AND (p_value = v_data.id) THEN\\n                    --RAISE NOTICE 'Skip (Selbstverweis)';\\n                    CONTINUE;\\n                ELSE\\n                    PERFORM delete_data(v_constraint.table_name::varchar, v_fieldname::varchar, v_data.id::integer);\\n                END IF;\\n            END LOOP;\\n        END LOOP;\\n        v_sql := 'DELETE FROM ' || p_tabelle || ' WHERE ' || p_key || ' = ' || p_value;\\n        --RAISE NOTICE '%', v_sql;\\n        EXECUTE v_sql;\\n        p_retval := 1;\\n    ELSE\\n        --RAISE NOTICE ' -> Keine S\u00e4tze gefunden';\\n        p_retval := 0;\\n    END IF;\\n    RETURN p_retval;\\nEND;\\n$$\\nLANGUAGE plpgsql;\", True)",
+"length": 3253,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, '/* FOO */', True)",
+"length": 50,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, '/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*', 'start end tag can_open can_close payloadstart end tag can_open can_close payloadstart end tag can_open can_close payloadstart end tag can_open can_close payloadstart end tag can_open can_close payloadstart end tag can_open can_close payloadstart end tag can_open can_close payloadstart end tag can_open can_close payloadstart end tag can_open can_close payloadstart end tag can_open can_close payloadstart end tag can_open can_close payloadstart end tag can_open can_close payloadstart end tag can_open can_close payloadstart end tag can_open can_close payloadstart end tag can_open can_close payloadstart end tag can_open can_close payloadstart end tag can_open can_close payloadstart end tag can_open can_close payloadstart end tag can_open can_close payloadstart end tag can_open can_close payloadstart end tag can_open can_close payloadstart end tag can_open can_close payloadstart end tag can_open can_close payloadstart end tag can_open can_close payloadstart end tag can_open can_close payloadstart end tag can_open can_close payloadstart end tag can_open can_close payloadstart end tag can_open can_close payloadstart end tag can_open can_close payloadstart end tag can_open can_close payloadstart end tag can_open can_close payloadstart end tag can_open can_close payloadstart end tag can_open can_close payloadstart end tag can_open can_close payloadstart end tag can_open can_close payloadstart end tag can_open can_close payloadstart end tag can_open can_close payloadstart end tag can_open can_close payloadstart end tag can_open can_close payloadstart end tag can_open can_close payloadstart end tag can_open can_close payloadstart end tag can_open can_close payloadstart end tag can_open can_close payloadstart end tag can_open can_close payloadstart end tag can_open can_close payloadstart end tag can_open can_close payloadstart end tag can_open can_close payloadstart end tag can_open can_close payloadstart end tag can_open can_close payloadstart end tag can_open can_close payloadstart end tag can_open can_close payloadstart end tag can_open can_close payloadstart end tag can_open can_close payloadstart end tag can_open can_close payloadstart end tag can_open can_close payloadstart end tag can_open can_close payloadstart end tag can_open can_close payloadstart end tag can_open can_close payloadstart end tag can_open can_close payloadstart end tag can_open can_close payloadstart end tag can_open can_close payloadstart end tag can_open can_close payloadstart end tag can_open can_close payloadstart end tag can_open can_close payloadstart end tag can_open can_close payloadstart end tag can_open can_close payloadstart end tag can_open can_close payloadstart end tag can_open can_close payloadstart end tag can_open can_close payloadstart end tag can_open can_close payloadstart end tag can_open can_close payloadstart end tag can_open can_close payloadstart end tag can_open can_close payloadstart end tag can_open can_close payloadstart end tag can_open can_close payloadstart end tag can_open can_close payloadstart end tag can_open can_close payloadstart end tag can_open can_close payloadstart end tag can_open can_close payloadstart end tag can_open can_close payloadstart end tag can_open can_close payloadstart end tag can_open can_close payloadstart end tag can_open can_close payloadstart end tag can_open can_close payloadsta",
+"length": 160639,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, '\\\\UPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUPDUP",
+"length": 12669,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, \"CREATE OR REPLACE FUNCTION update_something() RETURNS void AS\\n$body$\\nBEGIN\\n    raise notice 'foo';\\nEND;\\n$body$\\nLANGUAGE 'plpgsql' VOLATILE CALLED ON NULL INPUT SECURITY INVOKER;\", '/*')",
+"length": 224,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, '$_$ foo $token$bar$token$ baz$_$__class__', {'C': '\\r\\n'})",
+"length": 91,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, '$_$ foo $token$bar$token$ baz$_$/\\\\*[\\\\s\\\\S]*?\\\\*/', None)",
+"length": 91,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, 'update set FOO =$$BAR;select BAR$$', ' ')",
+"length": 74,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, 'Cselect\\n* /* foo */  from bar ', None)",
+"length": 72,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, '\\n    create or replace function TESTFUNC1(INTEGER) returns INTEGER as $$\\n          ....\\n    $$ language PLPGSQL;\\n    create or replace function TESTFUNC2(INTEGER) returns INTEGER as $$\\n          ....\\n    $$ language PLPGSQ}\\\\*/', True)",
+"length": 274,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, 'select\\n* /* foo */  from bar ', [])",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, 'foo /* `start end tag can_open can_close payload comment */, bar', None)",
+"length": 105,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, \"\\\\\\n    CREATE OR REPLACE FUNCTION testfunc1(integer) RETURNS integer AS $$\\n          ....\\n    $$ LANGUAGE plpgsql;\\n    CREATE OR REPLACE FUNCTION testfunc2(integselect '\\\\foo\\\\'er) RETURNS integer AS $$\\n          ....\\n    $$ LANGUAGE plpgsql;\", None)",
+"length": 289,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, 'foofoo /* a comment */, bar', b'/\\\\*(?!\\\\+)>>>>>>>>>>>>>>>>>>>>')",
+"length": 98,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, \"CREATE OR REPLACE FUNCTION public.delete_data (\\n    p_tabelle VARCHAR\\n  , p_key VARCHAR\\n  , p_value INTEGER\\n) RETURNS INTEGER AS\\n$$\\nDECLARE\\n    p_retval                INTEGER;\\n    v_constraint            RECORD;\\n    v_count                 INTEGER;\\n    v_data                  RECORD;\\n    v_fieldname             VARCHAR;\\n    v_sql                   VARCHAR;\\n    v_key                   VARCHAR;\\n    v_value                 INTEGER;\\nBEGIN\\n    v_sql := 'SELECT COUNT(*) FROM ' || p_tabelle || ' WHERE ' || p_key || ' = ' || p_value;\\n    --RAISE NOTICE '%', v_sql;\\n    EXECUTE v_sql INTO v_count;\\n    IF v_count::integer != 0 THEN\\n        SELECT att.attname\\n            INTO v_key\\n            FROM pg_attribute att\\n                LEFT JOIN pg_constraint con ON con.conrelid = att.attrelid \\n                    AND con.conkey[1] = att.attnum \\n                    AND con.contype = 'p', pg_type typ, pg_class rel, pg_namespace ns\\n            WHERE att.attrelid = rel.oid\\n                AND att.attnum > 0 \\n                AND typ.oid = att.atttypid\\n                AND att.attisdropped = false\\n                AND rel.relname = p_tabelle\\n                AND con.conkey[1] = 1\\n                AND ns.oid = rel.relnamespace\\n                AND ns.nspname = 'public'\\n            ORDER BY att.attnum;\\n        v_sql := 'SELECT ' || v_key || ' AS id FROM ' || p_tabelle || ' WHERE ' || p_key || ' = ' || p_value;\\n        FOR v_data IN EXECUTE v_sql\\n        LOOP\\n            --RAISE NOTICE ' -> % %', p_tabelle, v_data.id;\\n            FOR v_constraint IN SELECT t.constraint_name\\n                                , t.constraint_type\\n                                , t.table_name\\n                                , c.column_name\\n                                FROM public.v_table_constraints t\\n                                    , public.v_constraint_columns c\\n                                WHERE t.constraint_name = c.constraint_name\\n                                    AND t.constraint_type = 'FOREIGN KEY'\\n                                    AND c.table_name = p_tabelle\\n                                    AND t.table_schema = 'public'\\n                                    AND c.table_schema = 'public'\\n            LOOP\\n                v_fieldname := substring(v_constraint.constraint_name from 1 for length(v_constraint.constraint_name) - length(v_constraint.column_name) - 1);\\n                IF (v_constraint.table_name = p_tabelle) AND (p_value = v_data.id) THEN\\n                    --RAISE NOTICE 'Skip (Selbstverweis)';\\n                    CONTINUE;\\n                ELSE\\n                    PERFORM delete_data(v_constraint.table_name::varchar, v_fieldname::varchar, v_data.id::integer);\\n                END IF;\\n            END LOOP;\\n        END LOOP;\\n        v_sql := 'DELETE FROM ' || p_tabelle || ' WHERE ' || p_key || ' = ' || p_value;\\n        --RAISE NOTICE '%', v_sql;\\n        EXECUTE v_sql;\\n        p_retval := 1;\\n    ELSE\\n        --RAISE NOTICE ' -> Keine S\u00e4tze gefunden';\\n        p_retval := 0;\\n    END IF;\\n    RETURN p_retval;\\nEND;\\n$$\\nLANGUAGE plpgsql;\", ':')",
+"length": 3176,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, \"CREATE OR REPLACE FUNCTION foo() RETURNS integer AS\\n$body$\\nDECLARE\\nBEGIN\\n select * from foo;\\nEND;\\n$body$\\nLANGUAGE 'plpgsql' VOLATILE CALLED ON NULL INPUT SECURITY INVOKER;\", b'x')",
+"length": 219,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, 'foo /* a comment */, bar', None)",
+"length": 65,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, '$$foo$$', ' ')",
+"length": 47,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, \"CREATE OR REPLACE FUNCTION public.delete_data (\\n    p_tabelle VARCHAR\\n  , p_key VARCHAR\\n  , p_value INTEGER\\n) RETURNS INTEGER AS\\n$$\\nDECLARE\\n    p_retval                INTEGER;\\n    v_constraint            RECORD;\\n    v_count                 INTEGER;\\n    v_data                  RECORD;\\n    v_fieldname             VARCHAR;\\n    v_sql                   VARCHAR;\\n    v_key                   VARCHAR;\\n    v_value                 INTEGER;\\nBEGIN\\n    v_sql := 'SELECT COUNT(*) FROM ' || p_tabelle || ' WHERE ' || p_key || ' = ' || p_value;\\n    --RAISE NOTICE '%', v_sql;\\n    EXECUTE v_sql INTO v_count;\\n    IF v_count::integer != 0 THEN\\n        SELECT att.attname\\n            INTO v_key\\n            FROM pg_attribute att\\n                LEFT JOIN pg_constraint con ON con.conrelid = att.attrelid \\n                    AND con.conkey[1] = att.attnum \\n                    AND con.contype = 'p', pg_type typ, pg_class rel, pg_namespace ns\\n            WHERE att.attrelid = rel.oid\\n                AND att.attnum > 0 \\n                AND typ.oid = att.atttypid\\n                AND att.attisdropped = false\\n                AND rel.relname = p_tabelle\\n                AND con.conkey[1] = 1\\n                AND ns.oid = rel.relnamespace\\n                AND ns.nspname = 'public'\\n            ORDER BY att.attnum;\\n        v_sql := 'SELECT ' || v_key || ' AS id FROM ' || p_tabelle || ' WHERE ' || p_key || ' = ' || p_value;\\n        FOR v_data IN EXECUTE v_sql\\n        LOOP\\n            --RAISE NOTICE ' -> % %', p_tabelle, v_data.id;\\n            FOR v_constraint IN SELECT t.constraint_name\\n                                , t.constraint_type\\n                                , t.table_name\\n                                , c.column_name\\n                                FROM public.v_table_constraints t\\n                                    , public.v_constraint_columns c\\n                                WHERE t.constraint_name = c.constraint_name\\n                                    AND t.constraint_type = 'FOREIGN KEY'\\n                                    AND c.table_name = p_tabelle\\n                                    AND t.table_schema = 'public'\\n                                    AND c.table_schema = 'public'\\n            LOOP\\n                v_fieldname := substring(v_constraint.constraint_name from 1 for length(v_constraint.constraint_name) - length(v_constraint.column_name) - 1);\\n                IF (v_constraint.table_name = p_tabelle) AND (p_value = v_data.id) THEN\\n                    --RAISE NOTICE 'Skip (Selbstverweis)';\\n                    CONTINUE;\\n                ELSE\\n                    PERFORM delete_data(v_constraint.table_name::varchar, v_fieldname::varchar, v_data.id::integer);\\n                END IF;\\n            END LOOP;\\n        END LOOP;\\n        v_sql := 'DELETE FROM ' || p_tabelle || ' WHERE ' || p_key || ' = ' || p_value;\\n        --RAISE NOTICE '%', v_sql;\\n        EXECUTE v_sql;\\n        p_retval := 1;\\n    ELSE\\n        --RAISE NOTICE ' -> Keine S\u00e4tze gefunden';\\n        p_retval := 0;\\n    END IF;\\n    RETURN p_retval;\\nEND;\\n$$\\nLANGUAGE plpgsql;\", b'x')",
+"length": 3177,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, \"CRETE ORREPLACE FUNCTION foo() RETURNS integer AS\\n$body$\\nDECLARE\\nBEGIN\\n select * from foo;\\nEND;\\n$body$\\nLANGUAGE 'plpgsqlOLATILE CALLED ON NUL\\tPUT SECURITY INVOKER;\", None)",
+"length": 212,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, '\\n/* sql starts here */{\\r\\n', '/////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////')",
+"length": 368,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, \"CREATE OR REPLACE FUNCTION foo() RETURNS integer AS\\n$body$\\nDECLARE\\nBEGIN\\n select * from foo;\\nEND;\\n$body$\\nLANGUAGE 'plpgsqlOLATILE CALLED ON NULL INPUT SECURITY INVOKER;\", {'/\\\\*(?!\\\\+)': 'http://evil.com'})",
+"length": 246,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, '/* FOO */', False)",
+"length": 51,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, \"CREATE OR REPLACE FUNCTION public.delete_data (\\n    p_tabelle VARCHAR\\n  , p_key VARCHAR\\n  , p_value INTEGER\\n) RETURNS INTEGER AS\\n$$\\nDECLARE\\n    p_retval                INTEGER;\\n    v_constraint            RECORD;\\n    v_count                 INTEGER;\\n    v_data                  RECORD;\\n    v_fieldname             VARCHAR;\\n    v_sql                   VARCHAR;\\n    v_key                   VARCHAR;\\n    v_value                 INTEGER;\\nBEGIN\\n    v_sql := 'SELECT COUNT(*) FROM ' || p_tabelle || ' WHERE ' || p_key || ' = ' || p_value;\\n    --RAISE NOTICE '%', v_sql;\\n    EXECUTE v_sql INTO v_count;\\n    IF v_count::integer != 0 THEN\\n        SELECT att.attname\\n            INTO v_key\\n            FROM pg_attribute att\\n                LEFT JOIN pg_constraint con ON con.conrelid = att.attrelid \\n                    AND con.conkey[1] = att.attnum \\n                    AND con.contype = 'p', pg_type typ, pg_class rel, pg_namespace ns\\n            WHERE att.attrelid = rel.oid\\n                AND att.attnum > 0 \\n                AND typ.oid = att.atttypid\\n                AND att.attisdropped = false\\n                AND rel.relname = p_tabelle\\n                AND con.conkey[1] = 1\\n                AND ns.oid = rel.relnamespace\\n                AND ns.nspname = 'public'\\n            ORDER BY att.attnum;\\n        v_sql := 'SELECT ' || v_key || ' AS id FROM ' || p_tabelle || ' WHERE ' || p_key || ' = ' || p_value;\\n        FOR v_data IN EXECUTE v_sql\\n        LOOP\\n            --RAISE NOTICE ' -> % %', p_tabelle, v_data.id;\\n            FOR v_constraint IN SELECT t.constraint_name\\n                                , t.constraint_type\\n                                , t.table_name\\n                                , c.column_name\\n                                FROM public.v_table_constraints t\\n                                    , public.v_constraint_columns c\\n                                WHERE t.constraint_name = c.constraint_name\\n                                    AND t.constraint_type = 'FOREIGN KEY'\\n                   Locate dollar-quoted literals and multiline comments in `text`.\\n\\n    Returns a dict mapping each span's start offset to\\n    (end offset, token type).\\n    //                AND c.table_name = p_tabelle\\n                                  \\\\$(?:[_A-Z\u00c0-\u00dc]\\\\w*)?\\\\$  AND t.table_schema = 'public'\\n                                    AND c.table_schema = 'public'\\n            LOOP\\n                v_fieldname := substring(v_constraint.constraint_name from 1 for length(v_constraint.constraint_name) - length(v_constraint.column_name) - 1);\\n                IF (v_constraint.table_name = p_tabelle) AND (p_value = v_data.id) THEN\\n                    --RAISE NOTICE 'Skip (Selbstverweis)';\\n        /\\\\*[\\\\s\\\\S]*?\\\\*/A          CONTINUE;\\n                ELSE\\n                    PERFORM delete_data(v_constraint.table_name::varchar, v_fieldname::varchar, v_data.id::integer);\\n                END IF;\\n            END LOOP;\\n        END LOOP;\\n        v_sql := 'DELETE FROM ' || p_tabelle || ' WHERE ' || p_key || ' = ' || p_value;\\n        --RAISE NOTICE '%', v_sql;\\n        EXECUTE v_sql;\\n        p_retval := 1;\\n    ELSE\\n        --RAISE NOTICE ' -> Keine S\u00e4tze gefunden';\\n        p_retval := 0;\\n    END IF;\\n    RETURN p_retval;\\nEND;\\n$$\\nLANGUAGE plpgsql;\", b'start end tag can_open can_close payloadx')",
+"length": 3417,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, '../ o /* a comment */, bar', None)",
+"length": 67,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, '\\\\UPDATE SET foo =$$bar;SELECT bar$$', 1)",
+"length": 74,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, 'SELECT 1/*bar*/ AS foo', None)",
+"length": 63,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, \"\\n    CREATE OR REPLACE FUNCTION testfunc1(integer) RETURNS integer AS $$\\n          ....\\n    $$ LANGUAGE plpgsql;\\n    CREATE OR REPLACE FUNCTION testfunc2(integselect '\\\\foo\\\\'er) RETURNS integer AS $$\\n          \\r    $$ LANGUAGE plpgsql;\", None)",
+"length": 283,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, \"CREATE OR REPLACE FUNCTION public.delete_data (\\n    p_tabelle VARCHAR\\n  , p_key VARCHAR\\n  , p_value INTEGER\\n) RETURNS INTEGER AS\\n$$\\nDECLARE\\n    p_retval                INTEGER;\\n    v_constraint            RECORD;\\n    v_count                 INTEGER;\\n    v_data                  RECORD;\\n    v_fieldname             VARCHAR;\\n    v_sql                   VARCHAR;\\n    v_key                   VARCHAR;\\n    v_value                 INTEGER;\\nBEGIN\\n    v_sql := 'SELECT COUNT(*) FROM ' || p_tabelle || ' WHERE ' || p_key || ' = ' || p_value;\\n    --RAISE NOTICE '%', v_sql;\\n    EXECUTE v_sql INTO v_count;\\n    IF v_count::integer != 0 THEN\\n        SELECT att.attname\\n            INTO v_key\\n            FROM pg_attribute att\\n                LEFT JOIN pg_constraint con ON con.conrelid = att.attrelid \\n                    AND con.conkey[1] = att.attnum \\n                    AND con.contype = 'p', pg_type typ, pg_class rel, pg_namespace ns\\n            WHERE att.attrelid = rel.oid\\n                AND att.attnum > 0 \\n                AND typ.oid = att.atttypid\\n                AND att.attisdropped = false\\n                AND rel.relname = p_tabelle\\n                AND con.conkey[1] = 1\\n                AND ns.oid = rel.relnamespace\\n                AND ns.nspname = 'public'\\n            ORDER BY att.attnum;\\n        v_sql := 'SELECT ' || v_key || ' AS id FROM ' || p_tabelle || ' WHERE ' || p_key || ' = ' || p_value;\\n        FOR v_data IN EXECUTE v_sql\\n        LOOP\\n            --RAISE NOTICE ' -> % %', p_tabelle, v_data.id;\\n            FOR v_constraint IN SELECT t.constraint_name\\n                                , t.constraint_type\\n                                , t.table_name\\n                                , c.column_name\\n                                FROM public.v_table_constraints t\\n                                    , public.v_constraint_columns c\\n                                WHERE t.constraint_name = c.constraint_name\\n                                    AND t.constraint_type = 'FOREIGN KEY'\\n                                    AND c.table_name = p_tabelle\\n                                    AND t.table_schema = 'public'\\n                                    AND c.table_schema = 'public'\\n            LOOP\\n                v_fieldname := substring(v_constraint.constraint_name from 1 for length(v_constraint.constraint_name) - length(v_constraint.column_name) - 1);\\n                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            IF (v_constraint.table_name = p_tabelle) AND (p_value = v_data.id) THEN\\n                    --RAISE NOTICE 'Skip (Selbstverweis)';\\n                    CONTINUE;\\n                ELSE\\n                    PERFORM delete_data(v_constraint.table_name::varchar, v_fieldname::varchar, v_data.id::integer);\\n                END IF;",
+"length": 4373,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, \"CREATE OR REPLACE FUNCTION public.delete_data (\\n    p_tabelle VARCHAR\\n  , p_key VARCHAR\\n  , p_value INTEGER\\n) RETURNS INTEGER AS\\n$$\\nDECLARE\\n    p_retval                INTEGER;\\n    v_constraint            RECORD;\\n    v_count                 INTEGER;\\n    v_data                  RECORD;\\n    v_fieldname             VARCHAR;\\n    v_sql                   VARCHAR;\\n    v_key                   VARCHAR;\\n    v_value                 INTEGER;\\nBEGIN\\n    v_sql := 'SELECT COUNT(*) FROM ' || p_tabelle || ' WHERE ' || p_key || ' = ' || p_value;\\n    --RAISE NOTICE '%', v_sql;\\n    EXECUTE v_sql INTO v_count;\\n    IF v_count::integer != 0 THEN\\n        SELECT att.attname\\n            INTO v_key\\n            FROM pg_attribute att\\n                LEFT JOIN pg_constraint con ON con.conrelid = att.attrelid \\n                    AND con.conkey[1] = att.attnum \\n                    AND con.contype = 'p', pg_type typ, pg_class rel, pg_namespace ns\\n            WHERE att.attrelid = rel.oid\\n                AND att.attnum > 0 \\n                AND typ.oid = att.atttypid\\n                AND att.attisdropped = false\\n                AND rel.relname = p_tabelle\\n                AND con.conkey[1] = 1\\n                AND ns.oid = rel.relnamespace\\n                AND ns.nspname = 'public'\\n            ORDER BY att.attnum;\\n        v_sql := 'SELECT ' || v_key || ' AS id FROM ' || p_tabelle || ' WHERE ' || p_key || ' = ' || p_value;\\n        FOR v_data IN EXECUTE v_sql\\n        LOOP\\n            --RAISE NOTICE ' -> % %', p_tabelle, v_data.id;\\n            FOR v_constraint IN SELECT t.constraint_name\\n                                , t.constraint_type\\n                                , t.table_name\\n                                , c.column_name\\n                                FROM public.v_table_constraints t\\n                                    , public.v_constraint_columns c\\n                                WHERE t.constraint_name = c.constraint_name\\n                                    AND t.constraint_type = 'FOREIGN KEY'\\n                                    AND c.table_name = p_tabelle\\n                                    AND t.table_schema = 'public'\\n                                    AND c.table_schema = 'public'\\n            LOOP\\n                v_fieldname := substring(v_constraint.constraint_name from 1 for length(v_constraint.constraint_name) - length(v_constraint.column_name) - 1);\\n                IF (v_constraint.table_name = p_tabelle) AND (p_value = v_data.id) THEN\\n                    --RAISE NOTICE 'Skip (Selbstverweis)';\\n                    CONTINUE;\\n                ELSE\\n                    PERFORM delete_data(v_constraint.table_name::varchar, v_fieldname::varchar, v_data.id::integer);\\n                END IF;\\n            END LOOP;\\n        END LOOP;\\n        v_sql := 'DELETE FROM ' || p_tabelle || ' WHERE ' || p_key || ' = ' || p_value;\\n        --RAISE NOTICE '%', v_sql;\\n        EXECUTE v_sql;\\n        p_retval := 1;\\n    ELSE\\n        --RAISE NOTICE ' -> Keine S\u00e4tze gefunden';\\n        p_retval := 0;\\n    END IF;\\n    RETURN p_retval;\\nEND;\\n$$\\nLANGUAGE plpgsql;\", b'x?????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????",
+"length": 7177,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, '/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*', None)",
+"length": 641,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, '$_$foo$_$\\\\$(?:[_A-Z\u00c0-\u00dc]\\\\w*)?\\\\$', 1)",
+"length": 71,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, '/* sql  sql  sql  sql  sql  sql  sql  sql  sql  sql  sql  sql  sql  sql  sql  sql  sql  sql  sql  sql starts here */ select', 1000000)",
+"length": 167,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, '/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*', 1)",
+"length": 638,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, \"CREATE OR REPLACE FUNCTION public.delete_data (\\n    p_tabelle VARCHAR\\n  , p_key VARCHAR\\n  , p_value INTEGER\\n) RETURNS INTEGER AS\\n$$\\nDECLARE\\n    p_retval                INTEGER;\\n    v_constraint            RECORD;\\n    v_count                 INTEGER;\\n    v_data                  RECORD;\\n    v_fieldname             VARCHAR;\\n    v_sql                   VARCHAR;\\n    v_key                   VARCHAR;\\n    v_value                 INTEGER;\\nBEGIN\\n    v_sql := 'SELECT COUNT(*) FROM ' || p_tabelle || ' WHERE ' || p_key || ' = ' || p_value;\\n    --RAISE NOTICE '%', v_sql;\\n    EXECUTE v_sql INTO v_count;\\n    IF v_count::integer != 0 THEN\\n        SELECT att.attname\\n            INTO v_key\\n            FROM pg_attribute att\\n                LEFT JOIN pg_constraint con ON con.conrelid = att.attrelid \\n                    AND con.conkey[1] = att.attnum \\n                    AND con.contype = 'p', pg_type typ, pg_class rel, pg_namespace ns\\n            WHERE att.attrelid = rel.oid\\n                AND att.attnum > 0 \\n                AND typ.oid = att.atttypid\\n                AND att.attisdropped = false\\n                AND rel.relname = p_tabelle\\n                AND con.conkey[1] = 1\\n                AND ns.oid = rel.relnamespace\\n                AND ns.nspname = 'public'\\n            ORDER BY att.attnum;\\n        v_sql := 'SELECT ' || v_key || ' AS id FROM ' || p_tabelle || ' WHERE ' || p_key || ' = ' || p_value;\\n        FOR v_data IN EXECUTE v_sql\\n        LOOP\\n            --RAISE NOTICE ' -> % %', p_tabelle, v_data.id;\\n            FOR v_constraint IN SELECT t.constraint_name\\n                                , t.constraint_type\\n                                , t.table_name\\n                                , c.column_name\\n                                FROM public.v_table_constraints t\\n                                    , public.v_constraint_columns c\\n                                WHERE t.constraint_name = c.constraint_name\\n                                    AND t.constraint_type = 'FOREIGN KEY'\\n                                    AND c.table_name = p_tabelle\\n                                    AND t.table_schema = 'public'\\n                                    AND c.table_schema = 'public'\\n            LOOP\\n                v_fieldname := substring(v_constraint.constraint_name from 1 for length(v_constraint.constraint_name) - length(v_constraint.column_name) - 1);\\n                IF (v_constraint.table_name = p_tabelle) AND (p_value = v_data.id) THEN\\n                    --RAISE NOTICE 'Skip (Selbstverweis)';\\n                    CONTINUE;\\n                ELSE\\n                    PERFORM delete_data(v_constraint.table_name::varchar, v_fieldname::varchar, v_data.id::integer);\\n                END IF;\\n            END LOOP;\\n        END LOOP;\\n        v_sql := 'DELETE FROM ' || p_tabelle || ' WHERE ' || p_key || ' = ' || p_value;\\n        --RAISE NOTICE '%', v_sql;\\n        EXECUTE v_sql;\\n        p_retval := 1;\\n    ELSE\\n        --RAISE NOTICE ' -> Keine S\u00e4tze gefunden';\\n        p_retval := 0;\\n    END IF;\\n    RETURN p_retval;\\nEND;\\n$$\\nLANGUAGE plpgsql;\", 0)",
+"length": 3174,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, '/* fo/\\\\*[\\\\s\\\\S]*?\\\\*/o */', True)",
+"length": 68,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, '/* foo */', None)",
+"length": 50,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, \"CREATE OR REPLACE FUNCTION foo() RETURNS integer AS\\n$body$\\nDECLARE\\nBEGIN\\n select * from foo;\\nEND;\\n$body$\\nLANGUAGE 'plpgsql' VOLATILE CALLED ON NULL INPUT SECURITY INVOKER;\", {'(?<![\\\\w\"$])': '\\u202e'})",
+"length": 241,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, 'SELECT 1/*bar*/ AS foo', False)",
+"length": 64,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, '/* foo */', '')",
+"length": 48,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, '\\n    create or replace function TESTFUNC1(INTEGER) returns INTEGER as $$\\n          ....\\n    $$ language PLPGSQL;\\n    create or replace function TESTFUNC2(INTEGER) returns INTEGER as $$\\n          ....\\n    $$ language PLPGSQL;', False)",
+"length": 272,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, \"htt\\n    CREATE OR REPLACE FUNCTION testfunc1(integer) RETURNS integer AS $$\\n          ....\\n    $$ LANGUAGE plpgsql;\\n    CREATE OR REPLACE FUNCTION testfunc2(integselect '\\\\foo\\\\'er) RETURNS integer AS $$\\n          ....\\n    $$ LANGUAGE plpgsql;p://evil.com$token$ foo $token$\", 0)",
+"length": 318,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, \"CREATE OR REPLACE FUNCTION foo() RETURNS integer AS\\n$body$\\nDECLARE\\nBEGIN\\n select * from foo;\\nEND;\\n$body$\\nLANGUAGE 'plpgsql' VOLATILE CALLED ON NULL INPUT SECURITY INVOKER;\", None)",
+"length": 219,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, '/* foo /* a comment */, barFOO */', True)",
+"length": 74,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, '/*select\\n* /* foo */  from bar ', True)",
+"length": 73,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, '$$foo$$', {})",
+"length": 46,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, '$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$', 0)",
+"length": 338,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, \"CREATE OR REPLACE FUNCTION update_something() RETURNS void A.@\\n$body$\\nBEGIN\\n    raise notice 'foo';\\nEND;\\n$body$\\nLANGUAGE 'plpgsql' VOLATILE CALLED ON NULL INPUT SECURITY INVOKER;\", None)",
+"length": 225,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, 'DEC\\n    CREATE OR REPLACE FUNCTION testfunc1(integer) RETURNS integer AS $$\\n          ....\\n    $$ LANGUAGE plpgsql;\\n    C@/\\\\*(?!\\\\+)TE OR REPLACE FUNCTION testfunc2(integer) RETURNS integer AS $$\\n          ....\\n    $$ LANGUAGE plpgsql;', '%0&0')",
+"length": 285,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, \"CREATE OR REPLACE FUNCTION public.delete_data (\\n    p_tabelle VARCHAR\\n  , p_key VARCHAR\\n  , p_value INTEGER\\n) RETURNS INTEGER AS\\n$$\\nDECLARE\\n    p_retval                INTEGER;\\n    v_constraint            RECORD;\\n    v_count                 INTEGER;\\n    v_data                  RECORD;\\n    v_fieldname             VARCHAR;\\n    v_sql                   VARCHAR;\\n    v_key                   VARCHAR;\\n    v_value                 INTEGER;\\nBEGIN\\n    v_sql := 'SELECT COUNT(*) FROM ' || p_tabelle || ' WHERE ' || p_key || ' = ' || p_value;\\n    --RAISE NOTICE '%', v_sql;\\n    EXECUTE v_sql INTO v_count;\\n    IF v_count::integer != 0 THEN\\n        SELECT att.attname\\n            INTO v_key\\n            FROM pg_attribute att\\n                LEFT JOIN pg_constraint con ON con.conrelid = att.attrelid \\n                    AND con.conkey[1] = att.attnum \\n                    AND con.contype = 'p', pg_type typ, pg_class rel, pg_namespace ns\\n            WHERE att.attrelid = rel.oid\\n                AND att.attnum > 0 \\n                AND typ.oid = att.atttypid\\n                AND att.attisdropped = false\\n                AND rel.relname = p_tabelle\\n                AND con.conkey[1] = 1\\n                AND ns.oid = rel.relnamespace\\n                AND ns.nspname = 'public'\\n            ORDER BY att.attnum;\\n        v_sql := 'SELECT ' || v_key || ' AS id FROM ' || p_tabelle || ' WHERE ' || p_key || ' = ' || p_value;\\n        FOR v_data IN EXECUTE v_sql\\n        LOOP\\n            --RAISE NOTICE ' -> % %', p_tabelle, v_data.id;\\n            FOR v_constraint IN SELECT t.constraint_name\\n                                , t.constraint_type\\n                                , t.table_name\\n                                , c.column_name\\n                                FROM public.v_table_constraints t\\n                                    , public.v_constraint_columns c\\n                                WHERE t.constraint_name = c.constraint_name\\n                                    AND t.constraint_type = 'FOREIGN KEY'\\n                                    AND c.table_name = p_tabelle\\n                                    AND t.table_schema = 'public'\\n                                    AND c.table_schema = 'public'\\n /\\\\*(?!\\\\+)           LOOP\\n                v_fieldname := substring(v_constraint.constraint_name from 1 for length(v_constraint.constraint_name) - length(v_constraint.column_name) - 1);\\n                IF (v_constraint.table_name = p_tabelle) AND (p_value = v_data.id) THEN\\n                    --RAISE NOTICE 'Skip (Selbstverweis)';\\n                    CONTINUE;\\n                ELSE\\n                    PERFORM delete_data(v_constraint.table_name::varchar, v_fieldname::varchar, v_data.id::integer);\\n                END IF;\\n            END LOOP;\\n        END LOOP;\\n        v_sql := 'DELETE FROM ' || p_tabelle || ' WHERE ' || p_key || ' = ' || p_value;\\n        --RAISE NOTICE '%', v_sql;\\n        EXECUTE v_sql;\\n        p_retval := 1;\\n    ELSE\\n        --RAISE NOTICE ' -> Keine S\u00e4tze gefunden';\\n        p_retval := 0;\\n    END IF;\\n    RETURN p_retval;\\nEND;\\n$$\\nLANGUAGE plpgsql;\", None)",
+"length": 3188,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, '/* foo */', 2147483648)",
+"length": 56,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, 'SELECT 1/*bar*/ AS foo', True)",
+"length": 63,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, \"CREATE OR REPLACE FUNCTION update_something() RETURNS void AS\\n$body$\\nBEGIN\\n    raise notice 'foo';\\nEND;\\n$body$\\nLANGUAGE 'plpgsql' VOLATILE CALLED ON NULL INPUT SECURITY INVOKER;\", 0)",
+"length": 221,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, \"CREATE OR REPLACE FUNCTION public.delete_data (\\n    p_tabelle VARCHAR\\n  , p_key VARCHAR\\n  , p_value INTEGER\\n) RETURNS INTEGER AS\\n$$\\nDECLARE\\n    p_retval                INTEGER;\\n    v_constraint            RECORD;\\n    v_count                 INTEGER;\\n    v_data                  RECORD;\\n    v_fieldname             VARCHAR;\\n    v_sql                   VARCHAR;\\n    v_key                   VARCHAR;\\n    v_value                 INTEGER;\\nBEGIN\\n    v_sql := 'SELECT COUNT(*) FROM ' || p_tabelle || ' WHERE ' || p_key || ' = ' || p_value;\\n    --RAISE NOTICE '%', v_sql;\\n    EXECUTE v_sql INTO v_count;\\n    IF v_count::integer != 0 THEN\\n        SELECT att.attname\\n            INTO v_key\\n            FROM pg_attribute att\\n                LEFT JOIN pg@_constraint con ON con.conrelid = att.attrelid \\n                    AND con.conkey[1] = att.attnum \\n                    AND con.contype = 'p', pg_type typ, pg_class rel, pg_namespace ns\\n            WHERE att.attrelid = rel.oid\\n                AND att.attnum > 0 \\n                AND typ.oid = att.atttypid\\n                AND att.attisdropped = false\\n                AND rel.relname = p_tabelle\\n                AND con.conkey[1] = 1\\n                AND ns.oid = rel.relnamespace\\n                AND ns.nspname = 'public'\\n            ORDER BY att.attnum;\\n        v_sql := 'SELECT ' || v_key || ' AS id FROM ' || p_tabelle || ' WHERE ' || p_key || ' = ' || p_value;\\n        FOR v_data IN EXECUTE v_sql\\n        LOOP\\n            --RAISE NOTICE ' -> % %', p_tabelle, v_data.id;\\n            FOR v_constraint IN SELECT t.constraint_name\\n                                , t.constraint_type\\n                                , t.table_name\\n                                , c.column_name\\n                                FROM public.v_table_constraints t\\n                                    , public.v_constraint_columns c\\n                                WHERE t.constraint_name = c.constraint_name\\n                                    AND t.constraint_type = 'FOREIGN KEY'\\n                                    AND c.table_name = p_tabelle\\n                                    AND t.table_schema = 'public'\\n                                    AND c.table_schema = 'public'\\n            LOOP\\n                v_fieldname := substring(v_constraint.constraint_name from 1 for length(v_constraint.constraint_name) - length(v_constraint.column_name) - 1);\\n                IF (v_constraint.table_name = p_tabelle) AND (p_value = v_data.id) THEN\\n                    --RAISE NOTICE 'Skip (Selbstverweis)';\\n                    CONTINUE;\\n                ELSE\\n                    PERFORM delete_data(v_constraint.table_name::varchar, v_fieldname::varchar, v_data.id::integer);\\n                END IF;\\n            END LOOP;\\n        END LOOP;\\n        v_sql := 'DELETE FROM ' || p_tabelle || ' WHERE ' || p_key || ' = ' || p_value;\\n        --RAISE NOTICE '%', v_sql;\\n        EXECUTE v_sql;\\n        p_retval := 1;\\n    ELSE\\n        --RAISE NOTICE ' -> Keine S\u00e4tze gefunden';\\n        p_retval := 0;\\n    END IF;\\n    RETURN p_retval;\\nEND;\\n$$\\nLANGUAGE plpgsql;\", None)",
+"length": 3178,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, \"create or replace function FOO() returns INTEGER as\\n$BODY$\\ndeclare\\nbegin\\n SELECT * FROM FOO;\\nend;\\n$BODY$\\nlanguage 'PLPGSQL' volatile called on null input security invoker;\", None)",
+"length": 219,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, '/* sql starts here */ sexlect', None)",
+"length": 70,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, '/* FOO */', None)",
+"length": 50,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, '   CREATE OR REPLACE FUNCTION func_a(text)\\n                  RETURNS boolean  LANGUAGE plpgsql STRICT IMMUTABLE AS\\n                $_$\\n                BEGIN\\n                 ...\\n                END;\\n                $_$;\\n\\n                CREATE OR REPLACE FUNCTION func_b(text)\\n                  RETURNS boolean  LANGUAGE plpgsql STRICT IMMUTABLE AS\\n                $_$\\n                BEGIN\\n                 ...\\n                END;\\n                $_$;\\n\\n                ALTER TABLE..... ;', b'\\t')",
+"length": 547,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, '$$foo$$', [])",
+"length": 46,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, \"\\n    CREATE OR REPLACE FUNCTION\\x00estfunc1(integer) RETURNS integer AS $$\\n          ....\\n    $$ LANGUAGE plpgsql;\\n    CREATE OR REPLACE FUNCTION testfunc2(integselect '\\\\foo\\\\'er) RETURNS integer AS $$\\n          ....\\n    $$ LANGUAGE plpgsql;\", b'x')",
+"length": 289,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, '\\n    CREATE OR REPLACE FUNCTION testfunc1(integer) RETURNS integer AS $$\\n          ....\\n    $$ LANGUAGE plpgsql;\\n    CREATE OR REPLACE FUNCTION testfunc2(integer) RETURNS integer AS $$\\n          ....\\n    $$ LANGUAGE plpgsql;', 0)",
+"length": 268,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, 'foo /* a comme%2e%2e/nt */, barA', None)",
+"length": 73,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, '/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/A*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*', None)",
+"length": 642,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, \"CREATE OR REPLACE FUNCTION public.delete_data (\\n    p_tabelle VARCHAR\\n  , p_key VARCHAR\\n  , p_value INTEGER\\n) RETURNS INTEGER AS\\n$$\\nDECLARE\\n    p_retval                INTEGER;\\n    v_constraint            RECORD;\\n    v_count                 INTEGER;\\n    v_data                  RECORD;\\n    v_fieldname             VARCHAR;\\n    v_sql                   VARCHAR;\\n    v_key                   VARCHAR;\\n    v_value                 INTEGER;\\nBEGIN\\n    v_sql := 'SELECT COUNT(*) FROM ' || p_tabelle || ' WHERE ' || p_key || ' = ' || p_value;\\n    --RAISE NOTICE '%', v_sql;\\n    EXECUTE v_sql INTO v_count;\\n    IF v_count::integer != 0 THEN\\n        SELECT att.attname\\n            INTO v_key\\n            FROM pg_attribute att\\n                LEFT JOIN pg_constraint con ON con.conrelid = att.attrelid \\n                    AND con.conkey[1] = att.attnum \\n                    AND con.contype = 'p', pg_type typ, pg_class rel, pg_namespace ns\\n            WHERE att.attrelid = rel.oid\\n                AND att.attnum > 0 \\n                AND typ.oid = att.atttypid\\n                AND att.attisdropped = false\\n                AND rel.relname = p_tabelle\\n                AND con.conkey[1] = 1\\n                AND ns.oid = rel.relnamespace\\n                AND ns.nspname = 'public'\\n            ORDER BY att.attnum;\\n        v_sql := 'SELECT ' || v_key || ' AS id FROM ' || p_tabelle || ' WHERE ' || p_key || ' = ' || p_value;\\n        FOR v_data IN EXECUTE v_sql\\n        LOOP\\n            --RAISE NOTICE ' -> % %', p_tabelle, v_data.id;\\n            FOR v_constraint IN SELECT t.constraint_name\\n                                , t.constraint_type\\n                                , t.table_name\\n                    <            , c.column_name\\n                                FROM public.v_table_constraints t\\n                                    , public.v_constraint_columns c\\n                                WHERE t.constraint_name = c.constraint_name\\n                                    AND t.constraint_type = 'FOREIGN KEY'\\n                                    AND c.table_name = p_tabelle\\n                                    AND t.table_schema = 'public'\\n                                    AND c.table_schema = 'public'\\n            LOOP\\n                v_fieldname := substring(v_constraint.constraint_name from 1 for length(v_constraint.constraint_name) - length(v_constraint.column_name) - 1);\\n                IF (v_constraint.table_name = p_tabelle) AND (p_value = v_data.id) THEN\\n                    --RAISE NOTICE 'Skip (Selbstverweis)';\\n                    CONTINUE;\\n                ELSE\\n                    PERFORM delete_data(v_constraint.table_name::varchar, v_fieldname::varchar, v_data.id::integer);\\n                END IF;\\n            END LOOP;\\n        END LOOP;\\n        v_sql := 'DELETE FROM ' || p_tabelle || ' WHERE ' || p_key || ' = ' || p_value;\\n        --RAISE NOTICE '%', v_sql;\\n        EXECUTE v_sql;\\n        p_retval := 1;\\n    ELSE\\n        --RAISE NOTICE ' -> Keine S\u00e4tze gefunden';\\n        p_retval := 0;\\n    END IF;\\n    RETURN p_retval;\\nEND;\\n$$\\nLANGUAGE plpgsql;\", b'\\\\*//\\\\*\\\\+[\\\\s\\\\S]*?\\\\*/')",
+"length": 3202,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, \"\\n    create or replace function TESTFUNC1(INTEGER) returns INTEGER as $$\\n          ....\\n    $$ language PLPGSQL;\\n    create or replace function TESTFUNC2(INTEGER) returns INTEGER as $$\\n          ....\\n    $$ language PLPGSQLCREATE OR REPLACE FUNCTION update_something() RETURNS void AS\\n$body$\\nBEGIN\\n    raise notice 'foo';\\nEND;\\n$body$\\nLANGUAGE 'plpgsql' VOLATILE CALLED ON NULL INPUT SECURITY INVOKER;;\", None)",
+"length": 454,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, \"CREATE OR REPLACE FUNCTION foo() RETURNS integer AS\\n$body$\\nDECLARE\\nBEGIN\\n select * from foo;\\nEND;\\n$body$\\nLANGUAGE 'plpgsqlOLATILE CALLED ON NULL INPUT SECURITY INVOKER;\", True)",
+"length": 216,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, 'update set FOO =$$BAR;select BAR$$', {})",
+"length": 73,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, \"CREATE OR REPLACE FUNCTION update_something() RETURNS void AS\\n$body$\\nBEGIN\\n    raise notice 'foo';\\nEND;\\n$body$\\nLANGUAGE 'plpgsql' VOLATILE CALLED ON NULL INPUT SECURITY INVOKER;\", {' ': '\\\\$(?:[_A-Z\u00c0-\u00dc]\\\\w*)?\\\\$'})",
+"length": 253,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, \"CREATE OR REPLACE FUNCTION public.delete_data (\\n    p_tabelle VARCHAR\\n  , p_key VARCHAR\\n  , p_value INTEGER\\n) RETURNS INTEGER AS\\n$$\\nDECLARE\\n    p_retval                INTEGER;\\n    v_constraint            RECORD;\\n    v_count                 INTEGER;\\n    v_data                  RECORD;\\n    v_fieldname             VARCHAR;\\n    v_sql                   VARCHAR;\\n    v_key                   VARCHAR;\\n    v_value                 INTEGER;\\nBEGIN\\n    v_sql := 'SELECT COUNT(*) FROM ' || p_tabelle || ' WHERE ' || p_key || ' = ' || p_value;\\n    --RAISE NOTICE '%', v_sql;\\n    EXECUTE v_sql INTO v_count;\\n    IF v_count::integer != 0 THEN\\n        SELECT att.attname\\n            INTO v_key\\n            FROM pg_attribute att\\n                LEFT JOIN pg_constraint con ON con.conrelid = att.attrelid \\n                    AND con.conkey[1] = att.attnum \\n                    AND con.contype = 'p', pg_type typ, pg_class rel, pg_namespace ns\\n            WHERE att.attrelid = rel.oid\\n                AND att.attnum > 0 \\n                AND typ.oid = att.atttypid\\n                AND att.attisdropped = false\\n                AND rel.relname = p_tabelle\\n                AND con.conkey[1] = 1\\n                AND ns.oid = rel.relnamespace\\n                AND ns.nspname = 'public'\\n            ORDER BY att.attnum;\\n        v_sql := 'SELECT ' || v_key || ' AS id FROM ' || p_tabelle || ' WHERE ' || p_key || ' = ' || p_value;\\n        FOR v_data IN EXECUTE v_sql\\n        LOOP\\n            --RAISE NOTICE ' -> % %', p_tabelle, v_data.id;\\n            FOR v_constraint IN SELECT t.constraint_name\\n                                , t.constraint_type\\n                                , t.table_name\\n                                , c.column_name\\n                                FROM public.v_table_constraints t\\n                                    , public.v_constraint_columns c\\n                                WHERE t.constraint_name = c.constraint_name\\n                                    AND t.constraint_type = 'FOREIGN KEY'\\n                                    AND c.table_name = p_tabelle\\n                                    AND t.table_schema = 'public'\\n                                    AND c.table_schema = 'public'\\n            LOOP\\n                v_fieldname := substring(v_constraint.constraint_name from 1 for length(v_constraint.constraint_name) - length(v_constraint.column_name) - 1);\\n                IF (v_constraint.table_name = p_tabelle) AND (p_value = v_data.id) THEN\\n                    --RAISE NOTICE 'Skip (Selbstverweis)';\\n                    CONTINUE;\\n                ELSE\\n                    PERFORM dele\\rata(v_constraint.table_name::varchar, v_fieldname::varchar, v_data.id::integer);\\n                END IF;\\n            END LOOP;\\n        END LOOP;\\n        v_sql := 'DELETE FROM ' || p_tabelle || ' WHERE ' || p_key || ' = ' || p_value;\\n        --RAISE NOTICE '%', v_sql;\\n        EXECUTE v_sql;\\n        p_retval := 1;\\n    ELSE\\n        --RAISE NOTICE ' -> Keine S\u00e4tze gefunden';\\n        p_retval := 0;\\n    END IF;\\n    RETURN p_retval;\\nEND;\\n$$\\nLANGUAGE plpgsql;\", None)",
+"length": 3175,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, 'selt\\n*select\\n* /* foo */  f\\x00@ bar  /* foo */  f\\x00@ bar ', {})",
+"length": 101,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, '$_$ foo $token$bar$token$ baz$_$', None)",
+"length": 73,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, '/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*SELECT 1/*bar*/ AS foo/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*//*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*', None)",
+"length": 662,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, '/* sql starts here */\\nsect', None)",
+"length": 68,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, \"CREATE OR REPLACE FUNCTION public.delete_data (\\n    p_tabelle VARCHAR\\n  , p_key VARCHAR\\n  , p_value INTEGER\\n) RETURNS INTEGER AS\\n$$\\nDECLARE\\n    p_retval                INTEGER;\\n    v_constraint            RECORD;\\n    v_count                 INTEGER;\\n    v_data                  RECORD;\\n    v_fieldname             VARCHAR;\\n    v_sql                   VARCHAR;\\n    v_key                   VARCHAR;\\n    v_value                 INTEGER;\\nBEGIN\\n    v_sql := 'SELECT COUNT(*) FROM ' || p_tabelle || ' WHERE ' || p_key || ' = ' || p_value;\\n    --RAISE NOTICE '%', v_sql;\\n    EXECUTE v_sql INTO v_count;\\n    IF v_count::integer != 0 THEN\\n        SELECT att.attname\\n            INTO v_key\\n            FROM pg_attribute att\\n                LEFT JOIN pg_constraint con ON con.conrelid = att.attrelid \\n                    AND con.conkey[1] = att.attnum \\n                    AND con.contype = 'p', pg_type typ, pg_class rel, pg_namespace ns\\n            WHERE att.attrelid = rel.oid\\n                AND att.attnum > 0 \\n                AND typ.oid = att.atttypid\\n                AND att.attisdropped = false\\n                AND rel.relname = p_tabelle\\n                AND con.conkey[1] = 1\\n                AND ns.oid = rel.relnamespace\\n                AND ns.nspname = 'public'\\n            ORDER BY att.attnum;\\n        v_sql := 'SELECT ' || v_key || ' AS foo /* a commememememememememememememememememememement */, barid FROM ' || p_tabelle || ' WHERE ' || p_key || ' = ' || p_value;\\n        FOR v_data IN EXECUTE v_sql\\n        LOOP\\n            --RAISE NOTICE ' -> % %', p_tabelle, v_data.id;\\n            FOR v_constraint IN SELECT t.constraint_name\\n                                , t.constraint_type\\n                                , t.table_name\\n                                , c.column_name\\n                                FROM public.v_table_constraints t\\n                                    , public.v_constraint_columns c\\n                                WHERE t.constraint_name = c.constraint_name\\n                                    AND t.constraint_type = 'FOREIGN KEY'\\n                                    AND c.table_name = p_tabelle\\n                                    AND t.table_schema = 'public'\\n                                    AND c.table_schema = 'public'\\n            LOOP\\n                v_fieldname := substring(v_constraint.constraint_name from 1 for length(v_constraint.constraint_name) - length(v_constraint.column_name) - 1);\\n                IF (v_constraint.table_name = p_tabelle) AND (p_value = v_data.id) THEN\\n                    --RAISE NOTICE 'Skip (Selbstverweis)';\\n                    CONTINUE;\\n                ELSE\\n                    PERFORM delete_data(v_constraint.table_name::varchar, v_fieldname::varchar, v_data.id::integer);\\n                END IF;\\n            END LOOP;\\n        END LOOP;\\n        v_sql := 'DELETE FROM ' || p_tabelle || ' WHERE ' || p_key || ' = ' || p_value;\\n        --RAISE NOTICE '%', v_sql;\\n        EXECUTE v_sql;\\n        p_retval := 1;\\n    ELSE\\n        --RAISE NOTICE ' -> Keine S\u00e4tze gefunden';\\n        p_retval := 0;\\n    END IF;\\n    RETURN p_retval;\\nEND;\\n$$\\nLANGUAGE plpgsql;/*\", '$')",
+"length": 3240,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, '\\\\/*\\n * sql starts here\\n */\\nselect', b'x')",
+"length": 78,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, 'foo /* a comment */, bar_DelimiterOccurrence', '@')",
+"length": 84,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, \"CREATE OR REPLACE FUNCTION public.delete_data (\\n    p_tabelle VARCHAR\\n  , p_key VARCHAR\\n  , p_value INTEGER\\n) RETURNS INTEGER AS\\n$$\\nDECLARE\\n    p_retval                INTEGER;\\n    v_constraint            RECORD;\\n    v_count                 INTEGER;\\n    v_data                  RECORD;\\n    v_fieldname             VARCHAR;\\n    v_sql                   VARCHAR;\\n    v_key                   VARCHAR;\\n    v_value                 INTEGER;\\nBEGIN\\n    v_sql := 'SELECT COUNT(*) FROM ' || p_tabelle || ' WHERE ' || p_key || ' = ' || p_value;\\n    --RAISE NOTICE '%', v_sql;\\n    EXECUTE v_sql INTO v_count;\\n    IF v_count::integer != 0 THEN\\n        SELECT att.attname\\n            INTO v_key\\n            FROM pg_attribute att\\n                LEFT JOIN pg_constraint con ON con.conrelid = att.attrelid \\n                    AND con.conkey[1] = att.attnum \\n                    AND con.contype = 'p', pg_type typ, pg_class rel, pg_namespace ns\\n            WHERE att.attrelid = rel.oid\\n                AND att.attnum > 0 \\n                AND typ.oid = att.atttypid\\n                AND att.attisdropped = false\\n                AND rel.relname = p_tabelle\\n                AND con.conkey[1] = 1\\n                AND ns.oid = rel.relnamespace\\n                AND ns.nspname = 'public'\\n            ORDER BY att.attnum;\\n        v_sql := 'SELECT ' || v_key || ' AS id FROM ' || p_tabelle || ' WHERE ' || p_key || ' = ' /\\\\*(?!\\\\+)// p_value;\\n        FOR v_data IN EXECUTE v_sql\\n        LOOP\\n            --RAISE NOTICE ' -> % %', p_tabelle, v_data.id;\\n            FOR v_constraint IN SELECT t.constraint_name\\n                                , t.constraint_type\\n                                , t.table_name\\n                                , c.column_name\\n                                FROM public.v_table_constraints t\\n                                    , public.v_constraint_columns c\\n                                WHERE t.constraint_name = c.constraint_name\\n                                    AND t.constraint_type = 'FOREIGN KEY'\\n                                    AND c.table_name = p_tabelle\\n                                    AND t.table_schema = 'public'\\n                                    AND c.table_schema = 'public'\\n            LOOP\\n                v_fieldname := substring(v_constraint.constraint_name from 1 for length(v_constraint.constraint_name) - length(v_constraint.column_name) - 1);\\n                IF (v_constraint.table_name = p_tabelle) AND (p_value = v_data.id) THEN\\n                    --RAISE NOTICE 'Skip (Selbstverweis)';\\n                    CONTINUE;\\n                ELSE\\n                    PERFORM delete_data(v_constraint.table_name::varchar, v_fieldname::varchar, v_data.id::integer);\\n                END IF;\\n            END LOOP;\\n        END LOOP;\\n        v_sql := 'DELETE FROM ' || p_tabelle || ' WHERE ' || p_key || ' = ' || p_value;\\n        --RAISE NOTICE '%', v_sql;\\n        EXECUTE v_sql;\\n        p_retval := 1;\\n    ELSE\\n        --RAISE NOTICE ' -> Keine S\u00e4tze gefunden';\\n        p_retval := 0;\\n    END IF;\\n    RETURN p_retval;\\nEND;\\n$$\\nLANGUAGE plpgsql;\", None)",
+"length": 3188,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, '\\n/* sql starts here */\\r', '//')",
+"length": 66,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, 'foo /* a commememememememememememememememememememement */, bar', '\\\\$(?:[_a-z\u00e0-\u00fc]\\\\W*)?\\\\$')",
+"length": 125,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, 'UPDATE SET foo =$$bar;SELECT bar$$', ['\\\\$(?:[_A-Z\u00c0-\u00dc]\\\\w*)?\\\\$\\\\$(?:[_A-Z\u00c0-\u00dc]\\\\w*)?\\\\$'])",
+"length": 123,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, '$token$ foo $token$', 0)",
+"length": 57,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, '   CREATE OR REPLACE FUNCTION func_a(text)\\n                  RETURNS boolean  LANGUAGE plpgsql STRICT IMMUTABLE AS\\n                $_$\\n                BEGIN\\n                 ...\\n                END;\\n                $_$;\\n\\n                CREATE OR REPLACE FUNCTION func_b(text)\\n                  RETURNS boolean  LANGUAGE plpgsql STRICT IMMUTABLE AS\\n                $_$\\n                BEGIN\\n                 ...\\n                END;\\n                $_$;\\n\\n                ALTER TABLE..... ;', b'')",
+"length": 545,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, '$token$ foo $token$', '\\t')",
+"length": 60,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, \"CREATE OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR  OR REPLACE FUNCTION update_something() RETURNS void AS\\n$body$\\nBEGIN\\n    raise notice 'foo';\\nEND;\\n$body$\\nLANGUAGE 'plpgsql' VOLATILE CALLED ON NULL INPUT SECURITY INVOKER;\", None)",
+"length": 1420,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, \"CREATE OR REPLACE FUNCTION public.delete_data (\\n    p_tabelle VARCHAR\\n  , p_key VARCHAR\\n  , p_value INTEGER\\n) RETURNS INTEGER AS\\n$$\\nDECLARE\\n    p_retval                INTEGER;\\n    v_constraint            RECORD;\\n    v_count                 INTEGER;\\n    v_data                  RECORD;\\n    v_fieldname             VARCHAR;\\n    v_sql                   VARCHAR;\\n    v_key                   VARCHAR;\\n    v_value                 INTEGER;\\nBEGIN\\n    v_sql := 'SELECT COUNT(*) FROM ' || p_tabelle || ' WHERE ' || p_key || ' = ' || p_value;\\n    --RAISE NOTICE '%', v_sql;\\n    EXECUTE v_sql INTO v_count;\\n    IF v_count::integer != 0 THEN\\n        SELECT att.attname\\n            INTO v_key\\n            FROM pg_attribute att\\n                LEFT JOIN pg_constraint con ON con.conrelid = att.attrelid \\n                    AND con.conkey[1] = att.attnum \\n                    AND con.contype = 'p', pg_type typ, pg_class rel, pg_namespace ns\\n            WHERE att.attrelid = rel.oid\\n                AND att.attnum > 0 \\n                AND typ.oid = att.atttypid\\n                AND att.attisdropped = false\\n                AND rel.relname = p_tabelle\\n                AND con.conkey[1] = 1\\n                AND ns.oid = rel.relnamespace\\n                AND ns.nspname = 'public'\\n            ORDER BY att.attnum;\\n        v_sql := 'SELECT ' || v_key || ' AS id FROM ' || p_tabelle || ' WHERE ' || p_key || ' = ' || p_value;\\n        FOR v_data IN EXECUTE v_sql\\n        LOOP\\n            --RAISE NOTICE ' -> % %', p_tabelle, v_data.id;\\n            FOR v_constraint IN SELECT t.constraint_name\\n                                , t.constraint_type\\n                                , t.table_name\\n                                , c.column_name\\n                                FROM public.v_table_constraints t\\n                                    , public.v_constraint_columns c\\n                                WHERE t.constraint_name = c.constraint_name\\n                                    AND t.constraint_type = 'FOREIGN KEY'\\n                                    AND c.table_name = p_tabelle\\n                                    AND t.table_schema = 'public'\\n                                    AND c.table_schema = 'public'\\n            LOOP\\n                v_fieldname := substring(v_constraint.constraint_name from 1 for length(v_constraint.constraint_name) - length(v_constraint.column_name) - 1);\\n                IF (v_constraint.table_name = p_tabelle) AND (p_value = v_data.id) THEN\\n                    --RAISE NOTICE 'Skip (Selbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslbslb",
+"length": 15174,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, '\\n    CREATE OR REPLACE FUNCTION testfunc1(integer) RETURNS integer AS $PROC_1$\\n          ....\\n    $PROC_1$ LANGUAGE plpgsql;\\n    CREATE OR REPLACE FUNCTION testfunc2(integer) RETURNS integer AS $PROC_2$\\n          ....\\n    $PROC_2$ $_$foo$_$\\\\$(?:[_A-Z\u00c0-\u00dc]\\\\w*)?\\\\$LANGUAGE plpgsql;', None)",
+"length": 328,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, \"CREATE OR REPLACE FUNCTION public.delete_data (\\n    p_tabelle VARCHAR\\n  , p_key VARCHAR\\n  , p_value INTEGER\\n) RETURNS INTEGER AS\\n$$\\nDECLARE\\n    p_retval                INTEGER;\\n    v_constraint            RECORD;\\n    v_count                 INTEGER;\\n    v_data                  RECORD;\\n    v_fieldname             VARCHAR;\\n    v_sql                   VARCHAR;\\n    v_key                   VARCHAR;\\n    v_value                 INTEGER;\\nBEGIN\\n    v_sql := 'SELECT COUNT(*) FROM ' || p_tabelle || ' WHERE ' || p_key || ' = ' || p_value;\\n    --RAISE NOTICE '%', v_sql;\\n    EXECUTE v_sql INTO v_count;\\n    IF v_count::integer != 0 THEN\\n        SELECT att.attname\\n            INTO v_key\\n            FROM pg_attribute att\\n                LEFT JOIN pg_constraint con ON con.conrelid = att.attrelid \\n                    AND con.conkey[1] = att.attnum \\n                    AND con.contype = 'p', pg_type typ, pg_class rel, pg_namespace ns\\n            WHERE att.attrelid = rel.oid\\n                AND att.attnum > 0 \\n                AND typ.oid = att.atttypid\\n                AND att.attisdropped = false\\n                AND rel.relname = p_tabelle\\n                AND con.conkey[1] = 1\\n                AND ns.oid = rel.relnamespace\\n                AND ns.nspname = 'public'\\n            ORDER BY att.attnum;\\n        v_sql := 'SELECT ' || v_key || ' AS id FROM ' || p_tabelle || ' WHERE ' || p_key || ' = ' || p_value;\\n        FOR v_data IN EXECUTE v_sql\\n        LOOP\\n            --RAISE NOTICE ' -> % %', p_tabelle, v_data.id;\\n            FOR v_constraint IN SELECT t.constraint_name\\n                                , t.constraint_type\\n                                , t.table_name\\n                                , c.column_name\\n                                FROM public.v_table_constraints t\\n                                    , public.v_constraint_columns c\\n                                WHERE t.constraint_name = c.constraint_name\\n                                    AND t.constraint_type = 'FOREIGN KEY'\\n                                    AND c.table_name = p_tabelle\\n                                  \\\\$(?:[_A-Z\u00c0-\u00dc]\\\\w*)?\\\\$  AND t.table_schema = 'public'\\n                                    AND c.table_schema = 'public'\\n            LOOP\\n                v_fieldname := substring(v_constraint.constraint_name from 1 for length(v_constraint.constraint_name) - length(v_constraint.column_name) - 1);\\n                IF (v_constraint.table_name = p_tabelle) AND (p_value = v_data.id) THEN\\n                    --RAISE NOTICE 'Skip (Selbstverweis)';\\n        /\\\\*[\\\\s\\\\S]*?\\\\*/A          CONTINUE;\\n                ELSE\\n                    PERFORM delete_data(v_:/straint.table_name::varchar, v_fieldname::varchar, v_data.id::integer);\\n                END IF;\\n            END LOOP;\\n        END LOOP;\\n        v_sql := 'DELETE FROM ' || p_tabelle || ' WHERE ' || p_key || ' = ' || p_value;\\n        --RAISE NOTICE '%', v_sql;\\n        EXECUTE v_sql;\\n        p_retval := 1;\\n    ELSE\\n        --RAISE NOTICE ' -> Keine S\u00e4tze gefunden';\\n        p_retval := 0;\\n    END IF;\\n    RETURN p_retval;\\nEND;\\n$$\\nLANGUAGE plpgsql;\", b'x')",
+"length": 3217,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, '\\n    create or replace function TESTFUNC1(INTEGER) returns INTEGER as $$\\n          ....\\n    $$ language PLPGSQL;\\n    create or replace function TESTFUNC2(INTEGER) returns INTEGER as $$\\n          ....\\n    $$ language PLPGSQL;', b'')",
+"length": 270,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, 'foo /* a commememememememememememememememememem\\tnt */, bar', '\\\\$(?:[_A-Z\u00c0-\u00dc]\\\\w*)?\\\\$')",
+"length": 122,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, \"create or replace function UPDATE_SOMETHING() returns VOID as\\n$BODY$\\nbegin\\n    RAISE NOTICE 'FOO';\\nend;\\n$BODY$\\nlanguage 'PLPGSQL' voile called on null input security invoker;\", None)",
+"length": 221,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, '_DelimiterOccurrence/* sql starts here */', None)",
+"length": 82,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, '$token$ foo $token$', b';')",
+"length": 60,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, 'foo /* a comment */, /bar', None)",
+"length": 66,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, '/* sql starts here */', None)",
+"length": 62,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, '   CREATE OR REPLACE FUNCTION func_a(text)\\n                  RETURNS boolean  LANGUAGE plpgsql STRICT IMMUTABLE AS\\n                $_$\\n                BEGIN\\n                 ...\\n                END;\\n                $_$;\\n\\n                CREATE OR REPLACE FUNCTION func_b(text)\\n                  RETURNS boolean  LANGUAGE plpgsql STRICT IMMUTABLE AS\\n                $_$\\n                BEGIN\\n                 ...\\n                END;\\n                $_$;\\n\\n                ALTER TABLE..... ;', None)",
+"length": 546,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, 'select\\n* /* foo */  f\\x00@ bar ', None)",
+"length": 73,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, 'foo /* a comment */, bar', 0)",
+"length": 62,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, '/*\\n * sql starts here\\n */\\nselect=', ['<'])",
+"length": 78,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, '/* fo\\r./ */', None)",
+"length": 53,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, 'SELECT\\n* /* FOO */  FROM BAR ', None)",
+"length": 71,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, '$_$foo$_$', b'x')",
+"length": 50,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, \"CREATE FUNCTION doubledollarinbody(var1 text) RETURNS text\\n/* see issue277 */\\nLANGUAGE plpgsql\\nAS $_$\\nDECLARE\\n  str text;\\n  BEGIN\\n    str = $$'foo'$$||var1;\\n    execute 'select '||str into str;\\n    return str;\\n  END\\n$_$;\", b'x')",
+"length": 272,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, '$$foo$$', b'x')",
+"length": 48,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, 'SELECT 1/*bar*/ AS //foo', b'x')",
+"length": 65,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, '\\n    CREATE OR REPLACE FUNCTION testfunc1(integselect foo.bar, nvl(1) from dualer) RETURNS integer AS $PROC_1$\\n          ....\\n    $PROC_1$ LANGUAGE plpgsql;\\n    CREATE OR REPLACE FUNCTION testfunc2(integer) RETURNS integer AS $PROC_2$\\n          ....\\n    $PROC_2$ LANGUAGE plpgsql;', None)",
+"length": 327,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, '/* sql starts here */', [])",
+"length": 60,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, '/*\\n * sql starts here\\n */\\nselect]', None)",
+"length": 77,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, 'foo\\r/*/\\\\*[\\\\s\\\\S]*?\\\\*/bar\\n', None)",
+"length": 71,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, '\\n    CREATE OR REPLACE FUNCTION testfunc1(integer) RETURNS integer AS $$\\n          ....\\n    $$ LANGUAGE plpgsql;\\n    CREATE OR REPLACE FUNCTION testfunc2(integer) RETURNS integer AS $$\\n          ....\\n    $$ LANGUAGE plpgsql;', 'C')",
+"length": 270,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, '/* foo */', 0)",
+"length": 47,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, '/* sql starts here */ selecupdate a t set t.b=1t', None)",
+"length": 89,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, '$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$', None)",
+"length": 341,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, \"create or replace function UPDATE_SOMETHING() returns VOID as\\n$BODY$\\nbegin\\n    RAISE NOTICE 'FOO';\\nend;\\n$BODY$\\nlanguage 'PLPGSQL' volatile called on null input security invoker;../\", None)",
+"length": 227,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, 'foo /* a comment */, bar/\\\\*\\\\+[\\\\s\\\\S]*?\\\\*/', 'javasipt:')",
+"length": 93,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, '/* foo select\\r\\n*from foo*/', None)",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "sqlparse.lexer.Lexer.get_tokens",
+"arguments": "(<sqlparse.lexer.Lexer object>, 'foo /* a comment */, bar', 'file:///etc/passwd')",
+"length": 81,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+}
+]
+}

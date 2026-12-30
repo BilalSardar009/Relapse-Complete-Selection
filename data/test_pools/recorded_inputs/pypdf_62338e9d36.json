@@ -1,0 +1,989 @@
+{
+"fix": "pypdf_62338e9d36",
+"selection_inputs": 101,
+"held_out_inputs": 8,
+"one_pool_split": false,
+"inputs": [
+{
+"function": "pypdf._reader.PdfReader._read_pdf15_xref_stream",
+"arguments": "(<pypdf._reader.PdfReader object>, <_io.BytesIO object>)",
+"length": 56,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "pypdf._reader.PdfReader._read_pdf15_xref_stream",
+"arguments": "(<pypdf._reader.PdfReader object>, <_io.BytesIO object>)",
+"length": 56,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "pypdf._reader.PdfReader._read_pdf15_xref_stream",
+"arguments": "(<pypdf._reader.PdfReader object>, <_io.BytesIO object>)",
+"length": 56,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "pypdf._reader.PdfReader._read_pdf15_xref_stream",
+"arguments": "(<pypdf._reader.PdfReader object>, <_io.BytesIO object>)",
+"length": 56,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "pypdf._reader.PdfReader._read_pdf15_xref_stream",
+"arguments": "(<pypdf._reader.PdfReader object>, <_io.BytesIO object>)",
+"length": 56,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "pypdf._reader.PdfReader._read_pdf15_xref_stream",
+"arguments": "(<pypdf._reader.PdfReader object>, <_io.BytesIO object>)",
+"length": 56,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "pypdf._reader.PdfReader._read_pdf15_xref_stream",
+"arguments": "(<pypdf._reader.PdfReader object>, <_io.BytesIO object>)",
+"length": 56,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "pypdf._reader.PdfReader._read_pdf15_xref_stream",
+"arguments": "(<pypdf._reader.PdfReader object>, <_io.BytesIO object>)",
+"length": 56,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "pypdf._reader.PdfReader._read_pdf15_xref_stream",
+"arguments": "(<pypdf._reader.PdfReader object>, <_io.BytesIO object>)",
+"length": 56,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "pypdf._reader.PdfReader._read_pdf15_xref_stream",
+"arguments": "(<pypdf._reader.PdfReader object>, <_io.BytesIO object>)",
+"length": 56,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "pypdf._reader.PdfReader._read_pdf15_xref_stream",
+"arguments": "(<pypdf._reader.PdfReader object>, <_io.BytesIO object>)",
+"length": 56,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "pypdf._reader.PdfReader._read_pdf15_xref_stream",
+"arguments": "(<pypdf._reader.PdfReader object>, <_io.BytesIO object>)",
+"length": 56,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "pypdf._reader.PdfReader._read_pdf15_xref_stream",
+"arguments": "(<pypdf._reader.PdfReader object>, <_io.BytesIO object>)",
+"length": 56,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "pypdf._reader.PdfReader._read_pdf15_xref_stream",
+"arguments": "(<pypdf._reader.PdfReader object>, <_io.BytesIO object>)",
+"length": 56,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "pypdf._reader.PdfReader._read_pdf15_xref_stream",
+"arguments": "(<pypdf._reader.PdfReader object>, <_io.BytesIO object>)",
+"length": 56,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "pypdf._reader.PdfReader._read_pdf15_xref_stream",
+"arguments": "(<pypdf._reader.PdfReader object>, <_io.BytesIO object>)",
+"length": 56,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "pypdf._reader.PdfReader._read_pdf15_xref_stream",
+"arguments": "(<pypdf._reader.PdfReader object>, <_io.BytesIO object>)",
+"length": 56,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "pypdf._reader.PdfReader._read_pdf15_xref_stream",
+"arguments": "(<pypdf._reader.PdfReader object>, <_io.BytesIO object>)",
+"length": 56,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "pypdf._reader.PdfReader._read_pdf15_xref_stream",
+"arguments": "(<pypdf._reader.PdfReader object>, <_io.BytesIO object>)",
+"length": 56,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "pypdf._reader.PdfReader._read_pdf15_xref_stream",
+"arguments": "(<pypdf._reader.PdfReader object>, <_io.BytesIO object>)",
+"length": 56,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "pypdf._reader.PdfReader._read_pdf15_xref_stream",
+"arguments": "(<pypdf._reader.PdfReader object>, <_io.BytesIO object>)",
+"length": 56,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "pypdf._reader.PdfReader._read_pdf15_xref_stream",
+"arguments": "(<pypdf._reader.PdfReader object>, <_io.BytesIO object>)",
+"length": 56,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "pypdf._reader.PdfReader._read_pdf15_xref_stream",
+"arguments": "(<pypdf._reader.PdfReader object>, <_io.BytesIO object>)",
+"length": 56,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "pypdf._reader.PdfReader._read_pdf15_xref_stream",
+"arguments": "(<pypdf._reader.PdfReader object>, <_io.BytesIO object>)",
+"length": 56,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "pypdf._reader.PdfReader._read_pdf15_xref_stream",
+"arguments": "(<pypdf._reader.PdfReader object>, <_io.BytesIO object>)",
+"length": 56,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "pypdf._reader.PdfReader._read_pdf15_xref_stream",
+"arguments": "(<pypdf._reader.PdfReader object>, <_io.BytesIO object>)",
+"length": 56,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "pypdf._reader.PdfReader._read_pdf15_xref_stream",
+"arguments": "(<pypdf._reader.PdfReader object>, <_io.BytesIO object>)",
+"length": 56,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "pypdf._reader.PdfReader._read_pdf15_xref_stream",
+"arguments": "(<pypdf._reader.PdfReader object>, <_io.BytesIO object>)",
+"length": 56,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "pypdf._reader.PdfReader._read_pdf15_xref_stream",
+"arguments": "(<pypdf._reader.PdfReader object>, <_io.BytesIO object>)",
+"length": 56,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "pypdf._reader.PdfReader._read_pdf15_xref_stream",
+"arguments": "(<pypdf._reader.PdfReader object>, <_io.BytesIO object>)",
+"length": 56,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "pypdf._reader.PdfReader._read_pdf15_xref_stream",
+"arguments": "(<pypdf._reader.PdfReader object>, <_io.BytesIO object>)",
+"length": 56,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "pypdf._reader.PdfReader._read_pdf15_xref_stream",
+"arguments": "(<pypdf._reader.PdfReader object>, <_io.BytesIO object>)",
+"length": 56,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "pypdf._reader.PdfReader._read_pdf15_xref_stream",
+"arguments": "(<pypdf._reader.PdfReader object>, <_io.BytesIO object>)",
+"length": 56,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "pypdf._reader.PdfReader._read_pdf15_xref_stream",
+"arguments": "(<pypdf._reader.PdfReader object>, <_io.BytesIO object>)",
+"length": 56,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "pypdf._reader.PdfReader._read_pdf15_xref_stream",
+"arguments": "(<pypdf._reader.PdfReader object>, <_io.BytesIO object>)",
+"length": 56,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "pypdf._reader.PdfReader._read_pdf15_xref_stream",
+"arguments": "(<pypdf._reader.PdfReader object>, <_io.BytesIO object>)",
+"length": 56,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "pypdf._reader.PdfReader._read_pdf15_xref_stream",
+"arguments": "(<pypdf._reader.PdfReader object>, <_io.BytesIO object>)",
+"length": 56,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "pypdf._reader.PdfReader._read_pdf15_xref_stream",
+"arguments": "(<pypdf._reader.PdfReader object>, <_io.BytesIO object>)",
+"length": 56,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "pypdf._reader.PdfReader._read_pdf15_xref_stream",
+"arguments": "(<pypdf._reader.PdfReader object>, <_io.BytesIO object>)",
+"length": 56,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "pypdf._reader.PdfReader._read_pdf15_xref_stream",
+"arguments": "(<pypdf._reader.PdfReader object>, <_io.BytesIO object>)",
+"length": 56,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "pypdf._reader.PdfReader._read_pdf15_xref_stream",
+"arguments": "(<pypdf._reader.PdfReader object>, <_io.BytesIO object>)",
+"length": 56,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "pypdf._reader.PdfReader._read_pdf15_xref_stream",
+"arguments": "(<pypdf._reader.PdfReader object>, <_io.BytesIO object>)",
+"length": 56,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "pypdf._reader.PdfReader._read_pdf15_xref_stream",
+"arguments": "(<pypdf._reader.PdfReader object>, <_io.BytesIO object>)",
+"length": 56,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "pypdf._reader.PdfReader._read_pdf15_xref_stream",
+"arguments": "(<pypdf._reader.PdfReader object>, <_io.BytesIO object>)",
+"length": 56,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "pypdf._reader.PdfReader._read_pdf15_xref_stream",
+"arguments": "(<pypdf._reader.PdfReader object>, <_io.BytesIO object>)",
+"length": 56,
+"origin": "carved",
+"with_fix": "exc",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "pypdf._reader.PdfReader._read_pdf15_xref_stream",
+"arguments": "(<pypdf._reader.PdfReader object>, <_io.BytesIO object>)",
+"length": 56,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "pypdf._reader.PdfReader._read_pdf15_xref_stream",
+"arguments": "(<pypdf._reader.PdfReader object>, <_io.BytesIO object>)",
+"length": 56,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "pypdf._reader.PdfReader._read_pdf15_xref_stream",
+"arguments": "(<pypdf._reader.PdfReader object>, <_io.BytesIO object>)",
+"length": 56,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "pypdf._reader.PdfReader._read_pdf15_xref_stream",
+"arguments": "(<pypdf._reader.PdfReader object>, <_io.BytesIO object>)",
+"length": 56,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "pypdf._reader.PdfReader._read_pdf15_xref_stream",
+"arguments": "(<pypdf._reader.PdfReader object>, <_io.BytesIO object>)",
+"length": 56,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "pypdf._reader.PdfReader._read_pdf15_xref_stream",
+"arguments": "(<pypdf._reader.PdfReader object>, <_io.BytesIO object>)",
+"length": 56,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "pypdf._reader.PdfReader._read_pdf15_xref_stream",
+"arguments": "(<pypdf._reader.PdfReader object>, <_io.BytesIO object>)",
+"length": 56,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "pypdf._reader.PdfReader._read_pdf15_xref_stream",
+"arguments": "(<pypdf._reader.PdfReader object>, <_io.BytesIO object>)",
+"length": 56,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "pypdf._reader.PdfReader._read_pdf15_xref_stream",
+"arguments": "(<pypdf._reader.PdfReader object>, <_io.BytesIO object>)",
+"length": 56,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "pypdf._reader.PdfReader._read_pdf15_xref_stream",
+"arguments": "(<pypdf._reader.PdfReader object>, <_io.BytesIO object>)",
+"length": 56,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "pypdf._reader.PdfReader._read_pdf15_xref_stream",
+"arguments": "(<pypdf._reader.PdfReader object>, <_io.BytesIO object>)",
+"length": 56,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "pypdf._reader.PdfReader._read_pdf15_xref_stream",
+"arguments": "(<pypdf._reader.PdfReader object>, <_io.BytesIO object>)",
+"length": 56,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "pypdf._reader.PdfReader._read_pdf15_xref_stream",
+"arguments": "(<pypdf._reader.PdfReader object>, <_io.BytesIO object>)",
+"length": 56,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "pypdf._reader.PdfReader._read_pdf15_xref_stream",
+"arguments": "(<pypdf._reader.PdfReader object>, <_io.BytesIO object>)",
+"length": 56,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "pypdf._reader.PdfReader._read_pdf15_xref_stream",
+"arguments": "(<pypdf._reader.PdfReader object>, <_io.BytesIO object>)",
+"length": 56,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "pypdf._reader.PdfReader._read_pdf15_xref_stream",
+"arguments": "(<pypdf._reader.PdfReader object>, <_io.BytesIO object>)",
+"length": 56,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "pypdf._reader.PdfReader._read_pdf15_xref_stream",
+"arguments": "(<pypdf._reader.PdfReader object>, <_io.BytesIO object>)",
+"length": 56,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "pypdf._reader.PdfReader._read_pdf15_xref_stream",
+"arguments": "(<pypdf._reader.PdfReader object>, <_io.BytesIO object>)",
+"length": 56,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "pypdf._reader.PdfReader._read_pdf15_xref_stream",
+"arguments": "(<pypdf._reader.PdfReader object>, <_io.BytesIO object>)",
+"length": 56,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "pypdf._reader.PdfReader._read_pdf15_xref_stream",
+"arguments": "(<pypdf._reader.PdfReader object>, <_io.BytesIO object>)",
+"length": 56,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "pypdf._reader.PdfReader._read_pdf15_xref_stream",
+"arguments": "(<pypdf._reader.PdfReader object>, <_io.BytesIO object>)",
+"length": 56,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "pypdf._reader.PdfReader._read_pdf15_xref_stream",
+"arguments": "(<pypdf._reader.PdfReader object>, <_io.BytesIO object>)",
+"length": 56,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "pypdf._reader.PdfReader._read_pdf15_xref_stream",
+"arguments": "(<pypdf._reader.PdfReader object>, <_io.BytesIO object>)",
+"length": 56,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "pypdf._reader.PdfReader._read_pdf15_xref_stream",
+"arguments": "(<pypdf._reader.PdfReader object>, <_io.BytesIO object>)",
+"length": 56,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "pypdf._reader.PdfReader._read_pdf15_xref_stream",
+"arguments": "(<pypdf._reader.PdfReader object>, <_io.BytesIO object>)",
+"length": 56,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "pypdf._reader.PdfReader._read_pdf15_xref_stream",
+"arguments": "(<pypdf._reader.PdfReader object>, <_io.BytesIO object>)",
+"length": 56,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "pypdf._reader.PdfReader._read_pdf15_xref_stream",
+"arguments": "(<pypdf._reader.PdfReader object>, <_io.BytesIO object>)",
+"length": 56,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "pypdf._reader.PdfReader._read_pdf15_xref_stream",
+"arguments": "(<pypdf._reader.PdfReader object>, <_io.BytesIO object>)",
+"length": 56,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "pypdf._reader.PdfReader._read_pdf15_xref_stream",
+"arguments": "(<pypdf._reader.PdfReader object>, <_io.BytesIO object>)",
+"length": 56,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "pypdf._reader.PdfReader._read_pdf15_xref_stream",
+"arguments": "(<pypdf._reader.PdfReader object>, <_io.BytesIO object>)",
+"length": 56,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "pypdf._reader.PdfReader._read_pdf15_xref_stream",
+"arguments": "(<pypdf._reader.PdfReader object>, <_io.BytesIO object>)",
+"length": 56,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "pypdf._reader.PdfReader._read_pdf15_xref_stream",
+"arguments": "(<pypdf._reader.PdfReader object>, <_io.BytesIO object>)",
+"length": 56,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "pypdf._reader.PdfReader._read_pdf15_xref_stream",
+"arguments": "(<pypdf._reader.PdfReader object>, <_io.BytesIO object>)",
+"length": 56,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "pypdf._reader.PdfReader._read_pdf15_xref_stream",
+"arguments": "(<pypdf._reader.PdfReader object>, <_io.BytesIO object>)",
+"length": 56,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "pypdf._reader.PdfReader._read_pdf15_xref_stream",
+"arguments": "(<pypdf._reader.PdfReader object>, <_io.BytesIO object>)",
+"length": 56,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "pypdf._reader.PdfReader._read_pdf15_xref_stream",
+"arguments": "(<pypdf._reader.PdfReader object>, <_io.BytesIO object>)",
+"length": 56,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "pypdf._reader.PdfReader._read_pdf15_xref_stream",
+"arguments": "(<pypdf._reader.PdfReader object>, <_io.BytesIO object>)",
+"length": 56,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "pypdf._reader.PdfReader._read_pdf15_xref_stream",
+"arguments": "(<pypdf._reader.PdfReader object>, <_io.BytesIO object>)",
+"length": 56,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "pypdf._reader.PdfReader._read_pdf15_xref_stream",
+"arguments": "(<pypdf._reader.PdfReader object>, <_io.BytesIO object>)",
+"length": 56,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "pypdf._reader.PdfReader._read_pdf15_xref_stream",
+"arguments": "(<pypdf._reader.PdfReader object>, <_io.BytesIO object>)",
+"length": 56,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "pypdf._reader.PdfReader._read_pdf15_xref_stream",
+"arguments": "(<pypdf._reader.PdfReader object>, <_io.BytesIO object>)",
+"length": 56,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "pypdf._reader.PdfReader._read_pdf15_xref_stream",
+"arguments": "(<pypdf._reader.PdfReader object>, <_io.BytesIO object>)",
+"length": 56,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "pypdf._reader.PdfReader._read_pdf15_xref_stream",
+"arguments": "(<pypdf._reader.PdfReader object>, <_io.BytesIO object>)",
+"length": 56,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "pypdf._reader.PdfReader._read_pdf15_xref_stream",
+"arguments": "(<pypdf._reader.PdfReader object>, <_io.BytesIO object>)",
+"length": 56,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "pypdf._reader.PdfReader._read_pdf15_xref_stream",
+"arguments": "(<pypdf._reader.PdfReader object>, <_io.BytesIO object>)",
+"length": 56,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "pypdf._reader.PdfReader._read_pdf15_xref_stream",
+"arguments": "(<pypdf._reader.PdfReader object>, <_io.BytesIO object>)",
+"length": 56,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "pypdf._reader.PdfReader._read_pdf15_xref_stream",
+"arguments": "(<pypdf._reader.PdfReader object>, <_io.BytesIO object>)",
+"length": 56,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "pypdf._reader.PdfReader._read_pdf15_xref_stream",
+"arguments": "(<pypdf._reader.PdfReader object>, <_io.BytesIO object>)",
+"length": 56,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "pypdf._reader.PdfReader._read_pdf15_xref_stream",
+"arguments": "(<pypdf._reader.PdfReader object>, <_io.BytesIO object>)",
+"length": 56,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "pypdf._reader.PdfReader._read_pdf15_xref_stream",
+"arguments": "(<pypdf._reader.PdfReader object>, <_io.BytesIO object>)",
+"length": 56,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "pypdf._reader.PdfReader._read_pdf15_xref_stream",
+"arguments": "(<pypdf._reader.PdfReader object>, <_io.BytesIO object>)",
+"length": 56,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "pypdf._reader.PdfReader._read_pdf15_xref_stream",
+"arguments": "(<pypdf._reader.PdfReader object>, <_io.BytesIO object>)",
+"length": 56,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "pypdf._reader.PdfReader._read_pdf15_xref_stream",
+"arguments": "(<pypdf._reader.PdfReader object>, <_io.BytesIO object>)",
+"length": 56,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "pypdf._reader.PdfReader._read_pdf15_xref_stream",
+"arguments": "(<pypdf._reader.PdfReader object>, <_io.BytesIO object>)",
+"length": 56,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "pypdf._reader.PdfReader._read_pdf15_xref_stream",
+"arguments": "(<pypdf._reader.PdfReader object>, <_io.BytesIO object>)",
+"length": 56,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "pypdf._reader.PdfReader._read_pdf15_xref_stream",
+"arguments": "(<pypdf._reader.PdfReader object>, <_io.BytesIO object>)",
+"length": 56,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "pypdf._reader.PdfReader._read_pdf15_xref_stream",
+"arguments": "(<pypdf._reader.PdfReader object>, <_io.BytesIO object>)",
+"length": 56,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "pypdf._reader.PdfReader._read_pdf15_xref_stream",
+"arguments": "(<pypdf._reader.PdfReader object>, <_io.BytesIO object>)",
+"length": 56,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "pypdf._reader.PdfReader._read_pdf15_xref_stream",
+"arguments": "(<pypdf._reader.PdfReader object>, <_io.BytesIO object>)",
+"length": 56,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "pypdf._reader.PdfReader._read_pdf15_xref_stream",
+"arguments": "(<pypdf._reader.PdfReader object>, <_io.BytesIO object>)",
+"length": 56,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "pypdf._reader.PdfReader._read_pdf15_xref_stream",
+"arguments": "(<pypdf._reader.PdfReader object>, <_io.BytesIO object>)",
+"length": 56,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "pypdf._reader.PdfReader._read_pdf15_xref_stream",
+"arguments": "(<pypdf._reader.PdfReader object>, <_io.BytesIO object>)",
+"length": 56,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "pypdf._reader.PdfReader._read_pdf15_xref_stream",
+"arguments": "(<pypdf._reader.PdfReader object>, <_io.BytesIO object>)",
+"length": 56,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "pypdf._reader.PdfReader._read_pdf15_xref_stream",
+"arguments": "(<pypdf._reader.PdfReader object>, <_io.BytesIO object>)",
+"length": 56,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "timeout",
+"compared": "kind"
+}
+]
+}

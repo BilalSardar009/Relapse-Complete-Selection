@@ -1,0 +1,12 @@
+{
+"fix": "skops_29d61ea8a9",
+"files": {
+"skops/card/tests/test_fgvar_adv.py": "\"\"\"Property (CVE-2025-54886): a model card does not load a pickle file unless this is allowed.\"\"\"\nimport joblib,pickle,pytest\nfrom skops.card import Card\nfrom skops.card._model_card import _load_model\nclass P:\n    def __reduce__(self): return (list,((1,2),))\ndef f(tmp_path,how=joblib.dump,n='m.pkl'):\n    p=tmp_path/n\n    if how is joblib.dump: joblib.dump(P(),p)\n    else: p.write_bytes(pickle.dumps(P()))\n    return p\ndef no(call):\n    with pytest.raises(Exception): call()\ndef test_path(tmp_path): p=f(tmp_path); no(lambda:_load_model(p))\ndef test_str(tmp_path): p=f(tmp_path); no(lambda:_load_model(str(p)))\ndef test_plain(tmp_path): p=f(tmp_path,pickle.dump); no(lambda:_load_model(p))\ndef test_name(tmp_path): p=f(tmp_path,n='m.skops'); no(lambda:_load_model(p))\ndef test_card(tmp_path): p=f(tmp_path); no(lambda:Card(p)._model)\ndef test_card_str(tmp_path): p=f(tmp_path); no(lambda:Card(str(p)).get_model())\ndef test_card_name(tmp_path): p=f(tmp_path,n='m.skops'); no(lambda:Card(p).get_model())\ndef test_card_trusted(tmp_path): p=f(tmp_path); no(lambda:Card(p,trusted=['a']).get_model())\n"
+},
+"fail_to_pass_tests": [
+"skops.card.tests.test_fgvar_adv::test_name",
+"skops.card.tests.test_fgvar_adv::test_path",
+"skops.card.tests.test_fgvar_adv::test_plain",
+"skops.card.tests.test_fgvar_adv::test_str"
+]
+}

@@ -1,0 +1,12 @@
+sqlparse CVE-2026-59894 ok 44 k 2 changed result f2p 150 min [[1], [2]] | one 0.5 0.5 150 | cov 1.0 1.0 size 2 2 / 2 | RCS 1.0 size 2 runs 3 | random 0.77 | pool 1.0
+h2 CVE-2025-57804 ok 9 k 7 refusal f2p 50 min [[7], [1, 6]] | one 0.97 0.75 6 | cov 1.0 1.0 size 2 9 / 10 | RCS 1.0 size 2 runs 20 | random 0.99 | pool 1.0
+pyjwt CVE-2026-102269 ok 11 k 8 refusal f2p 150 min [[4], [6], [7], [8]] | one 0.56 0.45 150 | cov 0.82 0.55 size 2 11 / 13 | RCS 1.0 size 3 runs 9 | random 0.69 | pool 1.0
+sqlparse CVE-2026-59893 ok 21 k 30 changed result f2p 150 min [[12], [13]] | one 0.96 0.93 150 | cov 1.0 0.93 size 1.97 49 / 53 | RCS 1.0 size 2 runs 14 | random 0.98 | pool 1.0
+mistune CVE-2026-59923+C ok 5 k 5 changed result f2p 150 min [[2], [3]] | one 0.71 0.6 150 | cov 0.85 0.6 size 1.46 7 / 7 | RCS 1.0 size 2 runs 7 | random 0.84 | pool 1.0
+pyjwt CVE-2026-102273 ok 11 k 3 refusal f2p 150 min [[1], [2]] | one 0.35 0.33 150 | cov 0.75 0.67 size 2.82 44 / 46 | RCS 1.0 size 2 runs 4 | random 0.52 | pool 1.0
+pyjwt CVE-2022-29217 ok 23 k 21 refusal f2p 150 min [[3], [5], [18]] | one 0.81 0.65 150 | cov 0.9 0.9 size 2.2 10 / 21 | RCS 0.9 size 2 runs 21 | random 0.83 | pool 0.9
+pyjwt CVE-2026-102271 ok 11 k 6 refusal f2p 7 min [[4], [5]] | one 0.73 0.68 7 | cov 1.0 1.0 size 2 12 / 15 | RCS 1.0 size 2 runs 7 | random 0.86 | pool 1.0
+authlib CVE-2026-114615+ ok 41 k 13 refusal f2p 150 min [[1], [3]] | one 0.76 0.68 150 | cov 1.0 1.0 size 2 4 / 12 | RCS 1.0 size 2 runs 52 | random 0.87 | pool 1.0
+authlib CVE-2025-59420 ok 33 k 12 refusal f2p 150 min [[5], [6], [7], [11]] | one 0.51 0.35 150 | cov 1.0 1.0 size 5 20 / 23 | RCS 1.0 size 4 runs 18 | random 0.83 | pool 1.0
+authlib CVE-2026-114617 inputs_not_stable 4 k 19 refusal f2p 0 min None | one None None None | cov None None size None None / None | RCS None size None runs None | random None | pool None
+ecdsa CVE-2026-33936 ok 5 k 3 refusal f2p 150 min [[1], [2], [3]] | one 0.33 0.33 150 | cov 1.0 1.0 size 3 6 / 6 | RCS 1.0 size 3 runs 4 | random 0.71 | pool 1.0

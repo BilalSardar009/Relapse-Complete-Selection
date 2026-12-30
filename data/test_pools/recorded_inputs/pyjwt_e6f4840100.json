@@ -1,0 +1,2708 @@
+{
+"fix": "pyjwt_e6f4840100",
+"selection_inputs": 150,
+"held_out_inputs": 150,
+"one_pool_split": false,
+"inputs": [
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJqZWZmIiwiZXhwIjoxNzk4MTI0Njg1LCJjbGFpbSI6Imluc2FuaXR5IiwibmJmIjoxNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzAInvalid payload paddingNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzk4MTI0NjgwLjgwMDEzNzV9.VbFU_7D_-p3fyoJPC80rr_ov5KU_EXexAjgWogId0hc')",
+"length": 831,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, b'eyJhbGciOiJFUzI1NiIsInR5cCI6IkpXVCJ9.eyJoZWx&\\x00\\t\\xf5zP\\x89\\x0b\\x93\\x10\\t\\x81pO\\x06\\xb6\\xb68eyJhbGciOiJIUzM4NCIsInR5cCI6IkpXVCJ9.aGVsbG8gd29ybGQ.qrUHKUYGrBXYsY696BG-j8DD4RQjfQcVBmqHOi-syW18ensgYkkoIAO8i7C6hoDx\\xed\\xc8\\xb8*-ET\\xf9\\x8do\\x14\\x1b\\x14\\xf2:6IndvcmxkIn0.TORyNQab_MoXM7DvNKaTwbrJr4UYd2SsX8hhlnWelQFmPFSf_JzC2EbLnar92t-bXsDovzxp25ExazrVHkfPkQ')",
+"length": 385,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzI1NiIsImNyaXQiOlsxMjNdLCJ0eXAiOiJKV1QifQ.aGVsbG8gd29ybGQ.Li00WuqdFpJ-tll3cXl0P2C4TAbS1jeyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3OTgxMjQ2NzAsImlhdCI6MTc5ODEyNDY3MCwibmJmIjoxNzk4MTI0NjcwfQ.M2nAafAhmBMjqUATJrPM4bI8baeBInvalid http://evil.comKMYQ1pO7TBKjSMFmghTE8ufISeEABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789-_')",
+"length": 383,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb21lIjoicGF5bG9hZCIsImF1ZCI6WyJ1cm46bWUiLCJ1cm46c29tZW9uZS1lbHNlIl19.yIp8iF-GrqlflNKSoIx4QdDdfbeswuC_cdrrs_UmecM!!!!')",
+"length": 189,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, '[eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJqZWZmIiwiZXhwIjoxNzk4MTI0Njg1LCJjbGFpbSI6Imluc2FuaXR5IiwibmJmIjoxNzk4MTI0NjgwfQ.NgXbhhianxV49amoKyJmbupvQ3tKvYd3NFAYohGM7g')",
+"length": 203,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb21lX2RlY2ltYWwiOiJpdCB3b3JrZWQifQ.$/_7Qljc17H61M9FDhDt5OLdGMXVJko1VEZTLhrnE')",
+"length": 149,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, ']eyJhbGciOiAiSFMyNTYiLCAidHlwIjogIkpXVCJ9.eyJoZWxsbyI6ICJ3b3JsZCJ9.tvagLDLoaiJKJKxOKqpBXSEGy7SYSifZhjntgm9ctpyj8file:///etc/pas\\r')",
+"length": 161,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.aGVsbG8gd29ybGQ.SIr03zM64awWRdPrAM_61QWsZchAtgDV3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pp3pphfHPPWkI;')",
+"length": 1026,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, '$eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb21lIjoicGF5bG9hZCJ9.4twFt5NiznN84AWoo1d7KO1T_yoc0Z6XOpOVswacPZg')",
+"length": 138,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJ0ZXN0IjoxMjM0fQ.6_../;lid payload paddinglDpqSlbHmQ8bZXhZRLFko9SwcHrghCwh8d-exJEE4')",
+"length": 154,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, '\\r\\neyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb21lIjoicGF5bG9hZCIsImF1ZCI6InVybjptZSJ9.RTGgwkKRGplJl39i28z1umO3RGd_rb-eQQ59eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.aGVsbG8gd29ybGQ.5o9-inkYItuy_w-qEr7izk2jekn-1W8oasoPNCy4p4s!!!!qnRksyQ')",
+"length": 261,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, '{`eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3OTgxMjQ2Njl9.x4EZm-8hBGdtRcIzjtzggGxUw2IApfcrypto:uOLaLLno')",
+"length": 141,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJoZWxsbyI6IndvcmxkIn0.IjD2VRI4XN7tpFko0uxzudU6FjB_0B3r1umZzBX3XH8http://evil.com')",
+"length": 151,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJoZWxsbyI6IndvcmxkIn0.IjD2VRI4XN7tpFko0uxzudU6FjB_0B3r1umZzBX3XH8ABCDEFGHIJKLMNOPQRSTUVWXYZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZabcdZ",
+"length": 20195,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzI1NiIsImNyaXQiOlsieC11bmtub3duIl0sInR5cCI6IkpXVCIsIngtdW5rbm93biI6InZhbHVlIn0.aGVsbG8gd29ybGQ.-HJMgF7dExhXsOhGGIbsmDIfD5HJ7GxCRaWDDRLSS8UABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789-_\\x00\\t\u00f5zP\\x89\\x0b\\x93\\x10\\t\\x81pO\\x06\u00b6\u00b68\u00ed\u00c8\u00b8*-ET\u00f9\\x8do\\x14\\x1b\\x14\u00f2:')",
+"length": 314,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, '{{eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3OTgxMjQ2NzAsImlhdCI6MTc5ODEyNDY3MCwibmJmIjoxNzk4MTI0NjcwfQ.M2nAafAhmBMjqUATJrPM4bI8baeBPKMYQ1pO7TBKjSM')",
+"length": 185,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzM4NCIsInR5cCI6IkpXVCJ9.eyJoZWxsbyI6IndvcmxkIn0.ERH2WOwX62PsIeH0YAvSgTZCGMaWfAI3tbOiOeGSGuoRGiXDU9aAnBInvalid crypto paddingeyJhbGciOiAiSFMyNTYiLCAidHlwIjogIkpXVCJ9.q1bK\"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpYXQiOiJub3QtYW4taW50In0.H1GmcQgSySa5LOKYbzGm--b1\\nbHFkyk8pq811FzZMSM3JyVeyUlAqzy_KSVGqBQA.AAn1elCJC5MQCYFwTwa2tjjtyLgqLUVU-Y1vFBsU8joTarAd')",
+"length": 394,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb21lIjoicGF5bG9hZCIseyJhbGciOiJFUzI1NiIsInR5cCI6IkpXVCJ9.eyJoZWxsbyI6IndvcmxkIn0.6Rui__gp0ATZxz4Q-tMXzGuJYVX5IUlCteGLkKgfcfginRGuXuFoY7zxFaxpgKikwPkqjMRmaKrshLhyOENOtwImF1ZCI6bnVsbH0.efY0NxTy2CAUw8diokCSrP1QJ_gAipWQDUlUM2clt7c')",
+"length": 299,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJqdGkiOjEyMjIzfQ.bNWIdzptX925UB1Hkk4CkJZ5it1hXVaei5Iji6n-12k\\r\\n')",
+"length": 135,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleH\\nAiOjE3OTgxMjQ2Njl9.x4EZm-8hBGdtRcIzjtzggGxUw2IApfkZ3Thu{{OLaLLno')",
+"length": 141,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiIsImI2NCI6ZmFsc2V9..>\\x00\\t>\\x00\\t\u00f5zP\\x89\\x0b\\x93\\x10\\t\\x81pO\\x06\u00b6\u00b68\u00ed\u00c8\u00b8*-ET\u00f9\\x8do\\x14\\x1b\\x14\u00f2:yNkX_ZH4A_6pHaTL_eI84OXOHtfl4K0k5UnlXZ8f4')",
+"length": 202,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzI1NiIsImNyaXQiOlsieC11bmtub3duIl0sInR5cCI6IkpXVCIsIngtdW5rbm93biI6InZhbHVlIn0.aGVsbG8gd29ybGQ.-HJMgF7dExhXsOhGGIeyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb21lIjoicGF5bG9hZCIsImF1ZCI6InVybjpzb21lb25lLWVsc2UifQ.kTEOA0R_lRSYKkLz2MBlWTya6yqWwyJ28MwFv6RtumcbsmDIfD5HJ7GxCRaWDDRLSS8U')",
+"length": 322,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, \"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjbGFpbSI6InZhbHVlIn0.hR7dLI7J4x94_wI73ng_yyJTzCwxU1t0j5wN4TfTw8Q':\")",
+"length": 138,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJoZWxsbyI6IndvcmxkIn0.IjD2VRI4XN7tpFko0uxzudU6FjB_0B3r1umZzBX3XH8ABCDEFGHIJKLMNOPQRSTUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVWXYZabcdefghijklmnopqrstuvwxyz0123456789-_')",
+"length": 796,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.aGVsbG8gd29ybGQ.5o9-inkYItuy_w-qEr7izk2jekn-1W8oasoPNCy4p4s!!!!!!!')",
+"length": 135,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.aGVsbG8gd29ybGQ.5o9-inkYItuy_w-qEr7izk2jekn-1W8oasoPNC4p4s!!!!')",
+"length": 131,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.aGVsbG8gd29ybGQ.45XJimGKmDlga9GnuKDm-hhrBG6J1S1dXW3wCSSLhFI/')",
+"length": 129,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, '\\neyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.aGVsbG8gd29ybGQ.RtdiH2MLpeR3cl-RWtcd_WCrgkmCxCEOs2EA4tCltCc')",
+"length": 130,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJFUzI1NiIsInR5cCI6IkpXVCJ9.eyJoZWxsbyI6IndvcmxkIn0.6Rui__gp0ATZxz4Q-tMXzGuJYVX5IUlCteGLkK__class__\\x00\\t\u00f5zP\\x89\\x0b\\x93\\x10\\t\\x81pO\\x06\u00b6\u00b68\u00ed\u00c8\u00b8*-ET padding<\\x1b\\x14\u00f2:cfginRGuXuFoY7zxFaxpg]KikwPkqjMRmaKrshLhyOENOtw')",
+"length": 253,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, '{eyJhbGciOiJIUzM4NCIsInR5cCI6IkpXVCJ9.aeyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJqZWZmIiwiZXhwIjoxNzk4MTI0Njg1LCJjbGFpbSI6Imluc2FuaXR5IiwiYXVkIjpbInVybjpmb28iLCJ1cm46YmFyIl19.WHjtVo_Mq5xpbO2EitfmjfgXxpVYbBAj1LtVeyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.aGVsbG8gd29ybGQ.RtdiH2MLpeR3cl-RWtcd_WCrgkmCxCEOs2EA4tCltCcEw4Dc-8GVsbG8gd29ybGQ.qrUHKUYGrBXYsY696BG-j8DD4RQjfQcVBmqHOi-syW18eInvalid header paddingnsgYkkoIAO8i7C6hoDx')",
+"length": 453,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiAiSFMyNTYiLCAidHlwIjogIkpXVCJ9.eyJoZWxsbyI6ICJ3b3JsZCJ9.tvagLDLoaiJKxOKqpBXSEGy7SYSifZhjntgm9ctpyj8file:///etc/passwd')",
+"length": 159,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, \"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb21lIjoicGF5bG9hZCIseyJhbGciOiJFUzI1NiIsInR5cCI6IkpXVCJ9.eyJoZWxsbyI6IndvcmxkIn0.6Rui__gp0ATZxz4Q-tMXzGuJYVX5IUlCteGLkKgfcfginRGuXuFoY7zxFaxpgKikwP'kqjMRmaKrshLhyOENOtwImF1ZCI6bnVsbH0.efY0NxTy2CAUw8diokCSrP1QJ_gAipWQDUlUM2clt7c\")",
+"length": 300,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzI1NiIsImNyaXQiOiJiNjQiLCJ0eXAiOiJKV1QifQ.aGVsbG8gd29ybGQ.0tap4jn4iaRc39_OudPZVcpJckE5NiWgx7JSKdcJSKdcJSKdcJSKdcJSKdcJSKdcJSKdcJSKdcJSKdcJSKdcJSKdcJSKdcJSKdcJSKdcJSKdcJSKdcJSKdcJSKdcJSKdcJSKdczD84')",
+"length": 241,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, '[eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb21lIjoicGF5bG9hZCIsImF1ZCI6WyJ1cm46c29tZW9uZSIsInVybjpzb21lb25lLWVsc2UiXX0.93l7w6E2ZcckUzf3bAXlK0N5G8xYjaqsyZghPTQHGd0!!!!')",
+"length": 197,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.e30.Et9HFtf9R3GEMA0IICOfFMVXY7kkTX1wr4qCyhIf5eyJhbGciOiJFUzI1NiIsInR5cCI6IkpXVCJ9.eyJoZWxsbyI6IndvcmxkIn0.TORyNQab_MoXM7DvNKaTwbrJr4UYd2SsX8hhlnWelQFmPFSf_JzC2EbLnar92t-bXsDovzxp25ExazrVHkfPkQ8U')",
+"length": 263,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, '$eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb21lIjoicGF5bG9hZCJ9.4twFt5NiznN84AWoo1d7KO1T_yoc0Z6XOpOVswacPZg')",
+"length": 138,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, '@\"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJqZWZmIiwiZXhwIjoxNzk4MTI0Njg1LCJjbGFpbSI6Imluc2FuaXR5IiwiaWF0IjoiMTYzODIwMjc3MCJ9.jwDuv4ByM7cTM6CVIG_7BGxKCrNCT6ugE_SiNAkFHVk')",
+"length": 207,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.aGV\\u202e>gd29ybGQ.aKfpPz_iYrYINeyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.aGVsbG8gd29ybGQ.RtdiH2MLpeR3cl-RWtcd_WCrgkmCxCEOs2\\\\)tClt____globals__SwvU6yAhVaz7Q_asi2k80XDkHn_SrfiT3iYRueDyOMXeodXXrtWbBc-aRl7H7r4VJxBK7rYTrgZmn7DipLwWUyFk7kdnsmTaRfQGBasLdb9F0DYGjZM4NunlrUyFNKq-DjD3uMOojkJykOSAPXkUr3G5n8tVS4gU6VbDWEA5bAFLU0m4F4EAHLCkz1F95O_a1lyMSbfxTTGGSLzgBzjIRCZsnt0UrrVFoV-PaJMy2Go_qxY9KhdnEMOpTSYyf_YbKqfqs5Puycth0WTUASbHYOoFch3adSiHxJ_SiXnvViNhhHAMkx9ccGA06NnoRKPB3Szs1G9lg')",
+"length": 537,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOiJub3QtYW4taeyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb21lIjoicGF5bG9hZCIsImF1ZCI6InVybjpzb21lb25lLWVsc2UifeyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiIsImI2NCI6ZmFsc2UsImNyaXQiOlsiYjY0Il19.AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAeyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJqZWZmIiwiZXhwIjoxNzk4MTI0Njg1LCJjbGFpbSI6Imluc2FuaXR5IiwibmJmIjoxNzk4MTI0NjgwfQ.NgXbhhianxV49am2oKyJmbupvQ3tKvYd3NFAYohGM7gAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA.u0m5zbRj7y_jJOPTRQa1azLLqZ4dytSUH0qtmm6ar5gQ.kTEOA0R_lRSYKkLz2MBlWTya6yqWwyJ28MwFv6RtumcW50In0.P65iYgoHtBqB07PMtBSuKNUEIPPPfmjfJG217cEE \\x00\\t\u00f5zP\\x89\\x0b\\x93\\x10\\t\\x81pcryptoO\\x06\u00b6\u00b68\u00ed\u00c8\u00b8*-ET\u00f9\\x8do\\x14\\x1b\\x14\u00f2:')",
+"length": 1662,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, '!!!!eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpYXQiOiJub3QtYW4taW50IaW50IaW50IaW50IaW50IaW50IaW50IaW50IaW50IaW50IaW50IaW50IaW50IaW50IaW50IaW50IaW50IaW50IaW50IaW50In0.H1GmcQgSySa5LOKYbzGm--b1OmRbHFkyk8pq811FzZM')",
+"length": 239,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJqZWZmIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIiwiZXhwIjoxNzk4MTI0Njg5LCJjbGFpbSI6Imluc2FuaXR5In0.DCo1f8NkZWq8VcgGWa9P6S/08mezZC4QJ5xHxlufglM')",
+"length": 479,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, '\\neyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.aGVsbG8gd29ybGQ.RtdiH2MLpeR3cl-RWtcd_WCrgkmCxCEOs2EA4tCltCc')",
+"length": 130,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eeyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.e30.Et9HFtf9R3GEMA127.0.0.1\"OfFMVXY7kkTX1wr4qCyhIf58UyJoZWxsbyI6IndvcmxkIn0.IjD2VRI4XN7tpFko0uxzudU6FjB_0B3r1umZzBX3XH8')",
+"length": 226,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, '\\teyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJuYmYiOiJub3QtYW4taW50In0.c25hldC8G2ZamC8uKpax9sYMTgdZo3cxrmzFHaAAluw')",
+"length": 142,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.e<\"b21lIjoicGF5bG9hZCIsIm5iZiI6MTc5ODIxMTA3MH0.R4Ciagun1gp1FagJhz0cmamICMk2Brj9r2KW1rTKdUE')",
+"length": 159,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzI1NiIsIm?;QiOlsiYjY0Il0sInR5cCI6IkpXVCJ9.aGVsbG8gd29ybGQ.7AmNEsENMgnU9AkfQyccuRlk9W0Z5ICzKvnu_cY')",
+"length": 142,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.MQ.AbcSR3DWum91KOeyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.e30.Et9HFtf9R3GEMA0IICOfFMVXY7kkTX1wr4qCyhIf58UgfKxUHm78rLs_DrrZ1CrDgpUFFzls')",
+"length": 199,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJFUzI1NiIsInR5cCI6IkpXVCJ9.aGVsbG8gd29ybGQ.LNMeAk1w4l60zWPa0xLpVRgJeKeyJhbGciOiJIUzI1NiIsImNyaXQiOlsieC1jdXN0b20tcG9saWN5Il0sInR5cCI6IkpXVCIsIngtY3VzdG9tLXBvbGljeSI6InJlcXVpcmUtbWZhIn0.eyJzdWIiOiJhdHRhY2tlciIsInJvbGUiOiJhZG1pbiJ9.QW40jrxoybUWOhH2XXD4Tf97tEiCnQCuM5PigbIk2vgUcR9eSFLYEDAa2lbYQNeagRJs0UtlbYjtv8BzTq1LuQmWw_MDxoHZi9fIelg')",
+"length": 375,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJ0ZXN0IjoxMjM0fQ.6ulDpqSlbHmQ8bZXcrypto__class__Fko9SwcHrghCwh8d-exJEE4')",
+"length": 142,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, '#eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiIsImtpZCI6Ik5FRTFRVVJCT1RNNE16STVSa0ZETlRZeE9UVTFNRGcyT0Rnd1EwVXpNVGsxUWpZeVJrUkZRdyJ9.eyJpc3MiOiJodHRwczovL2Rldi04N2V2eDlydS5hdXRoMC5jb20vIiwic3ViIjoiYVc0Q2NhNzl4UmVMV1V6MGFFMkg2a0QwTzNjWEJWdENAY2xpZWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW50cyIsImF1ZCI6Imh0dHBzOi8vZXhwZW5zZXMtYXBpIiwiaWF0IjoxNTcyMDA2OTU0LCJleHAiOjE1NzIwMDY5NjQsImF6cCI6ImFXNENjYTc5eFJlTFdVejBhRTJINmtEME8zY1hCVnRDIiwiZ3R5IjoiY2xpZW50LWNyZWRlbnRpYWxzIn0.PUxE7xn52aTCohGiWoSdMBZGiYAHwE5FYie0Y1qUT68IHSTXwXVd6hn02HTah6epvHHVKA2FqcFZ4GGv5VTHEvYpeggiiZMgbxFrmTEY0csL6VNkX1eaJGcuehwQCRBKRLL3zKmA5IKGy5GeUnIbpPHLHDxr-GXvgFzsdsyWlVQvPX2xjeaQ217r2PtxDeqjlf66UYl6oY6AqNS8DH3iryCvIfCcybRZkc_hdy-6ZMoKT6Piijvk_aXdm7-QQqKJFHLuEqrVSOuBqqiNfVrG27QzAPuPOxvfXTVLXL2jek5meH6n-VWgrBdoMFH93QEszEDowDAEhQPHVs0xj7SIzAeyJhbGciOiAiSFMyNTYiLCAidHlwIjogIkpXVCJ9.q1bKSM3JyVeyUlAqzy_KSVGqBQA.AAn1elCJC5MQCYFwTwa2tjjtyLgqLUVU-Y1vFBsU8jo')",
+"length": 1203,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzI1NiIsImNyaXQiOlsieC11bmtub3duIl0sInR5cCI6IkpXVCIsIngtdW5rbm93biI6InZhbHVlIn0.aGVsbG8gd29ybGQ.-HJMgF7dExhXsOhGGIbsmDIfD5HJ7 CRaWDDRLSS8UABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789-_\\x00\\t\u00f5zP\\x89\\x0b\\x93\\x10\\t\\x81pO\\x06\u00b6\u00b68\u00ed\u00c8\u00b8*-ET\u00f9\\x8do\\x14\\x1b\\x14\u00f2:')",
+"length": 313,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJqZWZmIiwiZXhwIjoxNzk4MTI0Njg1LCJjbGFpbSI6Imluc2FuaXR5IiwiYXVkIjpbInVybjpmb28iLCJ1cm46YmFyIl19.WH\\\\o_Mq5xpbO2EitfmjfgXxpVYbBAj1LtVEw4Dc-8')",
+"length": 216,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, ' eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb21lIjoicGF5bG9hZCIsImF1ZCI6WyJ1cm4629tZW9uZSIsInVybjpzb21lb25lLWVsc2UiXX0.93l7w6E2ZcckUzf3bAXlK0N5G8xYjaqsyZghPTQHGd0')",
+"length": 192,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzM4NCIsInR5cCI6IkpXVCJ9.eyJoZWxsbyI6IndvcmxkIn0.ERH2WOwX62PsIeH0YAvSgTZCGMaWfAI3tbOiOeGSGuoRGiXDU9aAnBInvalid crypto paddingeyJhbGciOiAiSFMyNTYiLCAidHlwIjogIkpXVCJ9.q1bKSM3JyVeyUlAqzy_KSVGqBQA.AAn1elCJC5MQCYFwTwa2tjjtyLgqLUVU-Y1vFBsU8joTarAd')",
+"length": 286,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleH\\x00\\t\u00f5zP\\x89\\x0b\\x93\\x10\\t\\x81pO\\x06\u00b6\u00b68\u00ed\u00c8\u00b8*-ET\u00f9\\x8do\\x14\\x1b\\x14\u00f2://Jub3QtYW4taW50In0.P65iYgoHtBqB07PMtBSuKNUEIPPPfmjfJG217cEE66s')",
+"length": 205,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGc\\tiOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1c2VyMTIzIn0.vu0OQCvPr76gwmuzhJ5Bp3syd0Sh8sqWPywN_dxw0tw')",
+"length": 138,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJ0eXAiOiJKV1QiLCJhbGciOiJIUz}I1NiJ9.MQ.AbcSR3DWum91KOgfKxUHm78rLs_DrrZ1CrDgpUFFzls\\x00\\t\u00f5zP\\x89\\x0b\\x93\\x10\\t\\x81pO\\x06\u00b6\u00b68\u00ed\u00c8\u00b8*-ET\u00f9\\x8do\\x14\\x1b\\x14\u00f2:')",
+"length": 183,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.aGVsbG8gd29ybGQ.SIr03zM64awWRdPrAM_6\\tsZchAtgDV3pphfHPPWkI')",
+"length": 127,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJFUzUxMiIsInR5cCI6IkpXVCJ9.aGVsbG8gd29ybGQ.AC23RmLKZcEt9bGfhNgA7QJ_ycbFMwhcZKC7fffkZ-M1NupU8PVDJTJMlhMFbqdOMBfq1zTiLQECpMGQv4wjBz5YAEB_Fsfvx_fJeOrAi1bDmVyTtxcvQXghy8Ev0A9y3ymdoH57G1qs_n-4F0Vf3LKXH23vvVhriOC2_WOiiwQ-4giC````````````````````')",
+"length": 281,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOjEyMjQzNDR9.ci5xW_NZcsIm6o ikudy-KkIEaQDwW9HIcx4a0tAQ')",
+"length": 131,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, b'!!!!eyJhbGciOiJFUzI1NiIsInR5cCI6IkpXVCJ9.aGVsbG8gd29ybGQ.o-O0EX6ov0Iwxoj5bbWQyZN9FvR5-pKwAQlKu7M2w9U00UlQ7PNFu_G5MhfhaSgm_dKnZFqI8hOsOVJ4zmb9gA')",
+"length": 176,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.aGVsbG8gd29ybGQ.5o9-inkYItuy_w-qEr7izk2jekn-1W8oasoPNCy4p4s!!!!')",
+"length": 132,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiAiSFMyNTYiLCAidHlwIjogIkpXVCJ9.eyJoZWxsby>xsby>xsby>xsby>xsby>xsby>xsby>xsby>xsby>xsby>xsby>xsby>xsby>xsby>xsby>xsby>xsby>xsby>xsby>xsby>I6ICJ3b3JsZCJ9.tvagLDLoaiJKxOKqpBXSEGy7SYSifZhjntgm9ctpyj8')",
+"length": 237,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJoczI1NiIsInR5cCI6IkpXVCJ9.eyJoZWxsbyI6Indvc padding../In0.5R_FEPE7SW2dT9GgIxPgZATjFGXfUDOSwo7TtO_Kd_g')",
+"length": 144,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJqZWZmIiwiZXhwIjoxNzk4MTI0NjY5Ljc5OTMzNDMsImNsYWltIjoiaWeyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb21lIjoicGF5bG9hZCIsImV4cCI6MTc5ODAzODI3MH0.WY9Oa-aj-FD2MFOfYjh3ruUg2XIm5pmUlfrLyznotOo5zYW5pdHkifQ.jL8RfEk5ISTcOPphxsUacyXu4esclG_f2XHsAJVE0xo')",
+"length": 319,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJ0eXAiOiJKV1QiLCJhbGciOiJIUz$I1NiJ9.eyJ0ZXN0Ijox%2e%2e/MjM0fQ.6ulDpqSlbHmQ8bZXhZRLFko9SwcHrghCwh8d-exJEE4')",
+"length": 139,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1c2VyNzg5In0.cgVemBMi0MD51Mt0KF0DO6qTpWaCbIo6CAF57f2DSso!!!!')",
+"length": 140,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOjEyMjQzNDR9.ci5xW_NZcsIm6o ikudy-KkIEaQDwW9HIcx4a0tAQ')",
+"length": 131,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb21lIjoicGF5bG9hZCIsImlhdCI6MTc5ODIxMTA3MH0.9asVl14B24jsDVXFGhb__globals__1XOwPpnp07rXVXnXVXnG14K8E9Rc')",
+"length": 175,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb21lIjoicGF5bG9hZCIsImF1ZCI6WyJ1cm46bWUiLCJ1cm46c29tZW9uZS1lbHNlIl19.yIp8iFhttp://evil.comInvalid payload paddingGrqlflNKSoIx4QdDdfbeswuC_cdrrs_UmecM')",
+"length": 222,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJoZWxsbyI6IndvcmxkIn0.IjD2VRI4XN7tpFko0uxzudU6FjB_0B\\x00umZzBX3XH8')",
+"length": 137,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ1cm46In0.yUScDoIqCzL_Ko1NgyRp3dU-0WnR_vUsS0HwfwTjAllllllllllllllllllll4')",
+"length": 151,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, '\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\eyJhbGciOiJIUzI1NiIsImNyaXQiOlsieC11bmtub3duIl0sInR5cCI6IkpXVCIsIngtdW5rbm93biI6InZhbHVlIn0.aGVsbG8gd29ybGQ.-HJMgF7dExhXsOhGGIbsmDIfD5HJ7GxCRaWDDRLSS8U')",
+"length": 223,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1c2VyNzg5In0.cgVemBMi0MD51Mt0KF0DO6qTpWaCbIo6CAF57f2DSso!!!!')",
+"length": 140,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.aGVsbG8gd29ybGQ.SIr03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03zM03",
+"length": 16123,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJqZWZmIiwiZXhwIjoxNzk4MTI0Njg1LCJjbGFpbSluc2FuaXR5IiwibmJmIjoxNzk4MTI0NjgwLjgwMDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzNDEzN",
+"length": 16224,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, b'eyJhbGciOiJIUzI1NiIsImNyaXQiOlsxMjNdLCJ0eXAiOiJKV1QifQ.aGVsbG8gd29ybGQ.Li00WuqdFpJ-tll3cXl0P2C4TAbS1jeyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3OTgxMjQ2NzAsImlhdCI6MTc5ODEyNDY3MCwibmJmIjoxNzk4MTI0NjcwfQ.M2nAafAhmBMjqUATJrPM4bI8baeBPKMYQ1pO7TBKjSMFmghTE8ufISeE')",
+"length": 298,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzI1NiIsImNyaXQi\\nOlsiYjY0Il0sInR5cCI6IkpXVCJ9.aGVsbG8gd29ybGQ.7AmNEBetSsENMgnU9AkfQyccuRlk9W0Z5ICzKvnu_cYInvalid crypto padding')",
+"length": 172,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJqZWZmIiwiZXhwIjoxNzk4MTI0NjY4LCJjbGFpbSI6Imluc2FuaXR5In0.pqasuNLm-F19NJ_-BZDCYM63hlsWSWXeeAuawSxJFywInvalid header padding')",
+"length": 202,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb21lIjoicGF5bG9hZCIsImF1ZCI6bnVsbH0.efY0NxTy2CAUw8diokCSrP1QJ_gAipWQDUlUM2clt7c!!!!')",
+"length": 156,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJqZWZmIiwiZXhwIjoxNzk4MTI0Njg1LCJjbGFpbSI6Imluc2FuaXR5In0__globals__._-a15gubFFZVdO45etGiASkFxN9yBdALIOGWkdHwq44')",
+"length": 191,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJqZWZmIiwiZXhwIjoxNzk4MTY5Ljc5OTMzNDMsImNsYWltIjoiaW5zYW5pdHkifQ.jL8RfEk5ISTcOPphxsUacyXu4esclG_f2XHsAJVE0xo\\x00\\t\u00f5zP\\x89\\x0b\\x93\\x10\\t\\x81pO\\x06\u00b6\u00b68\u00ed\u00c8\u00b8*-ET\u00f9\\x8do\\x14\\x1b\\x14\u00f2:')",
+"length": 254,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb21lIjoicGF5bG9hZCIsImlhdCI6MTc5ODIxMTA3MH0.9asVl14B24jsDVXFGhb__globals__1XOwPpnp07rXVXnXVXnG14K8E9Rc')",
+"length": 175,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, b'e30.eyJhIjo1fQ.KEh186CjVw_Q8FadjJcaVnE7hO5Z9nHBbU8TgbhHcBYInvali\\t cryp crypto padding')",
+"length": 119,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiAiSFMyNTYiLCAidHlwIjogIkpXVCJ9.eyJoZWxsbyI6ICJ3b3JsZCJ9.aatvagLDLoaiJKxOKqpBX padding;SYSifZhjntgm9ctpyj8')",
+"length": 147,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiAiSFMyNTYiLCAidHlwIjogIkpXVCJ9.eyJoZWxsbyI6ICJ3b3lid ;J9.tvagLDLoaiJKxOKqpBXSEGy7SYSifZhjntgm9ctpyj8')",
+"length": 142,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, '{{eyJhbGciOiJFUzI1NiIsInR5cCI6IkpXVCJ9.eyJoZWxsbyI6IndvcmxkIn0.6Rui__gp0ATZxz4Q-tMXzGuJYVX5IUlCteGLkKgfcfginRGuXuFoY7zxFaxpgKikwPkqjMRmaKrshLhyOEN A')",
+"length": 180,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, b'eyJhbGciOiJFUzI1NiIsInR5cCI6IkpXVCJ9.eyJoZWxsbyI6IndvcmxkIn0.TORyNQaeyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJ0ZXN0IjoxMjM0fQ.6ulDpqSlbHmQ8bZXhZRLFko9SwcHrghCwh8d-exJEE4b_MoXM7DvNKaTwbrJr4UYd2SsX8hhlnWelQFmPFSf_JzC2EbLnar92t-bXsDovzxp25ExazrVHkfPkQ')",
+"length": 279,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiIsImtpZCI6Ik5FRTFRVVJCT1RNNE16STVSa0ZETlRZeE9UVTFNRGcyT0Rnd1EwVXpNVGsxUWpZeVJrUkZRdyJ9.eyJpc3MiOiJodHRwczovL2Rldi04N2V2eDlydS5hdXRoMC5jb20vIiwic3ViIjoiYVc0Q2NhNzl4UmVMV1V6MGFFMkg2a0QwTzNjWEJWdENAY2xpZW50cyIsImF1ZCI6Imh0dHBzOi8vZXhwZW5zZXMtYXBpIiwiaWF0IjoxNTcyMDA2OTU0LCJleHAiOjE1NzIwMDY5NjQsImF6cCI6ImFXNENjYTc5eFJlTFdVejBhRTJINmtEME8zY1hCVnRDIiwiZ3R5IjoiY2xpZW50LWNyZWRlbnRpYWxzIn0.PUxE7xn52aTCohGiWoSdMBZGiYAHwE5FYie0Y1qUT68IHSTXwXVd6hn02HTah6epvHHVKA2FqcFZ4GGv5VTHEvYpeggiiZMgbxFrmTEY0csL6VNkX1eaJGcuehwQCRBKRLL3zKmA5IKGy5GeUnIbpPHLHDxr-GXvgFzsdsyWlVQvPX2xjeaQ217r2PtxDeqjlf66UYl6oY6AqNS8DH3iryCvIfCcybRZkc_hdy-6ZMoKT6Piijvk_aXdm7-QQqKJFHLuEqrVSOuBqqiNfVrG27QzAPuPOxvfXTVLXL2jek5meH6n-VWgrBdoMFH93QEszEDowDAEhQPHVs0xj7SIzAeyJhbGciOiAiSFMyNTYiLCAidHlwIjogIkpXVCJ9.q1bKSM3JyVeyUlAqzy_KSVGqBQA.AAn1elCJC5MQCYFwTwa2tjjtyLgqLUVU-Y1vFBsU8jo')",
+"length": 903,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJuYmYiOiJub3QtYW4taW50In0.c25hldC8G2ZamC8uKpax9sYMTgdZo3cxrmz\\n\\\\AAluw')",
+"length": 141,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, ']eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0ZXN0IjoxMjM0fQ.5eYfbrbeGYmWfypQ6rMWXNZ8bdHcqKng5GPr9MJZITU')",
+"length": 132,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.aGVsbG8gd29ybGQ.45XJimGKmDlga9GnuKDm-hhrBG6J1S1dXW3wCSSLhFIhttp://evil.com')",
+"length": 143,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb21lIjoicGF5bG9hZCIsImF1ZCI6WyJ1cm46c29tZW9uZSsInVybjpzb21lb25lLWVsc2UiXX0.93l7w6E2ZcckUzf3bAXlK0N5G8xYjaqsyZghPTQHGd0')",
+"length": 191,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiAiSFMyNTYiLCAidHlwIjogIkpXVCJ9.eyJoZWxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsxsbyI6ICJ3b3JsZCJ9.tvagLDLoaiJKxOKqpBXSEGy7SYSifZhjntgm9ctpyj8')",
+"length": 739,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzI1NiIsImNyaXQiOlsiYjY0Il0sInR5cCI6IkpXVCJ9.aGVsbG8gd29ybGQ.7AmNEBetSsENMgnU9AkfQyccuRlk9W0Z5ICzKvnu_cYInvalid crypto padding/')",
+"length": 171,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1c2VyNzg5In0.cgVemBMi0MD510KF0DO6qTpWeyJ0eXAiOiJKV1QiLCJhbGciOi\\\\I1NiIsImtpZCI6Ik5FRTFRVVJCT1RNNE16STVSa0ZETlRZeE9UVTFNRGcyT0Rnd1EwVXpNVGsxUWpZeVJrUkZRdyJ9.eyJpc3MiOiJodHRwczovL2Rldi04N2V2eDlydS5hdXRoMC5jb20vIiwic3ViIjoiYVc0Q2NhNzl4UmVMV1V6MGFFMkg2a0QwTzNjWEJWdENAY2xpZW50cyIsImF1ZCI6Imh0dHBzOi8vZXhwZW5zZXMtYXBpIiwiaWF0IjoxNTcyMDA2OTU0LCJleHAiOjE1NzIwMDY5NjQsImF6cCI6ImFXNENjYTc5eFJlTFdVejBhRTJINmtEME8zY1hCVnRDIiwiZ3R5IjoiY2xpZW50LWNyZWRlbnRpYWxzIn0.PUxE7xn52aTCohGiWoSdMBZGiYAHwE5FYie0Y1qUT68IHSTXwXVd6hn02HTah6epvHHVKA2FqcFZ4GGv5VTHEvYpeggiiZMgbxFrmTEY0csL6VNkX1eaJGcuehwQCRBKRLL3zKmA5IKGy5GeUnIbpPHLHDxr-GXvgFzsdsyWlVQvPX2xjeaQ217r2PtxDeqjlf66UYl6oY6AqNS8DH3iryCvIfCcybRZkc_hdy-6ZMoKT6Piijvk_aXdm7-QQqKJFHLuEqrVSOuBqqiNfVrG27QzAPuPOxvfXTVLXL2jek5meH6n-VWgrBdoMFH93QEszEDowDAEhQPHVs0xj7SIzAaCbIo6CAF57f2DSso`Invalid payload padding')",
+"length": 915,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ1cm46In0.yUScDoIqCzL_Ko1NgyRp3dU-0WnR_vUsS0HwfwTjAl4Invalid header padding.')",
+"length": 155,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJuYmYOiJub3QtYW4taW50In0.c25hldC8G2ZamC8uKpax9sYMTgdZo3cxrmzFHaAAluw')",
+"length": 139,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiIsImI2NCI6ZmFsc2V9..>\\x00\\t\u00f5zP\\x89\\x0b\\x93\\x10\\t\\x81pO\\x06\u00b6\u00b68\u00ed\u00c8\u00b8*-ET\u00f9\\x8do\\x14\\x1b\\x14\u00f2:yNkX_ZH4A_6pHaTL_eI84OXOHtfl4K0k5UnlXZ8f4')",
+"length": 195,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.aGVd29ybGQ.5o9-inkYItuy_w-qEr7izk2jekn-1W8oasoPNCy4p4s!!!!')",
+"length": 127,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, ']eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0ZXN0IjoxMjM0fQ.5eYfbrbeGYmWfypQ6rMWXNZ8bdHcqKng5GPr9MJZITU\\x00\\t\u00f5zP\\x89\\x0b\\x93\\x10\\t\\x81pO\\x06\u00b6\u00b68\u00ed\u00c8\u00b8*-ET\u00f9\\x8do\\x14\\x1b\\x14\u00f2:')",
+"length": 199,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.aGVsbG8gd29ybGQ.RtdiH2MLpeR3cl-RWtcd_WCrgkmCxCEOs2\\\\)tClt____globals__')",
+"length": 139,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb21lIjoicGF5bG9hZCIsImV4cCI6MTc5ODAzODI3MH0.WY9Oa-aj-FD2MFOfYjh3ruUg2XIm5pABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789-_\\tfrLyznotOo')",
+"length": 223,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJoZWxsbyI6IndvcmxkIiwiYXVkIjoxfQ.Rof08LBSwbm8Z_bhA2N3eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.MQ.AbcSR3DWum91KOgfKxUHm78rLs_DrrZ1CrDgpUFFzlsDFY-utZR1Gi9rbIS5Zthnnc')",
+"length": 230,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, '#eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.e30.eyJhIjo1fQ.KEh186CjVw_Q8FadjJcaVnE7hO5Z9nHBbU8TgbhHcBY\\r\\neyJpc3MiOiJqZWZmIiwiZXhwIjoxNzk4MTI0Njg5LCJjbGFpbSI6Imluc2FuaXR5In0.DCo1f8NkZWq8VcgGWa9P6SJ08mezZC4QJ5xHxlufglM')",
+"length": 243,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, ' eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.aGVsbG8gd29ybGQ.5o9-inkYItuy_w-qEr7izk2jekn-1W8oasoPNCy4p4s!!!!!!!')",
+"length": 136,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.e<\"b21lIjoicGF5bG9hZCIsIm5iZiI6MTc5ODIxMTA3MH0.R4Ciagun1gp1FagJhz0cmamICMk2Brj9r2KW1rTKdUE__class__')",
+"length": 168,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzI1NiIsImNyaXQiOiJiNjQiLCJ0eXAiOiJKV1QifQ.aGVsbG8gd29ybGQ.0tap4jn4iaRc39_OudPZVcpJckE5NiWgx7JSKdcJSKdcJSKdcJSKdcJSKdcJSKdcJSKdcJSKdcJSKdcJSKdcJSKdcJSKdcJSKdcJSKdcJSKdcJSKdcJSKdcJSKdcJSKdcJSKdczD84')",
+"length": 241,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJFUzI1NiIsInR5cCI6IkpXVCJ9.eyJoZWxsbyI6IndvcmxkIn0.6Rui_>Invalid crypto paddingp0ATZxz4Q-tMXzGuJYVX5IUlCteGLkKgfcfginRGuXuFoY7zxFaxpgKikwPkqjMRmaKrshLhyOENOtw')",
+"length": 200,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1c2VyMTIzIn0.vu0OQCvPr76gwmuzhJ5Bp3syd0Sh8sqWPywN_dxw0tw/ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789-_')",
+"length": 201,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, '#eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb21lIjoicGF5bG9hZCIsImF1ZCI6InVybjpzb21lb25lLWVsc2UifQ.kTEOA0R_lRSYKkLz2MBlWTya6yqWwyJ28MwFv6Rtumc')",
+"length": 172,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, '!!!!eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3OTgxMjQ2NzAsImlhdCI6MTc5ODEyNDY3MCwibmJmIjoxNzk4MTI0NjcwfQ.M2nAafAhmBMjqUATJrPM4bI8baeBPKMYQ1pO7TBKjSM')",
+"length": 187,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJuYW1lIjoiQm9iIiwiYWRtaW4iOmZhbHNlfQ.SskrAWMznsNeezoUayml1aXCniwtxuwN_bk33QXkeVcInvalid crypto padding')",
+"length": 173,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb21lIeyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.aGVsbG8gd29ybGQ.45XJimGKmDlga9GnuKDm-hhrBG6J1S1dXW3wCSSLhFIjoicGF5bG9hZCIsImlzcyI6InVybjpmb28ifQ.q238-_0A-EYXy0Xt12zJURTbzu_5liY94GnlpBVy7eA')",
+"length": 255,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjbGFpbZhbHVlIn0.hR7dLI7J4x94_wI73ng_yyJTzCwxU1t0j5wN4TfTw8Q')",
+"length": 131,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3\\\\iJ1cm46In0.yUScDoIqCzL_Ko1NgyRp3dU-0WnR_vUsS0HwfwTjAl4')",
+"length": 131,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb21lIjoicGF5bG9hZ/ImF1ZCI6WyJ1cm46bWUiLCJ1cm46c29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tc29tZW9uZS1lbHNlIl19.yIp8iF-GrqlflNKSoIx4QdDdfbeswuC_cdrrs_UmecM')",
+"length": 1379,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.aGVsbG8gd29ybGQ.RtdiH2MLpeR3cl-RWtcd_WCrgkmCxCEOs2EA4tCltCc\\r\\n')",
+"length": 132,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.aGVsbG8gd29ybGQ.5o9-inkYItuy_w-qEr7izk2jekn-1W8oasoPNCy4p4s!!!!!!!')",
+"length": 135,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJFUzI1NiIsInR5cCI6IkpXVCJ9.aGVsbG8gd29ybGQ.o-O0EX6ov0Iwxoj5bbWQyZN9FvR5-pKwAQlKu7M2w9U00UlQ7PNFu_G5MhfhaSgm_dKnZFqI8hOsOVJ4zmb9gAhttp://evil.com')",
+"length": 186,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.aGVsbG8gd29ybGQ.SIr03zM64awWRdPrAM_6\\tsZchAtgDV3pphfHPPWkI')",
+"length": 127,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJqZWZmIiwiZXhwIjoxNzk4MTI0NjY4LCJjbGFpbSI6Imluc2FuaXR5In0.pqasuNLm-F19NJ_-BZDCYM63hlsWSWX\\\\uawSxJFyw')",
+"length": 179,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, '{{eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb21lIjoicGF5bG9hZCIsImF1ZCI6WyJ1cm46bWUiLCJ1cm46c29tZW9uZS1lbHNlIl19.yIp8iF-GrqlflNKSoIx4QdDdfbeswuC_cdrrs_UmecM')",
+"length": 187,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb21lIjoicGF5bG9hZCIsImF1ZCI6InVybjptZSJ9.RTGgwkKRGplJl39i28z1umO3RGd_rb-eQQ59qnRksyQABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789-_')",
+"length": 221,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, ']eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0ZXN0IjoxMjM0fQ.5eYfbrbeGYmWfypQ6rMWXNZ8bdHcqKng5GPr9MJZITU\\r\\n')",
+"length": 136,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, b'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.aGVsbG8gd29ybGQ.SIr03zM64awWRdPrAM_61QWsZchAsZchAsZchAsZchAsZchAsZchAsZchAsZchAsZchAsZchAsZchAsZchAsZchAsZchAsZchAsZchAsZchAsZchAsZchAsZchAtgDV3pphfHPPWkI')",
+"length": 224,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJFUzUxMiIsInR5cCI6IkpXVCJ9.aGVsbG8gd29ybGQ.AC23RmLKZcEt9bGfhNgA7QJ_ycbFMwhcZKC7fffkZ-M1NupU8PVDJTJMlhMFbqdOMBfq1zTiLQECpMGQv4wjBz5YAEB_Fsfvx_fJeOrAi1bDmVyTtxcvQXghy8Ev0A9y3ymdoH57G1qs_n-4F0Vf3LKXH23vvVhriOC2_WOiiwQ-4giC````````````````````')",
+"length": 281,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJqZWZmIiwiZXhwIjoxNzk4MTI0Njg1LCJjbGFpbSI6Imluc2FuaXR5IiwibmJmIjoxNzk4MTI0Njgw&\\x00\\t\u00f5zP\\x89\\x0b\\x93\\x10\\t\\x81pO\\x06\u00b6\u00b68\u00ed\u00c8\u00b8*-ET\u00f9\\x8do\\x14\\x1b\\x14\u00f2:DEzNzV9.VbFU_7D_-p3fyoJPC80rr_ov5KU_EXexAjgWogId0hc')",
+"length": 276,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiAiSFMyNTYiLCAidHlwIjogIkpXVCJ9.q1bKSM3JyVeyUlAqzy_KSVGqBQA.AAn1elCJC5MQCYFwTwa2tjjtyLgqLUVU-Y1vFBsU8joInvalid header paddineyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb21lIjoicGF5bG9hZCIsImF1ZCI6bnVsbH0.efY0NxTy2CAUw8diokCSrP1QJ_gAipWQDUlUM2clt7c!!!!gInvalid header padding')",
+"length": 312,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJFUzI1NksiLCJ0eXAiOiJKV1QifQ.aGVsbG8gd29ybGQ.Z_uior6%00Ys5qVSUqUQkn-2iT7rNVM6dr4kdgiW14bkXVj71Y8ZEQukAAN98jFsIY1nCRycYiy5NYd4rZKBXmknQInvalid header padding')",
+"length": 198,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3OTgxMjQ2Njl9.x4EZm-8hBGdtRcIzjtzggGxUw2IApfkZ3ThuOLaLLno=')",
+"length": 138,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJqZWZmIiwiZXhwIjoxNzk4MTI0NjY5LCJjbGFpbSI6Imluc2FuaXR5In0.Mhk853es6Y3g9HonVrhxCoM596HWZ8QMRbkuM7Vu5HIInvalid crypto padding')",
+"length": 202,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzI1NiIsImNyaXQiOlsieC11bmtub3duIl0sInR5cCI6IkpXVCIsIngtdW5rbm93biI6InZhbHVlIn0.aGeyJhbGciOiJFUzI1NiIsInR5cCI6IkpXVCJ9.eyJoZWxsbyI6IndvcmxkIn0.TORyNQab_MoXM7DvNKaTwbrJr4UYd2SsX8hhlnWelQFmPFSf_JzC2EbLnar92t-bXsDovzxp25ExazrVHkfPkQVsbG8gd29ybGQ.-HJMgF7dExhXsOhGGIbsmDIfD5HJ7GxCRaWDDRLSS8U')",
+"length": 330,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, b'eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.aGVsbG8gd29ybGQ.gEW0pdU4kxPthjtehYdhxB9mMOGajt1xCKlGGXDJ8PM/')",
+"length": 130,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, \"eyJhbGciOiJFUzI1NiIsInR5cCI6IkpXVCJ9.eyJoZWxsbyI6IndvcmxkIn0.6Rui__gp0ATZxz4Q-tMXzGuJYVX5IUlCtLkKgfcfginRGuXuFoY7zxFaxpgKikwPkqjMRmaKrshLhyOENOtw'\")",
+"length": 178,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, '{`eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3OTgxMjQ2Njl9.x4EZm-8hBGdtRcIzjtzggGxUw2IApfcrypto:uOLaLLno')",
+"length": 141,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJ9.eyJhdWQiOm51bGx9.-Peqc-pTugGvrc5C8Bnl0-X1V_5fv-aVb_7y7nGBVvQ')",
+"length": 1624,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb21lIjoicGF5bG9hZ/ImF1ZCI6WyJ1cm46bWUiLCJ1cm46c29tZW9uZS1lbHNlIl19.yIp8iF-GrqlflNKSoIx4QdDdfbeswuC_cdrrs_UmecM')",
+"length": 183,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.aGVsbG8gd29ybGQ.5o9-inkYItuy_w-qEr7izk2jekn-1W8oasoPNCy4p4s!!!!')",
+"length": 132,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1c2VyNzg5In0.cgVemBMi0MD51Mt0KF0DO6qTpWaCbIo6CAF57f2DSso`Invalid payload padding')",
+"length": 160,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzM4NCIsInR5cCI6IkpXVCJ9.eyoZWxsbyI6IndvcmxkIn0.ERH2WOwX62PsIeH0YAvSgTZCGMaWfAI3tbOiOeGSGuoRGiXDU9aAnBqqhYnTarAd')",
+"length": 156,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.aGV\\u202e>gd29ybGQ.aKfpPz_iYrYINSwvU6yAhVaz7Q_asi2k80XDkHn_SrfiT3iYRueDyOMXeodXXrtWbBc-aRl7H7r4VJxBK7rYTrgZmn7DipLwWUyFk7kdnsmTaRfQGBasLdb9F0DYGjZM4NunlrUyFNKq-DjD3uMOojkJykOSAPXkUr3G5n8tVS4gU6VbDWEA5bAFLU0m4F4EAHLCkz1F95O_a1lyMSbfxTTGGSLzgBzjIRCZsnt0UrrVFoV-PaJMy2Go_qxY9KhdnEMOpTSYyf_YbKqfqs5Puycth0WTUASbHYOoFch3adSiHxJ_SiXnvViNhhHAMkx9ccGA06NnoRKPB3Szs1G9lg')",
+"length": 430,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJFUzM4NCIsInR5cCI6IkpXVCJ9.aGVsbG8gd29ybGQ.xu5bUraZeu0Oyqli993nFx\\u202eyUyvHN97UvBaHZe13-Y5Ov8iM24NnYh6MlXmPhp9CSy8BmRGtV4YTDlEYJtsD3lTbyfhVWjjp3QhAImx3cLBVCrNkjynfB\\n9HVXKey0')",
+"length": 217,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb21lIjoicGF5bG9hZCIsImlhdCI6MTc5ODIxMTA3MH0.9asVl14B24jsDVXFGhb1XOwPpnp07rXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnrXVXnr",
+"length": 20155,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJqZWZmIiwiZXhwIjoxNzk4MTI0Njg5LCJjbGFpbSI6Imluc2FuaXR5In0.DCo1f8NkZWq8VcgGWa9P6S/08mezZC4QJ5xHxlufglM')",
+"length": 180,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, b'eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.aGVsbG8gd29ybGQ.gEW0pdU4kxPthj//127.0.0.1hYdhxB9mMOGajt1xCKlGGXDJ8PM')",
+"length": 138,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJFUzI1NiIsInR5cCI6IkpXVCJ9.aGVsbG8gd29ybGQ.o-O0EX6ov0Iwxoj5bbWQyZN9FvR5-pKwAQlKu7M2w9U00UlQ7PNFu_G5MhfhaSgm_dKnZFqI8hOsOVJ4zmb9gAhttp://evil.com')",
+"length": 186,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, '=)eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.e30.Et9HFtf9R3GEMA0IICOeyJhbGciOiAiSFMyNTYiLCAidHlwIjogIkpXVCJ9.aeyJoZWxsbyI6ICJ3b3JsZCJ9.tvagLDLoaiJKxOKqpBXSEGy7SYSifZhjntgm9ctpyj8fFMVXY7kkTX1wr4qCyhIf58U')",
+"length": 228,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJqZWZmIiwiZXhwIjoxNzk4MTI0Njg1LCJjbGFpbSI6Imluc2FuaXR5IiwibmJmIjoxNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzNzk4MTI0NjgwLjgwMDEzNzV9.VbFU_7D_-p3fyoJPC80rr_ov5KU_EXexAjgWogId0hc')",
+"length": 811,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJoZWxsbyI6IndvcmxkIn0.IjD2VRI4XN7tpFko0uxzudU6FjB_0B3r1umZzBX3XH8http://evil.com')",
+"length": 151,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJoZInvalid payload padding]sbyI6IndvcmxkIn0.IjD2VRI4XN7tpFko0uxzudU6FjB_0B3r1umZzBX3XH8')",
+"length": 158,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJFUzI1NksiLCJ0eXAiOiJKV1QifQ.aGVsbG8gd29ybGQ.Z_uior6Ys5qVSUqUQkn-2iT7rNVM6dr4kdgiW14bkXVj71Y8ZEQukAAN98jFsIY1nCRycYieyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJqZWZmIiwiZXhwIjoxNzk4MTI0Njg1LCJjbGFpbSI6Imluc2FuaXR5IiwibmJmIjoxNzk4MTI0NjgwfQ.NgXbhhianxV49am2oKyJmbupvQ3tKvYd3NFAYohGM7gy5NYd4rZKBXmknQ')",
+"length": 344,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb21lIjoicGF5bG9hZC-../.4twFt5NiznN84AWoo1d7KO1T_yoc0Z6XOpOVswacPZg')",
+"length": 139,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, b'eyJhbGciOiAiSFMyNTYiLCAidHlwIjogIkpXVCJ9.eyJoZWxsbyI6ICJ3b3JsZCJ9.tvagLDLoaiJKxOKqpBXSEGy7SYSifZhjntgm9ctpyj8Invalid header padding')",
+"length": 164,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3OTgxMjQ2NzAsImlhdCI6MTc5ODEyNDY3MCeyJhbGciOiJSUzM4NCIsInR5cCI6IkpXVCJ9.eyJoZWxsbyI6IndvcmxkIn0.yNQ3nI9vEDs7lEh-Cp81McPuiQ4ZRv6FL4evTYYAh1XlRTTR3Cz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pCz8pPA9Stgso8Ra9xGB4X3rlra1c8Jz10nTUjuO06OMm7oXdrnxp1KIiAJDerWHkQ7l3dlizIk1bmMA457W2fNzNfHViuED5ISM081dgf_a71qBwJ_yShMMrSOfxDxmX9c4DjRogRJG8SM5PvpLqI_Cm9iQPGMvmYK7gzcq2cJurHRJDJHTqIdpLWXkY7zVikeen6FhuGyn060Dz9gYq9tuwmrtSWCBUjiN8sqJ00CDgycxKqHfUndZbEAOjcCAhBrqWW3mSVivUfubsYbwUdUG3fSRPjaUPcpe8AwibmJmIjoxNzk4MTI0NjcwfQ.M2nAafAhmBMjqUATJrPM4bI8baeBPKMYQ1pO7TBKjSM')",
+"length": 1782,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, b'{{eyJhbGciOiAiSFMyNTYiLCAidHlwIjogIkpXVCJ9.q1bKSM3JyVeyUlAqzy_KSVGqBQA.AAn1elCJC5MQCYFwTwa2tjjtyLgqLUVU-Y1vFBsU8jo')",
+"length": 147,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, b'eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.aGVsbG8!!!!{{9ybGQ.gEW0pdU4kxPthjtehYdhxB9mMOGajt1xCKlGGXDJ8PM')",
+"length": 132,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb21lIjoiceyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.aGVsbG8gd29ybGQ.SIr03zM64awWRdPrAM_61QWsZchAtgDV3pphfHPPWkIGF5bG9hZCIsIm.6MTc5ODIxMTA3MH0.R4Ciagun1gp1FagJhz0cmamICMk2Brj9r2KW1rTKdUE')",
+"length": 252,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJqZWZmIiwiZXhwIjoxNzk4MTI0Njg5LCJjbGFpbSI6Imluc2FuaXR5In0.DCo1f8NeyJhbGciOiJFUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0ZXN0IjoxMjM0fQ.NX42mS8cNqYoL3FOW9ZcKw8Nfq2mb6GqJVADeMA1-kyHAclilYo_edhdM_5eav9tBRQTlL0XMeu_WFE_mz3OXgkZWq8VcgGWa9P6SJ08mezZC4QJ5xHxlufglM')",
+"length": 322,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjbGFpbSIeyJhbGciOiJFUzI1NiIsInR5cCI6IkpXVCJ9.aGVsbG8gd29ybGQ.LNMeAk1w4l60zWPa0xLpVRgJeKUcR9eSFLYEDAa2lbYQNeagRJs0UtlbYjtv8BzTq1LuQmWw_MDxoHZi9fIelg6InZhbHVlIn0.hR7dLI7J4x94_wI73ng_yyJTzCwxU1t0j5wN4TfTw8Q')",
+"length": 275,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzM4NCIsInR5cCI6IkpXVCJ9.aGVsbG8gd29%2e%2e/ybGQ.qrUHKUrBXYsY696BG-j8DD4RQjfQcVBmqHOi-syW18ensgYkkoIAO8i7C6hoDx')",
+"length": 154,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb21lIjoicGF5bG9hZCIsImF1ZCI6WyJ1cm46bWUiLCJ1cm46c29tZW9uZS1HNlIl19.yIp8iF-GrqlflNKSoIx4QdDdfbeswuC_cdrrs_UmecM')",
+"length": 183,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, '\\u202eeyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.aGVsbG8gd29ybGQ.RtdiH2MLpeR3cl-RWtcd_WCrgkmCxCEOs2EA4tCltCc')",
+"length": 134,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzI1NiIsImNyaXQiOlsxMjNdLCJ0eXAiOiJKV1QifQ.aGVsbG8gd29ybGQ.Li00WuqdFpJInvalid crypto padding(l3cXl0P2C4TAbS1jFmghTE8ufISeE')",
+"length": 166,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, b'eyJhbGciOiJFUzI1NiIsInR5cCI6IkpXVCJ9.eyJoZWxsbyI6eyJhbGciOiJFUzI1NiIsInR5cCI6IkpXVCJ9.eyJoZWxsbyI6IndvcmxkIn0.6Rui__gp0ATZxz4Q-tMXzGuJYVX5IUlCteGLkKgfcfginRGuXuFoY7zxFaxpgKikwPkqjMRmaKrshLhyOENOtwIndvcmxkIn0.TORyNQab_MoXM7DvNKaTwbrJr4UYd2SsX8hhlnWelQFmPFSf_JzC2EbLnar92t-bXsDovzxp25ExazrVHkfPkQ')",
+"length": 327,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJqZWZmIiwiZXhwIjoxNzk4MTI0NABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789-_..\\\\CJjbGFpbSI6Imluc2FuaXR5In0.DCo1f8NkZWq8VcgGWa9P6SJ08mezZC4QJ5xHxlufglM')",
+"length": 244,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, b':eyJhbGciOiAiSFMyNTYiLCAidHlwIjogIkpXVCJ9.q1bKSM3JyVeyUlAqzy_KSVGqBQA.AAn1elCJC5MQCYFwTwa2tjjtyLgqLUVU-Y1vFBsU8jBsU8jBsU8jBsU8jBsU8jBsU8jBsU8jBsU8jBsU8jBsU8jBsU8jBsU8jBsU8jBsU8jBsU8jBsU8jBsU8jBsU8jBsU8jBsU8jo')",
+"length": 241,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJSUzM4NCIsInR5cCI6IkpXVCJ9.aGVsbG8gd29ybGQ.OdRzW89OycvBZV0Sf gI7a0UE8MQ_UZxNKLyz2bg8WE8U5o0AKBibAGKGoCK4j843iqK5t-JVWE2fbrMiEdBaEVt6OBknERz-iKA9lfvFPgfonAw6nCgX-BuwLPGzK21CswXWSAN_wwiGTpjV3xEQBe6kBrqepQZR8rl4P38NFO4y9c455PMDGE6mdnxORQEhbIgEdYzrqWt4AkHqOjbY4aGT1XfKvmdjQzHJ8d-cfUBjvPEuTwqCiOO4QdTvc9As3XOyFcgUvys6p--FMWBvdo4xaCbriDILKLLAYBjWMqltBWS-Rg-73OuFS3s3X40GL13Ot3-GKEgFXskNHG7Q')",
+"length": 426,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzI1NiIsImNyaXQiOltdLCJ0eXAiOiJKV1QifQ.aGVsbG8gd29ybGQ.kXZvXz89NpoRMlg02s/A91qIYR53LyhEeRF9GboXmd8Y')",
+"length": 143,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.aGVsbG8gd29ybGQ.45XJimGKmDlga9GnuKDm-hhrBG6J1S1dXW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCe30.eyJhIjo1fQ.KEh186CjVw_Q8FadjJcaVnE7hO5Z9nHBbU8TgbhHcBYSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSW3wCSSLhFI')",
+"length": 1681,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, '&eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3OTgxMjQ2NzAsImlhdCI6MTc5ODEyNDY3MCwibmJmIjoxNzk4MTI0NjcwfQ.M2nAafAhmBMjqUATJrPM4bI8baeBPKMYQ1pO7TBKjSM')",
+"length": 184,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb21lIjoicGF5bG9hZCIsImlhdCI6MTc5ODIxMTA3MH0.9asVl14B24jsDVXFGhb1XOcrypto\"Ppnp07rXVXnG14K8E9Rc')",
+"length": 166,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, '}eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJhdWQiOm51bGx9.-Peqc-pTugGvrc5C8Bnl0-X1V_5fv-aVb_7y7nGBVvQ')",
+"length": 130,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, b'eyJhbGciOiAiSFMyNTYiLCAidHlwIjogIkpXVCJ9.eyJoZWxsbyI6ICJ3b3JsZCJ9.tvagLDLoaiJKxOKqpBXSEGy7SYSaeyJhbGciOiAiSFMyNTYiLCAidHlwIjogIkpXVCJ9.eyJoZWxsbyI6ICJ3b3JsZCJ9.tvagLDLoaiJKxOKqpBXSEGy7SYSifZhjntgm9ctpyj8ifZhjntgm9ctpyj8')",
+"length": 252,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJFUzUxMiIsInR5cCI6IkpXVCJ9.aGVsbG8gd29ybGQ.AC23RmLKZcEt9bGfhNgA7QJ_ycbFMwhcZKC7fffkZ-M1NupU8PVDJTJMlhMFbqdOMBfq1zTiLQECpMGQv4wjBz5YAEB_Fsfvx_fJeOInvalid payload padding.bDmVyTtxcvQXghy8Ev0A9y3ymdoH57G1qs_n-4F0Vf3LKXH23vvVhriOC2_WOiiwQ-4giC')",
+"length": 281,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb21lIjoicGF5bG9hZCIsImF1ZCI6WyJ1cm46c29tZW9uZSIsInVybj\\x00 paddingb21lb25lLWVsc2UiXX0.93l7w6E2ZcckUzf3bAXlK0N5G8xYjaqsyZghPTQHGd0')",
+"length": 202,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.aGVsbG8gd29ybGQ.RtdiH2MLpeR3cl-RWtcd_Invalid header paddingInvalid header paddingkmCxCEOs2EA4tCltCc')",
+"length": 168,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJqZWZmIiwiZXhwIjoxNzk4MTI0Njg1LCJjbGFpbSI6Imluc2FuaXR5IiwibmJmIjoxNzk4MTI0N!!!!jgwfQ.NgXbhhianxV49am2oKyJmbpvQ3d3NFAYohGM7g')",
+"length": 202,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJqZWZmIiwiZXhwIjoxNzk4MTI0NjY5Ljc5OTMzNDMsImNsYWltIjoiaW5zYW5pdHkifQ.jL8RfEk/ISTcOPphxsUacyXu4esclG_f2XHsAJVE0xo')",
+"length": 191,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, b'eyJhbGciOiJFUzI1NiIsInR5cCI6IkpXVCJ9.eyJABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789-_!!!!sbyI6IndvcmxkIn0.TORyNQab_MoXM7DvNKaTwbrJr4UYd2SsX8hhlnWelQFmPFSf_JzC2EbLnar92t-bXsDovzxp25ExazrVHkfPkQ')",
+"length": 244,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJoczI1NiIsInR5cCI6IkpXVCJ9.eyJoZWxsbyI6IndvcmxkIn0.5R_FEPE7SW2dT9GgIxPgZATjFGXfUDOSwo7TtO_Kd_g__globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals__')",
+"length": 356,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, '!!!!eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0ZXN0IjoxMjM0fQ.5eYfbrbeGYmWfypQ6rMWXNZ8bdHcqKng5GPr9MJZITU')",
+"length": 135,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ0.eyJ",
+"length": 20127,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, b'eyJhbGciOiAiSFMyNTYiLCAidHlwIjogIkpXVCJ9.eyJoZWxsbyI6ICJ3b3JsZCJ9.tvagLDLoaiJKxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpxOKqpBXSEGy7SYSifZhjntgm9ctpyj8')",
+"length": 1637,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJhdWQiOm51bGx9.-Peqc-pTugGvrc5C8Bnl0-X1V_5fv-aVb_7y7nGBVvQ/')",
+"length": 130,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.aGVsbG8gd29ybGQ.45XJimGKmD>\\t9GnuKDm-hhrBG6J1S1dXW3wCSSLhFI')",
+"length": 128,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJoZWxsbyI6IndvcmxkIiwiYXVkIjpbMV19.iQgKpJ8shetwNMIosNXWBPFB057c2BHs-8t1d2CCM2A\\x00\\t\u00f5zP\\x89\\x0b\\x93\\x10\\t\\x81pO\\x06\u00b6\u00b68\u00ed\u00c8\u00b8*-ET\u00f9\\x8do\\x14\\x1b\\x14\u00f2:')",
+"length": 216,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzM4NCIsInR5cCI6IkpXVCJ9.aGVsbG8gd29ybGQ.qrUHKUYGrBXYsY696BG--------------------j8DD4RQjfQcVBmqHOi-syW18ensgYkkoIAO8i7C6hoDx')",
+"length": 168,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJFUzI1NksiLCJ0eXAiOiJKV1QifQ.aGVsbG8gd29ybGQ.Z_uior6Ys5qVSUqUQkn-2iT7rNVM6dr4kdgiW14bkXVj71Y8ZEQukAAN98jFsIY1nCRycYiy5NYd4rZKBXeyJhbGciOiJoczI1NiIsInR5cCI6IkpXVCJ9.eyJoZWxsbyI6IndvcmxkIn0.5R_FEPE7SW2dT9GgIxPgZATjFGXfUDOSwo7TtO_Kd_gmknQ')",
+"length": 277,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, '?eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb21lIjoicGF5bG9hZCIsImlzcyI6InVybjpmb28ifQ.q238-_0A-EYXy0Xt12zJURTbzu_5liY94GnlpBVy7eA')",
+"length": 160,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzI1NiIsImNyaXQiOlsieC1jdXN0b20tcG9saWN5Il0sInR5cCI6IkpXVCIsIngtY3VzdG9tLXBvbGljeSI6InJlcXVpcmUtbWZhIn0.aGVsbG8gd29ybGQ.m1ET6yO9NPTMw0EYSRyk2OZIT8l2-BEeZy8y9X\\\\/8')",
+"length": 206,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.aGVsbG8%2e%2e/gd29ybGQ.H0Tbjc8ECy5i10rZuIhDx4R2AibqZPPL1t7sNUHMD50')",
+"length": 135,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb2-eyJhbGciOiAiSFMyNTYiLCAidHlwIjogIkpXVCJ9.q1bKSM3JyVeyUlAqzy_KSVGqBQA.AAn1elCJC5MQCYFwTwa2tjjtyLgqLUVU-Y1vFBsU8jooicGF5bG9hZCIsImF1ZCI6WyJ1cm46bWUiLCJ1cm46c29tZW9uZS1lbHNlIl19.yIp8iF-GrqlflNKSoIx4QdDdfbeswuC_cdrrs_UmecM')",
+"length": 294,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjbGFpbSI6InZhbHVlIn0.hR7dLI7J4x94_wI73ng_yyJT!!!!zCwxU1t0j5wN4TfTw8Q!!!!')",
+"length": 144,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, '\\r\\neyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJoZWxsbyI6IndvcmxkIn0.IjD2VRI4XN7tpFko0uxzudU6FjB_0B3r1umZzBX3XH8')",
+"length": 140,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiAiSFMyNTYiLCAidHlwIjogIkpXVCJ9.eyJoZWxsbyI6]ICJ3b3JsZCJ9.tvagLDLoaiJKxOKqpBXSEGy7SYSifZhjntgm9ctpyj8')",
+"length": 142,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzI1NiIsImNyaXQiOlsieC1jdXN0b20tcG9saWN5Il0sInR5cCI6IkpXVCIsIngtY3VzdG9tLXBvbGljeSI6InJlcXVpcmUtbWZhIn0.eyJzdWIiOiJhdHRhY2tlciIsInJvbGUiOiJhZG1pbiJ9.QW40jrxoybUWOhH2XXD4Tf97tEiCeyJhbGciOiJIUzM4NCIsInR5cCI6IkpXVCJ9.aGVsbG8gd29ybGQ.qrUHKUYGrBXYsY696BG-j8DD4RQjfQcVBmqHOi-syW18ensgYkkoIAO8i7C6hoDxnQCuM5PigbIk2vg')",
+"length": 353,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJ0Z[eyJhbGciOiAiSFMyNTYiLCAidHlwIjogIkpXVCJ9.q1bKSM3JyVeyUlAqzy_KSVGqBQA.AAn1elCJC5MQCYFwTwa2tjjtyLgqLUVU-Y1vFBsU8jojoxMjM0fQ.6ulDpqSlbHmQ8bZXhZRLFko9SwcHrghCwh8d-exJEE4')",
+"length": 240,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJqZWZmIiwiZXhwIjoxNzk4MTI0NjY4LCJjbGFpbSI6Imluc2uc2FuaXR5In0.pqasuNLm-F19NJ_-BZDCYM63hlsWSWXeeAuawSxJFyw')",
+"length": 183,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJqZWZmIiwiZXhwIjoxNzk4MTI0Njg1LCJjbGFpI6Imluc2FuaXR5IiwiaWF0IjoxNzk4MTI)0NjgwfQ.0AGK1uAX1zwgyv3xzAnoEBEljpfDnPBMSxV0e0')",
+"length": 197,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjbGFpbSI6InZhbHVlIn0.hR7dLI7J4x94_wI73ng_yyJTzCwxU1t0j5wN4TfT\\x00\\t\u00f5zP\\x89\\x0b\\x93\\x10\\t\\x81pO\\x06\u00b6\u00b68\u00ed\u00c8\u00b8*-ET\u00f9\\x8do\\x14\\x1b\\x14\u00f2:w8Q')",
+"length": 203,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJoyJoZWxsbyI6IndvcmxkIn0.IjD2VRI4XN7tpFko0uxzudU6FjB_0B3r1umZzBX3XH8')",
+"length": 139,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJFUzM4NCIsInR5cCI6IkpXVCJ9.aGVsbG8gd29ybGQ.xu5bUraZeu0Oyqli993nFxyeyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJ0ZXN0IjoxMjM0fQ.6ulDpqSlbHmQ8bZXhZRLFko9SwcHrghCwh8d-exJEE4UyvHN97UvBaHZe13-Y5Ov8iM24NnYh6MlXmPhp9CSy8BmRGtV4YTDlEYJtsD3lTbyfhVWjjp3QhAImx3cLBVCrNkjynfB8Itp9HVXKey0')",
+"length": 312,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, '{{eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJoZWxsbyI6IndvcmxkIn0.IjD2VRI4XN7tpFko0uxzudU6FjB_0B3r1umZzBX3XH8')",
+"length": 138,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiAiSFMyNTYiLCAidHlwIjogIkpXVCJ9.eyJoZWxsbyI6ICJ3b3JsZCJ9.aatvagLDLoaiJKxOKqpBXSEGy7SYSifZhjntgm9ctpyj8 padding')",
+"length": 151,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJ padding%00Om51bGx9.-Peqc-pTugGvrc5C8Bnl0-X1V_5fv-aVb_7y7nGBVvQ')",
+"length": 135,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzI1NiIsImNyaXQiOlsieC1jdXN0b20tcG9saWN5Il0sInR5cCI6IkpXVCIsIngtY3VzdG9tLXBvbGljeSI6InJlcXVpcmUtbWZhIn0.aGVsbG8gd29ybGQ.m1ET6yO9NPTMw0EYSRyk2OZIT8l2-BEeZy8y9XMYGa8\\r\\n')",
+"length": 211,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb21lIjoicGF5bG9eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJqZWZmIiwiZXhwIjoxNzk4MTI0Njg1LCJjbGFpbSI6Imluc2FuaXR5IiwibmJmIjoxNzk4MTI0NjgwfQ.NgXbhhianxV49am2oKyJmbupvQ3tKvYd3NFAYohGM7ghZCIsImF1ZCI6WyJ1cm46bWUiLCJ1cm46c29tZW9uZS1lbHNlIl19.yIp8iF-GrqlflNKSeyJhbGciOiJub25lIiwidHlwIj\\x00\\t\u00f5zP\\x89\\x0b\\x93\\x10\\t\\x81pO\\x06\u00b6\u00b68\u00ed\u00c8\u00b8*-ET\u00f9\\x8do\\x14\\x1b\\x14\u00f2:oiSldUIn0.aGVsbG8gd29ybGQ.oIx4QdDdfbeswuC_cdrrs_UmecM')",
+"length": 475,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiAiSFMyNTYiLCAidHlwIjogIkpXVCJ9.q1bKSM3JyVeyUlAqzy_KSVGqBQA.AAn1elCJC5MQCYFwTwa2tjjtyLgqLUVU-Y1vFBsU8joeyJhbGciOiJIUzI1NiIsImtpZCI6InRvb21hbnlzZWNyZXRzIiwidHlwIjoiSldUIn0.aGVsbG8gd29ybGQ.QjMmebfP8x4JGdnxfd1XavY6rQSlkxcdVPfXE8dm3p0')",
+"length": 271,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb21lIjoicGF5bG9hZCIsImF1ZCI6WyJ1cm46bWUiLCJ1cm46c46c29tZW9uZS1lbHNlIl19.yIp8iF-GrqlflNKSoIx4QdDdfbeswuC_cdrrs_UmecM')",
+"length": 188,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, b'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.aGVsbG8gd29ybGQ.SIr03zM64awWRdPrAM_61QWsZchAtgDV3pphfHPPW/\\x00\\t\\xf5zP\\x89\\x0b\\x93\\x10\\t\\x81pO\\x06\\xb6\\xb68\\xed\\xc8\\xb8*-ET\\xf9\\x8do\\x14\\x1b\\x14\\xf2:')",
+"length": 219,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, ')eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJqZWZmIiwiZXhwIjoxNzk4MTI0Njg1LCJjbGFpbSI6Imluc2FuaXR5IiwiaWF0IjoxNzk4MTI0NjgwfQ.0AGK1uAX1zwgyv3xzAnoEBmZch2EljpfDnPBMSxV0e0')",
+"length": 204,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.e3Invalid crypto padding0.Et9HFtf9R3GEMA0IICOfFMVXY7kkTX1wr4qCyhIf58U')",
+"length": 138,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJFUzI1NiIsInR5cCI6IkpXVCJ9.aGVsbG8gd2\\\\GQ.cgDGrlNHCdtsoJbP6GsTQ_QFJhPNcsNLNaJxklkrmOI2vpew34J7oah9iTlT0EhfIGUSklyYg7d3yYgC8Q')",
+"length": 166,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, \"'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJqInvalid payload paddingZWZmIiwiZXhwIjoxNzk4MTI0NJjbGFpbSI6Imluc2FuaXR5IiwiYXVkIjoidXJuOmZvbyJ9.ukqWjG7Y_EsEgwR2uBigDKYMZ4nnVfkzYydhiEHl968\")",
+"length": 220,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, '\\r\\n\\\\eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJqZWZmIiwiZXhwIjoxNzk4MTI0NjY5Ljc5OTMzNDMsImNsYWltIjoiaW5zYW5pdHkifQ.jL8RfEk5ISTcOPphxsUacyXu4esclG_f2XHsAJVE0xo')",
+"length": 197,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzM4NCIsInR5cCI6IkpXVCJ9.eyJoZWxsbyI6IndvcmxkIn0.ERH2WOwX62PsIeH0YAvSgTZCGMaWfAI3tbOiOeGSGuoRGXDU9aAnBqqhYnTarAd')",
+"length": 156,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, '<eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb21lIjoicGF5bG9hZCIsImlhdCI6MTc5ODIxMTA3MH0.9asVl14B24jsDVXFGhb1XOwPpnp07rXVXnG14K8E9Rc')",
+"length": 161,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.aGVsbG8gd29ybGQ.4eyJhbGciOiJFUzI1NiIsInR5cCI6IkpXVCJ9.aGVsbG8gd29ybGQ.o-O0EX6ov0Iwxoj5bbWQyZN9FvR5-pKwAQlKu7M2w9U00UlQ7PNFu_G5MhfhaSgm_dKnZFqI8hOsOVJ4zmb9gA5XJimGKmDlga9GnuKDm-hhrBG6J1S1dXW3wCSSLhFI')",
+"length": 267,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3eyJhbGciOiJIUzI1NiIsImtpZCI6InRvb21hbnlzZWNyZXRzIiwidHlwIjoiSldUIn0.aGVsbG8gd29ybGQ.QjMmebfP8x4JGdnxfd1XavY6rQSlkxcdVPfXE8dm3p0MiOiJqZWZmIiwiZXhwIjoxNzk4MTI0Njg5LCJjbGFpbSI6Imluc2FuaXR5In0.DCo1f8NkZWq8VcgGWa9P6SJ08mezZC4QJ5xHxlufglM')",
+"length": 307,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, b'eyJhbGciOiJSUzM4NCIsInR5cCI6IkpXVCJ9.eyJoZWxsbyI6IndvcmxkIn0.yNQ3nI9vEDs7lEh-Cp81McPuiQ4ZRv6FL4evTYYAh1XlRTTR3Cz8pPA9Stgso8Ra9xGB4X3rlra1c8Jz10nTUjuO06OMm7oXdrnxp1KIiAJDerWHkQ7l3dlizIk1bmMA457W2fNzNfHViuED5ISM081dgf_a71qBwJ_yShMMrSOfxDxmX9c4DjRogRJG8SM5PvpLqI_Cm9iQPGMvmYK7gzcq2cJurHRJDJHTqIdpLWXkY7zVikeen6/huGyn060Dz9gYq9tuwmrtSWCBUjiN8sqJ00CDgycxKqHfUndZbEAOjcCAhBrqWW3mSVivUfubsYbwUdUG3fSRPjaUPcpe8A')",
+"length": 436,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJoczI1NiIsInR5cCI6IkpXVCJ9.eyJoZWsbyI6IndvcmxkIn0.5R_FEPE7SW2dT9GgIxPgZATjFGXfUDOSwo7TtO_Kd_g')",
+"length": 135,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, '(eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1c2VyNzg5In0.cgVemBMi0MD51Mt0KF0DO6qTpWaCbIo6CAF57f2DSso')",
+"length": 137,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJoZWxs{{ yI6IndvcmxkIn0.IjD2VRI4XN7tpFko0uxzudU6FjB_0B3r1umZzBX3XH8')",
+"length": 138,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJhdWQiOm51bGx9.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.aGVsbG8gd29ybGQ.45XJimGKmDlga9GnuKDm-hhrBG6J1S1dXW3wCSSLhFI-Peqc-pTugGvrc5C8Bnl0-X1V_5fv-aVb_7y7nGBVvQ')",
+"length": 225,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ9.eyJpc3MiOiJqZWZmIiwiZXhwIjoxNzk4MTI0Njg1LCJjbGFpbSI6Imluc2FuaXR5IiwiYXVkIjoidXJuOmZvbyJ9.ukqWjG7Y_EsEgwR2uBigDKYMZ4nnVfkzYydhiEHl968')",
+"length": 206,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJuYW1lIjoiQm9iIiwiYWRtaW4iOmZhb[../Q.SskrAWMznsNeezoUayml1aXCniwtxuwN_bk33QXkeVc')",
+"length": 151,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb21lIjoicGF5bG9hZCIsIm5iZiI6MTc5ODIxMTA3MH0.R4Ciagun1gp1FagJhz0cmamICMk2Brj9r2KW1rTKdUEInvalid crypto padding')",
+"length": 182,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.aGVsbG8gd29ybGQ.5o9-inkYItuy____________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________w-qEr7izk2jekn-1W8oasoPNCy4p4s!!!!')",
+"length": 431,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, ']eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb21lX2RlY2ltYWwiOiJpdCB3b3JrZWQifQ.9gXz_7Qljc17H61M9FDhDt5OLdGMXVJko1VEZTLhrnEInvalid payload padding')",
+"length": 175,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, \"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb21lIjoicGF5bG9hZCIsImF1'http://evil.comI6bnVsbH0.efY0NxTy2CAUw8diokCSrP1QJ_gAipWQDUlUM2clt7c\")",
+"length": 166,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, '>eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpYXQiOiJub3QtYW4taW50In0.H1GmcQgSySa5LOKYbzGm--b1OmRbHRbHRbHRbHRbHRbHRbHRbHRbHRbHRbHRbHRbHRbHRbHRbHRbHRbHRbHRbHFkyk8pq811FzZM')",
+"length": 198,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb21lX2RlY2ltYWwi__class__!!!!iJpdCB3b3JrZWQifQ.9gXz_7Qljc17H61M9FDhDt5OLdGMXVJko1VEZTLhrnE')",
+"length": 163,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb21lIjoicGF5bG9hZCIsImF1ZCI6WyJ1cm46bWUiLCJ1cm46c29tZW9uZS1lbHNlIl19.yIp8iF-GrqlflInvalid header paddingNKSoIx4QdDdfbeswuC_cdrrs_UmecM')",
+"length": 207,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, '&eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb21lIjoicGF5bG9hZCIsImlhdCI6MTc5ODIxMTA3MH0.9asVl14B24jsDVXFGhb1XOwPpnp07rXVXnG14K8E9Rc')",
+"length": 161,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJqZWZmIiwiZXhwIjoxNzk4MTI0NjY5Ljc5OTMzNDMsImNsYWltIjoiaW5zYW5pdHkifQ.jL8RfEk5ISTcOPphxs!!!!UacyXu4esclG_f2XHsAJVE0xo')",
+"length": 195,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzI1NiIsIn\\x00R5cCI6IkpXVCJ9.eyJzb21lIjoicGF5bG9hZCIsImF1ZCI6WyJ1cm46c29tZW9uZSIsInVybjpzb21lb25lLWVsc2UiXX0.93l7w6E2ZcckUzf3bAXlK0N5G8xYjaqsyZghPTQHGd0')",
+"length": 196,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJqZWZmIiwiZXhwIjoxNzk4MTI0NjY4LCJjbGFpbSI6Imluc2http://evil.com:R5In0.pqasuNLm-F19NJ_-BZDCYM63hlsWSWXeeAuawSxJFyw')",
+"length": 192,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1c2VeyJhbGciOiJIUzI1NiIsImNyaXQiOltdLCJ0eXAiOiJKV1QifQ.aGVsbG8gd29ybGQ.kXZvXz89NpoRMlg02sA91qIYR53LyhEeRF9GboXmd8YyMTIzIn0.vu0OQCvPr76gwmuzhJ5Bp3syd0Sh8sqWPywN_dxw0tw')",
+"length": 246,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb21lIjoicGF5bG9hZCIsImV4cCI6MTc5ODAzODI3MH0.WY9Oa-aj-FD2MFOfYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYY",
+"length": 4159,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJqZWZmIiwiZXhwIjoxNzk4MTI0Njg5LCJjbGFpbSI6Imluc2FuaXR5In0.DCo1f8NkZWq8VcgGWa9P6SJ08mezZC4QJ5xHxlu')",
+"length": 176,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJqZWZmIiwiZXhwIjoxNzk4MTI0Njg1LCJjbGFpbSI6Imluc2FuaXR5In0._-a15gubFFZVdO45etGiASkFxN9yBdALIOGWkdHwq44Invalid payload padding')",
+"length": 203,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpYXQiOiJub3QtYW4taW50In0.H1GmcQgSySa5LOKYbzGm--b1OmRbHFkyk8pq811FzZM/')",
+"length": 141,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJq \\\\IiwiZXhwIjoxNzk4MTI0Njg1LCJjbGFpbSI6Imluc2FuaXR5IiwiaWF0IjoiMTYzODIwMjc3MCJ9.jwDuv4ByM7cTM6CVIG_7BGxKCrNCT6ugE_SiNAkFHVk')",
+"length": 204,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzM4NCIsInR5cCI6IkpXVCJ9.aGVsbG8gd29ybGQ.qrUHKUYGrBXYsY696BG-j8DD4RQjfQcVBmqHOi-s:yW18ensgYkkoIAO8i7C6hoDx')",
+"length": 150,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb21lX2RlY2ltYWwiOiJpdCB3b3JrZWQifQ.9gXz_7Qljc17H61M9FDhDt5OLdGMXVJko1V@Invalid crypto paddinghrnE')",
+"length": 170,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJoZWxsbyI6IndvcmxkIiwiYXVkIjoxfQ.Rof08LBSwbm8Z_bhA2N3DFY-utZR1Gi9rbIS5Zthnnc((')",
+"length": 149,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, b'e30.eyJhIjo1fQ.KEh186CjVw_Q8FadjJcaVnE7hO5Z9nHBbU8TgbhHcBYABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789-_')",
+"length": 155,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, b'eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.aGVsbG8gd29ybGQ.gEW0pdU4kxPthjtehYdhxB9mMOGaeyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJoZWxsbyI6IndvcmxkIiwiYXVkIjpbMV19.iQgKpJ8shetwNMIosNXWBPFB057c2BHs-8t1d2CCM2Ajt1xCKlGGXDJ8PM')",
+"length": 246,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzI1NiIsImtpZCI6InRvb21hbnlzZWNyZXRzIiwidHlwIjoiSldUIn0.aGVsbG8gd29ybGQ.QjMmebfP8x4JGdnxfd1XavY6rQSlkxcdVPfXE8dm3p0Invalid payload padding')",
+"length": 182,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb21lIjoicGF5bG9hZCIsImF1ZCI6WyJ1cm46bWUiLCJ1cm46c29tZW9uZS1ZS1lbHNlIl19.yIp8iF-GrqlflNKSoIx4QdDdfbeInvalid payload paddingswuC_cdrrs_UmecM')",
+"length": 211,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJqZWZmIiwiZXhwIjoxNzk4MTI0Njg1LCJjbGFpbSI6Imluc2FuaXR5IiwiaWF0IjoxNzk4MTI0NjgwfQ.0AGK1uAX1zwgyv3xzAnoEBmZch2EljpfDnPBMSxV0e0!!!!')",
+"length": 207,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, \"eyJhbGciOiJFUzM4NCIsInR5cCI6IkpXVCJ9.aGVsbG8gd29ybGQ.xu5bUraZeu0Oyqli993nFxyUyvHN97UvBaHZe13-Y5Ov8iM24NnYh6MlXmPhp9CSy8BmRGtV4YTDlEYJtsD3lTbyfhVWjjp3QhAImx3cLBVCrNkjynfB8Itp9HVXKey0'\")",
+"length": 214,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzI1NiIsImNyaXQiOiJiNjQiLCJ0eXAiOiJKV1QifQ.aGVsbG8gd29ybGQ.tap4jn4iaRc39_OudPZVcpJckE5NiWgx7JSKdczD84')",
+"length": 145,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJub25lIiwidHlwIjoiSldUIn0.aInvalid header paddingGVsbG8gd29ybGQ.')",
+"length": 106,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJqZWZmIiwiZXhwIjoxNzk4MTI0Njg1LCJjbGFpbSI6Imluc2FuaXR5IiwiaWF0IjoiMTYzODIwMjc3MCJ9.jwDuv4ByM7cTM6CVIGeyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0ZXN0IjoxMjM0fQ.5eYfbrbeGYmWfypQ6rMWXNZ8bdHcqKng5GPr9MJZITU_7BGxKCrNCT6ugE_SiNAkFHVk')",
+"length": 304,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiAiSFMyNTYiLCAidHlwIjogIkpXVCJ9.eyJoZWxsbyI6ICJ3b3JsZCJ9.tvagLDLoaiJKxInvalid payload paddingOKqpBXSEGy7SYSifZhjntgm9ctpyj8')",
+"length": 164,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6MTIzfQ.eyJzdWIiOiIxMjM0NTY3ODkwIn0.vs2WY54jfpKP3JGC73Vq5YlMsqM5oTZ1ZydT77SiZSk__globals__')",
+"length": 165,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJFUzI1NksiLCJ0eXAiOiJKV1QifQ.aGVsbG8gd29ybGQeyJhbGciOiJSUzM4NCIsInR5cCI6IkpXVCJ9.eyJoZWxsbyI6IndvcmxkIn0.yNQ3nI9vEDs7lEh-Cp81McPuiQ4ZRv6FL4evTYYAh1XlRTTR3Cz8pPA9Stgso8Ra9xGB4X3rlra1c8Jz10nTUjuO06OMm7oXdrnxp1KIiAJDerWHkQ7l3dlizIk1bmMA457W2fNzNfHViuED5ISM081dgf_a71qBwJ_yShMMrSOfxDxmX9c4DjRogRJG8SM5PvpLqI_Cm9iQPGMvmYK7gzcq2cJurHRJDJHTqIdpLWXkY7zVikeen6FhuGyn060Dz9gYq9tuwmrtSWCBUjiN8sqJ00CDgycxKqHfUndZbEAOjcCAhBrqWW3mSVivUfubsYbwUdUG3fSRPjaUPcpe8A.Z_uior6Ys5qVSUqUQkn-2iT7rNVM6dr4kdgiW14bkXVj71Y8ZEQukAAN98jFsIY1nCRycYiy5NYd4rZKBXmknQ')",
+"length": 576,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJqZWZmIiwiZXhwIjoxNzk4MTI0Njg1LCJjbGFpbSI6Imluc2FuaXR5In0._-a15gubFFZVdO45etGiASkFxN9Invalid crypto paddingyBdALIOGWkdHwq44')",
+"length": 202,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, b'e30.eyJhIjo1fQ.KEh186CjVw_Q8FadjJcaVnE7file:///etc/passwdhO5Z9nHBbU8TgbhHcBY')",
+"length": 109,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb21lIjoicGF5bG9hZCJ9.4twFt5NiznN84AWoo1d7\\x00T_yoc0Z6XOpOVswacPZA')",
+"length": 138,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJFUzI1NiIsInR5cCI6IkpXVCJ9.aGVsbG8gd29ybGQ.o-O0EX6ov0Iwxoj5bbWQyeyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpYXQiOiJub3QtYW4taW50In0.H1GmcQgSySa5LOKYbzGm--b1OmRbHFkyk8pq811FzZMZN9FvR5-pKwAQlKu7M2w9U00UlQ7PNFu_G5MhfhaSgm_dKnZFqI8hOsOVJ4zmb9gA')",
+"length": 279,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, b'e30.eyJhIjo1fQ.KEh186CjVw_Q8FadjJcaVnE7hO5Z9nHBbU8TgbeyJhbGciOiAiSFMyNTYiLCAidHlwIjogIkpXVCJ9.eyJoZWxsbyI6ICJ3b3JsZCJ9.tvagLDLoaiJKxOKqpBXSEGy7SYSifZhjntgm9ctpyj8hHcBY')",
+"length": 200,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, '}eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJqZWZmIiwiZXhwIjoxNzk4MTI0NjY4LCJjbGFpbSI6Imluc2FuaXR5In0.pqasuNLm-F19NJ_-BZDCYM63hlsWSWXeeAuawSxJFyw')",
+"length": 181,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJqZWZmIiwiZXhwIjoxNzk4MTI0NjY5LCJjbGFpbSI6Imluc2FuaXeyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb21lIjoicGF5bG9hZCIsImlzcyI6InVybjpmb28ifQ.q238-_0A-EYXy0Xt12zJURTbzu_5liY94GnlpBVy7eAR5In0.Mhk853es6Y3g9HonVrhxCoM596HWZ8QMRbkuM7Vu5HI')",
+"length": 307,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiAiSFMyNTYiLCAidHlwIjogIkpXVCJ9.q1bKSM3JyVeyUlAqzy_KSVGqBQA.AAn1elCJC5MQCYFwTwa2tjjtyLgqLUVU-Y1vFBsU8jo__globals__')",
+"length": 155,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6MTIzfQ.eyJzdWIiOiIxMjM0NTY3ODkwIn0.vs2WY54jfpKP3JGC73Vq5YlMsqM5oTZ1ZydT77SiZSk\\r\\n')",
+"length": 158,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJqdGkiOjEyMjIzfQ.bNWIdzptX925UB1Hkk4CkJZ5it1hXVaei5Ij%2e%2e/=6n-12k')",
+"length": 138,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, b'eyJhbGciOiAiSFMyNTYiLCAidHlwIjogIkpXVCJ9.q1bKSM3JyVeyUlAqzy_KSVGqBQA.AAn1elCJC5MQCYFwTwa2tjjtyLgqLUVU-Y1vFBsU8joInvalid header padding')",
+"length": 167,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, '\\neyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJqdGkiOjEyMjIzfQ.bNWIdzptX925UB1Hkk4CkJZ5it1hXVaei5Iji6n-12k')",
+"length": 133,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJoZWxsbyI6IndvcmxkIiwiYXVkIjoxfQ.Rof08LBSwbm8Z_bhA2N3DFY-utZR1Gi9rbIS5ZthnncInvalid payload padding')",
+"length": 170,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzd/WIiOiJ1c2VyMTIzIn0.vu0OQCvPr76gwmuzhJ5Bp3syd0Sh8sqWPywN_dxw0tw')",
+"length": 137,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, '\\neyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJuYW1lIjoiQm9iIiwiYWRtaW4iOmZhbHNlfQ.SskrAWMznsNeezoUayml1aXCniwtxuwN_bk33QXkeVc')",
+"length": 153,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJ0eXAiOiJKV1QiLCJhbGciOiJ`;1NiJ9.eyJhdWQiOm51bGx9.-Peqc-pTugGvrc5C8Bnl0-X1V_5fv-aVb_7y7nGBVvQ')",
+"length": 127,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ1cm46In0.yUScDoIqC/_Ko1NgyRp3dU-0WnR_vUsS0HwfwTjAl4')",
+"length": 131,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJFUzI1NiIsInR5cCI6IkpXVCJ9.aGVsbG8gd29ybGQ.cgDGrlNHCdtsoJbP6GsTQ_QFJhPNcsNLNaJxklkrmOI2vpew34J7oah9iTlT0EhfIGUS85_vklyYg7d3yYgC8Q_')",
+"length": 172,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ1cm46In0.yUScDoIqCzL_Ko1NgyRp3dU-0WnR_vUsS0HwfwTjAl')",
+"length": 131,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, ')eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1c2VyNzg5In0.cgVemBMi0MD51Mt0KF0DO6qTpWaCbIo6CAF57f2DSso')",
+"length": 137,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpYXQiOiJub3QtYW4taW50In0.H1GmcQgSySa5LOKYbzGm--b1OmRbHFkyk8pq811FzZMABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789-_')",
+"length": 204,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, '!!!!eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb21lIjoicGF5bG9hZCIsImlhdCI6MTc5ODIxMTA3MH0.9asVl14B24jsDVXFGhb1XOwPpnp07rXVXnG14Invalid payload paddingK8E9Rc')",
+"length": 187,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJFUzUxMiIsInR5cCI6IkpXVCJ9.aGVsbG8gd29ybGQ.AC23RmLKZcEt9bGfhNgA7QJ_ycbFMwhcZKC7fffkZ-M1NupU8/VDJTJMlhMFbqdOMBfq1zTiLQECpMGQv4wjBz5YAEB_Fsfvx_fJeOrAi1bDmVyTtxcvQXghy8Ev0A9y3ymdoH57G1qs_n-4F0Vf3LKXH23vvVhriOC2_WOiiwQ-4giC')",
+"length": 261,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiAiSFMyNTYiLCAidHlwIjogIkpXVCJ9.aeyJoZ__class__WxsbyI6ICJ3b3JsZCJ9.tvagLDLoaiJKxOKqpBXSEGy7SYSifZhjntgm9ctpyj8')",
+"length": 151,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJFUzI1NiIsInR5cCI6IkpXVCJ9.aGVsbG8gd29ybGQ.LNMeAk1w4l60zWPa0xLpVRgJeKUcR9eSFLYEDAa2lbYQNeagRJs0UtlbYjtv8BzTq1LuQmWw_MDxoHZi9fIelgeyJhbGciOiJIUzI1NiIsImNyaXQiOlsieC1jdXN0b20tcG9saWN5Il0sInR5cCI6IkpXVCIsIngtY3VzdG9tLXBvbGljeSI6InJlcXVpcmUtbWZhIn0.eyJzdWIiOiJhdHRhY2tlciIsInJvbGUiOiJhZG1pbiJ9.QW40jrxoybUWOhH2XXD4Tf97tEiCnQCuM5PigbIk2vg')",
+"length": 375,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiAiSFMyNTYiLCAidHlwIjogIkpXVCJ9.q1bKSM3JyVeyUlAqzy_KSVGqBQA............................................................................................................................................................................................................................................................................................................AAn1elCJC5MQCYFwTwa2tjjtyLgqLUVU-Y1vFBsU8jo')",
+"length": 443,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJqZWZmIiwiZXhwIjoxNzk4MTI0Njg1LCJjbGFpbSI6Imluc2FuaXR5IiwiaWF0IjoiMTYzODIwMjc3MCJ9.jwDuv4ByM7cTM6CVIG_7BGxKCrNCT6ugE_SiNAkFHVk%2e%2e/')",
+"length": 212,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.aGVsbG8gd29ybGQ.SIr03zM64awWRdPrAMeyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJqZWZmIiwiZXhwIjoxNzk4MTI0NjY5Ljc5OTMzNDMsImNsYWltIjoiaW5zYW5pdHkifQ.jL8RfEk5ISTcOPphxsUacyXu4esclG_f2XHsAJVE0xo_61QWsZchAtgDV3pphfHPPWkI')",
+"length": 287,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, b'eyJhbGciOiJSUzM4NCIsInR5cCI6IkpXVCJ9.eyJoZWxsbyI6IndvcmxkIn0.yNQ3nI9vEDs7lEh-Cp81McPuiQ4ZRv6FL4evTYYAh1XlRTTR3Cz8pPA9Stgso8Ra9xGB4X3rlra1c8Jz10nTUjuO06OMm7oXdrnxp1KIiAJDerWHkQ7l3dlizIk1bmMA457W2eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJqZWZmIiwiZXhwIjoxNzk4MTI0Njg1LCJjbGFpbSI6Imluc2FuaXR5In0._-a15gubFFZVdO45etGiASkFxN9yBdALIOGWkdHwq44fNzNfHViuED5ISM081dgf_a71qBwJ_yShMMrSOfxDxmX9c4DjRogRJG8SM5PvpLqI_Cm9iQPGMvmYK7gzcq2cJurHRJDJHTqIdpLWXkY7zVikeen6FhuGyn060Dz9gYq9tuwmrtSWCBUjiN8sqJ00CDgycxKqHfUndZbEAOjcCAhBrqWW3mSVivUfubsYbwUdUG3fSRPjaUPcpe8A')",
+"length": 584,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.aGVsbG8gd29ybGQ.45XJimGKmDlga9GnuKDm-hhrBG6J1S1]\\r\\n3wCSSLhFI')",
+"length": 130,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJle_[AiOjE3OTgxMjQ2Njl9.x4EZm-8hBGdtRcIzjtzggGxUw2IApfkZ3ThuOLaLLno')",
+"length": 138,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzI1NiIsImNyaXQiOltdLCJ0eXAiOiJKV1QifQ.aGVsbG8gd29ybG==.kXZvXz89NpoRMlg02sA91qIYR53LyhEeRF9GboXmd8Y')",
+"length": 143,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJeyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJoZWxsbyI6IndvcmxkIn0.IjD2VRI4XN7tpFko0uxzudU6FjB_0B3r1umZzBX3XH80ZXN0IjoxMjM0fQ.6ulDpqSlbHmQ8bZXhZRLFko9SwcHrghCwh8d-exJEE4')",
+"length": 235,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, '=`eyJhbGciOiJFUzI1NiIsInR5cCI6IkpXVCJ9.aGVsbG8gd29ybGQ.o-O0EX6ov0Iwxoj5bbWQyZN9FvR5-pKwAQlKu7M2w9U00UlQ7PNFu_G5MhfhaSgm_dKnZFqI8hOsOVJ4zmb9gA')",
+"length": 173,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb21lX2RlY2ltYWwiOiJpdCB3b3JrZWQifQ.9gXz_7Qljc17H61M9FDhDt5OLdGMXVJko1VEZTLhrnEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEE",
+"length": 4150,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb21lIjoicGF5bG9hZCI$Invalid header paddingImF1ZCI6bnVsbH0.efY0NxTy2CAUw8diokCSrP1QJ_gAipWQDUlUM2clt7c')",
+"length": 174,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJuYW1lIjoiQm9iIiwiYeyJhbGciOiJFUzI1NiIsInR5cCI6IkpXVCJ9.eyJoZWxsbyI6IndvcmxkIn0.TORyNQab_MoXM7DvNKaTwbrJr4UYd2SsX8hhlnWelQFmPFSf_JzC2EbLnar92t-bXsDovzxp25ExazrVHkfPkQWRtaW4iOmZhbHNlfQ.SskrAWMznsNeezoUayml1aXCniwtxuwN_bk33QXkeVc')",
+"length": 298,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, '\\neyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb21lIjoicGF5bG9hZCIsImF1ZCI6WyJ1cm46c29tZW9uZSIsInVybjpzb21lb25lLWVsc2UiXX0.93l7w6E2ZcckUzf3bAXlK0N5G8xYjaqsyZghPTQHGd0')",
+"length": 194,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, '\"eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJ0ZXN0IjoxMjM0fQ.6ulDpqSlbHmQ8bZXhZRLFko9SwcHrghCwh8d-exJEE4')",
+"length": 132,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, '(eyJhbGciOiJFUzI1NiIsInR5cCI6IkpXVCJ9.aGVsbG8gd29ybGQ.o-O0EX6ov0Iwxoj5bbWQyZN9FvR5-pKwAQlKu7M2w9U00UlQ7PNFu_G5MhfhaSgm_dKnZFInvalid payload paddingqI8hOsOVJ4zmb9gA')",
+"length": 195,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jws.PyJWS._load",
+"arguments": "(<jwt.api_jws.PyJWS object>, 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJqZWZmIiwiZXhwIjoxNzk4MTI0Njg1LCJjbGFpbSI6Imluc2FuaXR5IiwiYXVkIjpbInVybjpmb28iLCJ1cm46YmFyIl19.WHjtVo_Mq5xpbO2EitfmjfgXxpVYbBAj1LtVEw4Dc-8ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789-_')",
+"length": 281,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+}
+]
+}

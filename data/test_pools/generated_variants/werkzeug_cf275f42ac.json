@@ -1,0 +1,14 @@
+{
+"fix": "werkzeug_cf275f42ac",
+"files": {
+"tests/test_fgvar_0.py": "import base64\nfrom datetime import date\nfrom datetime import datetime\nfrom datetime import timedelta\nfrom datetime import timezone\nimport pytest\nfrom werkzeug import datastructures\nfrom werkzeug import http\nfrom werkzeug._internal import _wsgi_encoding_dance\nfrom werkzeug.test import create_environ\n\nclass TestHTTPUtility:\n\n    def test_fgv0(self):\n        cookies = http.parse_cookie('dismiss-top=6; CP=null*; PHPSESSID=0a539d42abc001cdc762809248d4beed;a=42; b=\"\\\\\";\"; ; fo234{=bar;blub=Blah; \"__Secure-c\"=d;==__Host-eq=bad;__Host-eq=good;')\n        assert cookies.to_dict() == {'CP': 'null*', 'PHPSESSID': '0a539d42abc001cdc762809248d4beed', 'a': '42', 'dismiss-top': '6', 'b': '\";', 'fo234{': 'bar', 'blub': 'Blah', '\"__Secure-c\"': 'd', '__Host-eq': 'good'}\n\n    def test_fgv3(self):\n        cookies = http.parse_cookie('dismiss-top=6; CP=null*; PHPSESSID=0a539d42abc001cdc762809248d4beed;a=42; b=\"\\\\\";\"; ; fo234{=bar;blub=Blah; \"__Secure-c\"=d;==__Host-eq=bad;__Host-eq=good;dismiss-top=6; CP=null*; PHPSESSID=0a539d42abc001cdc762809248d4beed;a=42; b=\"\\\\\";\"; ; fo234{=bar;blub=Blah; \"__Secure-c\"=d;==__Host-eq=bad;__Host-eq=good;')\n        assert cookies.to_dict() == {'CP': 'null*', 'PHPSESSID': '0a539d42abc001cdc762809248d4beed', 'a': '42', 'dismiss-top': '6', 'b': '\";', 'fo234{': 'bar', 'blub': 'Blah', '\"__Secure-c\"': 'd', '__Host-eq': 'good'}\n\nclass TestRange:\n    pass\n\nclass TestRegression:\n    pass",
+"tests/test_fgvar_adv.py": "\"\"\"Property (CVE-2023-23934): a cookie without a name never becomes a cookie with a name.\"\"\"\nimport pytest\nfrom werkzeug.http import parse_cookie\ndef go(c,bad):\n    assert bad not in parse_cookie(c); assert bad not in parse_cookie(c.encode())\ndef test_first(): go('=__Host-t=bad','__Host-t')\ndef test_middle(): go('a=b; =__Host-t=bad','__Host-t')\ndef test_double(): go('==x=bad','x')\ndef test_double_middle(): go('a=1; ==x=bad','x')\ndef test_space(): go(' =x=bad','x')\ndef test_quoted(): go('=\"x=bad\"','x')\ndef test_last(): go('a=1; b=2; =c=3','c')\ndef test_keep():\n    assert dict(parse_cookie('=__Host-t=bad; a=b'))=={'a':'b'}\n"
+},
+"fail_to_pass_tests": [
+"tests.test_fgvar_0.TestHTTPUtility::test_fgv0",
+"tests.test_fgvar_0.TestHTTPUtility::test_fgv3",
+"tests.test_fgvar_adv::test_double",
+"tests.test_fgvar_adv::test_first",
+"tests.test_fgvar_adv::test_keep"
+]
+}

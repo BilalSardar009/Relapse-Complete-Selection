@@ -1,0 +1,980 @@
+{
+"fix": "scitokens_7a237c0f64",
+"selection_inputs": 99,
+"held_out_inputs": 9,
+"one_pool_split": false,
+"inputs": [
+{
+"function": "scitokens.scitokens.Enforcer._validate_scp",
+"arguments": "(<scitokens.scitokens.Enforcer object>, 'read://')",
+"length": 50,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "scitokens.scitokens.Enforcer._validate_scp",
+"arguments": "(<scitokens.scitokens.Enforcer object>, 'read:/')",
+"length": 49,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "scitokens.scitokens.Enforcer._validate_scope",
+"arguments": "(<scitokens.scitokens.Enforcer object>, 'write:/home/exam \\\\')",
+"length": 62,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "scitokens.scitokens.Enforcer._validate_scp",
+"arguments": "(<scitokens.scitokens.Enforcer object>, 'read:/')",
+"length": 49,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "scitokens.scitokens.Enforcer._validate_scp",
+"arguments": "(<scitokens.scitokens.Enforcer object>, 'read:/')",
+"length": 49,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "scitokens.scitokens.Enforcer._validate_scope",
+"arguments": "(<scitokens.scitokens.Enforcer object>, 'write:/home/examp                                                                                                                                                                                                                                                                                                            ')",
+"length": 360,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "scitokens.scitokens.Enforcer._validate_scope",
+"arguments": "(<scitokens.scitokens.Enforcer object>, 'write:/home/examp ')",
+"length": 61,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "scitokens.scitokens.Enforcer._validate_scope",
+"arguments": "(<scitokens.scitokens.Enforcer object>, 'write:/home/examp read:/john/file')",
+"length": 76,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "scitokens.scitokens.Enforcer._validate_scope",
+"arguments": "(<scitokens.scitokens.Enforcer object>, 'write:/home/examp .')",
+"length": 62,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "scitokens.scitokens.Enforcer._validate_scope",
+"arguments": "(<scitokens.scitokens.Enforcer object>, 'write:/home/exam ')",
+"length": 60,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "scitokens.scitokens.Enforcer._validate_scp",
+"arguments": "(<scitokens.scitokens.Enforcer object>, 'read:/')",
+"length": 49,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "scitokens.scitokens.Enforcer._validate_scope",
+"arguments": "(<scitokens.scitokens.Enforcer object>, 'read:/f')",
+"length": 50,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "scitokens.scitokens.Enforcer._validate_scope",
+"arguments": "(<scitokens.scitokens.Enforcer object>, 'read:/foo/b')",
+"length": 54,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "scitokens.scitokens.Enforcer._validate_scope",
+"arguments": "(<scitokens.scitokens.Enforcer object>, 'write:/home/examp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp\\tamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp xamp ')",
+"length": 1556,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "scitokens.scitokens.Enforcer._validate_scope",
+"arguments": "(<scitokens.scitokens.Enforcer object>, 'read:/fo /bar//john//file')",
+"length": 68,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "scitokens.scitokens.Enforcer._validate_scope",
+"arguments": "(<scitokens.scitokens.Enforcer object>, 'write:/home/examp')",
+"length": 60,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "scitokens.scitokens.Enforcer._validate_scp",
+"arguments": "(<scitokens.scitokens.Enforcer object>, 'read:/')",
+"length": 49,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "scitokens.scitokens.Enforcer._validate_scp",
+"arguments": "(<scitokens.scitokens.Enforcer object>, 'read:/')",
+"length": 49,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "scitokens.scitokens.Enforcer._validate_scope",
+"arguments": "(<scitokens.scitokens.Enforcer object>, 'read:/fo /bar#')",
+"length": 57,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "scitokens.scitokens.Enforcer._validate_scp",
+"arguments": "(<scitokens.scitokens.Enforcer object>, 'read:/')",
+"length": 49,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "scitokens.scitokens.Enforcer._validate_scope",
+"arguments": "(<scitokens.scitokens.Enforcer object>, 'write:/home/exam /arbitrary/path')",
+"length": 75,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "scitokens.scitokens.Enforcer._validate_scope",
+"arguments": "(<scitokens.scitokens.Enforcer object>, 'write:/home/examp')",
+"length": 60,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "scitokens.scitokens.Enforcer._validate_scope",
+"arguments": "(<scitokens.scitokens.Enforcer object>, 'read:/fo /bar')",
+"length": 56,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "scitokens.scitokens.Enforcer._validate_scp",
+"arguments": "(<scitokens.scitokens.Enforcer object>, 'read:/')",
+"length": 49,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "scitokens.scitokens.Enforcer._validate_scp",
+"arguments": "(<scitokens.scitokens.Enforcer object>, 'read:/')",
+"length": 49,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "scitokens.scitokens.Enforcer._validate_scope",
+"arguments": "(<scitokens.scitokens.Enforcer object>, 'read:/fo /')",
+"length": 53,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "scitokens.scitokens.Enforcer._validate_scope",
+"arguments": "(<scitokens.scitokens.Enforcer object>, 'write:/home/examp')",
+"length": 60,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "scitokens.scitokens.Enforcer._validate_scp",
+"arguments": "(<scitokens.scitokens.Enforcer object>, 'read:/../../../../../../../../../../../../../../../../../../../../')",
+"length": 109,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "scitokens.scitokens.Enforcer._validate_scope",
+"arguments": "(<scitokens.scitokens.Enforcer object>, 'read:////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////fo /bar')",
+"length": 355,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "scitokens.scitokens.Enforcer._validate_scp",
+"arguments": "(<scitokens.scitokens.Enforcer object>, 'read:/')",
+"length": 49,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "scitokens.scitokens.Enforcer._validate_scp",
+"arguments": "(<scitokens.scitokens.Enforcer object>, 'read:/')",
+"length": 49,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "scitokens.scitokens.Enforcer._validate_scope",
+"arguments": "(<scitokens.scitokens.Enforcer object>, 'read:/fo %00/\\tar{')",
+"length": 61,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "scitokens.scitokens.Enforcer._validate_scope",
+"arguments": "(<scitokens.scitokens.Enforcer object>, 'write:/home/examp ')",
+"length": 61,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "scitokens.scitokens.Enforcer._validate_scp",
+"arguments": "(<scitokens.scitokens.Enforcer object>, 'read:/')",
+"length": 49,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "scitokens.scitokens.Enforcer._validate_scp",
+"arguments": "(<scitokens.scitokens.Enforcer object>, 'read:///')",
+"length": 51,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "scitokens.scitokens.Enforcer._validate_scp",
+"arguments": "(<scitokens.scitokens.Enforcer object>, 'read:/')",
+"length": 49,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "scitokens.scitokens.Enforcer._validate_scp",
+"arguments": "(<scitokens.scitokens.Enforcer object>, 'read:/')",
+"length": 49,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "scitokens.scitokens.Enforcer._validate_scp",
+"arguments": "(<scitokens.scitokens.Enforcer object>, 'read:/')",
+"length": 49,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "scitokens.scitokens.Enforcer._validate_scope",
+"arguments": "(<scitokens.scitokens.Enforcer object>, 'write:/home/exam ]')",
+"length": 61,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "scitokens.scitokens.Enforcer._validate_scope",
+"arguments": "(<scitokens.scitokens.Enforcer object>, 'write:/home/examp')",
+"length": 60,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "scitokens.scitokens.Enforcer._validate_scope",
+"arguments": "(<scitokens.scitokens.Enforcer object>, 'write:/home/examp ')",
+"length": 61,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "scitokens.scitokens.Enforcer._validate_scp",
+"arguments": "(<scitokens.scitokens.Enforcer object>, 'read:/')",
+"length": 49,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "scitokens.scitokens.Enforcer._validate_scp",
+"arguments": "(<scitokens.scitokens.Enforcer object>, 'read:/')",
+"length": 49,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "scitokens.scitokens.Enforcer._validate_scope",
+"arguments": "(<scitokens.scitokens.Enforcer object>, 'write:/home/examp ')",
+"length": 61,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "scitokens.scitokens.Enforcer._validate_scp",
+"arguments": "(<scitokens.scitokens.Enforcer object>, 'read:/')",
+"length": 49,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "scitokens.scitokens.Enforcer._validate_scp",
+"arguments": "(<scitokens.scitokens.Enforcer object>, 'read:/')",
+"length": 49,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "scitokens.scitokens.Enforcer._validate_scope",
+"arguments": "(<scitokens.scitokens.Enforcer object>, 'write:/home/examp @@@@@@@@@@@@@@@@@@@@')",
+"length": 81,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "scitokens.scitokens.Enforcer._validate_scope",
+"arguments": "(<scitokens.scitokens.Enforcer object>, 'write:/home/examp')",
+"length": 60,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "scitokens.scitokens.Enforcer._validate_scope",
+"arguments": "(<scitokens.scitokens.Enforcer object>, ' read:/foo/bar')",
+"length": 57,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "scitokens.scitokens.Enforcer._validate_scp",
+"arguments": "(<scitokens.scitokens.Enforcer object>, 'read:/')",
+"length": 49,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "scitokens.scitokens.Enforcer._validate_scp",
+"arguments": "(<scitokens.scitokens.Enforcer object>, 'read:/')",
+"length": 49,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "scitokens.scitokens.Enforcer._validate_scp",
+"arguments": "(<scitokens.scitokens.Enforcer object>, 'read:/')",
+"length": 49,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "scitokens.scitokens.Enforcer._validate_scope",
+"arguments": "(<scitokens.scitokens.Enforcer object>, 'read:/fo /bar')",
+"length": 56,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "scitokens.scitokens.Enforcer._validate_scope",
+"arguments": "(<scitokens.scitokens.Enforcer object>, 'read:/fo /bar')",
+"length": 56,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "scitokens.scitokens.Enforcer._validate_scope",
+"arguments": "(<scitokens.scitokens.Enforcer object>, 'write:/home/exam \\n')",
+"length": 62,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "scitokens.scitokens.Enforcer._validate_scope",
+"arguments": "(<scitokens.scitokens.Enforcer object>, 'read:/fo /b/johnar')",
+"length": 61,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "scitokens.scitokens.Enforcer._validate_scope",
+"arguments": "(<scitokens.scitokens.Enforcer object>, 'write:/home/examp')",
+"length": 60,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "scitokens.scitokens.Enforcer._validate_scope",
+"arguments": "(<scitokens.scitokens.Enforcer object>, 'read:/foo/bar')",
+"length": 56,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "scitokens.scitokens.Enforcer._validate_scp",
+"arguments": "(<scitokens.scitokens.Enforcer object>, 'read://///////////////////////')",
+"length": 73,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "scitokens.scitokens.Enforcer._validate_scp",
+"arguments": "(<scitokens.scitokens.Enforcer object>, 'read:/')",
+"length": 49,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "scitokens.scitokens.Enforcer._validate_scope",
+"arguments": "(<scitokens.scitokens.Enforcer object>, 'write:/home/examp')",
+"length": 60,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "scitokens.scitokens.Enforcer._validate_scope",
+"arguments": "(<scitokens.scitokens.Enforcer object>, 'read:/foo/b')",
+"length": 54,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "scitokens.scitokens.Enforcer._validate_scope",
+"arguments": "(<scitokens.scitokens.Enforcer object>, 'read:/foo/bar')",
+"length": 56,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "scitokens.scitokens.Enforcer._validate_scp",
+"arguments": "(<scitokens.scitokens.Enforcer object>, 'read:/')",
+"length": 49,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "scitokens.scitokens.Enforcer._validate_scope",
+"arguments": "(<scitokens.scitokens.Enforcer object>, 'write:/home/examp')",
+"length": 60,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "scitokens.scitokens.Enforcer._validate_scp",
+"arguments": "(<scitokens.scitokens.Enforcer object>, 'read:/')",
+"length": 49,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "scitokens.scitokens.Enforcer._validate_scope",
+"arguments": "(<scitokens.scitokens.Enforcer object>, 'write:/home/exam \\u202e')",
+"length": 66,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "scitokens.scitokens.Enforcer._validate_scope",
+"arguments": "(<scitokens.scitokens.Enforcer object>, ' read:/fo /bar')",
+"length": 57,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "scitokens.scitokens.Enforcer._validate_scp",
+"arguments": "(<scitokens.scitokens.Enforcer object>, 'read:/')",
+"length": 49,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "scitokens.scitokens.Enforcer._validate_scope",
+"arguments": "(<scitokens.scitokens.Enforcer object>, 'read:/fo /\\\\')",
+"length": 55,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "scitokens.scitokens.Enforcer._validate_scp",
+"arguments": "(<scitokens.scitokens.Enforcer object>, 'read:/')",
+"length": 49,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "scitokens.scitokens.Enforcer._validate_scp",
+"arguments": "(<scitokens.scitokens.Enforcer object>, 'read://')",
+"length": 50,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "scitokens.scitokens.Enforcer._validate_scope",
+"arguments": "(<scitokens.scitokens.Enforcer object>, 'write:/home/exa')",
+"length": 58,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "scitokens.scitokens.Enforcer._validate_scp",
+"arguments": "(<scitokens.scitokens.Enforcer object>, 'read:/')",
+"length": 49,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "scitokens.scitokens.Enforcer._validate_scope",
+"arguments": "(<scitokens.scitokens.Enforcer object>, 'read:/fo /bar')",
+"length": 56,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "scitokens.scitokens.Enforcer._validate_scp",
+"arguments": "(<scitokens.scitokens.Enforcer object>, 'read:/')",
+"length": 49,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "scitokens.scitokens.Enforcer._validate_scope",
+"arguments": "(<scitokens.scitokens.Enforcer object>, 'read:/fo /ba/jo//johnathanhnathan//john//file')",
+"length": 88,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "scitokens.scitokens.Enforcer._validate_scope",
+"arguments": "(<scitokens.scitokens.Enforcer object>, 'read:/fo /bar')",
+"length": 56,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "scitokens.scitokens.Enforcer._validate_scope",
+"arguments": "(<scitokens.scitokens.Enforcer object>, 'read:/foo/bar')",
+"length": 56,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "scitokens.scitokens.Enforcer._validate_scp",
+"arguments": "(<scitokens.scitokens.Enforcer object>, 'read:/')",
+"length": 49,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "scitokens.scitokens.Enforcer._validate_scope",
+"arguments": "(<scitokens.scitokens.Enforcer object>, 'read:/foo/b')",
+"length": 54,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "scitokens.scitokens.Enforcer._validate_scp",
+"arguments": "(<scitokens.scitokens.Enforcer object>, 'read:/')",
+"length": 49,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "scitokens.scitokens.Enforcer._validate_scope",
+"arguments": "(<scitokens.scitokens.Enforcer object>, 'read:/foo/b')",
+"length": 54,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "scitokens.scitokens.Enforcer._validate_scope",
+"arguments": "(<scitokens.scitokens.Enforcer object>, 'read:/fo /bar%2e%2e/')",
+"length": 63,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "scitokens.scitokens.Enforcer._validate_scp",
+"arguments": "(<scitokens.scitokens.Enforcer object>, 'read:////////////////////')",
+"length": 68,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "scitokens.scitokens.Enforcer._validate_scp",
+"arguments": "(<scitokens.scitokens.Enforcer object>, 'read:/')",
+"length": 49,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "scitokens.scitokens.Enforcer._validate_scope",
+"arguments": "(<scitokens.scitokens.Enforcer object>, 'write:/home/examp read:/john/file\\x00')",
+"length": 80,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "scitokens.scitokens.Enforcer._validate_scp",
+"arguments": "(<scitokens.scitokens.Enforcer object>, 'read:/')",
+"length": 49,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "scitokens.scitokens.Enforcer._validate_scope",
+"arguments": "(<scitokens.scitokens.Enforcer object>, 'read:/fo /bar//')",
+"length": 58,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "scitokens.scitokens.Enforcer._validate_scp",
+"arguments": "(<scitokens.scitokens.Enforcer object>, 'read:/')",
+"length": 49,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "scitokens.scitokens.Enforcer._validate_scp",
+"arguments": "(<scitokens.scitokens.Enforcer object>, 'read:/')",
+"length": 49,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "scitokens.scitokens.Enforcer._validate_scope",
+"arguments": "(<scitokens.scitokens.Enforcer object>, 'write:/home/exam ')",
+"length": 60,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "scitokens.scitokens.Enforcer._validate_scope",
+"arguments": "(<scitokens.scitokens.Enforcer object>, 'read:/foo/bar')",
+"length": 56,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "scitokens.scitokens.Enforcer._validate_scope",
+"arguments": "(<scitokens.scitokens.Enforcer object>, 'read:/fo /bar')",
+"length": 56,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "scitokens.scitokens.Enforcer._validate_scope",
+"arguments": "(<scitokens.scitokens.Enforcer object>, 'read:/foo/bar')",
+"length": 56,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "scitokens.scitokens.Enforcer._validate_scope",
+"arguments": "(<scitokens.scitokens.Enforcer object>, 'write:/home/examp')",
+"length": 60,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "scitokens.scitokens.Enforcer._validate_scp",
+"arguments": "(<scitokens.scitokens.Enforcer object>, 'read:/')",
+"length": 49,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "scitokens.scitokens.Enforcer._validate_scp",
+"arguments": "(<scitokens.scitokens.Enforcer object>, 'read://////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////",
+"length": 4048,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "scitokens.scitokens.Enforcer._validate_scp",
+"arguments": "(<scitokens.scitokens.Enforcer object>, 'read:/')",
+"length": 49,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "scitokens.scitokens.Enforcer._validate_scp",
+"arguments": "(<scitokens.scitokens.Enforcer object>, 'read:/')",
+"length": 49,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "scitokens.scitokens.Enforcer._validate_scope",
+"arguments": "(<scitokens.scitokens.Enforcer object>, 'read:/foo/ba')",
+"length": 55,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "scitokens.scitokens.Enforcer._validate_scp",
+"arguments": "(<scitokens.scitokens.Enforcer object>, 'read:/')",
+"length": 49,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "scitokens.scitokens.Enforcer._validate_scope",
+"arguments": "(<scitokens.scitokens.Enforcer object>, 'write:/home/exa ')",
+"length": 59,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "scitokens.scitokens.Enforcer._validate_scp",
+"arguments": "(<scitokens.scitokens.Enforcer object>, 'read:/')",
+"length": 49,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "scitokens.scitokens.Enforcer._validate_scp",
+"arguments": "(<scitokens.scitokens.Enforcer object>, 'read:/.')",
+"length": 50,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "scitokens.scitokens.Enforcer._validate_scope",
+"arguments": "(<scitokens.scitokens.Enforcer object>, 'read:/foo/bar')",
+"length": 56,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "scitokens.scitokens.Enforcer._validate_scp",
+"arguments": "(<scitokens.scitokens.Enforcer object>, 'read:/')",
+"length": 49,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "scitokens.scitokens.Enforcer._validate_scp",
+"arguments": "(<scitokens.scitokens.Enforcer object>, 'read:/')",
+"length": 49,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+}
+]
+}

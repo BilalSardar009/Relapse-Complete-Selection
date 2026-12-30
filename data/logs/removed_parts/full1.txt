@@ -1,0 +1,27 @@
+gunicorn_ac29c9b0a7 CVE-2024-1135 ok 172 k 18 no changed test adv 15 f2p 7 ways [[15], [16], [17]] | one 0.69 7 | cov 0.93 0.93 | RCS 0.93 3 | pool 0.93 
+pypdf_afba8080e1 CVE-2026-71870 ok 129 k 21 changed tests do not show the flaw adv 10 f2p 5 ways [[7], [13], [14], [16], [11]] | one 0.87 5 | cov 0.94 0.93 | RCS 1.0 4 | pool 1.0 
+werkzeug_3386395b24 CVE-2024-34069 ok 71 k 13 no changed test adv 14 f2p 7 ways [[5], [6], [8], [10]] | one 0.78 7 | cov 0.88 0.88 | RCS 0.88 4 | pool 0.88 
+glances_63b7da2889 CVE-2026-32611 ok 184 k 11 changed tests do not show the flaw adv 12 f2p 6 ways [[4], [8], [10], [11]] | one 0.59 6 | cov 0.92 0.88 | RCS 1.0 4 | pool 1.0 
+pypdf_77d7b8d7cf CVE-2026-27025 ok 865 k 13 ok adv 12 f2p 28 ways [[3], [5], [6], [8], [11], [13]] | one 0.47 28 | cov 0.85 0.85 | RCS 1.0 5 | pool 1.0 
+psd-tools_6c0a78f195 CVE-2026-27809 ok 465 k 30 changed tests do not show the flaw adv 12 f2p 6 ways [[19], [20], [22, 24]] | one 0.8 6 | cov 0.95 0.95 | RCS 0.95 3 | pool 0.95 
+joserfc_63932f169d CVE-2025-65015 ok 69 k 8 no changed test adv 16 f2p 8 ways [[1], [2], [3], [4], [6], [8]] | one 0.16 8 | cov 0.8 0.8 | RCS 0.8 6 | pool 0.8 
+oauthlib_c888359f3c CVE-2026-49264 ok 179 k 11 changed tests do not show the flaw adv 8 f2p 4 ways [[6, 7, 9], [6, 7, 8]] | one 0.79 4 | cov 0.96 0.93 | RCS 1.0 2 | pool 1.0 
+mistune_1bef343ade CVE-2026-59924+C ok 421 k 13 ok adv 10 f2p 23 ways [[3], [7], [13]] | one 0.72 23 | cov 1.0 1.0 | RCS 1.0 3 | pool 1.0 
+urllib3_4e98d57809 CVE-2023-45803 ok 125 k 12 ok adv 16 f2p 29 ways [[5], [9], [12]] | one 0.59 29 | cov 0.58 0.55 | RCS 0.88 2 | pool 0.88 
+picklescan_70c1c6c31b CVE-2025-71323+C ok 56 k 7 changed tests do not show the flaw adv 15 f2p 7 ways [[1], [2], [3], [4], [5], [6]] | one 0.16 7 | cov 0.46 0.35 | RCS 1.0 6 | pool 1.0 
+mistune_a3cb6e5655 CVE-2026-59926 ok 56 k 5 no changed test adv 14 f2p 7 ways [[2], [3], [4], [5]] | one 0.28 7 | cov 1.0 1.0 | RCS 1.0 4 | pool 1.0 
+scrapy_8ce01b3b76 CVE-2022-0577 ok 108 k 6 ok adv 12 f2p 26 ways [[3], [5], [6]] | one 0.79 26 | cov 0.96 0.85 | RCS 1.0 2 | pool 1.0 
+glances_61d38eec52 CVE-2026-32634 ok 199 k 9 ok adv 8 f2p 16 ways [[2], [4], [9], [8]] | one 0.63 16 | cov 0.87 0.72 | RCS 1.0 2 | pool 1.0 
+fickling_9f309ab834 CVE-2026-22612 ok 162 k 3 ok adv 12 f2p 25 ways [[1], [2], [3]] | one 0.33 25 | cov 1.0 1.0 | RCS 1.0 3 | pool 1.0 
+authlib CVE-2026-28490 ok 49 k 8 refusal f2p 4 min [[5]] | one 1.0 1.0 0 | cov 1.0 1.0 size 1.78 5 / 13 | RCS 1.0 size 1 runs 24 | random 1.0 | pool 1.0
+social-auth-core CVE-2026-57176 ok 52 k 17 refusal f2p 150 min [[8], [14], [13]] | one 0.99 0.88 10 | cov 1.0 1.0 size 2.93 9 / 32 | RCS 1.0 size 2 runs 15 | random 1.0 | pool 1.0
+tornado CVE-2025-47287 ok 293 k 16 refusal f2p 150 min [[1, 12], [1, 11], [1, 13], [1, 10], [1, 14]] | one 0.52 0.33 150 | cov 1.0 0.97 size 6 8 / 16 | RCS 1.0 size 4 runs 80 | random 0.74 | pool 1.0
+eml-parser CVE-2026-55618+C ok 580 k 12 refusal f2p 76 min [[1], [4], [8, 12]] | one 0.69 0.33 76 | cov 0.99 0.72 size 3 12 / 22 | RCS 1.0 size 3 runs 40 | random 0.9 | pool 1.0
+pyasn1 CVE-2026-30922 ok 16 k 4 refusal f2p 150 min [[3], [4]] | one 0.84 0.75 98 | cov 1.0 1.0 size 1.67 5 / 5 | RCS 1.0 size 1 runs 5 | random 0.84 | pool 1.0
+gitpython CVE-2026-78679 ok 285 k 19 refusal f2p 150 min [[1], [17], [19]] | one 0.71 0.65 150 | cov 0.71 0.65 size 1 0 / 16 | RCS 0.9 size 3 runs 104 | random 0.82 | pool 0.9
+kas CVE-2026-47192 ok 123 k 17 changed result f2p 150 min [[3], [5]] | one 0.96 0.9 66 | cov 1.0 1.0 size 2 11 / 31 | RCS 1.0 size 2 runs 21 | random 0.98 | pool 1.0
+pyasn1 CVE-2026-23490 ok 23 k 7 refusal f2p 150 min [[3], [6]] | one 0.74 0.7 150 | cov 1.0 1.0 size 2 12 / 12 | RCS 1.0 size 2 runs 9 | random 0.86 | pool 1.0
+scitokens CVE-2026-32716 ok 20 k 6 changed result f2p 99 min [[1], [6]] | one 0.6 0.4 99 | cov 1.0 1.0 size 2 7 / 9 | RCS 1.0 size 2 runs 7 | random 0.82 | pool 1.0
+nltk CVE-2026-12876 ok 769 k 35 refusal f2p 113 min [[3], [31], [35]] | one 0.92 0.5 102 | cov 0.97 0.93 size 3 15 / 37 | RCS 1.0 size 2 runs 27 | random 0.96 | pool 1.0
+skops CVE-2025-54413+C inputs_not_stable 73 k 18 refusal f2p 0 min None | one None None None | cov None None size None None / None | RCS None size None runs None | random None | pool None
+datamodel-code-generator_2ff4a72b45 CVE-2026-55389 ok 818 k 13 ok adv 0 f2p 26 ways [[10], [11]] | one 0.55 26 | cov 0.92 0.85 | RCS 1.0 2 | pool 1.0 

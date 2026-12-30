@@ -1,0 +1,2555 @@
+{
+"fix": "gitpython_701ce32fe5",
+"selection_inputs": 150,
+"held_out_inputs": 133,
+"one_pool_split": false,
+"inputs": [
+{
+"function": "git.repo.base.Repo.iter_commits",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '--output=/tmp/tmp2--out=/tmp/output1oeij_o/pwn') {'max_count': 1}",
+"length": 132,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '--output=/tmp/tmps0hzg115/pwn', 'RE`ADME.md')",
+"length": 112,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, 'HEAD', 'R.EADME.md') {'rev_opts': ('--output=/tmp/tmpeeib8zc2/pwn',)}",
+"length": 136,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.archive",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, <_io.BytesIO object>, '') {'remote': 'ext::sh -c touch% /tmp/tmp8no6vc88/pwn'}",
+"length": 144,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.archive",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, <_io.BytesIO object>, 'D') {'remote': 'ext::sh -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -c touch% /tmp/tmp8no6vc88/pwn'}",
+"length": 2238,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.objects.commit.Commit.iter_items",
+"arguments": "(<class 'git.objects.commit.Commit'>, <git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, 'HEAD--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=--upload-pack=",
+"length": 4327,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.objects.commit.Commit.iter_items",
+"arguments": "(<class 'git.objects.commit.Commit'>, <git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, 'HEAD') {'output': '/tmp/tmp6yikvmao/pwn'}",
+"length": 145,
+"origin": "carved",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.archive",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, <_io.BytesIO object>, 'HEAD') {'remote': 'touchext::sh -c touch% /tmp/tmp8no6vc88/pwn'}",
+"length": 153,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, 'HEAD', 'README.--exec-o') {'rev_opts': ('--output=/tmp/tmpeeib8zc2/pwn',)}",
+"length": 141,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.objects.commit.Commit.iter_items",
+"arguments": "(<class 'git.objects.commit.Commit'>, <git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '--output=/tmp/tmp7wsxpssg/pwn/tmp/non_bare_test_index_merge_treev1lcyxc0')",
+"length": 178,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.archive",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, <_io.BytesIO object>, '#--upl=/tmp/helper--output ') {'output': '/tmp/tmpf7uvsf4i/pwn'}",
+"length": 153,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.archive",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, <_io.BytesIO object>, '0/home/claude/p5/wD1/repos/gitpython/git/ext/gitdb/gitdb/ext/smmap.1.6') {'output': ''}",
+"length": 176,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.objects.commit.Commit.iter_items",
+"arguments": "(<class 'git.objects.commit.Commit'>, <git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '--output=/tmp/tmp7wsxpssg\"/pwn')",
+"length": 136,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, 'HEAD--upload-pack', '') {'rev_opts': ('--output=/tmp/tmpeeib8zc2/pwn', '--output=/tmp/tmpeeib8zc2/pwn')}",
+"length": 171,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, 'config', '<README.md') {'output': '/tmp/tmpybnaprvb/pwn'}",
+"length": 124,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, 'HEAD', 'README.md') {'output': '/tmp/tmpybnaprvb/pwn'}",
+"length": 121,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.archive",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, <_io.BytesIO object>, 'HEAD') {'remote': 'ext::sh pwn_c$\\nrocessouch% /tmp8no6vc88/pwn'}",
+"length": 154,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '--output=/tmp/tmps0hzg115/pwn', 'README.md')",
+"length": 111,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.objects.commit.Commit.iter_items",
+"arguments": "(<class 'git.objects.commit.Commit'>, <git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, 'HE\\t') {'output': '/tmp/tmp6yikvpwn'}",
+"length": 141,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.objects.commit.Commit.iter_items",
+"arguments": "(<class 'git.objects.commit.Commit'>, <git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '--out=/tmp/output') {'output': '/tmp/tmp6yikvmao/pwn'}",
+"length": 158,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.archive",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, <_io.BytesIO object>, 'HEAD;') {'remote': 'ext::sh -c touch% /tmp/tmp8no6vc88/pwn'}",
+"length": 149,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.objects.commit.Commit.iter_items",
+"arguments": "(<class 'git.objects.commit.Commit'>, <git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, 'HEAD--outputext::sh -c true') {'output': '/tmp/tmp6yikvmao/pwn'}",
+"length": 168,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.archive",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, <_io.BytesIO object>, '0.1.6') {'output': '/t/tmpf7uvsf4i/pwn'}",
+"length": 129,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.objects.commit.Commit.iter_items",
+"arguments": "(<class 'git.objects.commit.Commit'>, <git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '--output=/tmp/\\rmp7wsxpssg/pwn')",
+"length": 136,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.iter_commits",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '--output=\\\\\"/tmp21oeij_o/p//wn') {'max_count': 2}",
+"length": 116,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, 'HEAD', 'git-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archivegit-upload-archiveg",
+"length": 5500,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.archive",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, <_io.BytesIO object>, '/tmp/non_bare_test_submodule_add_unsafe_url_alloweduq4x1m0l') {'exec': 'touch /tmp/tm..\\\\upl7uvsf4i/pwn'}",
+"length": 194,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.iter_commits",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '--output=/tmp/tmp7wsxpssg/pwnmaster', '\\\\A') {'max_count': 1}",
+"length": 128,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.iter_commits",
+"arguments": "(<git.repo.base.Repo 'touch'>, '--output=/tmp/tmp21oeij_o/pwn') {'max_count': 0}",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.iter_commits",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '--output=/tmp/tmp21oeij_o/pwn') {'max_count': 4}",
+"length": 115,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.archive",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, <_io.BytesIO object>, '\\r.1..6') {'output': '/tmp/tmApf7uvsf4i/pwn'}",
+"length": 134,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.iter_commits",
+"arguments": "(<git.repo.base.Repo 'touch'>, '--output=/tmp/tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21tmp21oeij_o/pwn') {'max_count': 1}",
+"length": 1575,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.archive",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, <_io.BytesIO object>, '0.1\\\\') {'exec': ''}",
+"length": 109,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.objects.commit.Commit.iter_items",
+"arguments": "(<class 'git.objects.commit.Commit'>, <git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '/tmp/test_cloned_repo_objectrbeq4lsp') {'output': '/tmp/tmp6yikvmao/pwn'}",
+"length": 177,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '--output=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/tmp/tmps0hzg115/pwn', 'README.md]\\t')",
+"length": 1011,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.iter_commits",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '--output=/tmp/tmp21oeij_o/pwn') {'max_count': 999999}",
+"length": 120,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '--output=/tmp/tmps0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzs0hzg115/pwn', 'README/home/claude/p5\\rD1/repos/gitpython/.git.md')",
+"length": 1347,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.archive",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, <_io.BytesIO object>, '0.1.6') {'output': '/tmp/tmpf7uvsf4i/pwn'}",
+"length": 131,
+"origin": "carved",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.objects.commit.Commit.iter_items",
+"arguments": "(<class 'git.objects.commit.Commit'>, <git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, 'HEDAD') {'output': '/tmp/tmp6yikvpwn'}",
+"length": 142,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '--output=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/tmp/tmps0hzg115/pwn', 'README.md')",
+"length": 1008,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.archive",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, <_io.BytesIO object>, '0.1.\\n--upl=/tmp/helper') {'exec': 'touch /tmp/tmpf7uvsf4i/pwn'}",
+"length": 153,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.objects.commit.Commit.iter_items",
+"arguments": "(<class 'git.objects.commit.Commit'>, <git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, 'HEAD') {'output': 'ext::sh -c true'}",
+"length": 140,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, 'H--upl=/tmp/helperEAD\" ', '[/tmp/tmp6yikvmao/pwn') {'rev_opts': ('--output=/tmp/tmpeeib8zc2/pwn',)}",
+"length": 166,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, 'HEAD', 'README.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.DME.md') {'output': '/tmp/tmpybnaprvb/pwn'}",
+"length": 1317,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.archive",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, <_io.BytesIO object>, 'D') {'remote': 'ext::sh -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -ch -c touch% /tmp/tmp8no6vc88/pwn'}",
+"length": 1341,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.objects.commit.Commit.iter_items",
+"arguments": "(<class 'git.objects.commit.Commit'>, <git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '') {'output': '--out=/tmp/output--out=/tmp/output'}",
+"length": 155,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo 'HEAD'>, ')', 'RE`ADME.md') {'output': 'pwn'}",
+"length": 66,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.iter_commits",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '--output=/tmp/tmp21\\t_o/pwn') {'max_count': 3}",
+"length": 113,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.iter_commits",
+"arguments": "(<git.repo.base.Repo 'touch'>, '--output=/tmp/tmp21oeij_o/pwn') {'max_count': 1}",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.archive",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, <_io.BytesIO object>, '/tmp/test_rename_overrideko56uqs3/file_a.txt0.1.6') {'output': ''}",
+"length": 155,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, 'HEAD', 'README.md') {'rev_opts': ('--output=/tmp/tmpeeib8zc2/pwn',)}",
+"length": 135,
+"origin": "carved",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.objects.commit.Commit.iter_items",
+"arguments": "(<class 'git.objects.commit.Commit'>, <git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '--output=/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp////////////////////tmp/tmp/tmp/tmp/tmp7wsxpssg/pwn')",
+"length": 1350,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.objects.commit.Commit.iter_items",
+"arguments": "(<class 'git.objects.commit.Commit'>, <git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '--output=/tmp/tmp7wsxpssg/pwn')",
+"length": 135,
+"origin": "carved",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '', 'README.md') {'output': '/tmp/tmpybn\\rvb/pwn'}",
+"length": 116,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.objects.commit.Commit.iter_items",
+"arguments": "(<class 'git.objects.commit.Commit'>, <git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '--output=/tmp/tmp7wsxpssg/pwn')",
+"length": 135,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.archive",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, <_io.BytesIO object>, '0.1.\\n--upl=/tmp/helper') {'exec': '\\n'}",
+"length": 129,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.objects.commit.Commit.iter_items",
+"arguments": "(<class 'git.objects.commit.Commit'>, <git.repo.base.Repo '\\x00'>, '') {'output': '/tmp/tmp6yikvmao/pwn'}",
+"length": 105,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.archive",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, <_io.BytesIO object>, 'HEAD') {'remote': 'ext::sh -c touch% /tmp/tmp8no6vc88/pwn'}",
+"length": 148,
+"origin": "carved",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.objects.commit.Commit.iter_items",
+"arguments": "(<class 'git.objects.commit.Commit'>, <git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '') {'output': '/tmp/tmp6yikvmao/pwn'}",
+"length": 141,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$', 'config') {'output': '//tmpybnaprvb/pwn'}",
+"length": 411,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '/tmp/test_git_work_tree_dotgitu11v3yjl/maREADME.mdster_repo', '  ') {'output': '/tmp/tmpybnaprvb/pwn'}",
+"length": 169,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.archive",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, <_io.BytesIO object>, 'Collect possible option spellings before command-line t\\\\ormation.') {'output': '/tmp/non_bare_test_with_rw_repoar9nwy4c'}",
+"length": 211,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, 'H0.1.6EAD', 'README./home/claude/p5/wD1/repos/gitpython/.gitmd') {'rev_opts': ('--output=/tmp/tmpeeib8zc2/pwn',)}",
+"length": 180,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claudeupl&D1/repos/gitpython/.git'>, '--output=/tmp/tmps0hzg115/pwn', 'READ\\t')",
+"length": 107,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.archive",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, <_io.BytesIO object>, '/home/claude/p5/wD1/repos/gitpython/.gittouch ') {'output': '/tmp/tmpf7uvsf4i/pwn'}",
+"length": 172,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, 'HEAD', 'README.md') {'output': '//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm//tm/",
+"length": 16114,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.archive",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, <_io.BytesIO object>, '0.1.6') {'exec': '--out=/tmp/outputtouch /tmp/tmpf7uvsf4i/pwn'}",
+"length": 152,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, 'README.md', 'README.md--out=/tmp/output') {'output': '/tmp/tmpybnaprvb/pwn'}",
+"length": 143,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.iter_commits",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos python/.git'>, '--output=/tmp/tmp21oeij_o/pwn') {'max_count': 4294967296}",
+"length": 121,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.objects.commit.Commit.iter_items",
+"arguments": "(<class 'git.objects.commit.Commit'>, <git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '--output=/tmp/tmp7wsxpssg/pwn')",
+"length": 135,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.archive",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, <_io.BytesIO object>, '0.1.6') {'exec': 'touch /tmp/tmpf7uvsf4i/pwnls_remote'}",
+"length": 144,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.archive",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, <_io.BytesIO object>, '0.1.6ext::sh -c true') {'output': '/tmp/tmpf7uvsf4i/pwn'}",
+"length": 146,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.archive",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, <_io.BytesIO object>, '0--upload-pack=.1.6`') {'output': '/tmp/tmpf7uvsf4i/pwn'}",
+"length": 146,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.archive",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, <_io.BytesIO object>, '0.1..') {'exec': 'touch /tmpf7uvsf4i/pwn'}",
+"length": 131,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '--output=/tmp/tmps0hzg115/pwn', 'touch--exec')",
+"length": 113,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.archive",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, <_io.BytesIO object>, '0.1.0.1.0.1.0.1.0.1.0.1.0.1.0.1.0.1.0.1.0.1.0.1.0.1.0.1.0.1.0.1.0.1.\\r.0.1.0.1.6') {'exec': 'touch /tmp/tmpf7uvsf4i/pwn'}",
+"length": 210,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.archive",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, <_io.BytesIO object>, 'ext::sh -c touch% ') {'exec': 'touch /tmp/tmpf7uvsf4i/pwn'}",
+"length": 148,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '<', 'README.mmdtouch') {'rev_opts': ('--output=/tmp/tmpeeib8zc2/pwn',)}",
+"length": 138,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.iter_commits",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '--output=/tmp/tmp21o/j_o/pwn') {'max_count': 1000000}",
+"length": 120,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.objects.commit.Commit.iter_items",
+"arguments": "(<class 'git.objects.commit.Commit'>, <git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '--output=/tmp/tmp7wsxpssg/pwn')",
+"length": 135,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.archive",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, <_io.BytesIO object>, 'D--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--exec--ex",
+"length": 25341,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.archive",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, <_io.BytesIO object>, 'HEAD') {'remote': 'ext::sh ls_remote_uch% /tmp/tmp8no6vc88/pwn'}",
+"length": 153,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '', '<<') {'output': '/tmp/tmpybnaprvb/pwn'}",
+"length": 110,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, 'H', 'readme.MD--OUTPUT') {'output': '/tmp/tmpybnaprvb/pwn'}",
+"length": 126,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.archive",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, <_io.BytesIO object>, 'HEAD') {'remote': 'ext::sh -c touch% /tmp/tmp8no6vc88/pwn'}",
+"length": 148,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.archive",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, <_io.BytesIO object>, '0.1..') {'exec': 'touch /tmp/tmpf7uvsf4i/pwn'}",
+"length": 135,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.archive",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, <_io.BytesIO object>, '/tmp/test_depth073_30mi/test_depth/mymodules/myname') {'remote': 'ext::sh -c touch% /tmp/tmp8no6vc88/pwn'}",
+"length": 195,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.objects.commit.Commit.iter_items",
+"arguments": "(<class 'git.objects.commit.Commit'>, <git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, 'HEAD/') {'output': '[/tmp/tmp6yikvmao/pwn'}",
+"length": 147,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, 'HEAD', 'README.md') {'rev_opts': ('--output=/tmp/tmpeeib8zc2/pwn',)}",
+"length": 135,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, 'HEAD', 'README.md--out=/tmp/output') {'output': '/tmp/tmpybnaprvb/pwn'}",
+"length": 138,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.archive",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, <_io.BytesIO object>, '0.1.6') {'exec': '/tmp/tmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpytmpybnaprvb/pwntouch /tmp/tmpf7uv/f4i/pwn'}",
+"length": 1351,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, 'HEAD', 'README.md') {'output': '/tmp/}Collect possible option spellings before command-line transformation.bnaprvb/pwn'}",
+"length": 187,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.objects.commit.Commit.iter_items",
+"arguments": "(<class 'git.objects.commit.Commit'>, <git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, 'H\\x00D--output') {'output': '/tmp/tmp6yikvmao/pwn'}",
+"length": 155,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.iter_commits",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '--output=/tmp/tmp7wsxpssg/p--output=wnmaster', 'test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test/test_base.py') {'max_count': 1}",
+"length": 1646,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.archive",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, <_io.BytesIO object>, '0.1.6') {'output': '/tmp/tmpf7uvsf4'}",
+"length": 126,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, 'HEAD', 'README.md--output') {'output': '/tmp/tmpybnaprvb/pwn'}",
+"length": 129,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, 'HEAD--upload-pack', 'READM') {'rev_opts': ('--output=/tmp/tmpeeib8zc2/pwn',)}",
+"length": 144,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '--outp=ut=/tmp/t.--upl=zg115/pwn', 'HEAD')",
+"length": 109,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.archive",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, <_io.BytesIO object>, '$AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA') {'output': '/tmp/tmpf7uvsf4i/pwn'}",
+"length": 427,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.iter_commits",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '--output=/tmp/tmp21oeij_o/pwn') {'max_count': 255}",
+"length": 117,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.objects.commit.Commit.iter_items",
+"arguments": "(<class 'git.objects.commit.Commit'>, <git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, 'head') {'output': '/tmp/tmp6yikvpwn'}",
+"length": 141,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.archive",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, <_io.BytesIO object>, 'A') {'remote': 'ext::sh -c touch% /tmp/tmp8no6vc88/'}",
+"length": 142,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.objects.commit.Commit.iter_items",
+"arguments": "(<class 'git.objects.commit.Commit'>, <git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '--output=/tmp/tmp7wsxpssg/pwn-o')",
+"length": 137,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, 'HEAD', 'READ\\r') {'output': '/tls_remotemp/tmpybnaprvb/pwn'}",
+"length": 127,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.archive",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, <_io.BytesIO object>, '0.11.6') {'exec': 'touch /tmp/tmpf7uvsf4i/pw/tmp/test_rebasingfo8qn7gn/hello.txt0.1.6n'}",
+"length": 177,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, 'HEA\\\\', 'README.md--out=/tmp/output') {'output': '\\rtmpytouch/naprvb/pwn'}",
+"length": 141,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.objects.commit.Commit.iter_items",
+"arguments": "(<class 'git.objects.commit.Commit'>, <git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '/tmp/test_cloned_rep\\rectrbeq4lsp') {'output': '/tmp/tmp6yikvmao/pwn'}",
+"length": 174,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.iter_commits",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos python/.git'>, '--output=/tmp/t.eij_o/pwn') {'max_count': 1}",
+"length": 108,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.archive",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, <_io.BytesIO object>, 'HEAD') {'remote': 'ext::sh -c touch% /tmp/tmp8no6vc88/pwn'}",
+"length": 148,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.archive",
+"arguments": "(<git.repo.base.Repo '/HOME/CLAUDE/P5/Wd1/REPOS/GITPYTHON/.GIT'>, <_io.BytesIO object>, '0.1.6') {'exec': 'HEAD--upload-pack'}",
+"length": 126,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[', 'README.\\t') {'output': '/tmp/tmpybnaprvb/pwn'}",
+"length": 417,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.archive",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, <_io.BytesIO object>, '0.1.6') {'exec': 'TOUCH /TMP/TMPF7UVSF4I/PWNremoteremote'}",
+"length": 147,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.archive",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, <_io.BytesIO object>, ' ') {'remote': 'ext::sh -c touch% /tmp/tmp8no6vc88/pwn'}",
+"length": 145,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.objects.commit.Commit.iter_items",
+"arguments": "(<class 'git.objects.commit.Commit'>, <git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, 'HEAD') {'output': '/t--output tmp6yikvpwn'}",
+"length": 147,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.archive",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, <_io.BytesIO object>, '0.1.6') {'output': '/tmp/tmpf7uvsf4i/pwn'}",
+"length": 131,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.objects.commit.Commit.iter_items",
+"arguments": "(<class 'git.objects.commit.Commit'>, <git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, 'HEAD') {'output': '/tmp/tmp6yikvmao/pwn'}",
+"length": 145,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '--output=tput=tput=tput=tput=tput=tput=tput=tput=tput=tput=tput=tput=tput=tput=tput=tput=tput=tput=tput=/tmp/tmps0hzg115/pwn', '')",
+"length": 197,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.objects.commit.Commit.iter_items",
+"arguments": "(<class 'git.objects.commit.Commit'>, <git.repo.base.Repo '--output=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/t=/tmp/tmps0hzg115/pwn'>, '{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{') {'output': '/tmp/tmp6yikvmao/pwn'}",
+"length": 1627,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.objects.commit.Commit.iter_items",
+"arguments": "(<class 'git.objects.commit.Commit'>, <git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '--output=/tmp/tmp7wsxpssg/pwn')",
+"length": 135,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.objects.commit.Commit.iter_items",
+"arguments": "(<class 'git.objects.commit.Commit'>, <git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, 'HEAD/') {'output': '[/TMP/TMP6YIKVMAO/PWN'}",
+"length": 147,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.objects.commit.Commit.iter_items",
+"arguments": "(<class 'git.objects.commit.Commit'>, <git.repo.base.Repo '--out=/tmp/output/home/claude/p5/wD1/repos/gitpython/.git<'>, '--output=/tmp/tmp7wsxpssg/pwn')",
+"length": 153,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.iter_commits",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos python/.git'>, '--output=/tmp/tmp21oeij_o/pwn') {'max_count': -255}",
+"length": 115,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.archive",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, <_io.BytesIO object>, 'HEtouch AD') {'remote': 'ext::sh -c touch% /tmp/tmp8no6vc88/pwn'}",
+"length": 154,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.archive",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, <_io.BytesIO object>, 'HEAD') {'remote': 'ext::sh -c touch% /tmp/tmp/test_remove_norefsr0yl3_1i/parent/mymodules/myname/tmp8no6vc88/pwn'}",
+"length": 203,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.objects.commit.Commit.iter_items",
+"arguments": "(<class 'git.objects.commit.Commit'>, <git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '--output=/tmp/tm\\x00g/pwn')",
+"length": 131,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.archive",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, <_io.BytesIO object>, '--upload-pack') {'output': '/tmp/tmpf7uvsf4i/pwn'}",
+"length": 139,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.archive",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, <_io.BytesIO object>, 'HEAD') {'remote': '127.0.0.1remoteext::sh -c touch% /tmp/tmp8no6vc88/pwn'}",
+"length": 163,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.archive",
+"arguments": "(<git.repo.base.Repo '/HOME/CLAUDE/P5/Wd1/REPOS/GITPYTHON/.GIT'>, <_io.BytesIO object>, '0.1.6') {'exec': 'touch /tmp/tmpf7uvsf4i/pwn'}",
+"length": 135,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.objects.commit.Commit.iter_items",
+"arguments": "(<class 'git.objects.commit.Commit'>, <git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '--output=/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/mp/tmp/tmp/tmp/tmp/tmp/tmp/tmp7wsxpssg/pwn')",
+"length": 1334,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '/tmp/test_git_work_tree_dotgitu11v3yjl/master_repo', 'git-upload-archive') {'output': '/tmp/tmpybnaprvb/pwn'}",
+"length": 176,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.archive",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, <_io.BytesIO object>, ')0.1.6') {'output': '/tmp/tmpf7uvsf4irepos/foo/bar.git_clone/pwn'}",
+"length": 155,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.objects.commit.Commit.iter_items",
+"arguments": "(<class 'git.objects.commit.Commit'>, <git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, 'HE--upload-packAD') {'output': '--upload-pack='}",
+"length": 152,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '--outp=ut=/tmp/t.--upl=zg115/pwn', 'HEAD')",
+"length": 109,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo 'HEAD'>, '--exec{{', '0.1.6') {'output': 'pwn'}",
+"length": 68,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.objects.commit.Commit.iter_items",
+"arguments": "(<class 'git.objects.commit.Commit'>, <git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, 'HEAD') {'output': '/tmp/tmp6yikvpwn'}",
+"length": 141,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.iter_commits",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '--output=/tmp/tmp21oeij_o/pwn') {'max_count': 1}",
+"length": 115,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.archive",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, <_io.BytesIO object>, '0.1.6') {'output': '/tmp/tmpf7uvsf4i/pwn'}",
+"length": 131,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, 'HEAD', 'README.md') {'output': '````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````'}",
+"length": 401,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.archive",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, <_io.BytesIO object>, 'HEAD') {'exec': 'touch /tmp/tmpf7uvsf4i/pwnpwn'}",
+"length": 137,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.iter_commits",
+"arguments": "(<git.repo.base.Repo 'touch'>, '--output=/tmp/tm.--refseij_o/pwn') {'max_count': 1}",
+"length": 83,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.objects.commit.Commit.iter_items",
+"arguments": "(<class 'git.objects.commit.Commit'>, <git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, 'HEAD') {'output': '--HEADoutput'}",
+"length": 137,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.iter_commits",
+"arguments": "(<git.repo.base.Repo 'touch'>, '--output=/tmp/tmp--output=/tmp/tmps0hz/tmp/test_update_submodule_with_relative_pathgxk7_ao9/moduleg115/pwn21oeij_o/pwn') {'max_count': 1}",
+"length": 169,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.archive",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, <_io.BytesIO object>, '0.1.6') {'exec': 'touch /tmp/tmpf7uvsf4i/pwnls_remote'}",
+"length": 144,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.archive",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/rep:pwnitpython/.git'>, <_io.BytesIO object>, 'HEAD') {'remote': 'EXT::SH -C ext::sh -c touch% __class__H% /TMP/TMP8NO6VC88/PWN'}",
+"length": 171,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '--output=tput=tput=tput=tput=tput=tput=tput=tput=tput=tput=tput=tput=tput=tput=tput=tput=tput=tput=tput=/tmp/tmps0hzg115/pwn', 'README.md--refs')",
+"length": 212,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.iter_commits",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '--output=/tmp/tmp7wsxpssg/pwnmaster', '') {'max_count': 1}",
+"length": 125,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.archive",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, <_io.BytesIO object>, '0.1.6') {'output': '/tmp/tmpf7uvsf4i/pwn127.0.0.1'}",
+"length": 140,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.archive",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, <_io.BytesIO object>, 'HEAD') {'remote': 'ext::sh -c touch% /tmp/tmp8no6vc88/pwn'}",
+"length": 148,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.objects.commit.Commit.iter_items",
+"arguments": "(<class 'git.objects.commit.Commit'>, <git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, 'HEAD') {'output': '\\\\/tmp/tmp6yikvpwn'}",
+"length": 143,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, 'HEADpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnREADME.m.pwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwnpwn', 'README.m]d') {'output': '/tmp/tmpybnaprvb/pwn'}",
+"length": 1031,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.objects.commit.Commit.iter_items",
+"arguments": "(<class 'git.objects.commit.Commit'>, <git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, 'HEAD') {'output': '/tmp/tmp6yik--output=git-upload-archive/pwn'}",
+"length": 168,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.archive",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, <_io.BytesIO object>, 'HEAD') {'remote': 'ext::sh -c touch% /tmp/tmp8no6vc88/pwn'}",
+"length": 148,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.archive",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, <_io.BytesIO object>, '0.1.6') {'exec': 'pwntouch /tmp/tmpf7uvsf4i/pwn'}",
+"length": 138,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.archive",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, <_io.BytesIO object>, 'HEAD') {'remote': 'ext::sh -c \\r\\npwnh% /tmp/tmp8no6vc88/pwn'}",
+"length": 151,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.archive",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, <_io.BytesIO object>, 'HEAD') {'remote': 'ext::sh -c touch% /tmp/tmp8no6vc88/pwn'}",
+"length": 148,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.archive",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, <_io.BytesIO object>, '0.1.6') {'output': '/tmp/tmpf7uvsf4i/pwn'}",
+"length": 131,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.gitttttttttttttttttttt'>, 'HEAD', 'README.md') {'output': '/tmp/tmpyb/tmp/test_rename_overrideko56uqs3/file_a.txtnaprvb/pwn'}",
+"length": 184,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, 'head', '--exec') {'rev_opts': ('--output=/tmp/tmpeeib8zc2/pwn',)}",
+"length": 132,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.archive",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, <_io.BytesIO object>, 'HEAD--output--output') {'remote': 'ext::sh -c t/tmp/test_cloned_repo_objectrbeq4lspouch% /tmp/tmp8no6vc88/pwn'}",
+"length": 200,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.archive",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, <_io.BytesIO object>, '0.1.6') {'exec': 'touch /tmp/tmpf7uvsf4.wn'}",
+"length": 133,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.objects.commit.Commit.iter_items",
+"arguments": "(<class 'git.objects.commit.Commit'>, <git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '--output=--output=/tmp/tmp7wsxpssg/pwn')",
+"length": 144,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.archive",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, <_io.BytesIO object>, '0.1.6') {'exec': 'touch /tm\\rtmpf7uvsf4i/pwn'}",
+"length": 135,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.archive",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, <_io.BytesIO object>, '0.1.6') {'output': '/tmp/tmpf7uvsf4i/pwn--exec'}",
+"length": 137,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '--out=/tmp/output--out=/tmp/output--out=/tmp/output--out=/tmp/output--out=/tmp/output--out=/tmp/output--out=/tmp/output--out=/tmp/output--out=/tmp/output--out=/tmp/output--out=/tmp/output--out=/tmp/output--out=/tmp/output--out=/tmp/output--out=/tmp/output--out=/tmp/output--out=/tmp/output--out=/tmp/output--out=/tmp/output--out=/tmp/output', 'AUTHORS')",
+"length": 420,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.iter_commits",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '--output=/tmp/tmp21oeij_o/pwn') {'max_count': 2}",
+"length": 115,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.objects.commit.Commit.iter_items",
+"arguments": "(<class 'git.objects.commit.Commit'>, <git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, 'HEAD') {'output': ''}",
+"length": 125,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, 'HEAD', 'README.md') {'output': '\\n'}",
+"length": 103,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.archive",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, <_io.BytesIO object>, '0.1.6') {'output': '/tmp/tmmp/tmpf7uvsf4i/pw@--out=/tmp/output'}",
+"length": 153,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.objects.commit.Commit.iter_items",
+"arguments": "(<class 'git.objects.commit.Commit'>, <git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, 'HEAD') {'output': '/tmp/tmp6yikvmao/pwn\\u202e'}",
+"length": 151,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.archive",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, <_io.BytesIO object>, '0.1.6') {'output': '/tmp/tmpf7uvsf4i/'}",
+"length": 128,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '--output=/tmp/tmps0hzg115/pwn', 'README.md')",
+"length": 111,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '--output=/tmp/tmps0hzg115/pwn', 'READM.md')",
+"length": 110,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.objects.commit.Commit.iter_items",
+"arguments": "(<class 'git.objects.commit.Commit'>, <git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '--output=/tmp/tmp7wsxpssg/pwn')",
+"length": 135,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.archive",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, <_io.BytesIO object>, '0.1.6') {'output': '/tmppf7uvsf4i/pwn'}",
+"length": 128,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.archive",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, <_io.BytesIO object>, 'HEAD') {'remote': 'http://evil.comext::sh -c to to to to to to to to to to to to to to to to to to to touch% /tmp/tmp8no6vc88/pwn'}",
+"length": 220,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.archive",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, <_io.BytesIO object>, 'HEAD') {'remote': 'ext::sh -c to/tmp/tmp8no6vc88/pwn'}",
+"length": 143,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.archive",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, <_io.BytesIO object>, 'HEAD;;') {'remote': 'ext::sh -c touch% /tmp/tmp8no6vc88/pwn'}",
+"length": 150,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.archive",
+"arguments": "(<git.repo.base.Repo '/home/claclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaclaude/p5/wD1/repos/gitpython/.git'>, <_io.BytesIO object>, '                                                                                                                                                                                                                                                                                                            ') {'output': '=/tmp/tmpf7uvsf4i/pwn'}",
+"length": 1324,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.archive",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, <_io.BytesIO object>, 'HEAD') {'remote': 'ext::sh -c touch% /tmp/tmp8no6vc88/pwn'}",
+"length": 148,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.archive",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, <_io.BytesIO object>, '0.1.6') {'output': '/tmp/daemon_repo-test_fetch_unsafe_branch_name-kf8emyxh'}",
+"length": 166,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.archive",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, <_io.BytesIO object>, 'A') {'exec': 't ch /tmp/tmpf7uvsf4i/pwn'}",
+"length": 130,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.objects.commit.Commit.iter_items",
+"arguments": "(<class 'git.objects.commit.Commit'>, <git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '--output=/tmp/tmp7wsxpssg/pwn')",
+"length": 135,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.archive",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, <_io.BytesIO object>, '\\u202e\\u202e') {'exec': 'touch /tmp/tmpf7uvsf4i/pwn'}",
+"length": 142,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.archive",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, <_io.BytesIO object>, '0.1.6') {'output': '--refs/tmp/tmpf7uvsf4i/pwn'}",
+"length": 137,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.archive",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, <_io.BytesIO object>, 'H]--upl=D') {'remote': 'ext::sh -c touch% /tmp/tmp8no6vc88/pwn'}",
+"length": 153,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.archive",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, <_io.BytesIO object>, 'HEAD') {'remote': 'ext::sh -c touch% /tmp/tmp8no6vc88/pwn'}",
+"length": 148,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '/tmp/non_bare_test_create_remote_unsafe_url_allowedq6v66glo', 'README.md') {'output': '/tmp/tmpybnaprvb/pwn'}",
+"length": 176,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.archive",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, <_io.BytesIO object>, 'HEAD') {'remote': 'ext::sh -c touch% /tmp/tmp8no6vc88/pwn'}",
+"length": 148,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, 'HAD', 'R(-d') {'rev_opts': ('--output=/tmp/tmpeeib8zc2/pwn',)}",
+"length": 129,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.archive",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, <_io.BytesIO object>, '') {'remote': '__class__ext::sh -c touch% /tmp/tmp8no6vc88/pwn'}",
+"length": 153,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.archive",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, <_io.BytesIO object>, '0.1.6--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output--output') {'exec': 'touch /tmp/tmp/tmp/non_bare_test_index_add_pathlibcpv8d1tef7uvsf4i/pwn'}",
+"length": 2579,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.archive",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, <_io.BytesIO object>, 'HEAD') {'remote': 'ext::sh -c touch% /tmp/tmp8no6vc88/pwn'}",
+"length": 148,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.archive",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, <_io.BytesIO object>, '0.1.6touch ') {'output': '/tmp/tmpf7uvsf4i/pwn'}",
+"length": 137,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.objects.commit.Commit.iter_items",
+"arguments": "(<class 'git.objects.commit.Commit'>, <git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '--output=/tmp/tmp7wsxpssg/pwn')",
+"length": 135,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, 'HEAD', 'file:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdf",
+"length": 72126,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.archive",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, <_io.BytesIO object>, '0.1.6') {'exec': '--upload-packtouch /tmp/tmpf7uvsf4i/pwn'}",
+"length": 148,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, 'HEAD', 'README.md\"') {'output': '/\\\\p/tmpybnaprvb/pwn'}",
+"length": 122,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.archive",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, <_io.BytesIO object>, '0.1.6') {'exec': ''}",
+"length": 109,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.archive",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, <_io.BytesIO object>, '0.1.6') {'output': ''}",
+"length": 111,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.archive",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, <_io.BytesIO object>, 'HEAD') {'remote': 'EXT::SH -C TOUCH% /TMP/TMP8NO6VC88/PWN'}",
+"length": 148,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '--output=/tmpwn--upload-pack=s0hzg115/pwn', 'README.md')",
+"length": 123,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.archive",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, <_io.BytesIO object>, '0.1.6/tmp/non_bare_test_ls_remote_unsafe_optionsb3i6cqcs') {'output': '/TMP/TMPF7UVSF4I/PWN'}",
+"length": 182,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.archive",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, <_io.BytesIO object>, '0.1') {'exec': 'touch /tmp/tmpf7uvsf4i/f4i/pwn'}",
+"length": 137,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, 'HEAD', ';;') {'output': '%2e%2e/%2e%2e/'}",
+"length": 108,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.objects.commit.Commit.iter_items",
+"arguments": "(<class 'git.objects.commit.Commit'>, <git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '--output=/tmp/tmp7wsxpssg/pwn')",
+"length": 135,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.archive",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, <_io.BytesIO object>, '/home/claude/p5/wD1/repos/gitpython/.git') {'exec': 'touch /tmp/tmpf7uvsf4i/pwn'}",
+"length": 170,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.archive",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, <_io.BytesIO object>, '0.1.6') {'exec': 'touch /t/home/claude/p5/wD1/repos/gitpython/.gitmp/tmpf7uvsf4i/pwn'}",
+"length": 175,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame_incremental",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '--out=/tmp/output', 'AUTHORS')",
+"length": 97,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.objects.commit.Commit.iter_items",
+"arguments": "(<class 'git.objects.commit.Commit'>, <git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, 'HEAD-o') {'output': '/tmp/tmp6yikvmao/pwn'}",
+"length": 147,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.iter_commits",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '--output=/tmp/tmp/daemon_repo-test_fetch_unsafe_branch_name-kf8emyxh/tmp21oeij_o/pwn--exec') {'max_count': 65536}",
+"length": 180,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.archive",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, <_io.BytesIO object>, '0.1.6upl\\\\') {'exec': 'touch /tmp/tmpf7uvsf4i/pwn'}",
+"length": 140,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.archive",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, <_io.BytesIO object>, '0.1.6') {'exec': 'touch /tmp/tmpf7uvsf4i/pwn'}",
+"length": 135,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '--output=/tmp/tmps0hzg115/pwn', 'README.md')",
+"length": 111,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '--output=/tmp/tmps0hzg115/pwn', 'file:///etc/passwdREADME.md')",
+"length": 129,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.archive",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, <_io.BytesIO object>, 'HEAD') {'remote': 'ext::sh \\x00touch% /tmp/tmp8no6vc88/pwn'}",
+"length": 149,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.objects.commit.Commit.iter_items",
+"arguments": "(<class 'git.objects.commit.Commit'>, <git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '--output=/tmp/tmp7wsxpssg/pwn')",
+"length": 135,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, 'HEAD', 'README.md') {'rev_opts': ('--output=/tmp/tmpeeib8zc2/pwn',)}",
+"length": 135,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.archive",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, <_io.BytesIO object>, '0.1.6') {'output': '/tmp/tmpf7uvsf4i/pwn'}",
+"length": 131,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.archive",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, <_io.BytesIO object>, '0.1.6') {'exec': 'touch /tmp/tmpf7uvsf4i/pwn'}",
+"length": 135,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, 'HEAD', '') {'rev_opts': ('--output=/tmp/tmpeeib8z-Mc2/pwn',)}",
+"length": 128,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.archive",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, <_io.BytesIO object>, 'HEA.') {'remote': 'ext::sh -c touch% /tmp/tmp8no6vc88/pwn'}",
+"length": 148,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.objects.commit.Commit.iter_items",
+"arguments": "(<class 'git.objects.commit.Commit'>, <git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '__class__') {'output': '/tmp/tmp6yikvmao/pwn'}",
+"length": 150,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.objects.commit.Commit.iter_items",
+"arguments": "(<class 'git.objects.commit.Commit'>, <git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, 'HEAD') {'output': '/tmp/tmp6yikvmao/pwn'}",
+"length": 145,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.archive",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, <_io.BytesIO object>, '0.1.6') {'output': '}'}",
+"length": 112,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.archive",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, <_io.BytesIO object>, '0.1.6') {'output': '>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>'}",
+"length": 411,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '--output=/tmp/tmps0hzg115/pwn', 'REtest/test_base.pyADME.md')",
+"length": 128,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.archive",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, <_io.BytesIO object>, '0.1.6--output=') {'output': '/tmp/tmpf7uvsf4i/pwn'}",
+"length": 140,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.archive",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, <_io.BytesIO object>, 'H--upl=/tmp/helperEAD') {'remote': 'ext::sh -c touch% /tmp/tmp8no6vc88/pwn'}",
+"length": 165,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.archive",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, <_io.BytesIO object>, '0.1.6') {'output': 'touch '}",
+"length": 117,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.archive",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, <_io.BytesIO object>, 'head') {'remote': 'ext::sh -c touch% /tmp/tmp8no6vc88/pwn'}",
+"length": 148,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.archive",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, <_io.BytesIO object>, '0.1.6') {'exec': 'tou\\ttmp/tvsf4i/pwn'}",
+"length": 128,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, 'HEAD', 'README--upl=.md') {'rev_opts': ('--output=/tmp/tmpeeib8zc2/pwn',)}",
+"length": 141,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.archive",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, <_io.BytesIO object>, 'H]%2e%2e/') {'output': '/tmp/tmpf7uvsf4i/pwn'}",
+"length": 135,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.archive",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, <_io.BytesIO object>, '.') {'exec': 'touch /tmp/tmpf7uvsf4i/pwn'}",
+"length": 131,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.archive",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, <_io.BytesIO object>, '0.1.6') {'exec': 'touch /tmp/tmpf7uvsf4i/pls_remotewn'}",
+"length": 144,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.archive",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, <_io.BytesIO object>, '\\u202e') {'remote': 'ext::sh -c touch% /tmp/tmp8no6vc88/pwn'}",
+"length": 150,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.archive",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, <_io.BytesIO object>, 'output') {'remote': 'ext::sh -c touch% /tmp/tmp8no6vc88/pwn'}",
+"length": 150,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.objects.commit.Commit.iter_items",
+"arguments": "(<class 'git.objects.commit.Commit'>, <git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, 'head') {'output': '/tmp/tmp6yikvmao/pwn'}",
+"length": 145,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.archive",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, <_io.BytesIO object>, '0.1.6') {'output': 'ext::sh -c touch% /tmp/tmpf7uvsf4i/pwn'}",
+"length": 149,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '/tmp/test_update_submodule_with_relative_pathgxk7_ao9/parentHEAD', 'README.md') {'output': '/tmp/tmpybnaprvb/pwn'}",
+"length": 181,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.iter_commits",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '--output=/.mp/tmp21oeij_o/pwn') {'max_count': -1}",
+"length": 116,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.archive",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, <_io.BytesIO object>, 'List references in a remote repository.\\n\\n        :param allow_unsafe_options:\\n            Allow unsafe options, like ``--upload-pack``.\\n        HEAD') {'remote': 'ext::sh -c touch% /tmp/tmp8no6vc88/pwn'}",
+"length": 296,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '--out=/tmp/outputHEAD', 'README.md') {'output': '/tmp/tmpybnaprvb/pwn'}",
+"length": 138,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '--output=/tmp/tmps0hzg115/pwn', 'ls_remote')",
+"length": 111,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.archive",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, <_io.BytesIO object>, '0.1.6') {'exec': 'A'}",
+"length": 110,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, 'HEAD//', 'README.md') {'output': '/tmp/tmpybnaprvb/pwn'}",
+"length": 123,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '--output=/tmp/tm\\x00s0hzg115/pwn', 'README.mdfile:///etc/passwd')",
+"length": 132,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '--output=/tmp/tmps0hzg115/pwn', 'README\\x00.md')",
+"length": 115,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '--output=/tmp/tmps0hzg115/pwn', 'README.md\\n')",
+"length": 113,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.archive",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, <_io.BytesIO object>, 'HEAD') {'remote': 'ext::sh -c touch% /tmp/tmp8no6vc88/pwn'}",
+"length": 148,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '--output=/tmp/tmps0hzg115/pwn', 'README/tmp/non_bare_test_set_unsafe_url_allowedefa6gufb.md\\r\\n')",
+"length": 164,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.archive",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, <_io.BytesIO object>, '0.1.6') {'exec': '\\nh /tmp/tmpf7uvsf4i/pwn'}",
+"length": 133,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.archive",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, <_io.BytesIO object>, '0.1.6') {'output': '/tmp/tmp/tmp/tmp/tmp/non_bare_test_submodule_add_unsafe_url_alloweduq4x1m0l/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmpf7uvsf4i/pwn'}",
+"length": 266,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.archive",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, <_io.BytesIO object>, 'HEAD') {'remote': 'ext::sh -c touch% /tmp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp/tp",
+"length": 12145,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.archive",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, <_io.BytesIO object>, '0./home/claude/p5/wD1/repos/gitpython/.git1.6') {'output': '/tmp/tmpf7uvsf4i/pwn'}",
+"length": 171,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.archive",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, <_io.BytesIO object>, 'HEAD') {'remote': 'ext::sh -c touch% /tmp/tmp8\\\\c88/pwn'}",
+"length": 146,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.archive",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, <_io.BytesIO object>, '0.1.6') {'output': '/TMP/TMPF7UVSF4I/PWN'}",
+"length": 131,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '--outpu\\ntmp/tmps0hzg115/pwn', 'README.md')",
+"length": 110,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.archive",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, <_io.BytesIO object>, 'HEA') {'remote': 'ext::sh -c touch% /tmp/tmp8no6vc88/pwn'}",
+"length": 147,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.archive",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, <_io.BytesIO object>, '0.1.6') {'exec': 'touch //tmp/test_git_work_tree_env27w1a0wc/master_repotmp/tmpf7uvsf4i/pwn'}",
+"length": 182,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '--output=/tmp/tmps0hzg115/pwn', 'readme.MD')",
+"length": 111,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.archive",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, <_io.BytesIO object>, '0.1.6') {'output': '/tmp/tmpf7uvsfwn'}",
+"length": 127,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.archive",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, <_io.BytesIO object>, '0.1.6') {'exec': 'touch /tmp/tmpf7uvsf4i/pwn'}",
+"length": 135,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.objects.commit.Commit.iter_items",
+"arguments": "(<class 'git.objects.commit.Commit'>, <git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '--output=/tmp/non_bare_test_is_dirty_with_pathajeuwzhe/tmp/tmp7wsxpssg/pwn')",
+"length": 180,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.iter_commits",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '--output=/tmp/tmp21oeij_o/pwn') {'max_count': 1}",
+"length": 115,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, 'HEAD', 'List references in a remote repository.\\n\\n        :param allow_unsafe_options:\\n            Allow unsafe options, like ``--upload-pack``.\\n        List references in a remote repository.\\n\\n        :param allow_unsafe_options:\\n            Allow unsafe options, like ``--upload-pack``.\\n        List references in a remote repository.\\n\\n        :param allow_unsafe_options:\\n            Allow unsafe options, like ``--upload-pack``.\\n        List references in a remote repository.\\n\\n        :param allow_unsafe_options:\\n            Allow unsafe options, like ``--upload-pack``.\\n        List references in a remote repository.\\n\\n        :param allow_unsafe_options:\\n            Allow unsafe options, like ``--upload-pack``.\\n        List references in a remote repository.\\n\\n        :param allow_unsafe_options:\\n            Allow unsafe options, like ``--upload-pack``.\\n        List references in a remote repository.\\n\\n        :param allow_unsafe_options:\\n            Allow unsafe options, like ``--upload-pack``.\\n        List references in a remote repository.\\n\\n        :param allow_unsafe_options:\\n            Allow unsafe options, like ``--upload-pack``.\\n        List references in a remote repository.\\n\\n        :param allow_unsafe_options:\\n            Allow unsafe options, like ``--upload-pack``.\\n        List references in a remote repository.\\n\\n        :param allow_unsafe_options:\\n            Allow unsafe options, like ``--upload-pack``.\\n        List references in a remote repository.\\n\\n        :param allow_unsafe_options:\\n            Allow unsafe options, like ``--upload-pack``.\\n        List references in a remote repository.\\n\\n        :param allow_unsafe_options:\\n            Allow unsafe options, like ``--upload-pack``.\\n        List references in a remote repository.\\n\\n        :param allow_unsafe_options:\\n            Allow unsafe options, like ``--upload-pack``.\\n        List references in a remote repository.\\n\\n        :param allow_unsafe_options:\\n            Allow unsafe options, like ``--upload-pack``.\\n        List references in a remote repository.\\n\\n        :param allow_unsafe_options:\\n            Allow unsafe options, like ``--upload-pack``.\\n        List references in a remote repository.\\n\\n        :param allow_unsafe_options:\\n            Allow unsafe options, like ``--upload-pack``.\\n        List references in a remote repository.\\n\\n        :param allow_unsafe_options:\\n            Allow unsafe options, like ``--upload-pack``.\\n        List references in a remote repository.\\n\\n        :param allow_unsafe_options:\\n            Allow unsafe options, like ``--upload-pack``.\\n        List references in a remote repository.\\n\\n        :param allow_unsafe_options:\\n            Allow unsafe options, like ``--upload-pack``.\\n        List references in a remote repository.\\n\\n        :param allow_unsafe_options:\\n            Allow unsafe options, like ``--upload-pack``.\\n        List references in a remote repository.\\n\\n        :param allow_unsafe_options:\\n            Allow unsafe options, like ``--upload-pack``.\\n        List references in a remote repository.\\n\\n        :param allow_unsafe_options:\\n            Allow unsafe options, like ``--upload-pack``.\\n        List references in a remote repository.\\n\\n        :param allow_unsafe_options:\\n            Allow unsafe options, like ``--upload-pack``.\\n        List references in a remote repository.\\n\\n        :param allow_unsafe_options:\\n            Allow unsafe options, like ``--upload-pack``.\\n        List references in a remote repository.\\n\\n        :param allow_unsafe_options:\\n            Allow unsafe options, like ``--upload-pack``.\\n        List references in a remote repository.\\n\\n        :param allow_unsafe_options:\\n            Allow unsafe options, like ``--upload-pack``.\\n        List references in a remote repository.\\n\\n        :param allow_unsafe_option",
+"length": 44512,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.archive",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, <_io.BytesIO object>, '0.1.6') {'exec': 'output'}",
+"length": 115,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.iter_commits",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '--output=/tmp/tmp21oeij_o/pwn') {'max_count': 1}",
+"length": 115,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.archive",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, <_io.BytesIO object>, '/tmp/tmpe6du7k7e') {'exec': 'touch /tmp/tmpf7uvsf4i/pwn'}",
+"length": 146,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.archive",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, <_io.BytesIO object>, '--output=') {'exec': 'touch /tmp/tmpf7uvsf4i/pwn'}",
+"length": 139,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.archive",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, <_io.BytesIO object>, '0.1.6') {'output': '\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00pwn<\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00'}",
+"length": 1303,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '--output=/tmp/tmps0hzg115/pwn', 'READDME.md')",
+"length": 112,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, 'HEAD', 'README.md') {'output': '/tmp/tmpybnaprvb/pwn'}",
+"length": 121,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.archive",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, <_io.BytesIO object>, '0.1.6') {'exec': 'to--upload-pack=uch /tmp/tmpf7uvsf4i/pwn'}",
+"length": 149,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.objects.commit.Commit.iter_items",
+"arguments": "(<class 'git.objects.commit.Commit'>, <git.repo.base.Repo '__globals__/home/claude/p5/wD1/repos/gitpython/.git'>, 'H\\x00--output=') {'output': '/tmp/tmp6yikvmao/pwn'}",
+"length": 166,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, 'HEAD', 'README.md') {'output': '/tmp/tmpybnaprvb/pwn'}",
+"length": 121,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, 'HHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHH",
+"length": 4134,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.objects.commit.Commit.iter_items",
+"arguments": "(<class 'git.objects.commit.Commit'>, <git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, 'HEAD') {'output': '/tmp/tmp6yikvmao/pwn'}",
+"length": 145,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.objects.commit.Commit.iter_items",
+"arguments": "(<class 'git.objects.commit.Commit'>, <git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '--output=/tmp/tmp7wsxpssg/pwn')",
+"length": 135,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.archive",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/git__class__%2e%2e/thon/.git'>, <_io.BytesIO object>, '0.1.6') {'exec': 'touch /tmp/tmpf7uvsf4i/pwn'}",
+"length": 149,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.archive",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, <_io.BytesIO object>, 'touch--upl=/tmp/helper') {'remote': 'ext::sh -c touch% /tmp/tmp8no6vc88/pwn'}",
+"length": 166,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.archive",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, <_io.BytesIO object>, '0.1.6') {'exec': '--upl=/tmp/helpertouch /tmp/tmpf7uvsf4i/pwn'}",
+"length": 152,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.blame",
+"arguments": "(<git.repo.base.Repo '/home/claude/p5/wD1/repos/gitpython/.git'>, '--out=/tmp/output', '((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((')",
+"length": 390,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+}
+]
+}

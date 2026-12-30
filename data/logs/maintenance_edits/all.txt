@@ -1,0 +1,66 @@
+asyncssh_3d515ba9ba ok 27 k 3 ways [[2, 3]] lost None rcs 1 
+authlib_48b345f29f ok 87 k 8 ways [[5]] lost None rcs 1 
+authlib_6563f6f7a8 inputs_not_stable 9 k 19 ways None lost None rcs None 
+authlib_6b1813e439 ok 94 k 12 ways [[5], [6], [7], [11]] lost None rcs 4 
+authlib_7974f45e4d ok 124 k 16 ways [[16]] lost None rcs 1 
+authlib_867e3f87b0 ok 46 k 4 ways [[4]] lost None rcs 1 
+authlib_95ad1f90ac ok 4 k 3 ways [[3]] lost None rcs 1 
+authlib_b9bb2b25bf ok 5 k 2 ways [[2]] lost None rcs 1 
+black_f000936726 ok 87 k 3 ways [[1, 2, 3]] lost None rcs 1 
+dulwich_c2446e51b4 ok 20 k 9 ways [[9]] lost None rcs 1 
+fickling_41ce7cb01e ok 45 k 13 ways [[2]] lost None rcs 1 
+gitpython_96a888f4d7 ok 9 k 2 ways [[1, 2]] lost None rcs 1 
+gitpython_9b5dcaf85d ok 51 k 10 ways [[7]] lost None rcs 1 
+gitpython_d9ddb55bdc ok 12 k 4 ways [[4]] lost None rcs 1 
+gitpython_f2550b65bf ok 66 k 11 ways [[8]] lost None rcs 1 
+h11_114803a29c ok 8 k 6 ways [[2]] lost None rcs 1 
+h2_292a40829f ok 2 k 1 ways [[1]] lost None rcs 1 
+jinja2_48b0687e05 ok 17 k 17 ways [[6]] lost None rcs 1 
+jinja2_90457bbf33 ok 19 k 6 ways [[5, 6]] lost None rcs 1 
+mako_72e10c573c ok 10 k 2 ways [[2]] lost None rcs 1 
+mako_925760291d ok 86 k 3 ways [[2]] lost None rcs 1 
+markdown-it-py_ae03c6107d ok 12 k 5 ways [[2]] lost None rcs 1 
+psd-tools_a3d9a53ad5 ok 1026 k 9 ways [[9]] lost None rcs 1 
+pyjwt_3cd9ceec33 ok 3 k 2 ways [[2]] lost None rcs 1 
+pyjwt_5fde08a6cf ok 5 k 1 ways [[1]] lost None rcs 1 
+pyjwt_8915570a0b ok 3 k 1 ways [[1]] lost None rcs 1 
+pyjwt_ba4853a75f ok 56 k 18 ways [[5]] lost None rcs 1 
+pyjwt_f91ed44dd6 ok 3 k 1 ways [[1]] lost None rcs 1 
+pymdown-extensions_edce35586d ok 12 k 6 ways [[2]] lost None rcs 1 
+python-multipart_20f0ef6b4e ok 598 k 9 ways [[4, 5, 7, 8]] lost None rcs 1 
+requests_a58d7f2ffb ok 26 k 18 ways [[18]] lost None rcs 1 
+restrictedpython_4134aedcff ok 3 k 3 ways [[1]] lost None rcs 1 
+banks_23ed13e50b ok 95 k 20 ways [[2]] lost None rcs 1 
+pypdf_0fb26eb8cd ok 42 k 7 ways [[4]] lost None rcs 1 
+pypdf_62338e9d36 error None k None ways None lost None rcs None ect_pairs_hook, **kw)
+  File "/usr/local/lib/python3.13/json/__init__.py", line 352, in loads
+    return _default_decoder.decode(s)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "/usr/local/lib/python3.13/json/decoder.py", line 345, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/json/decoder.py", line 361, in raw_decode
+    obj, end = self.scan_once(s, idx)
+               ~~~~~~~~~~~~~~^^^^^^^^
+json.decoder.JSONDecodeError: Unterminated string starting at: line 1 column 151540 (char 151539)
+
+pypdf_648c627d26 error None k None ways None lost None rcs None ^^
+  File "/home/claude/p10/rcs_all.py", line 20, in analyse
+    f1=G.replay(py,d,its,env); G.put(d,olds); v1=G.replay(py,d,its,env); cd=[i for i in range(len(its)) if G.sep(f1[i],v1[i])]; rng.shuffle(cd); cd=cd[:500]; v2=G.replay(py,d,[its[i] for i in cd],env); G.put(d,news); f2=G.replay(py,d,[its[i] for i in cd],env); PB=[]
+  File "/home/claude/p5/fg2/fixguard.py", line 230, in replay
+    pickle.dump(items,open(a,'wb')); open(b,'w').close(); st=0; t0=time.time(); res=[None]*len(items); hard=collections.Counter()
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+OSError: [Errno 28] No space left on device
+
+pypdf_e51d07807f error None k None ways None lost None rcs None ^^
+  File "/home/claude/p10/rcs_all.py", line 20, in analyse
+    f1=G.replay(py,d,its,env); G.put(d,olds); v1=G.replay(py,d,its,env); cd=[i for i in range(len(its)) if G.sep(f1[i],v1[i])]; rng.shuffle(cd); cd=cd[:500]; v2=G.replay(py,d,[its[i] for i in cd],env); G.put(d,news); f2=G.replay(py,d,[its[i] for i in cd],env); PB=[]
+  File "/home/claude/p5/fg2/fixguard.py", line 230, in replay
+    pickle.dump(items,open(a,'wb')); open(b,'w').close(); st=0; t0=time.time(); res=[None]*len(items); hard=collections.Counter()
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+OSError: [Errno 28] No space left on device
+
+pypdf_62338e9d36 ok 257 k 24 ways [[21]] lost None rcs 1 
+pypdf_648c627d26 ok 134 k 2 ways [[2]] lost None rcs 1 
+pypdf_e51d07807f ok 63 k 14 ways [[11]] lost None rcs 1 
+sqlparse_53ff44b53e ok 54 k 2 ways [[1], [2]] lost None rcs 2 

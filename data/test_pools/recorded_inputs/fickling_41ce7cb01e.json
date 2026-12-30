@@ -1,0 +1,2420 @@
+{
+"fix": "fickling_41ce7cb01e",
+"selection_inputs": 150,
+"held_out_inputs": 118,
+"one_pool_split": false,
+"inputs": [
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.Call object>)",
+"length": 63,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.Call object>)",
+"length": 63,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.Call object>)",
+"length": 63,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.Call object>)",
+"length": 63,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.Call object>)",
+"length": 63,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.Call object>)",
+"length": 63,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.Call object>)",
+"length": 63,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.Call object>)",
+"length": 63,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.Call object>)",
+"length": 63,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.Call object>)",
+"length": 63,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.Call object>)",
+"length": 63,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.Call object>)",
+"length": 63,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.Call object>)",
+"length": 63,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.Call object>)",
+"length": 63,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.Call object>)",
+"length": 63,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.Call object>)",
+"length": 63,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.Call object>)",
+"length": 63,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.Call object>)",
+"length": 63,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.Call object>)",
+"length": 63,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.Call object>)",
+"length": 63,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.Call object>)",
+"length": 63,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.Call object>)",
+"length": 63,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.Call object>)",
+"length": 63,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.Call object>)",
+"length": 63,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.Call object>)",
+"length": 63,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.Call object>)",
+"length": 63,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.Call object>)",
+"length": 63,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.Call object>)",
+"length": 63,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.Call object>)",
+"length": 63,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.Call object>)",
+"length": 63,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.Call object>)",
+"length": 63,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.Call object>)",
+"length": 63,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.Call object>)",
+"length": 63,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.Call object>)",
+"length": 63,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.Call object>)",
+"length": 63,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.Call object>)",
+"length": 63,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.Call object>)",
+"length": 63,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.Call object>)",
+"length": 63,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.Call object>)",
+"length": 63,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.Call object>)",
+"length": 63,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.Call object>)",
+"length": 63,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.Call object>)",
+"length": 63,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.Call object>)",
+"length": 63,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.Call object>)",
+"length": 63,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.Call object>)",
+"length": 63,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.Call object>)",
+"length": 63,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.Call object>)",
+"length": 63,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.Call object>)",
+"length": 63,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.Call object>)",
+"length": 63,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.Call object>)",
+"length": 63,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.Call object>)",
+"length": 63,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.Call object>)",
+"length": 63,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.Call object>)",
+"length": 63,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.Call object>)",
+"length": 63,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.Call object>)",
+"length": 63,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.Call object>)",
+"length": 63,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.Call object>)",
+"length": 63,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.Call object>)",
+"length": 63,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.Call object>)",
+"length": 63,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.Call object>)",
+"length": 63,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.Call object>)",
+"length": 63,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.Call object>)",
+"length": 63,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.Call object>)",
+"length": 63,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.Call object>)",
+"length": 63,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.Call object>)",
+"length": 63,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.Call object>)",
+"length": 63,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.Call object>)",
+"length": 63,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.Call object>)",
+"length": 63,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.Call object>)",
+"length": 63,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.Call object>)",
+"length": 63,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.Call object>)",
+"length": 63,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.Call object>)",
+"length": 63,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.Call object>)",
+"length": 63,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.Call object>)",
+"length": 63,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.Call object>)",
+"length": 63,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.Call object>)",
+"length": 63,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.Call object>)",
+"length": 63,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.Call object>)",
+"length": 63,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.Call object>)",
+"length": 63,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.Call object>)",
+"length": 63,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.Call object>)",
+"length": 63,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.Call object>)",
+"length": 63,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.Call object>)",
+"length": 63,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.Call object>)",
+"length": 63,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.Call object>)",
+"length": 63,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.Call object>)",
+"length": 63,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.Call object>)",
+"length": 63,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.Call object>)",
+"length": 63,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.Call object>)",
+"length": 63,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.Call object>)",
+"length": 63,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.Call object>)",
+"length": 63,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.Call object>)",
+"length": 63,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.Call object>)",
+"length": 63,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.Call object>)",
+"length": 63,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.Call object>)",
+"length": 63,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.Call object>)",
+"length": 63,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.ImportFrom object>)",
+"length": 69,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "fickling.analysis.AnalysisContext.shorten_code",
+"arguments": "(<fickling.analysis.AnalysisContext object>, <ast.Call object>)",
+"length": 63,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+}
+]
+}

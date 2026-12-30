@@ -1,0 +1,62 @@
+authlib_b9bb2b25bf V 10 s pools 150 150 base 0 {'ran': 12} LOST []
+pymdown-extensions_edce35586d S 16 s pools 150 39 base 0 {'ran': 12} LOST []
+sqlparse_53ff44b53e V 94 s pools 150 150 base 0 {'ran': 12} LOST []
+authlib_48b345f29f S 13 s pools 4 7 base 0 {'ran': 12} LOST []
+urllib3_24d7b67eac S 11 s pools 150 150 base 0 {'unchanged': 2, 'ran': 10} LOST []
+authlib_e0863d5129 S 104 s pools 150 97 base 0 {'ran': 12} LOST []
+authlib_95ad1f90ac V 5 s pools 150 150 base 0 {'ran': 12} LOST []
+sqlparse_d1d8060274 V 13 s pools 150 20 base 0 {'ran': 12} LOST []
+restrictedpython_3b47440070 S 9 s pools 6 7 base 0 {'ran': 12} LOST []
+authlib_867e3f87b0 S 22 s pools 148 11 base 0 {'ran': 12} LOST []
+restrictedpython_48a92c5bb6 S 5 s pools 150 150 base 0 {'ran': 5, 'unchanged': 6, 'no_function_found': 1} LOST [('modernise', 1, 150, 150)]
+mistune_c7101fcbb6 V 5 s pools 150 150 base 0 {'ran': 12} LOST []
+restrictedpython_4134aedcff S 4 s pools 150 117 base 0 {'ran': 12} LOST []
+authlib_7974f45e4d V 14 s pools 150 19 base 0 {'ran': 12} LOST []
+authlib_e3bd41cb29 S 7 s pools 150 54 base 0 {'ran': 12} LOST []
+urllib3_cd770b059b S 50 s pools 150 38 base 0 {'ran': 12} LOST []
+authlib_6b1813e439 S 11 s pools 150 59 base 0 {'ran': 12} LOST []
+tornado_b39b892bf7 S 19 s pools 150 150 base 0 {'ran': 12} LOST [('speed', 1, 14, 6), ('rewrite', 1, 8, 3), ('simplify', 2, 1, 0)]
+banks_23ed13e50b S 50 s pools 0 0 base 80 {'ran': 12} LOST []
+scitokens_2d1cc9e42b S 18 s pools 150 132 base 0 {'ran': 12} LOST [('modernise', 2, 99, 102)]
+ERROR foreman-mcp-server_0f166d7e3e    ^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+                        gid, gids, uid, umask,
+                        ^^^^^^^^^^^^^^^^^^^^^^
+                        start_new_session, process_group)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/subprocess.py", line 1992, in _execute_child
+    raise child_exception_type(errno_num, err_msg, err_filename)
+FileNotFoundError: [Errno 2] No such file or directory: '/home/claude/p5/wC1/repos/foreman-mcp-server'
+
+ERROR plotai_bdcfb13484                ^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+                        gid, gids, uid, umask,
+                        ^^^^^^^^^^^^^^^^^^^^^^
+                        start_new_session, process_group)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/subprocess.py", line 1992, in _execute_child
+    raise child_exception_type(errno_num, err_msg, err_filename)
+FileNotFoundError: [Errno 2] No such file or directory: '/home/claude/p5/wC0/repos/plotai'
+
+authlib_6563f6f7a8 S 13 s pools 0 0 base 0 {'ran': 12} LOST []
+pypdf_e51d07807f S 19 s pools 150 12 base 0 {'ran': 12} LOST []
+nltk_89fe2ec2c6 S 29 s pools 150 27 base 0 {'ran': 12} LOST [('modernise', 0, 6, 3), ('simplify', 2, 4, 3)]
+black_f000936726 S 143 s pools 104 8 base 0 {'ran': 12} LOST []
+nltk_7808692d45 S 134 s pools 19 16 base 0 {'ran': 12} LOST []
+black_4937fe6cf2 V 11 s pools 150 150 base 0 {'ran': 11, 'function_missing': 1} LOST []
+pypdf_648c627d26 S 181 s pools 69 13 base 0 {'ran': 12} LOST []
+lxml-html-clean_2ef732667d V 6 s pools 150 115 base 0 {'ran': 12} LOST []
+kas_5b2114becf V 33 s pools 150 30 base 0 {'ran': 12} LOST []
+markdown-it-py_ae03c6107d V 16 s pools 150 6 base 0 {'ran': 12} LOST []
+scitokens_7a237c0f64 V 8 s pools 99 9 base 0 {'ran': 12} LOST []
+nltk_43aaca1b90 S 311 s pools 30 2 base 105 {'ran': 12} LOST []
+pypdf_62338e9d36 S 154 s pools 101 8 base 0 {'ran': 12} LOST []
+mistune_0938fb781d V 26 s pools 150 150 base 0 {'ran': 12} LOST []
+pypdf_0fb26eb8cd S 19 s pools 150 150 base 0 {'ran': 12} LOST []
+pymdown-extensions_b7bb4878d6 S 8 s pools 79 82 base 0 {'ran': 12} LOST [('simplify', 1, 45, 37), ('rewrite', 1, 45, 39)]
+flask-cors_e970988bea V 17 s pools 150 150 base 0 {'ran': 12} LOST []
+fickling_41ce7cb01e V 58 s pools 150 118 base 0 {'ran': 12} LOST []
+aiohttp_e4ae01c207 S 14 s pools 150 150 base 0 {'ran': 12} LOST []
+dparse_8c990170bb S 9 s pools 18 5 base 0 {'ran': 11, 'no_function_found': 1} LOST []
+psd-tools_a3d9a53ad5 S 98 s pools 10 11 base 0 {'ran': 12} LOST []
+python-multipart_20f0ef6b4e S 88 s pools 63 9 base 0 {'ran': 12} LOST []

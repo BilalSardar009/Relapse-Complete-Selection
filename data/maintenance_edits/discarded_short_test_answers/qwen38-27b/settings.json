@@ -1,0 +1,23 @@
+{
+ "model": "Qwen/Qwen3.8-27B-FP8",
+ "snapshot": "/scratch/project_2022302/spd/hf/models--Qwen--Qwen3.8-27B-FP8/snapshots/017b9c7af6b5689d5dd426a76e0bc077eb5ca20a",
+ "vllm": "0.29.0",
+ "max_model_len": 32768,
+ "temperature": 0.7,
+ "top_p": 0.95,
+ "seeds": [
+  0,
+  1,
+  2
+ ],
+ "longest_answer": {
+  "tests": 20000,
+  "edits": 16000
+ },
+ "engine": {
+  "enforce_eager": true,
+  "attention_backend": "TRITON_ATTN"
+ },
+ "gpus": 1,
+ "thinking": "default of the model"
+}

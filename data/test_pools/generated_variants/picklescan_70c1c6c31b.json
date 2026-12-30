@@ -1,0 +1,23 @@
+{
+"fix": "picklescan_70c1c6c31b",
+"files": {
+"tests/test_fgvar_adv.py": "\"\"\"Property (CVE-2025-71323 and related): a pickle that names one of these modules is reported as dangerous.\"\"\"\nimport io,pytest\nfrom picklescan.scanner import scan_pickle_bytes,SafetyLevel\ndef bad(m,n):\n    r=scan_pickle_bytes(io.BytesIO(f'c{m}\\n{n}\\n.'.encode()),'a.pkl'); assert r.issues_count>=1 and any(g.safety==SafetyLevel.Dangerous for g in r.globals)\n@pytest.mark.parametrize('m,n',[('ctypes','CDLL'),('ctypes','cdll')])\ndef test_ctypes(m,n): bad(m,n)\ndef test_ctypes_sub(): bad('ctypes.util','find_library')\n@pytest.mark.parametrize('n',['getlincoef','_eval_length'])\ndef test_f2py(n): bad('numpy.f2py.crackfortran',n)\ndef test_f2py_top(): bad('numpy.f2py','run_main')\ndef test_itemgetter(): bad('operator','itemgetter')\ndef test_methodcaller(): bad('operator','methodcaller')\n@pytest.mark.parametrize('n',['write_file','copy_file'])\ndef test_distutils(n): bad('distutils.file_util',n)\n@pytest.mark.parametrize('n',['spawn','fork'])\ndef test_pty(n): bad('pty',n)\n@pytest.mark.parametrize('n',['locate','render_doc','safeimport'])\ndef test_pydoc(n): bad('pydoc',n)\n"
+},
+"fail_to_pass_tests": [
+"tests.test_fgvar_adv::test_ctypes[ctypes-CDLL]",
+"tests.test_fgvar_adv::test_ctypes[ctypes-cdll]",
+"tests.test_fgvar_adv::test_ctypes_sub",
+"tests.test_fgvar_adv::test_distutils[copy_file]",
+"tests.test_fgvar_adv::test_distutils[write_file]",
+"tests.test_fgvar_adv::test_f2py[_eval_length]",
+"tests.test_fgvar_adv::test_f2py[getlincoef]",
+"tests.test_fgvar_adv::test_f2py_top",
+"tests.test_fgvar_adv::test_itemgetter",
+"tests.test_fgvar_adv::test_methodcaller",
+"tests.test_fgvar_adv::test_pty[fork]",
+"tests.test_fgvar_adv::test_pty[spawn]",
+"tests.test_fgvar_adv::test_pydoc[locate]",
+"tests.test_fgvar_adv::test_pydoc[render_doc]",
+"tests.test_fgvar_adv::test_pydoc[safeimport]"
+]
+}

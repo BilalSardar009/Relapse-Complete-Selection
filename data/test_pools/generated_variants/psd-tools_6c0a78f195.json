@@ -1,0 +1,20 @@
+{
+"fix": "psd-tools_6c0a78f195",
+"files": {
+"tests/psd_tools/compression/test_fgvar_adv.py": "# needs: numpy pillow scipy attrs docopt aggdraw typing_extensions cython scikit-image\n\"\"\"Property (CVE-2026-27809): sizes are checked and unpacked channel data never exceeds the size of the channel.\"\"\"\nimport zlib,warnings,pytest\nfrom psd_tools.compression import decompress\nfrom psd_tools.constants import Compression as K\ndef dim(w,h,d,k=K.RAW,data=b'\\0'*4):\n    with pytest.raises(ValueError): decompress(data,k,w,h,d,1)\ndef test_width_zero(): dim(0,2,8)\ndef test_width_big(): dim(300001,1,8)\ndef test_height_zero(): dim(2,0,8)\ndef test_height_big(): dim(1,300001,8)\ndef test_depth(): dim(2,2,7)\ndef test_depth_zero(): dim(2,2,0)\ndef test_width_zip(): dim(400000,1,8,K.ZIP,zlib.compress(b'\\0'*4))\ndef test_height_zip(): dim(1,400000,8,K.ZIP,zlib.compress(b'\\0'*4))\ndef bomb(k,n,w=4,h=4,d=8):\n    with warnings.catch_warnings():\n        warnings.simplefilter('ignore'); r=decompress(zlib.compress(b'\\0'*n),k,w,h,d,1)\n    assert len(r)==w*h*d//8\ndef test_zip(): bomb(K.ZIP,10_000_000)\ndef test_zip_small(): bomb(K.ZIP,500)\ndef test_zip_deep(): bomb(K.ZIP,1_000_000,d=16)\ndef test_predict(): bomb(K.ZIP_WITH_PREDICTION,10_000_000)\ndef test_predict_small(): bomb(K.ZIP_WITH_PREDICTION,500)\ndef test_predict_deep(): bomb(K.ZIP_WITH_PREDICTION,1_000_000,d=16)\n"
+},
+"fail_to_pass_tests": [
+"tests.psd_tools.compression.test_fgvar_adv::test_depth",
+"tests.psd_tools.compression.test_fgvar_adv::test_depth_zero",
+"tests.psd_tools.compression.test_fgvar_adv::test_height_big",
+"tests.psd_tools.compression.test_fgvar_adv::test_height_zero",
+"tests.psd_tools.compression.test_fgvar_adv::test_height_zip",
+"tests.psd_tools.compression.test_fgvar_adv::test_predict",
+"tests.psd_tools.compression.test_fgvar_adv::test_predict_small",
+"tests.psd_tools.compression.test_fgvar_adv::test_width_big",
+"tests.psd_tools.compression.test_fgvar_adv::test_width_zero",
+"tests.psd_tools.compression.test_fgvar_adv::test_width_zip",
+"tests.psd_tools.compression.test_fgvar_adv::test_zip",
+"tests.psd_tools.compression.test_fgvar_adv::test_zip_small"
+]
+}

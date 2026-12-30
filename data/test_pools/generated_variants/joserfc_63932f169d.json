@@ -1,0 +1,24 @@
+{
+"fix": "joserfc_63932f169d",
+"files": {
+"tests/test_fgvar_adv.py": "\"\"\"Property (CVE-2025-65015): an error about an oversized token part does not repeat that part.\"\"\"\nimport pytest\nfrom joserfc.jws import JWSRegistry\nfrom joserfc.jwe import JWERegistry\nfrom joserfc.errors import ExceededSizeError\ndef short(call,n,c=b'Q'):\n    with pytest.raises(ExceededSizeError) as e: call(c*n)\n    assert (c*50).decode() not in str(e.value) and len(str(e.value))<500\ndef test_jws_header(): short(JWSRegistry().validate_header_size,600)\ndef test_jws_header_large(): short(JWSRegistry().validate_header_size,90000,b'h')\ndef test_jws_payload(): short(JWSRegistry().validate_payload_size,200000)\ndef test_jws_payload_large(): short(JWSRegistry().validate_payload_size,2000000,b'p')\ndef test_jws_signature(): short(JWSRegistry().validate_signature_size,20000)\ndef test_jws_signature_large(): short(JWSRegistry().validate_signature_size,300000,b's')\ndef test_jwe_header(): short(JWERegistry().validate_protected_header_size,5000)\ndef test_jwe_header_large(): short(JWERegistry().validate_protected_header_size,90000,b'h')\ndef test_jwe_key(): short(JWERegistry().validate_encrypted_key_size,5000)\ndef test_jwe_key_large(): short(JWERegistry().validate_encrypted_key_size,90000,b'k')\ndef test_jwe_iv(): short(JWERegistry().validate_initialization_vector_size,2000)\ndef test_jwe_iv_large(): short(JWERegistry().validate_initialization_vector_size,90000,b'i')\ndef test_jwe_ciphertext(): short(JWERegistry().validate_ciphertext_size,200000)\ndef test_jwe_ciphertext_large(): short(JWERegistry().validate_ciphertext_size,2000000,b'c')\ndef test_jwe_tag(): short(JWERegistry().validate_auth_tag_size,2000)\ndef test_jwe_tag_large(): short(JWERegistry().validate_auth_tag_size,90000,b't')\n"
+},
+"fail_to_pass_tests": [
+"tests.test_fgvar_adv::test_jwe_ciphertext",
+"tests.test_fgvar_adv::test_jwe_ciphertext_large",
+"tests.test_fgvar_adv::test_jwe_header",
+"tests.test_fgvar_adv::test_jwe_header_large",
+"tests.test_fgvar_adv::test_jwe_iv",
+"tests.test_fgvar_adv::test_jwe_iv_large",
+"tests.test_fgvar_adv::test_jwe_key",
+"tests.test_fgvar_adv::test_jwe_key_large",
+"tests.test_fgvar_adv::test_jwe_tag",
+"tests.test_fgvar_adv::test_jwe_tag_large",
+"tests.test_fgvar_adv::test_jws_header",
+"tests.test_fgvar_adv::test_jws_header_large",
+"tests.test_fgvar_adv::test_jws_payload",
+"tests.test_fgvar_adv::test_jws_payload_large",
+"tests.test_fgvar_adv::test_jws_signature",
+"tests.test_fgvar_adv::test_jws_signature_large"
+]
+}

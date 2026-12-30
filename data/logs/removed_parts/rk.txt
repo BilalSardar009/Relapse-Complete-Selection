@@ -1,0 +1,41 @@
+authlib CVE-2026-114616 too_few_inputs 1 k 1 refusal f2p None min None | one None None None | cov None None size None None / None | RCS None size None runs None | random None | pool None
+restrictedpython CVE-2026-76825 ok 8 k 4 refusal f2p 6 min [[4]] | one 0.75 0.75 6 | cov 0.75 0.75 size 1.32 7 / 8 | RCS 0.75 size 1 runs 6 | random 0.75 | pool 0.75
+mako CVE-2022-40023 ok 85 k 3 refusal f2p 37 min [[2]] | one 1.0 1.0 0 | cov 1.0 1.0 size 1 3 / 3 | RCS 1.0 size 1 runs 3 | random 1.0 | pool 1.0
+authlib CVE-2026-28498 ok 4 k 2 changed result f2p 150 min [[2]] | one 1.0 1.0 0 | cov 1.0 1.0 size 1 2 / 2 | RCS 1.0 size 1 runs 3 | random 1.0 | pool 1.0
+authlib CVE-2025-68158 ok 53 k 16 changed result f2p 150 min [[16]] | one 1.0 1.0 0 | cov 1.0 1.0 size 1 2 / 16 | RCS 1.0 size 1 runs 30 | random 1.0 | pool 1.0
+mistune CVE-2026-59923+C ok 4 k 5 changed result f2p 150 min [[2], [3]] | one 0.71 0.6 150 | cov 0.85 0.6 size 1.46 7 / 7 | RCS 1.0 size 2 runs 7 | random 0.84 | pool 1.0
+pyjwt CVE-2024-53861 ok 3 k 3 refusal f2p 129 min [[2]] | one 1.0 1.0 0 | cov 1.0 1.0 size 1 2 / 3 | RCS 1.0 size 1 runs 7 | random 1.0 | pool 1.0
+pyjwt CVE-2026-102271 ok 10 k 6 refusal f2p 7 min [[4], [5]] | one 0.73 0.68 7 | cov 1.0 1.0 size 2 12 / 15 | RCS 1.0 size 2 runs 7 | random 0.86 | pool 1.0
+authlib CVE-2026-28490 ok 28 k 8 changed result f2p 150 min [[1], [4], [7]] | one 0.35 0.2 150 | cov 0.72 0.68 size 3.7 6 / 13 | RCS 0.93 size 3 runs 22 | random 0.66 | pool 1.0
+pyjwt CVE-2026-102275 ok 3 k 2 refusal f2p 150 min [[2]] | one 1.0 1.0 0 | cov 1.0 1.0 size 2 6 / 7 | RCS 1.0 size 1 runs 3 | random 1.0 | pool 1.0
+pyjwt CVE-2026-103001 ok 9 k 10 changed result f2p 150 min [[1, 2, 3, 4, 5, 6, 7, 8, 9, 10]] | one 1.0 1.0 0 | cov 1.0 1.0 size 1 1 / 10 | RCS 1.0 size 1 runs 11 | random 1.0 | pool 1.0
+authlib CVE-2026-114615+ ok 39 k 13 refusal f2p 150 min [[1], [3]] | one 0.76 0.68 150 | cov 1.0 1.0 size 2 4 / 12 | RCS 1.0 size 2 runs 52 | random 0.87 | pool 1.0
+paramiko CVE-2026-44405 too_few_inputs 3 k 7 changed result f2p None min None | one None None None | cov None None size None None / None | RCS None size None runs None | random None | pool None
+pyjwt CVE-2026-102274 ok 2 k 1 changed result f2p 150 min [[1]] | one 1.0 1.0 0 | cov 1.0 1.0 size 1 6 / 6 | RCS 1.0 size 1 runs 1 | random 1.0 | pool 1.0
+restrictedpython CVE-2023-41039 ok 2 k 3 refusal f2p 150 min [[1]] | one 1.0 1.0 0 | cov 1.0 1.0 size 3 6 / 10 | RCS 1.0 size 1 runs 7 | random 1.0 | pool 1.0
+h2 CVE-2026-71554 ok 4 k 1 refusal f2p 103 min [[1]] | one 1.0 1.0 0 | cov 1.0 1.0 size 1 3 / 3 | RCS 1.0 size 1 runs 1 | random 1.0 | pool 1.0
+pyjwt CVE-2026-102266 ok 2 k 1 refusal f2p 36 min [[1]] | one 1.0 1.0 0 | cov 1.0 1.0 size 1 1 / 1 | RCS 1.0 size 1 runs 1 | random 1.0 | pool 1.0
+h2 CVE-2025-57804 ok 8 k 7 refusal f2p 50 min [[7], [1, 6]] | one 0.97 0.75 6 | cov 1.0 1.0 size 2 9 / 10 | RCS 1.0 size 2 runs 20 | random 0.99 | pool 1.0
+mako CVE-2026-44307 ok 8 k 2 refusal f2p 122 min [[2]] | one 1.0 1.0 0 | cov 1.0 1.0 size 1 1 / 2 | RCS 1.0 size 1 runs 3 | random 1.0 | pool 1.0
+pyjwt CVE-2026-102269 ok 8 k 8 refusal f2p 150 min [[4], [6], [7], [8]] | one 0.56 0.45 150 | cov 0.82 0.55 size 2 11 / 13 | RCS 1.0 size 3 runs 9 | random 0.69 | pool 1.0
+pyjwt CVE-2026-102268+ ok 2 k 2 changed result f2p 150 min [[1, 2]] | one 1.0 1.0 0 | cov 1.0 1.0 size 1 7 / 8 | RCS 1.0 size 1 runs 1 | random 1.0 | pool 1.0
+authlib CVE-2025-59420 ok 27 k 12 refusal f2p 150 min [[5], [6], [7], [11]] | one 0.51 0.35 150 | cov 1.0 1.0 size 5 20 / 23 | RCS 1.0 size 4 runs 18 | random 0.83 | pool 1.0
+authlib CVE-2026-114614 ok 2 k 3 changed result f2p 150 min [[3]] | one 1.0 1.0 0 | cov 1.0 1.0 size 5.28 15 / 16 | RCS 1.0 size 1 runs 4 | random 1.0 | pool 1.0
+authlib CVE-2026-114617 inputs_not_stable 6 k 19 refusal f2p 0 min None | one None None None | cov None None size None None / None | RCS None size None runs None | random None | pool None
+urllib3 CVE-2025-66418 ok 6 k 2 refusal f2p 150 min [[2]] | one 1.0 1.0 0 | cov 1.0 1.0 size 1 5 / 6 | RCS 1.0 size 1 runs 2 | random 1.0 | pool 1.0
+restrictedpython CVE-2025-22153 ok 7 k 4 refusal f2p 150 min [[4]] | one 1.0 1.0 0 | cov 1.0 1.0 size 1 1 / 1 | RCS 1.0 size 1 runs 11 | random 1.0 | pool 1.0
+pyjwt CVE-2022-29217 ok 23 k 21 refusal f2p 150 min [[3], [5], [18]] | one 0.81 0.65 150 | cov 0.9 0.9 size 2.2 10 / 21 | RCS 0.9 size 2 runs 21 | random 0.83 | pool 0.9
+pyjwt CVE-2026-101917 inputs_not_stable 12 k 18 refusal f2p 0 min None | one None None None | cov None None size None None / None | RCS None size None runs None | random None | pool None
+jinja2 CVE-2024-34064 ok 14 k 5 refusal f2p 150 min [[1, 4]] | one 1.0 1.0 0 | cov 1.0 1.0 size 1 2 / 2 | RCS 1.0 size 1 runs 14 | random 1.0 | pool 1.0
+jinja2 CVE-2024-22195 ok 8 k 4 refusal f2p 150 min [[4]] | one 1.0 1.0 0 | cov 1.0 1.0 size 1.93 6 / 8 | RCS 1.0 size 1 runs 9 | random 1.0 | pool 1.0
+sqlparse CVE-2026-59894 ok 42 k 2 changed result f2p 150 min [[1], [2]] | one 0.5 0.5 150 | cov 1.0 1.0 size 2 2 / 2 | RCS 1.0 size 2 runs 3 | random 0.77 | pool 1.0
+pymdown-extensions CVE-2026-61632 ok 15 k 6 refusal f2p 150 min [[2]] | one 1.0 1.0 0 | cov 1.0 1.0 size 1 12 / 21 | RCS 1.0 size 1 runs 22 | random 1.0 | pool 1.0
+jinja2 CVE-2025-27516 ok 21 k 6 changed result f2p 150 min [[5, 6]] | one 1.0 1.0 0 | cov 1.0 1.0 size 1 2 / 5 | RCS 1.0 size 1 runs 22 | random 1.0 | pool 1.0
+jinja2 CVE-2024-56326 ok 19 k 17 changed result f2p 150 min [[6]] | one 1.0 1.0 0 | cov 1.0 1.0 size 1.51 15 / 29 | RCS 1.0 size 1 runs 11 | random 1.0 | pool 1.0
+sqlparse CVE-2026-59893 ok 23 k 30 changed result f2p 150 min [[12], [13]] | one 0.96 0.93 150 | cov 1.0 0.93 size 1.97 49 / 53 | RCS 1.0 size 2 runs 14 | random 0.98 | pool 1.0
+pyjwt CVE-2026-102273 ok 10 k 3 refusal f2p 150 min [[1], [2]] | one 0.35 0.33 150 | cov 0.75 0.67 size 2.82 44 / 46 | RCS 1.0 size 2 runs 4 | random 0.52 | pool 1.0
+urllib3 CVE-2026-97689 ok 55 k 3 refusal f2p 150 min [[3]] | one 1.0 1.0 0 | cov 1.0 1.0 size 1 6 / 10 | RCS 1.0 size 1 runs 4 | random 1.0 | pool 1.0
+configobj CVE-2023-26112 ok 87 k 1 refusal f2p 105 min [[1]] | one 1.0 1.0 0 | cov 1.0 1.0 size 1 0 / 0 | RCS 1.0 size 1 runs 1 | random 1.0 | pool 1.0
+pyjwt CVE-2026-101918 ok 7 k 1 refusal f2p 150 min [[1]] | one 1.0 1.0 0 | cov 1.0 1.0 size 1 1 / 1 | RCS 1.0 size 1 runs 1 | random 1.0 | pool 1.0
+authlib CVE-2025-62706 ok 92 k 5 refusal f2p 149 min [[5]] | one 1.0 1.0 0 | cov 1.0 1.0 size 1 5 / 7 | RCS 1.0 size 1 runs 13 | random 1.0 | pool 1.0
+authlib CVE-2025-61920 ok 33 k 4 refusal f2p 148 min [[4]] | one 0.99 0.54 2 | cov 1.0 1.0 size 2 4 / 6 | RCS 1.0 size 1 runs 11 | random 0.99 | pool 1.0

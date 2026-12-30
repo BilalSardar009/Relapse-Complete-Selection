@@ -1,0 +1,224 @@
+{
+"fix": "psd-tools_a3d9a53ad5",
+"selection_inputs": 10,
+"held_out_inputs": 14,
+"one_pool_split": true,
+"inputs": [
+{
+"function": "psd_tools.api.numpy_io.get_image_data",
+"arguments": "(PSDImage(mode=3 size=5964x10296 depth=8 channels=6), None)",
+"length": 59,
+"origin": "carved",
+"with_fix": "exc",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "psd_tools.compression.decompress",
+"arguments": "(b'..\\\\CHP\\x81T\\xfb$-\\x0f', <Compression.RLE: 1>, 5964, 61776, 8, 1000)",
+"length": 71,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "psd_tools.compression.decompress",
+"arguments": "(b'CH.\\xfb$-\\x0f', -1, 5964, 61776, 8, 1024)",
+"length": 44,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "psd_tools.compression.decompress",
+"arguments": "(b'CHP\\x81T\\xfb$-\\x0f', <Compression.RLE: 1>, 5964, 10296, 8, 1)",
+"length": 64,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "psd_tools.compression.decompress",
+"arguments": "(b'CHP\\x81T\\xfb$-\\x0f', <Compression.RLE: 1>, 16384, 61776, 8, 1)",
+"length": 65,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "psd_tools.compression.decompress",
+"arguments": "(b'\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"', 1024, 5964, 61776, 8, 1000)",
+"length": 333,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "psd_tools.compression.decompress",
+"arguments": "(b'[CHP\\x81T\\xfb$-\\x0f', <Compression.RLE: 1>, 5964, 61776, 8, 2000)",
+"length": 68,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "psd_tools.api.numpy_io.get_image_data",
+"arguments": "(PSDImage(mode=3 size=5964x10296 depth=8 channels=6), None)",
+"length": 59,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "psd_tools.compression.decompress",
+"arguments": "(b'CHP\\x81T\\xfb$-\\x0f', <Compression.RLE: 1>, 5964, 61776, 8, 1)",
+"length": 64,
+"origin": "carved",
+"with_fix": "exc",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "psd_tools.compression.decompress",
+"arguments": "(b'CHP\\x81T\\xfb$-\\x0f', 1001, 5964, 61776, 8, 1)",
+"length": 48,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "psd_tools.api.numpy_io.get_image_data",
+"arguments": "(PSDImage(mode=3 size=5964x10296 depth=8 channels=6), '[')",
+"length": 58,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "psd_tools.api.numpy_io.get_image_data",
+"arguments": "(PSDImage(mode=3 size=5964x10296 depth=8 channels=6), [])",
+"length": 57,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "psd_tools.api.numpy_io.get_image_data",
+"arguments": "(PSDImage(mode=3 size=5964x10296 depth=8 channels=6), False)",
+"length": 60,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "psd_tools.api.numpy_io.get_image_data",
+"arguments": "(PSDImage(mode=3 size=5964x10296 depth=8 channels=6), None)",
+"length": 59,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "psd_tools.compression.decompress",
+"arguments": "(b'CHP\\x81T\\xfb$-\\x0f', 1, 5964, 61776, 8, 1)",
+"length": 45,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "psd_tools.compression.decompress",
+"arguments": "(b'http://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.com', <Compression.RLE: 1>, 5964, 61776, 8, 1)",
+"length": 1081,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "psd_tools.compression.decompress",
+"arguments": "(b'CHP\\x81T\\xfb$-\\x0f', <Compression.RLE: 1>, 5964, 61776, 8, 2147483648)",
+"length": 73,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "psd_tools.api.numpy_io.get_image_data",
+"arguments": "(PSDImage(mode=3 size=5964x10296 depth=8 channels=6), None)",
+"length": 59,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "psd_tools.compression.decompress",
+"arguments": "(b'CHP\\x81T\\xfb$-\\x0f', <Compression.RLE: 1>, 5964, 61776, 8, 1000)",
+"length": 67,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "psd_tools.api.numpy_io.get_image_data",
+"arguments": "(PSDImage(mode=3 size=5964x10296 depth=8 channels=6), None)",
+"length": 59,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "psd_tools.api.numpy_io.get_image_data",
+"arguments": "(PSDImage(mode=3 size=5964x10296 depth=8 channels=6), 1)",
+"length": 56,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "psd_tools.compression.decompress",
+"arguments": "(b'CHP\\x81T\\xfb$-\\x0f', <Compression.RLE: 1>, 1000, 61776, 8, 1000)",
+"length": 67,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "psd_tools.api.numpy_io.get_image_data",
+"arguments": "(PSDImage(mode=3 size=5964x10296 depth=8 channels=6), 1)",
+"length": 56,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "psd_tools.compression.decompress",
+"arguments": "(b'chp\\x81t\\xdb$-\\x0f', <Compression.RLE: 1>, 5964, 61776, 8, 1)",
+"length": 64,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "timeout",
+"compared": "kind"
+}
+]
+}

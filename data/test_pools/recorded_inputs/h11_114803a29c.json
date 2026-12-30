@@ -1,0 +1,1997 @@
+{
+"fix": "h11_114803a29c",
+"selection_inputs": 150,
+"held_out_inputs": 71,
+"one_pool_split": false,
+"inputs": [
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "h11._readers.ChunkedReader.__call__",
+"arguments": "(<h11._readers.ChunkedReader object>, <h11._receivebuffer.ReceiveBuffer object>)",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+}
+]
+}

@@ -1,0 +1,1808 @@
+{
+"fix": "gitpython_96a888f4d7",
+"selection_inputs": 150,
+"held_out_inputs": 50,
+"one_pool_split": false,
+"inputs": [
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>, ['@'], {'split_single_char_options': False, 'M': '7'})",
+"length": 78,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>, [<git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">], {'split_single_char_options': False, 'M': '40%'})",
+"length": 246,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>, ['//'], {'split_single_char_options': False, 'M': '(75%'})",
+"length": 82,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>,) {'kwargs': {'n': '=--upload-pack=helper', 'split_single_char_options': False, '-nuhelper': ';'}}",
+"length": 121,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>,) {'kwargs': {'n': '}..\\\\..\\\\', 'split_single_char_options': False}}",
+"length": 91,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>, [<git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">], {'split_single_char_options': False, 'M': '@'})",
+"length": 130,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>,) {'kwargs': {'n': 'uhelper\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n', 'split_single_char_options': False, '{': '\"'}}",
+"length": 1299,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>,) {'kwargs': {'n': '-\\u202e', 'split_single_char_options': False, '-nuhelper': '__globals__'}}",
+"length": 117,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>, [<git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, '-nuhelper'], {'split_single_char_options': False, 'M': '%2e%2e/'})",
+"length": 149,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>, ['#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#'], {'split_single_char_options': False, 'M': '75%'})",
+"length": 2580,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>, [<git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, '../'], {'split_single_char_options': False, 'M': '40%\\r\\n'})",
+"length": 143,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>, [<git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, ''], {'split_single_char_options': False, 'M': '40%'})",
+"length": 136,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>,) {'kwargs': {'n': 'uhelper\\x00\\n', 'split_single_char_options': False}}",
+"length": 95,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>, [<git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">], {'split_single_char_options': False, 'M': ';\\\\'})",
+"length": 189,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>, [<git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">], {'split_single_char_options': False, 'M': '.'})",
+"length": 130,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>, [<git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, '-', \"'\"], {'split_single_char_options': False, 'M': '75%#'})",
+"length": 143,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>, [<git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">], {'split_single_char_options': False, 'M': '\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00'})",
+"length": 266,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>,) {'kwargs': {'n': '--UPLOAD-PACPACK=HELPER', 'split_single_char_options': False}}",
+"length": 105,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>, [<git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e9",
+"length": 28643,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>,) {'kwargs': {'n': 'uhelper', 'split_single_char_options': False, ':': '__class__', '__globals__': ';'}}",
+"length": 127,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>, [<git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, '../'], {'split_single_char_options': False, 'M': '40%', '&': '}'})",
+"length": 149,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>, [<git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">], {'split_single_char_options': False, 'M': '7]]'})",
+"length": 189,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>, ['<'], {'split_single_char_options': False, 'M': '75%'})",
+"length": 80,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>, [<git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, '../', '@'], {'split_single_char_options': False, 'M': '40%'})",
+"length": 144,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>,) {'kwargs': {'n': '%00', 'split_single_char_options': False, '-nuhelper': 'file:///etc/passwd'}}",
+"length": 120,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>,) {'kwargs': {'n': 'uhelperrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+"length": 4099,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>, [<git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e9",
+"length": 28634,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>, ['&'], {'split_single_char_options': False, 'M': '40%'})",
+"length": 80,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>,) {'kwargs': {'n': '__globals__', 'split_single_char_options': False, '127.0.0.1': '\\n'}}",
+"length": 112,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>,) {'kwargs': {'n': '`--upload-pack=\\u202euhelperper', 'split_single_char_options': False}}",
+"length": 113,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>, [<git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, '))'], {'split_single_char_options': False, 'M': '75%'})",
+"length": 138,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>, [<git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">], {'split_single_char_options': False, 'M': ';\\\\', '\\t': \"'\"})",
+"length": 143,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>, [], {'split_single_char_options': False, 'M': ']'})",
+"length": 75,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>, [], {'split_single_char_options': False, 'M': ')http:////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////evil.com'})",
+"length": 688,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>, ['\\t'], {'split_single_char_options': False, 'M': '75%'})",
+"length": 81,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>, [<git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e9",
+"length": 28630,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>, [<git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, '\\t'], {'split_single_char_options': False, 'M': '../'})",
+"length": 138,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>, [<git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, '-.\\\\'], {'split_single_char_options': False, 'M': '75%'})",
+"length": 140,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>,) {'kwargs': {'n': 'uhe//lper', 'split_single_char_options': False}}",
+"length": 91,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>, ['-'], {'split_single_char_options': False, 'M': '75%'})",
+"length": 80,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>, [<git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, '../', '__class__'], {'split_single_char_options': False, 'M': '40%'})",
+"length": 152,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>, [<git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e9",
+"length": 28582,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>, [<git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, '(((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((('], {'split_single_char_options': False, 'M': '75%', '(': 'file:///etc/passwd'})",
+"length": 463,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>, [<git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, '&'], {'split_single_char_options': False, 'M': '40%'})",
+"length": 137,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>,) {'kwargs': {'n': 'uhelper', 'split_single_char_options': False, ':': '__class__', '\\n': '\\n'}}",
+"length": 119,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>,) {'kwargs': {'n': '=', 'split_single_char_options': False, '$': 'http://evil.com'}}",
+"length": 107,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>,) {'kwargs': {'n': '\\\\', 'split_single_char_options': False}}",
+"length": 84,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>,) {'kwargs': {'n': '127.0.0.1', 'split_single_char_options': False, '{': '\"'}}",
+"length": 101,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>, ['/'], {'split_single_char_options': False, 'M': '75%'})",
+"length": 80,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>, [<git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, '-', <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">], {'split_single_char_options': False, 'M': '75%'})",
+"length": 194,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>, [<git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, '-nuhr'], {'split_single_char_options': False, 'M': '75%'})",
+"length": 141,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>, [<git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, '\\\\', ']'], {'split_single_char_options': False, 'M': '75%'})",
+"length": 143,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>,) {'kwargs': {'n': '\\x00', 'split_single_char_options': False}}",
+"length": 86,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>, [<git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, '-', '..\\\\\"'], {'split_single_char_options': False, 'M': '75%'})",
+"length": 146,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>, [<git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, '%2e%2e/'], {'split_single_char_options': False, 'M': ';\\\\'})",
+"length": 143,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>, [<git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">], {'split_single_char_options': False, 'M': '#'})",
+"length": 130,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>, [<git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, '\\x00%00'], {'split_single_char_options': False, 'M': '75%'})",
+"length": 143,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>,) {'kwargs': {'n': '\\\\per', 'split_single_char_options': False, '{': '\"__globals__'}}",
+"length": 108,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>, [<git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, 'http://evil.com#'], {'split_single_char_options': False, 'M': ' '})",
+"length": 150,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>,) {'kwargs': {'n': '', 'split_single_char_options': False, ']': '>'}}",
+"length": 92,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>, [<git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, '-nuhelper'], {'split_single_char_options': False, 'M': '75%'})",
+"length": 145,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>, [<git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">], {'split_single_char_options': False, 'M': '4\\x00'})",
+"length": 191,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>, [<git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, '\\x00'], {'split_single_char_options': False, 'M': '75%'})",
+"length": 140,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>, ['\\x00'], {'split_single_char_options': False, 'M': ' 40'})",
+"length": 83,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>, [], {'split_single_char_options': False, 'M': '75%', '.': '&'})",
+"length": 87,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>, [<git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, ''], {'split_single_char_options': False, 'M': '[', '\\r\\n': '../'})",
+"length": 149,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>, [<git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, '-nulper'], {'split_single_char_options': False, 'M': '75\\x00%'})",
+"length": 147,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>,) {'kwargs': {'n': 'file:%00)/etc/passwd', 'split_single_char_options': False}}",
+"length": 102,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>, ['//'], {'split_single_char_options': False, 'M': '75%\\n'})",
+"length": 83,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>, [<git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, ')'], {'split_single_char_options': False, 'M': '75%', '&': '\\\\'})",
+"length": 1288,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>,) {'kwargs': {'n': 'uh/er_', 'split_single_char_options': False}}",
+"length": 88,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>,) {'kwargs': {'n': '--upload-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-load-loa",
+"length": 20094,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>,) {'kwargs': {'n': 'uhelper', 'split_single_char_options': False, '-': ':'}}",
+"length": 99,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>,) {'kwargs': {'n': 'file:///etc/passwdjavascript:', 'split_single_char_options': False}}",
+"length": 111,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>, ['{'], {'split_single_char_options': False, 'M': '40%'})",
+"length": 80,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>,) {'kwargs': {'n': 'uhelperrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr>rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+"length": 4089,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>, [<git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, '['], {'split_single_char_options': False, 'M': '75%'})",
+"length": 137,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>,) {'kwargs': {'split_single_char_options': False, '{': '\"'}}",
+"length": 83,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>, [<git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">], {'split_single_char_options': False, 'M': '..\\\\75%'})",
+"length": 193,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>, [<git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, '-', 'http://evil.com'], {'split_single_char_options': False, 'M': '75%'})",
+"length": 156,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>, ['%'], {'split_single_char_options': False, 'M': ' 40%'})",
+"length": 81,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>, [], {'split_single_char_options': False, 'M': '%00'})",
+"length": 77,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>, ['-nuhelper'], {'split_single_char_options': False, 'M': '75%\\x00'})",
+"length": 92,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>, ['.'], {'split_single_char_options': False, 'M': '40%'})",
+"length": 80,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>, [<git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">], {'split_single_char_options': False, 'M': '%2E%2E/'})",
+"length": 136,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>, [<git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, '#?'], {'split_single_char_options': False, 'M': '75%'})",
+"length": 138,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>, ['=', ']', '\\x00'], {'split_single_char_options': False, 'M': '40%'})",
+"length": 93,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>,) {'kwargs': {'n': '--UPLOAD-PACK=HELPER)', 'split_single_char_options': False}}",
+"length": 103,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>,) {'kwargs': {'n': 'A', 'split_single_char_options': False}}",
+"length": 83,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>, ['\\\\'], {'split_single_char_options': False, 'M': '75%'})",
+"length": 81,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>, [<git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, '\\\\'], {'split_single_char_options': False, 'M': '&'})",
+"length": 136,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>,) {'kwargs': {'n': '=--UPLOAD-PAC$K=HELPER', 'split_single_char_options': False}}",
+"length": 104,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>,) {'kwargs': {'n': 'uhelper', 'split_single_char_options': False, '{': '\"-nuhelper'}}",
+"length": 108,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>, ['&'], {'split_single_char_options': False, 'M': '%2e%2e/'})",
+"length": 84,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>,) {'kwargs': {'n': '=--upload-pack=helper', 'split_single_char_options': False, ';': ' '}}",
+"length": 113,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>, ['\\r\\n%00'], {'split_single_char_options': False, 'M': '75%'})",
+"length": 86,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>, ['//'], {'split_single_char_options': False, 'M': ')http://evil.com', '__class__': '//'})",
+"length": 113,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>,) {'kwargs': {'n': 'uhelper', 'split_single_char_options': False, ':': '>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>'}}",
+"length": 398,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>, [<git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, '`'], {'split_single_char_options': False, 'M': '40%javascript:'})",
+"length": 148,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>, [<git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, '@'], {'split_single_char_options': False, 'M': ' 40%'})",
+"length": 138,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>, [<git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">], {'split_single_char_options': False, 'M': ']', '=': '\\x00'})",
+"length": 2480,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>, ['-nuhelper'], {'split_single_char_options': False, 'M': '75%'})",
+"length": 88,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>, [<git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">], {'split_single_char_options': False, 'M': '&'})",
+"length": 1270,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>,) {'kwargs': {'n': '#', 'split_single_char_options': False}}",
+"length": 83,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>,) {'kwargs': {'n': ']\\\\elper\\n', 'split_single_char_options': False}}",
+"length": 92,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>, ['-nuhelper'], {'split_single_char_options': False, 'M': '\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\'})",
+"length": 685,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>, [<git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, '/'], {'split_single_char_options': False, 'M': '.'})",
+"length": 135,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>, [], {'split_single_char_options': False, 'M': '75%', '-nuhelper': './', '%00': '\\u202e'})",
+"length": 113,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>, [']'], {'split_single_char_options': False, 'M': '40%', ' ': 'uhelper'})",
+"length": 96,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>, [<git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, '{'], {'split_single_char_options': False, 'M': '75%'})",
+"length": 194,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>,) {'kwargs': {'n': 'uh\\x00per', 'split_single_char_options': False, ')': ':'}}",
+"length": 101,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>,) {'kwargs': {'n': '?--upload-pack=helper', 'split_single_char_options': False, ']': '````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````'}}",
+"length": 412,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>, [<git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, '&A{{'], {'split_single_char_options': False, 'M': '40%'})",
+"length": 140,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>, [], {'split_single_char_options': False, 'M': '75%', '#': '='})",
+"length": 87,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>, ['$'], {'split_single_char_options': False, 'M': ':'})",
+"length": 78,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>, [<git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, '-'], {'split_single_char_options': False, 'M': '75%', '`': 'uhelper'})",
+"length": 153,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>,) {'kwargs': {'n': '<', 'split_single_char_options': False}}",
+"length": 83,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>, [<git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e9",
+"length": 29536,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>, [<git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">], {'split_single_char_options': False, 'M': ']'})",
+"length": 2410,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>,) {'kwargs': {'n': '?--upload-pack\\\\=helper', 'split_single_char_options': False, ']': '>'}}",
+"length": 115,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>,) {'kwargs': {'n': 'A', 'split_single_char_options': False, '?': '__globals__'}}",
+"length": 103,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>, [<git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">], {'split_single_char_options': False, 'M': '%2e%2e/', ' ': '$'})",
+"length": 146,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>,) {'kwargs': {'n': 'uh`?per', 'split_single_char_options': False, '{': '\"'}}",
+"length": 99,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>, ['//', '\\\\'], {'split_single_char_options': False, 'M': '75%'})",
+"length": 87,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>,) {'kwargs': {'n': '%2e%2e/', 'split_single_char_options': False}}",
+"length": 89,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>, [<git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">], {'split_single_char_options': False, 'M': ' 40%', '\\x00': '-'})",
+"length": 146,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>, [']'], {'split_single_char_options': False, 'M': '\\t', ']': '>'})",
+"length": 89,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>, ['\\\\'], {'split_single_char_options': False, 'M': '40%'})",
+"length": 81,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>,) {'kwargs': {'n': 'u-helper', 'split_single_char_options': False}}",
+"length": 90,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>,) {'kwargs': {'n': '$', 'split_single_char_options': False}}",
+"length": 83,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>,) {'kwargs': {'n': 'UHELPER', 'split_single_char_options': False, ':': '__class__'}}",
+"length": 107,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>,) {'kwargs': {'n': '__globa\\\\\\x00s__', 'split_single_char_options': False}}",
+"length": 98,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>,) {'kwargs': {'n': '?--upload-pack=helper', 'split_single_char_options': False, ']': 'javascript:'}}",
+"length": 123,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>, [<git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, '\\\\?'], {'split_single_char_options': False, 'M': '75%'})",
+"length": 139,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>, [<git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, '>'], {'split_single_char_options': False, 'M': '40%', '`': '{'})",
+"length": 147,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>, [], {'split_single_char_options': False, 'M': ':'})",
+"length": 75,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>, [<git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e9",
+"length": 28632,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>,) {'kwargs': {'n': 'uhelper\\n', 'split_single_char_options': ''}}",
+"length": 88,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>,) {'kwargs': {'n': '=', 'split_single_char_options': False, ';': 'A'}}",
+"length": 93,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>, [], {'split_single_char_options': False, 'M': '75%', '/': '\\\\'})",
+"length": 88,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>,) {'kwargs': {'n': '=uhelper.', 'split_single_char_options': False}}",
+"length": 91,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>, ['__class__'], {'split_single_char_options': False, 'M': '75%'})",
+"length": 88,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>, [<git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, '-nuhe'], {'split_single_char_options': False, 'M': '75%'})",
+"length": 141,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>,) {'kwargs': {'n': 'file:///etc/passwd', 'split_single_char_options': False, '&': '('}}",
+"length": 110,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>,) {'kwargs': {'n': 'uh\\x00per', 'split_single_char_options': False, 'file:///etc/passwd': '>'}}",
+"length": 118,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>, [<git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">], {'split_single_char_options': False, 'M': ' 40%'})",
+"length": 133,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>,) {'kwargs': {'n': '127.0.0.1', 'split_single_char_options': False}}",
+"length": 91,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>, ['$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$",
+"length": 4079,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>, [<git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, '.'], {'split_single_char_options': False, 'M': '75%'})",
+"length": 137,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>, [<git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">], {'split_single_char_options': False, 'M': '40%'})",
+"length": 1215,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>,) {'kwargs': {'n': '-:<-upload-pack=helper', 'split_single_char_options': False}}",
+"length": 104,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>,) {'kwargs': {'n': '{{uhelper', 'split_single_char_options': False}}",
+"length": 91,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>,) {'kwargs': {'n': '--upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upl-upload-pack=helper', 'split_single_char_options': False}}",
+"length": 1298,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>,) {'kwargs': {'n': '--upload-pack=helper', 'split_single_char_options': False, '_': 'uhelper'}}",
+"length": 118,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>, [<git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">], {'split_single_char_options': False, 'M': '_40%'})",
+"length": 133,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>, ['\"'], {'split_single_char_options': False, 'M': '40%('})",
+"length": 81,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>,) {'kwargs': {'n': '../', 'split_single_char_options': False}}",
+"length": 85,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>, [<git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, 'A'], {'split_single_char_options': False, 'M': '75%'})",
+"length": 137,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>, [<git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, ')'], {'split_single_char_options': False, 'M': '75%'})",
+"length": 137,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>, [<git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, '//'], {'split_single_char_options': False, 'M': '40%'})",
+"length": 138,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>, [<git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, '#'], {'split_single_char_options': False, 'M': '__class__75%'})",
+"length": 146,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>, [<git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, 'uhelper'], {'split_single_char_options': False, 'M': '40@%'})",
+"length": 1284,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>,) {'kwargs': {'n': '--upload-pAack=helper', 'split_single_char_options': False}}",
+"length": 103,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>, [<git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">], {'split_single_char_options': False, 'M': '75%'})",
+"length": 1272,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>,) {'kwargs': {'n': '--upload-pack=helper', 'split_single_char_options': False, 'A': '\\u202e', '%2e%2e/': '-nuhelper'}}",
+"length": 141,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>, [<git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, '{'], {'split_single_char_options': False, 'M': '40%'})",
+"length": 137,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>,) {'kwargs': {'n': 'uhelper', 'split_single_char_options': False, '&': '_'}}",
+"length": 99,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>, [<git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e9",
+"length": 28631,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>, ['\"'], {'split_single_char_options': False, 'M': '40%'})",
+"length": 80,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>,) {'kwargs': {'n': 'uhelper', 'split_single_char_options': False, '127.0.0.1': ' '}}",
+"length": 107,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>,) {'kwargs': {'n': '--upload-pack=helper', 'split_single_char_options': False, '__class__': '..\\\\'}}",
+"length": 123,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>, [<git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, '_'], {'split_single_char_options': False, 'M': '75%'})",
+"length": 137,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>, [<git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">], {'split_single_char_options': False, 'M': '/'})",
+"length": 130,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>, [], {'split_single_char_options': False, 'M': '40', '#': '__globals__'})",
+"length": 96,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>, [')'], {'split_single_char_options': False, 'M': '40%'})",
+"length": 80,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>, [<git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">], {'split_single_char_options': False, 'M': '40%'})",
+"length": 1272,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>,) {'kwargs': {'n': 'uhelp\\r', 'split_single_char_options': False}}",
+"length": 89,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>, [<git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, '\\u202e'], {'split_single_char_options': False, 'M': '-nuhelper'})",
+"length": 148,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>,) {'kwargs': {'n': '-?-nuhelperad-pack=helper', 'split_single_char_options': False}}",
+"length": 107,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>, [<git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, '__class__'], {'split_single_char_options': False, 'M': '40%'})",
+"length": 145,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>, [<git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">], {'split_single_char_options': False, 'M': '40%', '\\r\\n': '>'})",
+"length": 145,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>, [<git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">], {'split_single_char_options': False, 'M': '40%file:///etc/passwd'})",
+"length": 150,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>, [<git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e9",
+"length": 28699,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>,) {'kwargs': {'n': '--upload-pack=helper', 'split_single_char_options': False, ';': '<'}}",
+"length": 112,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>,) {'kwargs': {'n': ':', 'split_single_char_options': False}}",
+"length": 83,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>,) {'kwargs': {'n': '&', 'split_single_char_options': False, '&': '$'}}",
+"length": 93,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>, [<git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">], {'split_single_char_options': False, 'M': '75%'})",
+"length": 189,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>, [<git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e9",
+"length": 28632,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>, [<git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, <git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e9",
+"length": 28632,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>, [<git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">], {'split_single_char_options': False, 'M': 'file:///etc/passwd'})",
+"length": 147,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>,) {'kwargs': {'n': 'u\\x00er', 'split_single_char_options': False}}",
+"length": 89,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>, [], {'split_single_char_options': False, 'M': '75%'})",
+"length": 77,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>, [<git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">], {'split_single_char_options': False, 'M': '\"'})",
+"length": 130,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>, [<git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, ''], {'split_single_char_options': False, 'M': '40%', '\\r\\n': '#'})",
+"length": 149,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>, [<git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">], {'split_single_char_options': False, 'M': '40%javascript:'})",
+"length": 143,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>, [<git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">], {'split_single_char_options': False, 'M': '40%', '\\x00': '['})",
+"length": 145,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>, [<git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">], {'split_single_char_options': False, 'M': '40%                    '})",
+"length": 152,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>, [<git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">, 'uhelper'], {'split_single_char_options': False, 'M': '75%', '__globals__': '\\\\'})",
+"length": 164,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>, [<git.Commit \"cb5e7d112ac07d00a8c4c9a4e40e963a4f790c68\">], {'split_single_char_options': False, 'M': '\\r\\n75%'})",
+"length": 136,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "git.cmd.Git._option_candidates",
+"arguments": "(<class 'git.cmd.Git'>, ['\\r\\n'], {'split_single_char_options': False, 'M': '40%'})",
+"length": 83,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+}
+]
+}

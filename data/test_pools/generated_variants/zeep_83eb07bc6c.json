@@ -1,0 +1,12 @@
+{
+"fix": "zeep_83eb07bc6c",
+"files": {
+"tests/test_fgvar_adv.py": "\"\"\"Property (CVE-2026-58501): with forbid_external no referenced document is fetched over the network.\"\"\"\nimport asyncio,io,pytest\nfrom zeep.loader import load_external,load_external_async,parse_xml,ImportResolver\nfrom zeep.settings import Settings\nfrom zeep.exceptions import Error\nclass T:\n    def __init__(s): s.seen=[]\n    def load(s,u): s.seen.append(str(u)); return b'<a/>'\nclass AT(T):\n    async def load(s,u): s.seen.append(str(u)); return b'<a/>'\nS=lambda:Settings(forbid_external=True,forbid_dtd=False,forbid_entities=False,strict=False)\ndef sync(u,**k):\n    t=T()\n    try: load_external(u,t,settings=S(),**k)\n    except Error: pass\n    assert t.seen==[]\ndef asy(u,**k):\n    t=AT()\n    try: asyncio.run(load_external_async(u,t,settings=S(),**k))\n    except Error: pass\n    assert t.seen==[]\ndef test_http(): sync('http://x.example/a.xsd')\ndef test_https(): sync('https://x.example/a.xsd')\ndef test_relative(): sync('b.xsd',base_url='http://x.example/a.wsdl')\ndef test_other_port(): sync('http://127.0.0.1:81/a')\ndef test_async_http(): asy('http://x.example/a.xsd')\ndef test_async_https(): asy('https://x.example/a.xsd')\ndef test_async_relative(): asy('b.xsd',base_url='http://x.example/a.wsdl')\ndef test_async_other_port(): asy('http://127.0.0.1:81/a')\ndef dtd(u):\n    t=T()\n    try: parse_xml(f'<!DOCTYPE a [<!ENTITY e SYSTEM \"{u}\">]><a>&e;</a>'.encode(),t,settings=S())\n    except Exception: pass\n    assert t.seen==[]\ndef test_entity_http(): dtd('http://x.example/e')\ndef test_entity_https(): dtd('https://x.example/e')\n"
+},
+"fail_to_pass_tests": [
+"tests.test_fgvar_adv::test_http",
+"tests.test_fgvar_adv::test_https",
+"tests.test_fgvar_adv::test_other_port",
+"tests.test_fgvar_adv::test_relative"
+]
+}

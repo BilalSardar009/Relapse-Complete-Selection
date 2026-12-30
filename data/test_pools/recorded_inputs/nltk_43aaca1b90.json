@@ -1,0 +1,1448 @@
+{
+"fix": "nltk_43aaca1b90",
+"selection_inputs": 150,
+"held_out_inputs": 10,
+"one_pool_split": false,
+"inputs": [
+{
+"function": "nltk.parse.viterbi.ViterbiParser._match_rhs",
+"arguments": "(<ViterbiParser for <Grammar with 3 productions>>, (B, B, B, B, B, B, B, B, B, B, B, B, B, B, B, B), (0, 1), {(0, 1, 'a'): 'a', (1, 2, 'a'): 'a', (2, 3, 'a'): 'a', (3, 4, 'a'): 'a', (4, 5, 'a'): 'a', (5, 6, 'a'): 'a', (6, 7, 'a'): 'a', (7, 8, 'a'): 'a', (8, 9, 'a'): 'a', (9, 10, 'a'): 'a', (10, 11, 'a'): 'a', (11, 12, 'a'): 'a', (12, 13, 'a'): 'a', (13, 14, 'a'): 'a', (14, 15, 'a'): 'a', (15, 16, 'a'): 'a', (16, 17, 'a'): 'a', (17, 18, 'a'): 'a', (18, 19, 'a'): 'a', (19, 20, 'a'): 'a', (20, 21, 'a'): 'a', (21, 22, 'a'): 'a', (22, 23, 'a'): 'a', (23, 24, 'a'): 'a', (24, 25, 'a'): 'a', (25, 26, 'a'): 'a', (26, 27, 'a'): 'a', (27, 28, 'a'): 'a', (28, 29, 'a'): 'a', (29, 30, 'a'): 'a'})",
+"length": 691,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "nltk.parse.recursivedescent.RecursiveDescentParser._parse",
+"arguments": "(<nltk.parse.recursivedescent.RecursiveDescentParser object>, ['a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a'], Tree('S', ['a', Tree('S', [])]), [(0,), (1,)])",
+"length": 230,
+"origin": "carved",
+"with_fix": "exc",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "nltk.parse.recursivedescent.RecursiveDescentParser._parse",
+"arguments": "(<nltk.parse.recursivedescent.RecursiveDescentParser object>, ['a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a'], Tree('S', ['a', Tree('S', [])]), [()])",
+"length": 217,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "nltk.parse.viterbi.ViterbiParser._match_rhs",
+"arguments": "(<ViterbiParser for <Grammar with 6 productions>>, (,), (0, 1), {(0, 1, 'the'): 'the', (1, 2, 'dog'): 'dog', (2, 3, 'barks'): 'barks'})",
+"length": 135,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "nltk.parse.recursivedescent.RecursiveDescentParser._parse",
+"arguments": "(<nltk.parse.recursivedescent.RecursiveDescentParser object>, ['a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a'], Tree('S', ['a', Tree('S', ['a', Tree('S', [])])]), [(1, 0), (1,)])",
+"length": 245,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "nltk.parse.viterbi.ViterbiParser._match_rhs",
+"arguments": "(<ViterbiParser for <Grammar with 6 productions>>, (Det, N), (0, 2), {(0, 1, 'the'): 'the', (1, 2, 'dog'): 'dog', (2, 3, 'barks'): \"''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''",
+"length": 4135,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "nltk.parse.recursivedescent.RecursiveDescentParser._parse",
+"arguments": "(<nltk.parse.recursivedescent.RecursiveDescentParser object>, ['the', 'dog', 'saw', 'the', \"cat:'w' -> 'w''w'\"], Tree('S', [Tree('NP', ['the', Tree('N', [])]), Tree('VP', [])]), [(0,), (0, 1), (1,)])",
+"length": 199,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "nltk.parse.generate._generate_all",
+"arguments": "(<Grammar with 2 productions>, (S, S, \"'\"), 5, <nltk.parse.generate._GenerationBudget object>)",
+"length": 94,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "nltk.parse.viterbi.ViterbiParser._match_rhs",
+"arguments": "(<ViterbiParser for <Grammar with 6 productions>>, (s time limit; the grammar may have a long right-hand side over an ambiguous nonterminal. Pass max_time=None to disable the limit.NP, VP), (-1, 24), {(0, 1, 'the'): \"the'barks' -> 'dog'\\n'dog' -> 'the'\", (1, 2, 'dog'): 'dog', (2, 3, 'barks'): 'barks'})",
+"length": 303,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "nltk.parse.viterbi.ViterbiParser._match_rhs",
+"arguments": "(<ViterbiParser for <Grammar with 6 productions>>, (Det, N), (0, 1), {(0, 1, 'the'): 'the', (1, 2, 'dog'): 'dog', (2, 3, 'barks'): 'B'})",
+"length": 136,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "nltk.parse.recursivedescent.RecursiveDescentParser._parse",
+"arguments": "(<nltk.parse.recursivedescent.RecursiveDescentParser object>, ['the', 'dog', 'saw', 'the', \"cat:'w' -> 'w'\"], Tree('S', [Tree('NP', ['the', Tree('N', [])]), Tree('VP', [])]), [(0, 0), (0, 1), (1,)])",
+"length": 198,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "nltk.grammar.CFG.remove_unitary_rules",
+"arguments": "(<class 'nltk.grammar.CFG'>, <Grammar with 4 productions>)",
+"length": 58,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "nltk.grammar.CFG.remove_unitary_rules",
+"arguments": "(<class 'nltk.grammar.CFG'>, <Grammar with 4 productions>)",
+"length": 58,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "nltk.parse.generate._generate_all",
+"arguments": "(<Grammar with 2 productions>, (S, S), 5, <nltk.parse.generate._GenerationBudget object>)",
+"length": 89,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "nltk.parse.generate._generate_all",
+"arguments": "(<Grammar with 2 productions>, (S, S), 5, <nltk.parse.generate._GenerationBudget object>)",
+"length": 89,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "nltk.parse.recursivedescent.RecursiveDescentParser._parse",
+"arguments": "(<nltk.parse.recursivedescent.RecursiveDescentParser object>, ['the', 'dog', 'saw', 'the', 'cat'], Tree('S', [Tree('NP', ['the', Tree('N', [])]), Tree('VP', [])]), [(0, 0), (0, 1), (1,)])",
+"length": 187,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "nltk.grammar.CFG.remove_unitary_rules",
+"arguments": "(<class 'nltk.grammar.CFG'>, <Grammar with 4 productions>)",
+"length": 58,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "nltk.parse.recursivedescent.RecursiveDescentParser._parse",
+"arguments": "(<nltk.parse.recursivedescent.RecursiveDescentParser object>, ['the', 'dog', 'saw', 'the', 'cat'], Tree('S', [Tree('NP', []), Tree('VP', [])]), [(0,), (1,)])",
+"length": 157,
+"origin": "carved",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "nltk.parse.generate._generate_all",
+"arguments": "(<Grammar with 2 productions>, (S, S), 5, <nltk.parse.generate._GenerationBudget object>)",
+"length": 89,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "nltk.parse.viterbi.ViterbiParser._match_rhs",
+"arguments": "(<ViterbiParser for <Grammar with 6 productions>>, (NP, VP), (0, 1), {(0, 1, 'the'): 'the', (1, 2, 'dog'): 'dog', (2, 3, 'barks'): 'barks'})",
+"length": 140,
+"origin": "carved",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "nltk.parse.viterbi.ViterbiParser._match_rhs",
+"arguments": "(<ViterbiParser for <Grammar with 3 productions>>, (), (0, 9), {(0, 1, 'a'): 'a', (1, 2, 'a'): 'a', (2, 3, 'a'): 'a', (3, 4, 'a'): 'a', (4, 5, 'a'): 'a', (5, 6, 'a'): 'a', (6, 7, 'a'): 'a', (7, 8, 'a'): 'a', (8, 9, 'a'): 'a', (9, 10, 'a'): 'a', (10, 11, 'a'): 'a', (11, 12, 'a'): 'a', (12, 13, 'a'): 'a', (13, 14, 'a'): 'a', (14, 15, 'a'): 'a', (15, 16, 'a'): 'a', (16, 17, 'a'): 'a', (17, 18, 'a'): 'a', (18, 19, 'a'): 'a', (19, 20, 'a'): 'a', (20, 21, 'a'): 'a', (21, 22, 'a'): 'a', (22, 23, 'a'): 'a', (23, 24, 'a'): 'a', (24, 25, 'a'): 'a', (25, 26, 'a'): 'a', (26, 27, 'a'): 'a', (27, 28, 'a'): 'a', (28, 29, 'a'): 'a', (29, 30, 'a'): 'a', 'saw': 's time limit; the grammar may contain a cyclic unary production. Pass max_time=None to disable the limit.'})",
+"length": 761,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "nltk.parse.generate._generate_all",
+"arguments": "(<Grammar with 2 productions>, (S, S), 5, <nltk.parse.generate._GenerationBudget object>)",
+"length": 89,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "nltk.parse.viterbi.ViterbiParser._match_rhs",
+"arguments": "(<ViterbiParser for <Grammar with 6 productions>>, ('the', 'S'), (12, -1), {(0, 1, 'the'): 'the', (1, 2, 'dog'): 'dog', (2, 3, 'barks'): 'barks'})",
+"length": 146,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "nltk.parse.viterbi.ViterbiParser._match_rhs",
+"arguments": "(<ViterbiParser for <Grammar with 3 productions>>, ('a',), (0, 255), {(0, 1, 'a'): 'a', (1, 2, 'a'): 'a', (2, 3, 'a'): 'a', (3, 4, 'a'): 'a', (4, 5, 'a'): 'a', (5, 6, 'a'): 'a', (6, 7, 'a'): 'a', (7, 8, 'a'): 'a', (8, 9, 'a'): 'a', (9, 10, 'a'): 'a', (10, 11, 'a'): 'a', (11, 12, 'a'): 'a', (12, 13, 'a'): 'a', (13, 14, 'a'): 'a', (14, 15, 'a'): 'a', (15, 16, 'a'): 'a', (16, 17, 'a'): 'a', (17, 18, 'a'): 'a', (18, 19, 'a'): 'a', (19, 20, 'a'): 'a', (20, 21, 'a'): 'a', (21, 22, 'a'): 'a', (22, 23, 'a'): 'a', (23, 24, 'a'): 'a', (24, 25, 'a'): 'a', (25, 26, 'a'): 'a', (26, 27, 'a'): 'a', (27, 28, 'a'): 'a', (28, 29, 'a'): 'a', (29, 30, 'a'): 'a'})",
+"length": 651,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "nltk.parse.viterbi.ViterbiParser._match_rhs",
+"arguments": "(<ViterbiParser for <Grammar with 3 productions>>, (s time limit; the grammar may be too dense for this many tokens. Pass max_time=None to disable the limit.B, B), (0, 1), {(0, 1, 'a'): 'a', (1, 2, 'a'): 'a', (2, 3, 'a'): 'a', (3, 4, 'a'): 'a', (4, 5, 'a'): '>', (5, 6, 'a'): 'a', (6, 7, 'a'): 'a', (7, 8, 'a'): 'a', (8, 9, 'a'): 'a', (9, 10, 'a'): 'a', (10, 11, 'a'): 'a', (11, 12, 'a'): 'a', (12, 13, 'a'): 'a', (13, 14, 'a'): 'a', (14, 15, 'a'): 'a', (15, 16, 'a'): 'a', (16, 17, 'a'): 'as time limit; the grammar may be too dense for this many tokens. Pass max_time=None to disable the limit.s time limit; the grammar may be too dense for this many tokens. Pass max_time=None to disable the limit.s time limit; the grammar may be too dense for this many tokens. Pass max_time=None to disable the limit.s time limit; the grammar may be too dense for this many tokens. Pass max_time=None to disable the limit.s time limit; the grammar may be too dense for this many tokens. Pass max_time=None to disable the limit.', (17, 18, 'a'): 'a', (18, 19, 'a'): 'a', (19, 20, 'a'): 'a', (20, 21, 'a'): 'a', (21, 22, 'a'): 'a', (22, 23, 'a'): 'a', (23, 24, 'a'): 'a', (24, 25, 'a'): 'a', (25, 26, 'a'): 'a', (26, 27, 'a'): 'a', (27, 28, 'a'): 'a', (28, 29, 'a'): 'a', (29, 30, 'a'): 'a'})",
+"length": 1279,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "nltk.parse.recursivedescent.RecursiveDescentParser._parse",
+"arguments": "(<nltk.parse.recursivedescent.RecursiveDescentParser object>, ['a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a'], Tree('S', [Tree('S', [Tree('S', [Tree('S', []), Tree('S', [])]), Tree('S', [])]), Tree('S', [])]), [(0, 0, 0), (0, 0, 1), (0, 1), (1,)])",
+"length": 320,
+"origin": "carved",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "nltk.parse.generate._generate_all",
+"arguments": "(<Grammar with 2 productions>, (S, S), 5, <nltk.parse.generate._GenerationBudget object>)",
+"length": 89,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "nltk.parse.generate._generate_all",
+"arguments": "(<Grammar with 2 productions>, (S, S), 5, <nltk.parse.generate._GenerationBudget object>)",
+"length": 89,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "nltk.parse.generate._generate_all",
+"arguments": "(<Grammar with 2 productions>, (S, S, '{'), 5, <nltk.parse.generate._GenerationBudget object>)",
+"length": 94,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "nltk.grammar.CFG.remove_unitary_rules",
+"arguments": "(<class 'nltk.grammar.CFG'>, <Grammar with 4 productions>)",
+"length": 58,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "nltk.parse.viterbi.ViterbiParser._match_rhs",
+"arguments": "(<ViterbiParser for <Grammar with 6 productions>>, ('[', \"NP -> NP | 'a'\"), (0, 1), {(0, 1, 'the'): 'the', (1, 2, 'dog'): 'dog', (2, 3, 'barks'): 'barks', '\\\\': 'w', '[': '\\u202e'})",
+"length": 181,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "nltk.parse.recursivedescent.RecursiveDescentParser._parse",
+"arguments": "(<nltk.parse.recursivedescent.RecursiveDescentParser object>, ['the', 'dog', 'saw', 'the', 'cat'], Tree('S', [Tree('NP', ['the', Tree('N', [])]), Tree('VP', [])]), [(0, 0), (0, 1), (1,)])",
+"length": 187,
+"origin": "carved",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "nltk.parse.recursivedescent.RecursiveDescentParser._parse",
+"arguments": "(<nltk.parse.recursivedescent.RecursiveDescentParser object>, ['the', '/dog', 'saw', 'the', \"cat:'w' -> 'w'\", \"\\n            S -> NP VP [1.0]\\n            NP -> Det N [1.0]\\n            VP -> V [1.0]\\n            Det -> 'the' [1.0]\\n            N -> 'dog' [1.0]\\n            V -> 'barks' [1.0]\\n            \"], Tree('S', [Tree('NP', ['the', Tree('N', [])]), Tree('VP', [])]), [(0, 0), (0, 1), (1,)])",
+"length": 399,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "nltk.parse.recursivedescent.RecursiveDescentParser._parse",
+"arguments": "(<nltk.parse.recursivedescent.RecursiveDescentParser object>, ['a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a'], Tree('S', [Tree('S', [Tree('S', [Tree('S', []), Tree('S', [])]), Tree('S', [])]), Tree('S', [])]), [(0, 0, 0), (0, 0, 65536), (0, 1), (1,)])",
+"length": 324,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "nltk.parse.viterbi.ViterbiParser._match_rhs",
+"arguments": "(<ViterbiParser for <Grammar with 3 productions>>, ('S',), (0, 1), {(0, 1, 'a'): 'a', (1, 2, 'a'): 'a', (2, 3, 'a'): 'a', (3, 4, 'a'): 'a', (4, 5, 'a'): 'a', (5, 6, 'a'): 'a', (6, 7, 'a'): 'a', (7, 8, 'a'): 'a', (8, 9, 'a'): 'a', (9, 10, 'a'): 'a', (10, 11, 'a'): 'a', (11, 12, 'a'): 'a', (12, 13, 'a'): 'a', (13, 14, 'a'): 'a', (14, 15, 'a'): 'a', (15, 16, 'a'): 'a', (16, 17, 'a'): 'a', (17, 18, 'a'): 'a', (18, 19, 'a'): 'a', (19, 20, 'a'): 'a', (20, 21, 'a'): 'a', (21, 22, 'a'): 'a', (22, 23, 'a'): 'a', (23, 24, 'a'): 'a', (24, 25, 'a'): 'a', (25, 26, 'a'): 'a', (26, 27, 'a'): 'a', (27, 28, 'a'): 'a', (28, 29, 'a'): 'a', (29, 30, 'a'): 'a'})",
+"length": 649,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "nltk.parse.viterbi.ViterbiParser._match_rhs",
+"arguments": "(<ViterbiParser for <Grammar with 3 productions>>, ('a',), (1, 1), {(0, 1, 'a'): 'a', (1, 2, 'a'): 'a', (2, 3, 'a'): 'a', (3, 4, 'a'): 'a', (4, 5, 'a'): 'a', (5, 6, 'a'): 'a', (6, 7, 'a'): 'a', (7, 8, 'a'): 'a', (8, 9, 'a'): 'a', (9, 10, 'a'): 'a', (10, 11, 'a'): 'a', (11, 12, 'a'): 'a', (12, 13, 'a'): 'a', (13, 14, 'a'): 'a', (14, 15, 'a'): 'a', (15, 16, 'a'): 'a', (16, 17, 'a'): 'a', (17, 18, 'a'): 'a', (18, 19, 'a'): 'a', (19, 20, 'a'): 'a', (20, 21, 'a'): 'a', (21, 22, 'a'): 'a', (22, 23, 'a'): 'a', (23, 24, 'a'): 'a', (24, 25, 'a'): 'a', (25, 26, 'a'): 'a', (26, 27, 'a'): 'a', (27, 28, 'a'): 'a', (28, 29, 'a'): 'a', (29, 30, 'a'): 'a'})",
+"length": 649,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "nltk.parse.generate._generate_all",
+"arguments": "(<Grammar with 2 productions>, (S, S), 5, <nltk.parse.generate._GenerationBudget object>)",
+"length": 89,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "nltk.parse.viterbi.ViterbiParser._match_rhs",
+"arguments": "(<ViterbiParser for <Grammar with 3 productions>>, (B, B), (0, 2), {(0, 1, 'a'): 'a', (1, 2, 'a'): 'a', (2, 3, 'a'): 'a', (3, 4, 'a'): 'a', (4, 5, 'a'): 'a', (5, 6, 'a'): 'a', (6, 7, 'a'): 'a', (7, 8, 'a'): 'a', (8, 9, 'a'): 'a', (9, 10, 'a'): 'a', (10, 11, 'a'): 'a', (11, 12, 'a'): 'a', (12, 13, 'a'): 'a', (13, 14, 'a'): 'a', (14, 15, 'a'): \"a [1.0]\\nB -> B B [0.5] | 'a' [0.5]\", (15, 16, 'a'): 'a', (16, 17, 'a'): 'a', (17, 18, 'a'): 'a', (18, 19, 'a'): 'a', (19, 20, 'a'): 'a', (20, 21, 'a'): 'a', (21, 22, 'a'): 'a', (22, 23, 'a'): 'a', (23, 24, 'a'): 'a', (24, 25, 'a'): 'a', (25, 26, 'a'): 'a', (26, 27, 'a'): 'a', (27, 28, 'a'): 'a', (28, 29, 'a'): 'a', (29, 30, 'a'): 'a'})",
+"length": 683,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "nltk.parse.generate._generate_all",
+"arguments": "(<Grammar with 2 productions>, (S, S), 5, <nltk.parse.generate._GenerationBudget object>)",
+"length": 89,
+"origin": "carved",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "nltk.parse.recursivedescent.RecursiveDescentParser._parse",
+"arguments": "(<nltk.parse.recursivedescent.RecursiveDescentParser object>, ['a', '', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'as time limit; the grammar may be too dense for this many tokens. Pass max_time=None to disable the limit.', 'a', 'cata', 'a', 'a', 'a', 'a', 'a'], Tree('S', ['a', Tree('S', ['a', Tree('S', [])])]), [(1, 0), (1, 1)])",
+"length": 354,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "nltk.parse.generate._generate_all",
+"arguments": "(<Grammar with 2 productions>, (S, S), 5, <nltk.parse.generate._GenerationBudget object>)",
+"length": 89,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "nltk.parse.viterbi.ViterbiParser._match_rhs",
+"arguments": "(<ViterbiParser for <Grammar with 3 productions>>, (B, B), (-1, 1), {(0, 1, 'a'): 'a', (1, 2, 'a'): 'a', (2, 3, 'a'): 'a', (3, 4, 'a'): 'a', (4, 5, 'a'): 'a', (5, 6, 'a'): 'a', (6, 7, 'a'): 'a', (7, 8, 'a'): 'a', (8, 9, 'a'): 'a', (9, 10, 'a'): 'a', (10, 11, 'a'): 'a', (11, 12, 'a'): 'a', (12, 13, 'a'): 'a', (13, 14, 'a'): 'a', (14, 15, 'a'): \"a [1.0]\\nB -> B B [0.5] | 'a' [0.5]\", (15, 16, 'a'): 'a', (16, 17, 'a'): 'a', (17, 18, 'a'): 'a', (18, 19, 'a'): 'a', (19, 20, 'a'): 'a', (20, 21, 'a'): 'a', (21, 22, 'a'): 'a', (22, 23, 'a'): 'a', (23, 24, 'a'): 'a', (24, 25, 'a'): 'a', (25, 26, 'a'): 'a', (26, 27, 'a'): 'a', (27, 28, 'a'): 'a', (28, 29, 'a'): 'a', (29, 30, 'a'): 'a'})",
+"length": 684,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "nltk.parse.viterbi.ViterbiParser._match_rhs",
+"arguments": "(<ViterbiParser for <Grammar with 3 productions>>, ('a',), (12, 1), {(0, 1, 'a'): 'a', (1, 2, 'a'): 'a', (2, 3, 'a'): 'a', (3, 4, 'a'): 'a', (4, 5, 'a'): 'a', (5, 6, 'a'): 'a', (6, 7, 'a'): 'a', (7, 8, 'a'): 'a', (8, 9, 'a'): 'a', (9, 10, 'a'): 'a', (10, 11, 'a'): 'a', (11, 12, 'a'): 'a', (12, 13, 'a'): 'a', (13, 14, 'a'): 'a', (14, 15, 'a'): 'a', (15, 16, 'a'): 'a', (16, 17, 'a'): 'a', (17, 18, 'a'): 'a', (18, 19, 'a'): 'a', (19, 20, 'a'): 'a', (20, 21, 'a'): 'a', (21, 22, 'a'): 'a', (22, 23, 'a'): 'a', (23, 24, 'a'): 'a', (24, 25, 'a'): 'a', (25, 26, 'a'): 'a', (26, 27, 'a'): 'a', (27, 28, 'a'): 'a', (28, 29, 'a'): 'a', (29, 30, 'a'): 'a'})",
+"length": 650,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "nltk.parse.viterbi.ViterbiParser._match_rhs",
+"arguments": "(<ViterbiParser for <Grammar with 3 productions>>, (), (0, 255), {(0, 1, 'a'): 'a', (1, 2, 'a'): 'a', (2, 3, 'a'): 'a', (3, 4, 'a'): 'a', (4, 5, 'a'): 'a', (5, 6, 'a'): 'a', (6, 7, 'a'): 'a', (7, 8, 'a'): 'a', (8, 9, 'a'): 'a', (9, 10, 'a'): 'a', (10, 11, 'a'): 'a', (11, 12, 'a'): 'a', (12, 13, 'a'): 'a', (13, 14, 'a'): 'a', (14, 15, 'a'): 'a', (15, 16, 'a'): 'a', (16, 17, 'a'): 'a', (17, 18, 'a'): 'a', (18, 19, 'a'): 'a', (19, 20, 'a'): 'a', (20, 21, 'a'): 'a', (21, 22, 'a'): 'a', (22, 23, 'a'): 'a', (23, 24, 'a'): 'a', (24, 25, 'a'): 'a', (25, 26, 'a'): 'a', (26, 27, 'a'): 'a', (27, 28, 'a'): 'a', (28, 29, 'a'): 'a', (29, 30, 'a'): 'a'})",
+"length": 647,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "nltk.parse.recursivedescent.RecursiveDescentParser._parse",
+"arguments": "(<nltk.parse.recursivedescent.RecursiveDescentParser object>, ['a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a'], Tree('S', ['a', Tree('S', [])]), [(1,), (1,)])",
+"length": 225,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "nltk.parse.generate._generate_all",
+"arguments": "(<Grammar with 2 productions>, (S, S), 5, <nltk.parse.generate._GenerationBudget object>)",
+"length": 89,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "nltk.parse.viterbi.ViterbiParser._match_rhs",
+"arguments": "(<ViterbiParser for <Grammar with 6 productions>>, (V,), (0, 16), {(0, 1, 'the'): 'B', (2, 3, 'barks'): 'barks'})",
+"length": 113,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "nltk.parse.viterbi.ViterbiParser._match_rhs",
+"arguments": "(<ViterbiParser for <Grammar with 3 productions>>, (B, B, BSS, B, B, B, B, B, B, B, B, B, B, B, B, B), (24, 1), {(0, 1, 'a'): 'a', (1, 2, 'a'): 'a', (2, 3, 'a'): 'a', (3, 4, 'a'): '////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////', (4, 5, 'a'): 'a', (5, 6, 'a'): 'a', (6, 7, 'a'): 'a', (7, 8, 'a'): 'a', (8, 9, 'a'): 'a', (9, 10, 'a'): 'a', (10, 11, 'a'): 'a', (11, 12, 'a'): 'a', (12, 13, 'a'): 'a', (13, 14, 'a'): 'a', (14, 15, 'a'): 'a', (15, 16, 'a'): 'a', (16, 17, 'a'): 'a', (17, 18, 'a'): 'a', (18, 19, 'a'): 'a', (19, 20, 'a'): 'a', (20, 21, 'a'): 'a', (21, 22, 'a'): 'a', (22, 23, 'a'): 'a', (23, 24, 'a'): 'a', (24, 25, 'a'): 'a', (25, 26, 'a'): 'a', (26, 27, 'a'): 'a', (27, 28, 'a'): 'a', (28, 29, 'a'): 'a', (29, 30, 'a'): 'a'})",
+"length": 1293,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "nltk.parse.viterbi.ViterbiParser._match_rhs",
+"arguments": "(<ViterbiParser for <Grammar with 6 productions>>, (Det, N), (0, 1), {(0, 1, 'the'): \"'w' -> 'w'the\", (1, 2, 'dog'): 'dog', (2, 3, 'barks'): 'B'})",
+"length": 146,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "nltk.grammar.CFG.remove_unitary_rules",
+"arguments": "(<class 'nltk.grammar.CFG'>, <Grammar with 4 productions>)",
+"length": 58,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "nltk.parse.generate._generate_all",
+"arguments": "(<Grammar with 2 productions>, (S, S), 5, <nltk.parse.generate._GenerationBudget object>)",
+"length": 89,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "nltk.parse.generate._generate_all",
+"arguments": "(<Grammar with 2 productions>, (S, S), 5, <nltk.parse.generate._GenerationBudget object>)",
+"length": 89,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "nltk.parse.viterbi.ViterbiParser._match_rhs",
+"arguments": "(<ViterbiParser for <Grammar with 6 productions>>, ('the',), (0, 1), {(0, 1, 'the'): 'the', (1, 2, 'dog'): 'dog', (2, 3, 'barks'): 'barks', \"\\n    S -> NP VP\\n    NP -> 'the' N\\n    VP -> V NP\\n    N -> 'dog' | 'cat'\\n    V -> 'saw' | 'chased'\\n    \": \"s time limit; the grammar may contain a cyclic$\\n        S -> NP VP\\n        NP -> Det N\\n        VP -> V\\n        Det -> 'the'\\n        N -> 'dog'\\n        V -> 'barks'\\n        ry production. Pass max_time=None to disable the limit.\"})",
+"length": 490,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "nltk.parse.viterbi.ViterbiParser._match_rhs",
+"arguments": "(<ViterbiParser for <Grammar with 3 productions>>, ('a',), (0, 1), {(0, 1, 'a'): 'a', (1, 2, 'a'): 'a', (2, 3, 'a'): 'a', (3, 4, 'a'): 'a', (4, 5, 'a'): 'a', (5, 6, 'a'): 'a', (6, 7, 'a'): 'a', (7, 8, 'a'): 'a', (8, 9, 'a'): 'a', (9, 10, 'a'): 'a', (10, 11, 'a'): 'a', (11, 12, 'a'): 'a', (12, 13, 'a'): 'a', (13, 14, 'a'): 'a', (14, 15, 'a'): 'a', (15, 16, 'a'): 'a', (16, 17, 'a'): 'a', (17, 18, 'a'): 'a', (18, 19, 'a'): 'a', (19, 20, 'a'): 'a', (20, 21, 'a'): 'a', (21, 22, 'a'): 'a', (22, 23, 'a'): 'a', (23, 24, 'a'): 'a', (24, 25, 'a'): 'a', (25, 26, 'a'): 'a', (26, 27, 'a'): 'a', (27, 28, 'a'): 'a', (28, 29, 'a'): 'a', (29, 30, 'a'): 'a'})",
+"length": 649,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "nltk.parse.viterbi.ViterbiParser._match_rhs",
+"arguments": "(<ViterbiParser for <Grammar with 6 productions>>, (Det, N), (0, 2), {(0, 1, 'the'): \"th$S -> S S | 'a'\", (1, 2, 'dog'): 'do\\t', (2, 3, 'barks'): \"'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''",
+"length": 4150,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "nltk.parse.recursivedescent.RecursiveDescentParser._parse",
+"arguments": "(<nltk.parse.recursivedescent.RecursiveDescentParser object>, ['a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a'], Tree('S', ['a', Tree('S', [])]), [(1,), (1,)])",
+"length": 225,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "nltk.parse.recursivedescent.RecursiveDescentParser._parse",
+"arguments": "(<nltk.parse.recursivedescent.RecursiveDescentParser object>, ['dog', 'saw', 'catthe', 'cat'], Tree('S', [Tree('NP', ['the', Tree('N', [])]), Tree('VP', [])]), [(0, 1), (1,), 'MAX_PARSE_TREES'])",
+"length": 194,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "nltk.parse.viterbi.ViterbiParser._match_rhs",
+"arguments": "(<ViterbiParser for <Grammar with 3 productions>>, ('a',), (9, 1), {(0, 1, 'a'): 'a', (1, 2, 'a'): 'a', (2, 3, 'a'): 'a', (3, 4, 'a'): 'a', (4, 5, 'a'): 'a', (5, 6, 'a'): 'a', (6, 7, 'a'): 'a', (7, 8, 'a'): 'a', (8, 9, 'a'): 'a', (9, 10, 'a'): 'a', (10, 11, 'a'): 'a', (11, 12, 'a'): 'a', (12, 13, 'a'): 'a', (13, 14, 'a'): 'a', (14, 15, 'a'): 'a', (15, 16, 'a'): 'a', (16, 17, 'a'): 'a', (17, 18, 'a'): 'a', (18, 19, 'a'): 'a', (19, 20, 'a'): 'a', (20, 21, 'a'): 'a', (21, 22, 'a'): 'a', (22, 23, 'a'): 'a', (23, 24, 'a'): 'a', (24, 25, 'a'): 'a', (25, 26, 'a'): 'a', (26, 27, 'a'): 'a', (27, 28, 'a'): 'a', (28, 29, 'a'): 'a', (29, 30, 'a'): 'a'})",
+"length": 649,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "nltk.parse.recursivedescent.RecursiveDescentParser._parse",
+"arguments": "(<nltk.parse.recursivedescent.RecursiveDescentParser object>, ['the', 'dog', 'saw', 'the', 'cat'], Tree('S', [Tree('NP', []), Tree('VP', [])]), [(0,), (1,)])",
+"length": 157,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "nltk.grammar.CFG.remove_unitary_rules",
+"arguments": "(<class 'nltk.grammar.CFG'>, <Grammar with 4 productions>)",
+"length": 58,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "nltk.parse.viterbi.ViterbiParser._match_rhs",
+"arguments": "(<ViterbiParser for <Grammar with 3 productions>>, ('a',), (0, 1255), {(0, 1, 'a'): 'a', (1, 2, 'a'): 'a', (2, 3, 'a'): 'a', (3, 4, 'a'): 'a', (4, 5, 'a'): 'a', (5, 6, 'a'): 'a', (6, 7, 'a'): 'a', (7, 8, 'a'): 'a', (8, 9, 'a'): 'a', (9, 10, 'a'): 'a', (10, 11, 'a'): 'a', (11, 12, 'a'): 'a', (12, 13, 'a'): 'a', (13, 14, 'a'): 'a', (14, 15, 'a'): 'a', (15, 16, 'a'): 'a', (16, 17, 'a'): 'a', (17, 18, 'a'): 'a', (18, 19, 'a'): 'a', (19, 20, 'a'): 'a', (20, 21, 'a'): 'a', (21, 22, 'a'): 'a', (22, 23, 'a'): 'a', (23, 24, 'a'): 'a', (24, 25, 'a'): 'a', (25, 26, 'a'): 'a', (26, 27, 'a'): 'a', (27, 28, 'a'): 'a', (28, 29, 'a'): 'a', (29, 30, 'a'): 'a'})",
+"length": 652,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "nltk.parse.viterbi.ViterbiParser._match_rhs",
+"arguments": "(<ViterbiParser for <Grammar with 3 productions>>, ('a\\n',), (0, 1), {(0, 1, 'a'): 'a', (1, 2, 'a'): 'a', (2, 3, 'a'): 'a', (3, 4, 'a'): 'a', (4, 5, 'a'): 'a', (5, 6, 'a'): 'a', (6, 7, 'a'): 'a', (7, 8, 'a'): 'a', (8, 9, 'a'): 'a', (9, 10, 'a'): 'a', (10, 11, 'a'): '', (11, 12, 'a'): 'a', (12, 13, 'a'): 'a', (13, 14, 'a'): 'a', (14, 15, 'a'): 'a', (15, 16, 'a'): 'a', (16, 17, 'a'): 'a', (17, 18, 'a'): 'a', (18, 19, 'a'): 'a', (19, 20, 'a'): 'a', (20, 21, 'a'): 'a', (21, 22, 'a'): 'a', (22, 23, 'a'): 'a', (23, 24, 'a'): 'a', (24, 25, 'a'): 'a', (25, 26, 'a'): 'a', (26, 27, 'a'): 'a', (27, 28, 'a'): 'a', (28, 29, 'a'): 'a', (29, 30, 'a'): 'a'})",
+"length": 650,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "nltk.parse.viterbi.ViterbiParser._match_rhs",
+"arguments": "(<ViterbiParser for <Grammar with 3 productions>>, (), (0, 1), {(0, 1, 'a'): 'a', (1, 2, 'a'): 'a', (2, 3, 'a'): 'a', (3, 4, 'a'): 'a', (4, 5, 'a'): 'a', (5, 6, 'a'): 'a', (6, 7, 'a'): 'a', (7, 8, 'a'): 'a', (8, 9, 'a'): 'a', (9, 10, 'a'): 'a', (10, 11, 'a'): 'a', (11, 12, 'a'): 'a', (12, 13, 'a'): 'a', (13, 14, 'a'): 'a', (14, 15, 'a'): 'a', (15, 16, 'a'): \"\\n        S -> NP VP\\n        NP -> Det N\\n        VP -> V\\n        Det -> 'the'\\n        N -> 'dog'\\n        V -> 'barks'\\n        <\", (16, 17, 'a'): 'a', (17, 18, 'a'): 'a', (18, 19, 'a'): 'a', (19, 20, 'a'): 'a', (20, 21, 'a'): 'a', (21, 22, 'a'): 'a', (22, 23, 'a'): 'a', (23, 24, 'a'): 'a', (24, 25, 'a'): 'a', (25, 26, 'a'): 'a', (26, 27, 'a'): 'a', (27, 28, 'a'): 'a', (28, 29, 'a'): 'a', (29, 30, 'a'): 'a'})",
+"length": 777,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "nltk.parse.viterbi.ViterbiParser._match_rhs",
+"arguments": "(<ViterbiParser for <Grammar with 6 productions>>, ('the',), (0, 1), {(0, 1, 'the'): 'the', (1, 2, 'dog'): 'dog', (2, 3, 'barks'): '(S (NP the (N dog)) (VP (V saw) (NP the (N cat))))barks'})",
+"length": 190,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "nltk.parse.viterbi.ViterbiParser._match_rhs",
+"arguments": "(<ViterbiParser for <Grammar with 6 productions>>, (NP, VP), (0, 1), {(0, 1, 'the'): 'the', (1, 2, 'dog'): 'dog'})",
+"length": 114,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "nltk.parse.viterbi.ViterbiParser._match_rhs",
+"arguments": "(<ViterbiParser for <Grammar with 6 productions>>, (Detcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcatcat, N), (0, 1), {(0, 1, 'the'): 'the', (1, 2, 'dog'): 'dog', (2, 3, 'barks'): 'B'})",
+"length": 1036,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "nltk.parse.viterbi.ViterbiParser._match_rhs",
+"arguments": "(<ViterbiParser for <Grammar with 3 productions>>, (), (0, 1), {(0, 1, 'a'): 'a', (1, 2, 'a'): 'a', (2, 3, 'a'): 'a', (3, 4, 'a'): 'a', (4, 5, 'a'): 'a', (5, 6, 'a'): 'a', (6, 7, 'a'): 'a', (7, 8, 'a'): 'a', (8, 9, 'a'): 'a', (9, 10, 'a'): 'a', (10, 11, 'a'): 'a', (11, 12, 'a'): 'a', (12, 13, 'a'): 'a', (13, 14, 'a'): 'a', (14, 15, 'a'): 'a', (15, 16, 'a'): 'a', (16, 17, 'a'): 'a', (17, 18, 'a'): 'a', (18, 19, 'a'): 'a', (19, 20, 'a'): 'a', (20, 21, 'a'): 'a', (21, 22, 'a'): 'a', (22, 23, 'a'): 'a', (23, 24, 'a'): 'a', (24, 25, 'a'): 'a', (25, 26, 'a'): 'a', (26, 27, 'a'): 'a', (27, 28, 'a'): 'a', (28, 29, 'a'): 'a', (29, 30, 'a'): 'a'})",
+"length": 645,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "nltk.parse.viterbi.ViterbiParser._match_rhs",
+"arguments": "(<ViterbiParser for <Grammar with 3 productions>>, (), (1, 2147483648), {(0, 1, 'a'): 'a', (1, 2, 'a'): 'a', (2, 3, 'a'): 'a', (3, 4, 'a'): 'a', (4, 5, 'a'): 'a', (5, 6, 'a'): 'a', (6, 7, 'a'): 'a', (7, 8, 'a'): 'a', (8, 9, 'a'): 'A', (9, 10, 'a'): 'a', (10, 11, 'a'): 'a', (11, 12, 'a'): 'a', (12, 13, 'a'): 'a', (13, 14, 'a'): 'a', (14, 15, 'a'): 'a', (15, 16, 'a'): 'a', (16, 17, 'a'): 'a', (17, 18, 'a'): 'a', (18, 19, 'a'): 'a', (19, 20, 'a'): 'a', (20, 21, 'a'): 'a', (21, 22, 'a'): 'a', (22, 23, 'a'): 'a', (23, 24, 'a'): 'a', (24, 25, 'a'): 'a', (25, 26, 'a'): 'a', (26, 27, 'a'): 'a', (27, 28, 'a'): 'a', (28, 29, 'a'): 'a', (29, 30, 'a'): 'a'})",
+"length": 654,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "nltk.parse.generate._generate_all",
+"arguments": "(<Grammar with 2 productions>, (S, S), 5, <nltk.parse.generate._GenerationBudget object>)",
+"length": 89,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "nltk.parse.viterbi.ViterbiParser._match_rhs",
+"arguments": "(<ViterbiParser for <Grammar with 6 productions>>, ('`', '('), (0, 1), {(0, 1, 'the'): 'the', (1, 2, 'dog'): 'dog', (2, 3, 'barks'): 'barks'})",
+"length": 142,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "nltk.grammar.CFG.remove_unitary_rules",
+"arguments": "(<class 'nltk.grammar.CFG'>, <Grammar with 4 productions>)",
+"length": 58,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "nltk.parse.generate._generate_all",
+"arguments": "(<Grammar with 2 productions>, (S, S), 5, <nltk.parse.generate._GenerationBudget object>)",
+"length": 89,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "nltk.parse.viterbi.ViterbiParser._match_rhs",
+"arguments": "(<ViterbiParser for <Grammar with 3 productions>>, (B, B, B, B, B, B, B, B, B, B, B, B, B, B, B, B), (0, 1), {(0, 1, 'a'): 'a', (1, 2, 'a'): 'a', (2, 3, 'a'): 'a', (3, 4, 'a'): 'a', (4, 5, 'a'): 'a', (5, 6, 'a'): 'a', (6, 7, 'a'): 'a', (7, 8, 'a'): 'a', (8, 9, 'a'): 'a', (9, 10, 'a'): 'a', (10, 11, 'a'): 'a', (11, 12, 'a'): 'a', (12, 13, 'a'): 'a', (13, 14, 'a'): 'a', (14, 15, 'a'): 'a', (15, 16, 'a'): 'a', (16, 17, 'a'): 'a', (17, 18, 'a'): 'a', (18, 19, 'a'): 'a', (19, 20, 'a'): 'a', (20, 21, 'a'): 'a', (21, 22, 'a'): 'a', (22, 23, 'a'): 'a', (23, 24, 'a'): 'a', (24, 25, 'a'): 'a', (25, 26, 'a'): 'a', (26, 27, 'a'): 'a', (27, 28, 'a'): 'a', (28, 29, 'a'): 'a', (29, 30, 'a'): 'a'})",
+"length": 691,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "nltk.parse.generate._generate_all",
+"arguments": "(<Grammar with 22 productions>, (S, S), 5, <nltk.parse.generate._GenerationBudget object>)",
+"length": 90,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "nltk.parse.viterbi.ViterbiParser._match_rhs",
+"arguments": "(<ViterbiParser for <Grammar with 6 productions>>, ('[..///',), (0, 1), {(0, 1, 'the'): 'the', (1, 2, 'dog'): 'dog', (2, 3, 'barks'): 'bartheks', '\\\\': 'w'})",
+"length": 157,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "nltk.parse.recursivedescent.RecursiveDescentParser._parse",
+"arguments": "(<nltk.parse.recursivedescent.RecursiveDescentParser object>, ['the\\x00', 'dog', 'saw', 'the', 'cat'], Tree('S', [Tree('NP', ['the', Tree('N', [])]), Tree('VP', [])]), [(0, 0), (0, 1), (1,)])",
+"length": 191,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "nltk.parse.viterbi.ViterbiParser._match_rhs",
+"arguments": "(<ViterbiParser for <Grammar with 6 productions>>, (V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V, V), (0, 1), {(0, 1, 'the'): 'the', (1, 2, 'dog'): 'dog', (2, 3, 'barks'): 'barks'})",
+"length": 1635,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "nltk.parse.viterbi.ViterbiParser._match_rhs",
+"arguments": "(<ViterbiParser for <Grammar with 3 productions>>, (B, B, B, B, B, B, B, B, B, B\n            S -> NP VP\n            NP -> Det N\n            VP -> V NP\n            Det -> 'the'\n            N -> 'dog'\n            V -> 'saw'\n            \n            S -> NP VP\n            NP -> Det N\n            VP -> V NP\n            Det -> 'the'\n            N -> 'dog'\n            V -> 'saw'\n            \n            S -> NP VP\n            NP -> Det N\n            VP -> V NP\n            Det -> 'the'\n            N -> 'dog'\n            V -> 'saw'\n            \n            S -> NP VP\n            NP -> Det N\n            VP -> V NP\n            Det -> 'the'\n            N -> 'dog'\n            V -> 'saw'\n            \n            S -> NP VP\n            NP -> Det N\n            VP -> V NP\n            Det -> 'the'\n            N -> 'dog'\n            V -> 'saw'\n            \n            S -> NP VP\n            NP -> Det N\n            VP -> V NP\n            Det -> 'the'\n            N -> 'dog'\n            V -> 'saw'\n            \n            S -> NP VP\n            NP -> Det N\n            VP -> V NP\n            Det -> 'the'\n            N -> 'dog'\n            V -> 'saw'\n            \n            S -> NP VP\n            NP -> Det N\n            VP -> V NP\n            Det -> 'the'\n            N -> 'dog'\n            V -> 'saw'\n            \n            S -> NP VP\n            NP -> Det N\n            VP -> V NP\n            Det -> 'the'\n            N -> 'dog'\n            V -> 'saw'\n            \n            S -> NP VP\n            NP -> Det N\n            VP -> V NP\n            Det -> 'the'\n            N -> 'dog'\n            V -> 'saw'\n            \n            S -> NP VP\n            NP -> Det N\n            VP -> V NP\n            Det -> 'the'\n            N -> 'dog'\n            V -> 'saw'\n            \n            S -> NP VP\n            NP -> Det N\n            VP -> V NP\n            Det -> 'the'\n            N -> 'dog'\n            V -> 'saw'\n            \n            S -> NP VP\n            NP -> Det N\n            VP -> V NP\n            Det -> 'the'\n            N -> 'dog'\n            V -> 'saw'\n            \n            S -> NP VP\n            NP -> Det N\n            VP -> V NP\n            Det -> 'the'\n            N -> 'dog'\n            V -> 'saw'\n            \n            S -> NP VP\n            NP -> Det N\n            VP -> V NP\n            Det -> 'the'\n            N -> 'dog'\n            V -> 'saw'\n            \n            S -> NP VP\n            NP -> Det N\n            VP -> V NP\n            Det -> 'the'\n            N -> 'dog'\n            V -> 'saw'\n            \n            S -> NP VP\n            NP -> Det N\n            VP -> V NP\n            Det -> 'the'\n            N -> 'dog'\n            V -> 'saw'\n            \n            S -> NP VP\n            NP -> Det N\n            VP -> V NP\n            Det -> 'the'\n            N -> 'dog'\n            V -> 'saw'\n            \n            S -> NP VP\n            NP -> Det N\n            VP -> V NP\n            Det -> 'the'\n            N -> 'dog'\n            V -> 'saw'\n            \n            S -> NP VP\n            NP -> Det N\n            VP -> V NP\n            Det -> 'the'\n            N -> 'dog'\n            V -> 'saw'\n            \n            S -> NP VP\n            NP -> Det N\n            VP -> V NP\n            Det -> 'the'\n            N -> 'dog'\n            V -> 'saw'\n            \n            S -> NP VP\n            NP -> Det N\n            VP -> V NP\n            Det -> 'the'\n            N -> 'dog'\n            V -> 'saw'\n            \n            S -> NP VP\n            NP -> Det N\n            VP -> V NP\n            Det -> 'the'\n            N -> 'dog'\n            V -> 'saw'\n            \n            S -> NP VP\n            NP -> Det N\n            VP -> V NP\n            Det -> 'the'\n            N -> 'dog'\n            V -> 'saw'\n            \n            S -> NP VP\n            NP -> Det N\n            VP -> V NP\n            Det -> 'the'\n            N -> 'dog'\n            V -> 'saw'\n            \n            S -> NP VP\n            NP -> Det N\n            VP -> V NP",
+"length": 616691,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "nltk.parse.recursivedescent.RecursiveDescentParser._parse",
+"arguments": "(<nltk.parse.recursivedescent.RecursiveDescentParser object>, ['a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a'], Tree('S', ['a', Tree('S', [])]), [(1,)])",
+"length": 219,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "nltk.parse.viterbi.ViterbiParser._match_rhs",
+"arguments": "(<ViterbiParser for <Grammar with 3 productions>>, (), (0, 1), {(0, 1, 'a'): 'a', (1, 2, 'a'): 'a', (2, 3, 'a'): 'a', (3, 4, 'a'): 'a', (4, 5, 'a'): 'a', (5, 6, 'a'): 'a', (6, 7, 'a'): 'a', (7, 8, 'a'): 'a', (8, 9, 'a'): 'a', (9, 10, 'a'): 'a', (10, 11, 'a'): 'a', (11, 12, 'a'): 'a', (12, 13, 'a'): 'a', (13, 14, 'a'): 'a', (14, 15, 'a'): 'a', (15, 16, 'a'): 'a', (16, 17, 'a'): 'a', (17, 18, 'a'): 'a', (18, 19, 'a'): 'a', (19, 20, 'a'): 'a', (20, 21, 'a'): 'a', (21, 22, 'a'): 'a', (22, 23, 'a'): 'a', (23, 24, 'a'): 'a', (24, 25, 'a'): 'a', (25, 26, 'a'): 'a', (26, 27, 'a'): 'a', (27, 28, 'a'): 'a', (28, 29, 'a'): 'a', (29, 30, 'a'): 'a'})",
+"length": 645,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "nltk.parse.viterbi.ViterbiParser._match_rhs",
+"arguments": "(<ViterbiParser for <Grammar with 6 productions>>, (V,), (0, 500), {(0, 1, 'the'): 'B', (1, 2, 'dog'): 'dog', (2, 3, 'barks'): 'barks'})",
+"length": 136,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "nltk.parse.viterbi.ViterbiParser._match_rhs",
+"arguments": "(<ViterbiParser for <Grammar with 6 productions>>, ('the',), (12, -1), {(0, 1, 'the'): 'the', (1, 2, 'dog'): 'dog', (2, 3, 'barks'): 'barks'})",
+"length": 142,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "nltk.parse.recursivedescent.RecursiveDescentParser._parse",
+"arguments": "(<nltk.parse.recursivedescent.RecursiveDescentParser object>, ['a', 'a', 'a', 'a', 'a', 'a', '', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a'], Tree('S', [Tree('S', [Tree('S', [Tree('S', []), Tree('S', [])]), Tree('S', [])]), Tree('S', [])]), [(0, 0, 0), (0, 0, 1), (0, 1), (1,)])",
+"length": 319,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "nltk.parse.recursivedescent.RecursiveDescentParser._parse",
+"arguments": "(<nltk.parse.recursivedescent.RecursiveDescentParser object>, ['a', 'a', 'a', 'a', 'a', 'a', '', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a'], Tree('S', [Tree('S', [Tree('S', []), Tree('S', [])]), Tree('S', [])]), [(0, 0), (0, 500), (1,)])",
+"length": 279,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "nltk.parse.recursivedescent.RecursiveDescentParser._parse",
+"arguments": "(<nltk.parse.recursivedescent.RecursiveDescentParser object>, ['a', 'a', \"aS -> 'a' S | 'a' S S | 'a'\", 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a\\r', 'a', 'a', 'a', 'a'], Tree('S', [Tree('S', [Tree('S', []), Tree('S', [])]), Tree('S', [])]), [(0, 0), (0, 500), (1,)])",
+"length": 308,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "nltk.parse.recursivedescent.RecursiveDescentParser._parse",
+"arguments": "(<nltk.parse.recursivedescent.RecursiveDescentParser object>, ['a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a'], Tree('S', [Tree('S', [Tree('S', []), Tree('S', [])]), Tree('S', [])]), [(0, 0), (0, 1), (1,)])",
+"length": 278,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "nltk.parse.recursivedescent.RecursiveDescentParser._parse",
+"arguments": "(<nltk.parse.recursivedescent.RecursiveDescentParser object>, ['a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a'], Tree('S', [Tree('S', []), Tree('S', [])]), [(0,), (1,)])",
+"length": 240,
+"origin": "carved",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "nltk.parse.generate._generate_all",
+"arguments": "(<Grammar with 2 productions>, (S, S), 5, <nltk.parse.generate._GenerationBudget object>)",
+"length": 89,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "nltk.parse.recursivedescent.RecursiveDescentParser._parse",
+"arguments": "(<nltk.parse.recursivedescent.RecursiveDescentParser object>, ['the', \"'\", 'saw', 'the', 'cat'], Tree('S', [Tree('NP', ['the', Tree('N', [])]), Tree('VP', [])]), [(0, 0), (0, 1), (1,)])",
+"length": 185,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "nltk.parse.generate._generate_all",
+"arguments": "(<Grammar with 2 productions>, (S, S), 5, <nltk.parse.generate._GenerationBudget object>)",
+"length": 89,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "nltk.parse.viterbi.ViterbiParser._match_rhs",
+"arguments": "(<ViterbiParser for <Grammar with 6 productions>>, (, ), (0, 1), {(0, 1, 'the'): 'the', (1, 2, 'dog'): 'dog', (2, 3, 'barks'): 'barks'})",
+"length": 136,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "nltk.parse.recursivedescent.RecursiveDescentParser._parse",
+"arguments": "(<nltk.parse.recursivedescent.RecursiveDescentParser object>, ['dog', 'sa{{<', 'the', 'cat'], Tree('S', [Tree('NP', ['the', Tree('N', [])]), Tree('VP', [])]), [(0, 1)])",
+"length": 168,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "nltk.parse.viterbi.ViterbiParser._match_rhs",
+"arguments": "(<ViterbiParser for <Grammar with 3 productions>>, ('a',), (0, 1), {(0, 1, 'a'): 'a', (1, 2, 'a'): 'a', (2, 3, 'a'): 'a', (3, 4, 'a'): 'a', (4, 5, 'a'): 'a', (5, 6, 'a'): 'a', (6, 7, 'a'): 'a', (7, 8, 'a'): 'a', (8, 9, 'a'): 'a', (9, 10, 'a'): 'a', (10, 11, 'a'): 'a', (11, 12, 'a'): 'a', (12, 13, 'a'): 'a', (13, 14, 'a'): 'a', (14, 15, 'a'): 'a', (15, 16, 'a'): 'a', (16, 17, 'a'): 'a', (17, 18, 'a'): 'aa', (18, 19, 'a'): 'a', (19, 20, 'a'): 'a', (20, 21, 'a'): 'a', (21, 22, 'a'): 'a', (22, 23, 'a'): 'a', (23, 24, 'a'): 'a', (24, 25, 'a'): 'a', (25, 26, 'a'): 'a', (26, 27, 'a'): 'a', (27, 28, 'a'): 'a', (28, 29, 'a'): 'a', (29, 30, 'a'): 'a'})",
+"length": 650,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "nltk.parse.viterbi.ViterbiParser._match_rhs",
+"arguments": "(<ViterbiParser for <Grammar with 6 productions>>, (), (0, 0), {(0, 1, 'the'): 'the', (1, 2, 'dog'): 'dog', (2, 3, 'barks'): 'barks'})",
+"length": 134,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "nltk.parse.recursivedescent.RecursiveDescentParser._parse",
+"arguments": "(<nltk.parse.recursivedescent.RecursiveDescentParser object>, ['a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a'], Tree('S', [Tree('S', [Tree('S', [Tree('S', []), Tree('S', [])]), Tree('S', [])]), Tree('S', [])]), [(0, 0, 0), (0, 0, 1), (0, 1), (1,)])",
+"length": 320,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "nltk.parse.viterbi.ViterbiParser._match_rhs",
+"arguments": "(<ViterbiParser for <Grammar with 6 productions>>, (../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../, VP), (0, 16), {(0, 1, 'the'): 'the', (1, 2, 'dog'): '\\x00', (2, 3, 'barks'): 'barks'})",
+"length": 1040,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "nltk.parse.viterbi.ViterbiParser._match_rhs",
+"arguments": "(<ViterbiParser for <Grammar with 6 productions>>, ('the',), (12, 2), {(0, 1, 'the'): 'the', (1, 2, 'dog'): 'dog', (2, 3, 'barks'): 'barks'})",
+"length": 141,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "nltk.grammar.CFG.remove_unitary_rules",
+"arguments": "(<class 'nltk.grammar.CFG'>, <Grammar with 4 productions>)",
+"length": 58,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "nltk.parse.viterbi.ViterbiParser._match_rhs",
+"arguments": "(<ViterbiParser for <Grammar with 3 productions>>, (B, B), (0, 1), {(0, 1, 'a'): 'a', (1, 2, 'a'): 'a', (2, 3, 'a'): 'a', (3, 4, 'a'): 'a', (4, 5, 'a'): 'aa', (5, 6, 'a'): 'a', (6, 7, 'a'): 'a', (7, 8, 'a'): 'a', (8, 9, 'a'): 'a', (9, 10, 'a'): 'a', (10, 11, 'a'): 'a', (11, 12, 'a'): 'a', (12, 13, 'a'): 'a', (13, 14, 'a'): 'a', (14, 15, 'a'): 'a', (15, 16, 'a'): 'a', (16, 17, 'a'): 'a', (17, 18, 'a'): 'a', (18, 19, 'a'): 'a', (19, 20, 'a'): 'a', (20, 21, 'a'): 'a', (21, 22, 'a'): 'a', (22, 23, 'a'): 'a', (23, 24, 'a'): 'a', (24, 25, 'a'): 'a', (25, 26, 'a'): 'a', (26, 27, 'a'): 'a', (27, 28, 'a'): 'a', (28, 29, 'a'): 'a', (29, 30, 'a'): 'a'})",
+"length": 650,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "nltk.parse.viterbi.ViterbiParser._match_rhs",
+"arguments": "(<ViterbiParser for <Grammar with 3 productions>>, (B,), (4, 5000), {(0, 1, 'a'): 'a', (1, 2, 'a'): 'a', (2, 3, 'a'): 'a', (3, 4, 'a'): 'a', (4, 5, 'a'): 'a', (5, 6, 'a'): 'a', (6, 7, 'a'): 'a', (7, 8, 'a'): 'a', (8, 9, 'a'): 'a', (9, 10, 'a'): 'a', (10, 11, 'a'): 'a', (11, 12, 'a'): 'a', (12, 13, 'a'): 'a', (13, 14, 'a'): 'a', (14, 15, 'a'): 'a', (15, 16, 'a'): 'a', (16, 17, 'a'): 'a', (17, 18, 'a'): 'a', (18, 19, 'a'): 'a', (19, 20, 'a'): 'a', (20, 21, 'a'): 'a', (21, 22, 'a'): 'a', (22, 23, 'a'): 'a', (23, 24, 'a'): 'a', (24, 25, 'a'): 'a', (25, 26, 'a'): 'a', (26, 27, 'a'): 'a', (27, 28, 'a'): 'a', (28, 29, 'a'): 'a', (29, 30, 'a'): 'a'})",
+"length": 650,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "nltk.parse.viterbi.ViterbiParser._match_rhs",
+"arguments": "(<ViterbiParser for <Grammar with 6 productions>>, ('the',), (0, 1), {(0, 1, 'the'): 'the', (1, 2, 'dog'): 'dog', (2, 3, 'barks'): 'barks'})",
+"length": 140,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "nltk.parse.viterbi.ViterbiParser._match_rhs",
+"arguments": "(<ViterbiParser for <Grammar with 3 productions>>, (B, B), (0, 1), {(0, 1, 'a'): 'a', (1, 2, 'a'): 'a', (2, 3, 'a'): 'a', (3, 4, 'a'): 'a', (4, 5, 'a'): 'a', (5, 6, 'a'): 'a', (6, 7, 'a'): 'a', (7, 8, 'a'): 'a', (8, 9, 'a'): 'a', (9, 10, 'a'): 'a', (10, 11, 'a'): 'a', (11, 12, 'a'): 'a', (12, 13, 'a'): 'a', (13, 14, 'a'): 'a', (14, 15, 'a'): 'a', (15, 16, 'a'): 'a', (16, 17, 'a'): 'a', (17, 18, 'a'): 'a', (18, 19, 'a'): 'a', (19, 20, 'a'): 'a', (20, 21, 'a'): 'a', (21, 22, 'a'): 'a', (22, 23, 'a'): 'a', (23, 24, 'a'): 'a', (24, 25, 'a'): 'a', (25, 26, 'a'): 'a', (26, 27, 'a'): 'a', (27, 28, 'a'): 'a', (28, 29, 'a'): 'a', (29, 30, 'a'): 'a'})",
+"length": 649,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "nltk.parse.recursivedescent.RecursiveDescentParser._parse",
+"arguments": "(<nltk.parse.recursivedescent.RecursiveDescentParser object>, ['a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a\\n', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a'], Tree('S', ['a', Tree('S', [])]), [(0,), (1,)])",
+"length": 232,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "nltk.parse.viterbi.ViterbiParser._match_rhs",
+"arguments": "(<ViterbiParser for <Grammar with 6 productions>>, ('the',), (0, 1), {(0, 1, 'the'): 'the', (1, 2, 'dog'): 'dog', (2, 3, 'barks'): 'barks'})",
+"length": 140,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "nltk.parse.recursivedescent.RecursiveDescentParser._parse",
+"arguments": "(<nltk.parse.recursivedescent.RecursiveDescentParser object>, ['a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a'], Tree('S', [Tree('S', [Tree('S', []), Tree('S', [])]), Tree('S', [])]), [(0, 0), (0, 1), (1,)])",
+"length": 278,
+"origin": "carved",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "nltk.grammar.CFG.remove_unitary_rules",
+"arguments": "(<class 'nltk.grammar.CFG'>, <Grammar with 4 productions>)",
+"length": 58,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "nltk.parse.viterbi.ViterbiParser._match_rhs",
+"arguments": "(<ViterbiParser for <Grammar with 6 productions>>, (,), (2147483648, 1), {(0, 1, 'the'): 'the', (1, 2, 'dog'): 'DOG', (2, 3, 'barks'): 'barks'})",
+"length": 144,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "nltk.grammar.CFG.remove_unitary_rules",
+"arguments": "(<class 'nltk.grammar.CFG'>, <Grammar with 4 productions>)",
+"length": 58,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "nltk.parse.viterbi.ViterbiParser._match_rhs",
+"arguments": "(<ViterbiParser for <Grammar with 3 productions>>, (B, B, B, B, B, B, B, BB, B, B, B, B, B, B, B, B, B, B, B, B, B, B, B, B, B, B, B, B, B, B, B, B, B, B, B, B), (0, 1), {(0, 1, 'a'): 'a', (1, 2, 'a'): 'a', (2, 3, 'a'): 'a', (3, 4, 'a'): 'a', (4, 5, 'a'): 'a', (5, 6, 'a'): 'a', (6, 7, 'a'): 'a', (7, 8, 'a'): 'a', (8, 9, 'a'): 'a', (9, 10, 'a'): 'a', (10, 11, 'a'): 'a', (11, 12, 'a'): 'a', (12, 13, 'a'): 'a', (13, 14, 'a'): 'a', (14, 15, 'a'): 'a', (15, 16, 'a'): 'a', (16, 17, 'a'): 'a', (17, 18, 'a'): 'a', (18, 19, 'a'): 'a', (19, 20, 'a'): 'a', (20, 21, 'a'): 'a', (21, 22, 'a'): 'a', (22, 23, 'a'): 'a', (23, 24, 'a'): 'a', (24, 25, 'a'): 'a', (25, 26, 'a'): 'a', (26, 27, 'a'): 'a', (27, 28, 'a'): 'a', (28, 29, 'a'): 'a', (29, 30, 'a'): 'a'})",
+"length": 752,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "nltk.parse.generate._generate_all",
+"arguments": "(<Grammar with 2 productions>, (S, S), 5, <nltk.parse.generate._GenerationBudget object>)",
+"length": 89,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "nltk.parse.viterbi.ViterbiParser._match_rhs",
+"arguments": "(<ViterbiParser for <Grammar with 6 productions>>, (), (12, -1), {(0, 1, 'the'): 'the', (1, 2, 'dog'): 'dog', (2, 3, 'barks'): 'barks'})",
+"length": 136,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "nltk.parse.recursivedescent.RecursiveDescentParser._parse",
+"arguments": "(<nltk.parse.recursivedescent.RecursiveDescentParser object>, ['a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a'], Tree('S', ['a', Tree('S', ['a', Tree('S', [])])]), [(1, 0), (1, 1)])",
+"length": 247,
+"origin": "carved",
+"with_fix": "exc",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "nltk.parse.viterbi.ViterbiParser._match_rhs",
+"arguments": "(<ViterbiParser for <Grammar with 3 productions>>, ('a',), (65536, 255), {(0, 1, 'a'): 'a', (1, 2, 'a'): 'a', (2, 3, 'a'): 'a', (3, 4, 'a'): 'a', (4, 5, 'a'): 'a', (5, 6, 'a'): 'a', (6, 7, 'a'): 'a', (7, 8, 'a'): 'a', (8, 9, 'a'): 'a', (9, 10, 'a'): 'a', (10, 11, 'a'): 'a', (11, 12, 'a'): 'a', (12, 13, 'a'): 'a', (13, 14, 'a'): 'a', (14, 15, 'a'): 'a', (15, 16, 'a'): 'a', (16, 17, 'a'): 'a', (17, 18, 'a'): 'a', (18, 19, 'a'): 'a', (19, 20, 'a'): 'a', (20, 21, 'a'): 'a', (21, 22, 'a'): 'a', (22, 23, 'a'): 'a', (23, 24, 'a'): 'a', (24, 25, 'a'): 'a', (25, 26, 'a'): 'a', (26, 27, 'a'): 'a', (27, 28, 'a'): 'a', (28, 29, 'a'): 'a', (29, 30, 'a'): 'a'})",
+"length": 655,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "nltk.parse.recursivedescent.RecursiveDescentParser._parse",
+"arguments": "(<nltk.parse.recursivedescent.RecursiveDescentParser object>, ['th', 'dog', 'saw', 'the', \"cat:'w' -> 'w'\"], Tree('S', [Tree('NP', ['the', Tree('N', [])]), Tree('VP', [])]), [(0, 0), (0, 1), (1,)])",
+"length": 197,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "nltk.parse.viterbi.ViterbiParser._match_rhs",
+"arguments": "(<ViterbiParser for <Grammar with 6 productions>>, (\n        S -> NP VP\n        NP -> Det N\n        VP -> V\n        Det -> 'the'\n        N -> 'dog'\n        V -> 'barks'\n        , VP), (0, 1), {(0, 1, 'the'): 'the', (1, 2, 'dog'): 'dog', (2, 3, 'barks'): 'barks'})",
+"length": 263,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "nltk.parse.recursivedescent.RecursiveDescentParser._parse",
+"arguments": "(<nltk.parse.recursivedescent.RecursiveDescentParser object>, ['a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a'], Tree('S', ['a', Tree('S', [])]), [(0,), ()])",
+"length": 228,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "nltk.parse.viterbi.ViterbiParser._match_rhs",
+"arguments": "(<ViterbiParser for <Grammar with 6 productions>>, (NP, VP), (0, 0), {(0, 1, 'the'): 'S -> >e', (1, 2, 'dog'): '', (2, 3, 'barks'): 'barks'})",
+"length": 141,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "nltk.parse.viterbi.ViterbiParser._match_rhs",
+"arguments": "(<ViterbiParser for <Grammar with 6 productions>>, (), (0, 1), {(0, 1, 'the'): 'the', (1, 2, 'dog'): 'dog', (2, 3, 'barks'): 'barks'})",
+"length": 134,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "nltk.parse.viterbi.ViterbiParser._match_rhs",
+"arguments": "(<ViterbiParser for <Grammar with 6 productions>>, (' ',), (0, 1), {(0, 1, 'the'): 'the', (1, 2, 'dog'): 'dog', (2, 3, 'barks'): 'barks'})",
+"length": 138,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "nltk.parse.viterbi.ViterbiParser._match_rhs",
+"arguments": "(<ViterbiParser for <Grammar with 3 productions>>, ('a',), (0, 1), {(0, 1, 'a'): 'a', (1, 2, 'a'): 'a', (2, 3, 'a'): 'a', (3, 4, 'a'): 'a', (4, 5, 'a'): 'a', (5, 6, 'a'): 'a', (6, 7, 'a'): 'a', (7, 8, 'a'): 'a', (8, 9, 'a'): 'a', (9, 10, 'a'): 'a', (10, 11, 'a'): 'a', (11, 12, 'a'): 'a', (12, 13, 'a'): 'a', (13, 14, 'a'): 'a', (14, 15, 'a'): 'a', (15, 16, 'a'): 'a', (16, 17, 'a'): 'a', (17, 18, 'a'): 'a', (18, 19, 'a'): 'a', (19, 20, 'a'): 'a', (20, 21, 'a'): 'a', (21, 22, 'a'): 'a', (22, 23, 'a'): 'a', (23, 24, 'a'): 'a', (24, 25, 'a'): 'a', (25, 26, 'a'): 'a', (26, 27, 'a'): 'a', (27, 28, 'a'): 'a', (28, 29, 'a'): 'a', (29, 30, 'a'): 'a'})",
+"length": 649,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "nltk.parse.viterbi.ViterbiParser._match_rhs",
+"arguments": "(<ViterbiParser for <Grammar with 3 productions>>, (http://evil.comB, MAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONS), (0, 1), {(0, 1, 'a'): 'a', (1, 2, 'a'): 'a', (2, 3, 'a'): 'a', (3, 4, 'a'): 'a', (4, 5, 'a'): 'a', (5, 6, 'a'): 'a', (6, 7, 'a'): 'a', (7, 8, 'a'): 'a', (8, 9, 'a'): 'a', (9, 10, 'a'): 'a', (10, 11, 'a'): 'a', (11, 12, 'a'): 'a', (12, 13, 'a'): 'a', (13, 14, 'a'): 'a', (14, 15, 'a'): 'a', (15, 16, 'a'): 'a', (16, 17, 'a'): 'a', (17, 18, 'a'): 'a', (18, 19, 'a'): 'a', (19, 20, 'a'): 'a', (20, 21, 'a'): 'a', (21, 22, 'a'): 'a', (22, 23, 'a'): 'a', (23, 24, 'a'): 'a', (24, 25, 'a'): 'a', (25, 26, 'a'): 'a', (26, 27, 'a'): 'a', (27, 28, 'a'): 'a', (28, 29, 'a'): 'a', (29, 30, 'a'): 'a'})",
+"length": 1169,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "nltk.parse.viterbi.ViterbiParser._match_rhs",
+"arguments": "(<ViterbiParser for <Grammar with 6 productions>>, (), (0, 255), {(0, 1, 'the'): 'the', (1, 2, 'dog'): 'dog', (2, 3, 'barks'): 'barks'})",
+"length": 136,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "nltk.parse.viterbi.ViterbiParser._match_rhs",
+"arguments": "(<ViterbiParser for <Grammar with 6 productions>>, ('th',), (0, 1), {(0, 1, 'the'): 'the', (1, 2, 'dog'): 'dog', (2, 3, 'barks'): 'barks', '$': '>'})",
+"length": 149,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "nltk.parse.recursivedescent.RecursiveDescentParser._parse",
+"arguments": "(<nltk.parse.recursivedescent.RecursiveDescentParser object>, ['the', 'dog', 'saw', 'the', 'cat'], Tree('S', [Tree('NP', []), Tree('VP', [])]), [(0,), (1,)])",
+"length": 157,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "nltk.grammar.CFG.remove_unitary_rules",
+"arguments": "(<class 'nltk.grammar.CFG'>, <Grammar with 4 productions>)",
+"length": 58,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "nltk.parse.recursivedescent.RecursiveDescentParser._parse",
+"arguments": "(<nltk.parse.recursivedescent.RecursiveDescentParser object>, ['a', 'a', 'aMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OPERATIONSMAX_GENERATE_OP",
+"length": 92238,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "nltk.parse.viterbi.ViterbiParser._match_rhs",
+"arguments": "(<ViterbiParser for <Grammar with 3 productions>>, (B, B), (0, 1), {(0, 1, 'a'): 'a', (1, 2, 'a'): 'a', (2, 3, 'a'): 'a', (3, 4, 'a'): 'a', (4, 5, 'a'): 'a', (5, 6, 'a'): 'S -> a', (6, 7, 'a'): 'a', (7, 8, 'a'): 'a', (8, 9, 'a'): 'a', (9, 10, 'a'): 'a', (10, 11, 'a'): 'a', (11, 12, 'a'): 'a', (12, 13, 'a'): 'a', (13, 14, 'a'): 'a', (14, 15, 'a'): \"a [1.0]\\nB -> B B [0.5] | 'a' [0.5]\", (15, 16, 'a'): 'a', (16, 17, 'a'): 'a', (17, 18, 'a'): 'a', (18, 19, 'a'): 'a', (19, 20, 'a'): 'a', (20, 21, 'a'): 'a', (21, 22, 'a'): 'a', (22, 23, 'a'): 'a', (23, 24, 'a'): 'a', (24, 25, 'a'): 'a', (25, 26, 'a'): 'a', (26, 27, 'a'): 'a', (27, 28, 'a'): 'a', (28, 29, 'a'): 'a', (29, 30, 'a'): 'a'})",
+"length": 688,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "nltk.parse.recursivedescent.RecursiveDescentParser._parse",
+"arguments": "(<nltk.parse.recursivedescent.RecursiveDescentParser object>, ['a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'as time limit; the grammar may be too dense for this many tokens. Pass max_time=None to disable the limit.', 'a', 'a', 'a', 'a', 'a', 'a', 'a'], Tree('S', ['a', Tree('S', ['a', Tree('S', [])])]), [(1, 0), (1,)])",
+"length": 350,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "nltk.parse.generate._generate_all",
+"arguments": "(<Grammar with 2 productions>, (S, S), 5, <nltk.parse.generate._GenerationBudget object>)",
+"length": 89,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "nltk.parse.recursivedescent.RecursiveDescentParser._parse",
+"arguments": "(<nltk.parse.recursivedescent.RecursiveDescentParser object>, ['a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a'], Tree('S', [Tree('S', []), Tree('S', [])]), [(0,), (1,)])",
+"length": 240,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "nltk.parse.generate._generate_all",
+"arguments": "(<Grammar with 0 productions>, (S, S), 5, <nltk.parse.generate._GenerationBudget object>)",
+"length": 89,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "nltk.grammar.CFG.remove_unitary_rules",
+"arguments": "(<class 'nltk.grammar.CFG'>, <Grammar with 4 productions>)",
+"length": 58,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "nltk.parse.recursivedescent.RecursiveDescentParser._parse",
+"arguments": "(<nltk.parse.recursivedescent.RecursiveDescentParser object>, ['ViterbiParser exceeded its ', 'saw', 'the', 'cat'], Tree('S', [Tree('NP', ['the', Tree('N', [])]), Tree('VP', [])]), [(0, 1), (1,)])",
+"length": 196,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "nltk.parse.viterbi.ViterbiParser._match_rhs",
+"arguments": "(<ViterbiParser for <Grammar with 3 productions>>, (), (1, 2147483648), {(0, 1, 'a'): 'a', (1, 2, 'a'): 'a', (2, 3, 'a'): 'a', (3, 4, 'a'): 'a', (4, 5, 'a'): 'a', (5, 6, 'a'): 'a', (6, 7, 'a'): 'a', (7, 8, 'a'): 'a', (8, 9, 'a'): 'a', (9, 10, 'a'): 'a', (10, 11, 'a'): 'a', (11, 12, 'a'): 'a', (12, 13, 'a'): 'a', (13, 14, 'a'): 'a', (14, 15, 'a'): 'a', (15, 16, 'a'): 'a', (16, 17, 'a'): 'a', (17, 18, 'a'): 'a', (18, 19, 'a'): 'a', (19, 20, 'a'): 'a', (20, 21, 'a'): 'a', (21, 22, 'a'): 'a', (22, 23, 'a'): 'a', (23, 24, 'a'): 'a', (24, 25, 'a'): 'a', (25, 26, 'a'): 'a', (26, 27, 'a'): 'a', (27, 28, 'a'): 'a', (28, 29, 'a'): 'a', (29, 30, 'a'): 'a'})",
+"length": 654,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "nltk.parse.recursivedescent.RecursiveDescentParser._parse",
+"arguments": "(<nltk.parse.recursivedescent.RecursiveDescentParser object>, ['a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a'], Tree('S', ['a', Tree('S', [])]), [(1,)])",
+"length": 219,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "nltk.parse.viterbi.ViterbiParser._match_rhs",
+"arguments": "(<ViterbiParser for <Grammar with 3 productions>>, (), (1, 1), {(0, 1, 'a'): 'a', (1, 2, 'a'): 'a', (2, 3, 'a'): 'a', (3, 4, 'a'): 'a', (4, 5, 'a'): 'a', (5, 6, 'a'): 'a', (6, 7, 'a'): 'a', (7, 8, 'a'): 'a', (8, 9, 'a'): 'a', (9, 10, 'a'): 'a', (10, 11, 'a'): 'a', (11, 12, 'a'): 'a', (12, 13, 'a'): 'a', (13, 14, 'a'): 'a', (14, 15, 'a'): 'a', (15, 16, 'a'): 'a', (16, 17, 'a'): 'a', (17, 18, 'a'): 'a', (18, 19, 'a'): 'a', (19, 20, 'a'): 'a', (20, 21, 'a'): 'a', (21, 22, 'a'): 'a', (22, 23, 'a'): 'a', (23, 24, 'a'): 'a', (24, 25, 'a'): 'a', (25, 26, 'a'): 'a', (26, 27, 'a'): 'a', (27, 28, 'a'): 'a', (28, 29, 'a'): 'a', (29, 30, 'a'): 'a'})",
+"length": 645,
+"origin": "carved",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "nltk.parse.viterbi.ViterbiParser._match_rhs",
+"arguments": "(<ViterbiParser for <Grammar with 3 productions>>, ('MAX_PARSE_TREES',), (1, 1), {(0, 1, 'a'): 'a', (1, 2, 'a'): 'a', (2, 3, 'a'): 'a', (3, 4, 'a'): 'a', (4, 5, 'a'): 'a', (5, 6, 'a'): 'a', (6, 7, 'a'): 'a', (7, 8, 'a'): 'a', (8, 9, 'a'): 'a', (9, 10, 'a'): 'a', (10, 11, 'a'): 'a', (11, 12, 'a'): 'a', (12, 13, 'a'): 'a', (13, 14, 'a'): 'A', (14, 15, 'a'): 'a', (15, 16, 'a'): 'a', (16, 17, 'a'): 'a', (17, 18, 'a'): 'a', (18, 19, 'a'): 'a', (19, 20, 'a'): 'a', (20, 21, 'a'): 'a', (21, 22, 'a'): 'a', (22, 23, 'a'): 'a', (23, 24, 'a'): 'a', (24, 25, 'a'): 'a', (25, 26, 'a'): 'a', (26, 27, 'a'): 'a', (27, 28, 'a'): 'a', (28, 29, 'a'): 'a', (29, 30, 'a'): 'a'})",
+"length": 663,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "nltk.parse.viterbi.ViterbiParser._match_rhs",
+"arguments": "(<ViterbiParser for <Grammar with 3 productions>>, ('a',), (0, 1), {(0, 1, 'a'): 'a', (1, 2, 'a'): 'a', (2, 3, 'a'): 'a', (3, 4, 'a'): 'a', (4, 5, 'a'): 'a', (5, 6, 'a'): 'a', (6, 7, 'a'): 'a', (7, 8, 'a'): 'a', (8, 9, 'a'): 'a', (9, 10, 'a'): 'a', (10, 11, 'a'): 'a', (11, 12, 'a'): 'a', (12, 13, 'a'): 'a', (13, 14, 'a'): 'a', (14, 15, 'a'): 'a', (15, 16, 'a'): 'a', (16, 17, 'a'): 'a', (17, 18, 'a'): 'a', (18, 19, 'a'): 'a', (19, 20, 'a'): 'a', (20, 21, 'a'): 'a', (21, 22, 'a'): 'a', (22, 23, 'a'): 'a', (23, 24, 'a'): 'a', (24, 25, 'a'): 'a', (25, 26, 'a'): 'a', (26, 27, 'a'): 'a', (27, 28, 'a'): 'a', (28, 29, 'a'): 'a', (29, 30, 'a'): 'a'})",
+"length": 649,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "nltk.parse.viterbi.ViterbiParser._match_rhs",
+"arguments": "(<ViterbiParser for <Grammar with 6 productions>>, (s time limit; the grammar may have a long right-hand side over an ambiguous nonterminal. Pass max_time=None to disable the limit.NP, VP), (0, 24), {(0, 1, 'the'): \"the'barks' -> 'dog'\\n'dog' -> 'the'\", (1, 2, 'dog'): 'dog', (2, 3, 'barks'): 'barks%2e%2e/dog'})",
+"length": 312,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "nltk.parse.viterbi.ViterbiParser._match_rhs",
+"arguments": "(<ViterbiParser for <Grammar with 6 productions>>, (NP, vp), (0, 0), {(1, 2, 'dog'): 'dog', (2, 3, 'barks'): 'barks'})",
+"length": 118,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "nltk.parse.viterbi.ViterbiParser._match_rhs",
+"arguments": "(<ViterbiParser for <Grammar with 6 productions>>, ('the', \"NP -> NP | 'a'\"), (0, 1), {(0, 1, 'the'): 'the', (1, 2, 'dog'): 'dbog', (2, 3, 'barks'): 'barks'})",
+"length": 158,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "nltk.parse.viterbi.ViterbiParser._match_rhs",
+"arguments": "(<ViterbiParser for <Grammar with 3 productions>>, ('a',), (0, 255), {(0, 1, 'a'): \"a\\u202eS -> 'a' S | 'a' S S | 'a'\", (1, 2, 'a'): 'a', (2, 3, 'a'): 'a', (3, 4, 'a'): 'a', (4, 5, 'a'): 'a', (5, 6, 'a'): 'a', (6, 7, 'a'): 'a', (7, 8, 'a'): 'a', (8, 9, 'a'): 'a', (9, 10, 'a'): 'a', (10, 11, 'a'): 'a', (11, 12, 'a'): 'a', (12, 13, 'a'): 'a', (13, 14, 'a'): 'a', (14, 15, 'a'): 'a', (15, 16, 'a'): 'a', (16, 17, 'a'): 'a', (17, 18, 'a'): 'a', (18, 19, 'a'): 'a', (19, 20, 'a'): 'a', (20, 21, 'a'): 'a', (21, 22, 'a'): 'a', (22, 23, 'a'): 'a', (23, 24, 'a'): 'a', (24, 25, 'a'): 'a', (25, 26, 'a'): 'a', (26, 27, 'a'): 'a', (27, 28, 'a'): 'a', (28, 29, 'a'): 'a', (29, 30, 'a'): 'a'})",
+"length": 683,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "nltk.parse.recursivedescent.RecursiveDescentParser._parse",
+"arguments": "(<nltk.parse.recursivedescent.RecursiveDescentParser object>, ['a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a'], Tree('S', ['a', Tree('S', [])]), [])",
+"length": 215,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "nltk.parse.recursivedescent.RecursiveDescentParser._parse",
+"arguments": "(<nltk.parse.recursivedescent.RecursiveDescentParser object>, ['a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a'], Tree('S', [Tree('S', []), Tree('S', [])]), [(0,), (255,)])",
+"length": 242,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "nltk.parse.viterbi.ViterbiParser._match_rhs",
+"arguments": "(<ViterbiParser for <Grammar with 3 productions>>, (B, B), (0, 1), {(0, 1, 'a'): 'a', (1, 2, 'a'): 'a', (2, 3, 'a'): 'a', (3, 4, 'a'): 'a', (4, 5, 'a'): '>', (5, 6, 'a'): 'a', (6, 7, 'a'): 'a', (7, 8, 'a'): 'a', (8, 9, 'a'): 'a', (9, 10, 'a'): 'a', (10, 11, 'a'): 'a', (11, 12, 'a'): 'a', (12, 13, 'a'): 'a', (13, 14, 'a'): 'a', (14, 15, 'a'): 'a', (15, 16, 'a'): 'a', (16, 17, 'a'): 'a', (17, 18, 'a'): 'a', (18, 19, 'a'): 'a', (19, 20, 'a'): 'a', (20, 21, 'a'): 'a', (21, 22, 'a'): 'a', (22, 23, 'a'): 'a', (23, 24, 'a'): 'a', (24, 25, 'a'): 'a', (25, 26, 'a'): 'a', (26, 27, 'a'): 'a', (27, 28, 'a'): 'a', (28, 29, 'a'): 'a', (29, 30, 'a'): 'a'})",
+"length": 649,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "nltk.parse.viterbi.ViterbiParser._match_rhs",
+"arguments": "(<ViterbiParser for <Grammar with 3 productions>>, ('a',), (0, 1), {(0, 1, 'a'): 'a', (1, 2, 'a'): 'a', (2, 3, 'a'): 'a', (3, 4, 'a'): 'a', (4, 5, 'a'): 'a', (5, 6, 'a'): 'a', (6, 7, 'a'): 'a', (7, 8, 'a'): 'a', (8, 9, 'a'): 'a', (9, 10, 'a'): 'a', (10, 11, 'a'): 'a', (11, 12, 'a'): 'a', (12, 13, 'a'): 'a', (13, 14, 'a'): 'a', (14, 15, 'a'): 'a', (15, 16, 'a'): 'a', (16, 17, 'a'): 'a', (17, 18, 'a'): 'a', (18, 19, 'a'): 'a', (19, 20, 'a'): 'a', (20, 21, 'a'): 'a', (21, 22, 'a'): 'a', (22, 23, 'a'): 'a', (23, 24, 'a'): 'a', (24, 25, 'a'): 'a', (25, 26, 'a'): 'a', (26, 27, 'a'): 'a', (27, 28, 'a'): 'a', (28, 29, 'a'): 'a', (29, 30, 'a'): 'a'})",
+"length": 649,
+"origin": "carved",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "nltk.parse.viterbi.ViterbiParser._match_rhs",
+"arguments": "(<ViterbiParser for <Grammar with 6 productions>>, ('the',), (0, 1), {(0, 1, 'the'): 'the', (1, 2, 'dog'): '__class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class__', (2, 3, 'barks'): 'barks'})",
+"length": 650,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "nltk.parse.viterbi.ViterbiParser._match_rhs",
+"arguments": "(<ViterbiParser for <Grammar with 3 productions>>, ('a',), (0, 1), {(0, 1, 'a'): 'a', (1, 2, 'a'): 'a', (2, 3, 'a'): 'a', (3, 4, 'a'): 'a', (4, 5, 'a'): 'a', (5, 6, 'a'): 'a', (6, 7, 'a'): 'a', (7, 8, 'a'): 'a', (8, 9, 'a'): 'a', (9, 10, 'a'): 'a', (10, 11, 'a'): 'a', (11, 12, 'a'): 'a', (12, 13, 'a'): 'a', (13, 14, 'a'): 'a', (14, 15, 'a'): 'a', (15, 16, 'a'): 'a', (16, 17, 'a'): 'a', (17, 18, 'a'): 'a', (18, 19, 'a'): 'a', (19, 20, 'a'): 'a', (20, 21, 'a'): 'a', (21, 22, 'a'): 'a', (22, 23, 'a'): 'a', (23, 24, 'a'): 'a', (24, 25, 'a'): 'a', (25, 26, 'a'): 'a', (26, 27, 'a'): 'a', (27, 28, 'a'): 'a', (28, 29, 'a'): 'a', (29, 30, 'a'): 'a'})",
+"length": 649,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "nltk.grammar.CFG.remove_unitary_rules",
+"arguments": "(<class 'nltk.grammar.CFG'>, <Grammar with 4 productions>)",
+"length": 58,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "nltk.parse.viterbi.ViterbiParser._match_rhs",
+"arguments": "(<ViterbiParser for <Grammar with 6 productions>>, (NP, VP), (0, 0), {(0, 1, 'the'): 'dog', (1, 2, 'dog'): 'dog', (2, 3, 'barks'): 'barks'})",
+"length": 140,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "nltk.grammar.CFG.remove_unitary_rules",
+"arguments": "(<class 'nltk.grammar.CFG'>, <Grammar with 4 productions>)",
+"length": 58,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "nltk.grammar.CFG.remove_unitary_rules",
+"arguments": "(<class 'nltk.grammar.CFG'>, <Grammar with 4 productions>)",
+"length": 58,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "nltk.grammar.CFG.remove_unitary_rules",
+"arguments": "(<class 'nltk.grammar.CFG'>, <Grammar with 4 productions>)",
+"length": 58,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "nltk.grammar.CFG.remove_unitary_rules",
+"arguments": "(<class 'nltk.grammar.CFG'>, <Grammar with 4 productions>)",
+"length": 58,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "nltk.grammar.CFG.remove_unitary_rules",
+"arguments": "(<class 'nltk.grammar.CFG'>, <Grammar with 4 productions>)",
+"length": 58,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "nltk.grammar.CFG.remove_unitary_rules",
+"arguments": "(<class 'nltk.grammar.CFG'>, <Grammar with 4 productions>)",
+"length": 58,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "nltk.grammar.CFG.remove_unitary_rules",
+"arguments": "(<class 'nltk.grammar.CFG'>, <Grammar with 4 productions>)",
+"length": 58,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "nltk.parse.generate._generate_all",
+"arguments": "(<Grammar with 2 productions>, (S, S), 5, <nltk.parse.generate._GenerationBudget object>)",
+"length": 89,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "nltk.grammar.CFG.remove_unitary_rules",
+"arguments": "(<class 'nltk.grammar.CFG'>, <Grammar with 4 productions>)",
+"length": 58,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "timeout",
+"compared": "kind"
+},
+{
+"function": "nltk.parse.generate._generate_all",
+"arguments": "(<Grammar with 2 productions>, (S, S), 5, <nltk.parse.generate._GenerationBudget object>)",
+"length": 89,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+}
+]
+}

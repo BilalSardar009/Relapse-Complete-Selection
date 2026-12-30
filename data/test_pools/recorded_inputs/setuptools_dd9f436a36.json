@@ -1,0 +1,2681 @@
+{
+"fix": "setuptools_dd9f436a36",
+"selection_inputs": 150,
+"held_out_inputs": 147,
+"one_pool_split": false,
+"inputs": [
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('&',)",
+"length": 6,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('STANDARD FILE NOT FOUND: SHOULD HAVE ONE OF readme, readme.RST, reaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaadme.TXT, readme.MD',)",
+"length": 389,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('**/LICEN[CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*CS]E*',)",
+"length": 1514,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('\\n            :**/AUTHORS*',)",
+"length": 31,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"",
+"length": 4005,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('fo',)",
+"length": 7,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('\\n            foo',)",
+"length": 22,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('**/AUTHORS*]caf\u00e9.txt:',)",
+"length": 26,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('*.rbjavascript:',)",
+"length": 20,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('\\nexclude\\r\\nexcluded file leaked into manifest:  file leaked into manifest: /*.py',)",
+"length": 87,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "(\"app/stat\\n    Matching is insensitive to Unicode normal*/*.pystandard file '-c' not foundization form: a pattern authored\\n    in one form matches a path stored on disk in another (and vice versa), so\\n    that an exclusion cannot be bypassed by an NFC/NFD mismatch.\\n\\n    Regression test for GHSA-h35f-9h28-mq5c.\\n    file:///etc/passwd**standard file '-c' not found\",)",
+"length": 373,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('  ',)",
+"length": 7,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('**/COPYING*\\n    Wrap a compiled pattern so that matching is insensitive to Unicode\\n    normalization form.\\n\\n    File names walked from disk (NFD on macOS APFS/HFS+) and patterns from\\n    ``MANIFEST.in`` (typically NFC) can denote the same file while differing\\n    byte-for-byte. Normalizing both sides before matching keeps an exclusion\\n    (or inclusion) from silently failing. See GHSA-h35f-9h28-mq5c.\\n    ',)",
+"length": 421,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.FileList.global_exclude",
+"arguments": "(<setuptools.command.egg_info.FileList object>, 'caf\u00e9.txt')",
+"length": 59,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.FileList.global_exclude",
+"arguments": "(<setuptools.command.egg_info.FileList object>, 'caf\u00e9.txt')",
+"length": 59,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('ca\\n',)",
+"length": 9,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('foo[!]one../]bar\\n',)",
+"length": 23,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('**/*.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.\\\\x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x',)",
+"length": 611,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('**/*.tmp',)",
+"length": 13,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('**/*.txt',)",
+"length": 13,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('SUP.PY',)",
+"length": 11,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('**/*.rst',)",
+"length": 13,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('-f-\"',)",
+"length": 9,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('foo[!]one]bar',)",
+"length": 18,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('**/*/*',)",
+"length": 11,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('=PYPROJECT.TOMTOMTOMTOMTOMTOMTOMTOMTOMTOMTOMTOMTOMTOMTOMTOMTOMTOMTOMTOML',)",
+"length": 77,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('excluded file leaked into manifest: excluded file leaked into manifest: excluded file leaked into manifest: excluded file leaked into manifest: excluded file leaked into manifest: excluded file leaked into manifest: excluded file leaked into manifest: excluded file leaked into manifest: excluded file leaked into manifest: excluded file leaked into manifest: excluded file leaked into manifest: excluded file leaked into manifest: excluded file leaked into manifest: excluded file leaked into manifest: excluded file leaked into manifest: excluded file leaked into manifest: excluded file leaked into manifest: excluded file leaked into manifest: excluded file leaked into manifest: excluded file leaked into manifest: ',)",
+"length": 725,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('app/sta\\t**//',)",
+"length": 18,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('foo/bar',)",
+"length": 12,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.FileList.global_exclude",
+"arguments": "(<setuptools.command.egg_info.FileList object>, 'caf\u00e9.txt')",
+"length": 59,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "(\"app/static/**standard file '-c' not found\",)",
+"length": 46,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('di..',)",
+"length": 9,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('**;CAF\u00c9.TXTice*',)",
+"length": 20,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.FileList.global_exclude",
+"arguments": "(<setuptools.command.egg_info.FileList object>, 'caf\u00e9.txt')",
+"length": 59,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('docs/p/(-?.txt',)",
+"length": 19,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "(\"&fstandard file '-c' not foundoo\",)",
+"length": 37,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('**/LICEN[CS\\n            _',)",
+"length": 31,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('caf\\\\',)",
+"length": 10,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('c/.txt',)",
+"length": 11,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('foo[!]one]b&a\\x00',)",
+"length": 22,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('FOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO',)",
+"length": 307,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------",
+"length": 4005,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('*.py',)",
+"length": 9,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.FileList.global_exclude",
+"arguments": "(<setuptools.command.egg_info.FileList object>, 'caf\u00e9.txt')",
+"length": 59,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('\\n    \\r    ',)",
+"length": 17,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('\\n        A ``global-exclude`` authored NFC must drop a file whose on-disk name\\n        is NFD: on macOS APFS/HFS+ the two are the same file, and even on\\n        case/normalization-exact filesystems the decomposed name can be\\n        committed and reach the build. Otherwise the file is published in the\\n        sdist despite the exclusion.\\n\\n        Regression test for GHSA-h35f-9h28-mq5c.\\n        ',)",
+"length": 411,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('*.__class__egg-info/**',)",
+"length": 27,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('**/COPYING*',)",
+"length": 16,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('**/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***/***",
+"length": 16010,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('NFD\"',)",
+"length": 9,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('[]one].txt',)",
+"length": 15,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('foo/**/bar',)",
+"length": 15,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('../',)",
+"length": 8,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.FileList.global_exclude",
+"arguments": "(<setuptools.command.egg_info.FileList object>, 'caf\u00e9.txt')",
+"length": 59,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "(\"**/*.h'**/copopopopopopopopopopopopopopopopopopopopying*\",)",
+"length": 61,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('**/*.py',)",
+"length": 12,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('-',)",
+"length": 6,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "(\"'\",)",
+"length": 6,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('\\n    Matching is insensitive to Unicode normalization form: a pattern authored\\n    in one form matches a path stored on disk in another (and vice versa), so\\n    that an exclusion cannot be bypassed by an NFC/NFD mismatch.\\n\\n    Regression test for GHSA-h35f-9h28-mq5c.\\n    **NFD\\n            THORS*',)",
+"length": 308,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('standard file not found: should have one of REAstandard file not found: should have one of README, README.rst, README.txt, README.mdDME, README.rst, README.txt, README.md',)",
+"length": 175,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('pre[on/ostcaf\u00e9.txt',)",
+"length": 23,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "(' **/*.x',)",
+"length": 12,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('\\n            bal-include *.txt\\n            global-exclude ',)",
+"length": 65,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('{{pre[one]posstandard file not found: should havfile:///etc/passwde one of README, README.rst, README.txt, README.mdt',)",
+"length": 122,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..",
+"length": 16068,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "(\"app/static/**standard file '-c' not \\x00ound\",)",
+"length": 49,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('fdnfd',)",
+"length": 10,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('standard file not found: should have one of README, README.r/(README.txt, README.md',)",
+"length": 88,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('[]one\\n.txt',)",
+"length": 16,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{',)",
+"length": 605,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:',)",
+"length": 3305,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('d/**\\t',)",
+"length": 11,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('**\\n................................................................................................................................................................................................................................................................http://evil.com............................................            ',)",
+"length": 336,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('d/**\\n            global-include *.txt\\n            global-exclude [',)",
+"length": 73,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "(';..\\\\file:///etc/passwd',)",
+"length": 28,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('hello[!onldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnld`%2e%2e/ldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnldnld',)",
+"length": 918,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('**/*.js',)",
+"length": 12,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('**/*.\\n            tmp',)",
+"length": 27,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('**/LICEN[CS]E*',)",
+"length": 19,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.FileList.global_exclude",
+"arguments": "(<setuptools.command.egg_info.FileList object>, 'caf\u00e9.txt')",
+"length": 59,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('PRE[STANDARD FILE NOT FOUND: SHOULD HAVE ONE OF readme, readme.RST, readme.TXT, readme.MDONE]POST',)",
+"length": 102,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}",
+"length": 4005,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('.',)",
+"length": 6,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('build/**',)",
+"length": 13,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('*/*.py',)",
+"length": 11,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('docs/page-?.txt{{',)",
+"length": 22,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('pre[one]post',)",
+"length": 17,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "(\"fstandard fil-c' not foundoo\",)",
+"length": 33,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('NFD\\x00',)",
+"length": 12,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('app/static/**',)",
+"length": 18,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('\\n            **/*.standard file not found: should have.e of READMA\\r\\nREADME.rst, README.txt, README.mdmap',)",
+"length": 112,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "(\"cafe\u0301.txbuildt't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't't'\",)",
+"length": 614,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('                                                                                                                                                                                                                                                                                                         ',)",
+"length": 302,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('__class__foo',)",
+"length": 17,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('NFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFC',)",
+"length": 905,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('di__cl(ass__st/**',)",
+"length": 22,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('NFDNFD',)",
+"length": 11,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('\\n*y[c\\r',)",
+"length": 13,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('**/LI\\\\CS]E*..\\\\;',)",
+"length": 22,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('pyproject.tomtomtomtomtomtomtomtomtomtomtomtomtomtomtomtomtomtomtomtoml',)",
+"length": 76,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('**/licen[cs\\n        a ``GLFILE:///ETC/PASSWD[BAL-EXCLUDE`` AUTHORED nfc MUST DROP A FILE WHOSE ON-DISK NAME\\n        IS nfd: ON MACos apfs/hfs+ THE TWO ARE THE SAME FILE\\r AND EVEN ON\\n        CASE/NORMALIZATION-EXACT FILESYSTEMS THE DECOMPOSED NAME CAN BE\\n        COMMITTED AND REACH THE BUILD. oTHERWISE THE FILE IS PUBLISHED IN THE\\n        SDIST DESPITE THE EXCLUSION.\\n\\n        rEGRESSION TEST FOR ghsa-H35F-9H28-MQ5C.\\n        nfd/',)",
+"length": 445,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('\\n        a ``GLOBAL-EXCLUDE`` AUTHORED nfc MUST DROP A FILE WHOSE ON-DISK NAME\\n        IS nfd: ON MACos apfs/hfs+ THE TWO ARE THE SAME FILE, AND EVEN ON\\n        CASE/NORMALIZATION-EXACT FILESYSTEMS THE DECOMPOSED NAME CAN BE\\n        COMMITTED AND REACH THE BUILD. oTHERWISE THE FILE IS PUBLISHED IN THE\\n        SDIST DESPITE THE EXCLUSION.\\n\\n        rEGRESSION TEST FOR ghsa-H35F-9H28-MQ5C.\\n        CAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXT.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXTCAF\u00c9.TXT',)",
+"length": 2807,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('**/*.txtNFD',)",
+"length": 16,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('........................................................................................................................................................................................................................................................................................................',)",
+"length": 301,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('setup.py',)",
+"length": 13,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('cafe\u0301.txt',)",
+"length": 14,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('foo/**/bar\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t",
+"length": 8015,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('foo',)",
+"length": 8,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.FileList.global_exclude",
+"arguments": "(<setuptools.command.egg_info.FileList object>, 'caf\u00e9.txt')",
+"length": 59,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('>',)",
+"length": 6,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('app/*.t)',)",
+"length": 13,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('\\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n            \\n      ",
+"length": 56005,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('**up.py/*.X',)",
+"length": 16,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('NFDNFDNFDNFDNFDNFDNFDNFD.DNFDNFDNFDNFDNFDNFDNFDNFDNFDNFDNFD',)",
+"length": 64,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('**/licen[cs\\n        a ``GLFILE:///ETC/PASSWD[BAL-EXCLUDE`` AUTHORED nfc MUST DROP A FILE WHOSE ON-DISK NAME\\n        IS nfd: ON MACos apfs/hfs+ THE TWO ARE THE SAME FILE, AND EVEN ON\\n        CASE/NORMALIZATION-EXACT FILESYSTEMS THE DECOMPOSED NAME CAN BE\\n        COMMITTED AND REACH THE BUILD. oTHERWISE THE FILE IS PUBLISHED IN THE\\n        SDIST DESPITE THE EXCLUSION.\\n\\n        rEGRESSION TEST Fnfc{sa-H35F-9H28-MQ5C.\\n        nfd/',)",
+"length": 443,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('............................................................................................................................................................................................................................................................................................................',)",
+"length": 305,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('\\n\\n',)",
+"length": 9,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('**/NOTICE*',)",
+"length": 15,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('\\n\u00e9.txtNFD',)",
+"length": 15,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('**/caf\u00e9.NFC<',)",
+"length": 17,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('BUCAF\u00c9.TXTILD/#**',)",
+"length": 22,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('**/NOTstandard filefound: should have one of README, README.rst, README.txt, README.mdICE*',)",
+"length": 95,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('<excluded file leaked into manifest: ',)",
+"length": 42,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('caf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txtcaf\u00e9.txt',)",
+"length": 2405,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('><',)",
+"length": 7,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('**/JAVASCRIPT:{',)",
+"length": 20,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('-f\"oo',)",
+"length": 10,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "(\"'[]one].txt\",)",
+"length": 16,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('\\n            global-include *.txt\\n            global-exclude \\n            global-include *.txt\\n            global-exclude \\n            global-include *.txt\\n            global-exclude \\n            global-include *.txt\\n            global-exclude \\n            global-include *.txt\\n            global-exclude \\n            global-include *.txt\\n            global-exclude \\n            global-include *.txt\\n            global-exclude \\n            global-include *.txt\\n            global-exclude \\n            global-include *.txt\\n            global-exclude \\n            global-include *.txt\\n            global-exclude \\n            global-include *.txt\\n            global-exclude \\n            global-include *.txt\\n            global-exclude \\n            global-include *.txt\\n            global-exclude \\n            global-include *.txt\\n            global-exclude \\n            global-include *.txt\\n            global-exclude \\n            global-include *.txt\\n            global-exclude \\n            global-include *.txt\\n            global-exclude \\n            global-include *.txt\\n            global-exclude \\n            global-include *.txt\\n            global-exclude \\n            global-include *.txt\\n            global-exclude \\n            global-include *.txt\\n            global-exclude \\n            global-include *.txt\\n            global-exclude \\n            global-include *.txt\\n            global-exclude \\n            global-include *.txt\\n            global-exclude \\n            global-include *.txt\\n            global-exclude \\n            global-include *.txt\\n            global-exclude \\n            global-include *.txt\\n            global-exclude \\n            global-include *.txt\\n            global-exclude \\n            global-include *.txt\\n            global-exclude \\n            global-include *.txt\\n            global-exclude \\n            global-include *.txt\\n            global-exclude \\n            global-include *.txt\\n            global-exclude \\n            global-include *.txt\\n            global-exclude \\n            global-include *.txt\\n            global-exclude \\n            global-include *.txt\\n            global-exclude \\n            global-include *.txt\\n            global-exclude \\n            global-include *.txt\\n            global-exclude \\n            global-include *.txt\\n            global-exclude \\n            global-include *.txt\\n            global-exclude \\n            global-include *.txt\\n            global-exclude \\n            global-include *.txt\\n            global-exclude \\n            global-include *.txt\\n            global-exclude \\n            global-include *.txt\\n            global-exclude \\n            global-include *.txt\\n            global-exclude \\n            global-include *.txt\\n            global-exclude \\n            global-include *.txt\\n            global-exclude \\n            global-include *.txt\\n            global-exclude \\n            global-include *.txt\\n            global-exclude \\n            global-include *.txt\\n            global-exclude \\n            global-include *.txt\\n            global-exclude \\n            global-include *.txt\\n            global-exclude \\n            global-include *.txt\\n            global-exclude \\n            global-include *.txt\\n            global-exclude \\n            global-include *.txt\\n            global-exclude \\n            global-include *.txt\\n            global-exclude \\n            global-include *.txt\\n            global-exclude \\n            global-include *.txt\\n            global-exclude \\n            global-include *.txt\\n            global-exclude \\n            global-include *.txt\\n            global-exclude \\n            global-include *.txt\\n            global-exclude \\n            global-include *.txt\\n            global-exclude \\n            global-include *.txt\\n            global-exclude \\n            global-include *.txt\\n            global-exclude \\n            global-include ",
+"length": 252005,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('NFC\\n*y[cod]',)",
+"length": 17,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('excluded file leaked into manifest: excluded file leaked into manifest: excluded file leaked into manifest: excluded file leaked into manifest: excluded file leaked into manifest: excluded file leaked into manifest: excluded file leaked into manifest: excluded file leaked into manifest: excluded file leaked into manifest: excluded file leaked into manifest: excluded file leaked into manifest: excluded file leaked into manifest: excluded file leaked into manifest: excluded file leaked into manifest: excluded file leaked into manifest: excluded file leaked into manifest: excluded file leaked into manifest: excluded file leaked into manifest: excluded file leaked into manifest: excluded file leaked into manifest:  ',)",
+"length": 726,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('dist/**',)",
+"length": 12,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('NFC\\x00',)",
+"length": 12,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('docs/page-?.txt',)",
+"length": 20,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('*.egg-info/**',)",
+"length": 18,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('<(',)",
+"length": 7,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.FileList.global_exclude",
+"arguments": "(<setuptools.command.egg_info.FileList object>, 'caf\u00e9.txt')",
+"length": 59,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('}}',)",
+"length": 7,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('**/licen[cs]e*..\\\\;',)",
+"length": 24,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('caf\u00e9.txtcaf\u00e9.txt',)",
+"length": 21,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('dir/*.txt',)",
+"length": 14,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('d/**/*.py*.py?\\\\',)",
+"length": 21,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('XO(',)",
+"length": 8,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('*.caf\u00e9.t\\n    Wrap a compiled pattern so that matching is insensitive to Unicode\\n    normalization form.\\n\\n    File names walked from disk (NFD on macOS APFS/HFS+) and patterns from\\n    ``MANIFEST.in`` (typically NFC) can denote the same file while differing\\n    byte-for-byte. Normalizing both sides before matching keeps an exclusion\\n    (or inclusion) from silently failing. See GHSA-h35f-9h28-mq5c.\\n    xtRB',)",
+"length": 422,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('NFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNFCNF",
+"length": 12005,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.FileList.global_exclude",
+"arguments": "(<setuptools.command.egg_info.FileList object>, 'caf\u00e9.txt')",
+"length": 59,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.FileList.global_exclude",
+"arguments": "(<setuptools.command.egg_info.FileList object>, 'caf\u00e9.txt')",
+"length": 59,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('**/*.h',)",
+"length": 11,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{caf\u00e9.txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"txt\"',)",
+"length": 1250,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "(\"**/*.txtNF*.eggstandard file '-c' not found-info/**D\",)",
+"length": 57,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('@',)",
+"length": 6,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('*t',)",
+"length": 7,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "(']**/*_\\n            T',)",
+"length": 26,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('**/*.py[co/',)",
+"length": 16,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('app/*.tttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttt",
+"length": 4013,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('\\r\\n',)",
+"length": 9,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('**/COPYING*../',)",
+"length": 19,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "(\"fostandard fil%00\\n    Wrap a compiled pattern so that matching is insensitive to Unicode\\n    normalizationstandard file '-c' not found form.\\n\\n    File names walked from disk (NFD on macOS APFS/HFS+) and patterns from\\n    ``MANIFEST.in`` (typically NFC) can denote the same file while differing\\n    byte-for-byte. Normalizing both sides before matching keeps an exclusion\\n    (or inclusion) from silently failing. See GHSA-h35f-9h28-mq5c.\\n    '-c' not foundo\",)",
+"length": 470,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('GLOBnfdAL/**/*.X}',)",
+"length": 22,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('foo\\x00 ',)",
+"length": 13,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('foo/\\u202ebar',)",
+"length": 18,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('\"dir/*.txt',)",
+"length": 15,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('LI**/*.cssCEN[CS]E*',)",
+"length": 24,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('build/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/*127.0.0.1%00d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**d/**',)",
+"length": 1220,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('**\\t.rb',)",
+"length": 12,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('[[[[[[[[[[[[[[[[[[[[',)",
+"length": 25,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('dir.txt',)",
+"length": 12,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('**************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************",
+"length": 4006,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('&{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{',)",
+"length": 306,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('globalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobalobal",
+"length": 16014,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('e/*',)",
+"length": 8,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('\"\"',)",
+"length": 7,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('app/static/*127.0.0.1NFC',)",
+"length": 29,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('COCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOCOPYING*',)",
+"length": 611,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('*javascript:*/*.py',)",
+"length": 23,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('/\\r\\n\\r\\n',)",
+"length": 14,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1#',)",
+"length": 2706,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('xo\\n            global-include *.txt\\n            global-exclude ',)",
+"length": 70,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "(']\\x00',)",
+"length": 10,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "(\"\\n    wRAP A COMPILED PATTERN SO THAT MATCHING IS INSENSITIVE TO uNICODE\\n    NORMALIZATION FORM.\\n\\n    fILE NAMES WALKED FROM DISK (nfd ON MACos apfs/hfs+) AND PATTERNS FROM\\n    ``manifest.IN`` (TYPICALLY nfc) CAN DENOTE THE SAME FILE WHILE DIFFERING\\n    BYTE-FOR-BYTE. nORMALIZING BOTH SIDES BEFORE MATCHING KEEPS AN EXCLUSION\\n    (OR INCLUSION) FROM SILENTLY FAILING. sEE ghsa-H35F-9H28-MQ5C.\\n    \\n    wRAP A COMPILED PATTERN SO THAT MATCHING IS INSENSITIVE TO uNICODE\\n    NORMALIZATION FORM.\\n\\n    fILE NAMES WALKED FROM DISK (nfd ON MACos apfs/hfs+) AND PATTERNS FROM\\n    ``manifest.IN`` (TYPICALLY nfc) CAN DENOTE THE SAME FILE WHILE DIFFERING\\n    BYTE-FOR-BYTE. nORMALIZING BOTH SIDES BEFORE MATCHING KEEPS AN EXCLUSION\\n    (OR INCLUSION) FROM SILENTLY FAILING. sEE ghsa-H35F-9H28-MQ5C.\\n    \\n    wRAP A COMPILED PATTERN SO THAT MATCHING IS INSENSITIVE TO uNICODE\\n    NORMALIZATION FORM.\\n\\n    fILE NAMES WALKED FROM DISK (nfd ON MACos apfs/hfs+) AND PATTERNS FROM\\n    ``manifest.IN`` (TYPICALLY nfc) CAN DENOTE THE SAME FILE WHILE DIFFERING\\n    BYTE-FOR-BYTE. nORMALIZING BOTH SIDES BEFORE MATCHING KEEPS AN EXCLUSION\\n    (OR INCLUSION) FROM SILENTLY FAILING. sEE ghsa-H35F-9H28-MQ5C.\\n    \\n    wRAP A COMPILED PATTERN SO THAT MATCHING IS INSENSITIVE TO uNICODE\\n    NORMALIZATION FORM.\\n\\n    fILE NAMES WALKED FROM DISK (nfd ON MACos apfs/hfs+) AND PATTERNS FROM\\n    ``manifest.IN`` (TYPICALLY nfc) CAN DENOTE THE SAME FILE WHILE DIFFERING\\n    BYTE-FOR-BYTE. nORMALIZING BOTH SIDES BEFORE MATCHING KEEPS AN EXCLUSION\\n    (OR INCLUSION) FROM SILENTLY FAILING. sEE ghsa-H35F-9H28-MQ5C.\\n    \\n    wRAP A COMPILED PATTERN SO THAT MATCHING IS INSENSITIVE TO uNICODE\\n    NORMALIZATION FORM.\\n\\n    fILE NAMES WALKED FROM DISK (nfd ON MACos apfs/hfs+) AND PATTERNS FROM\\n    ``manifest.IN`` (TYPICALLY nfc) CAN DENOTE THE SAME FILE WHILE DIFFERING\\n    BYTE-FOR-BYTE. nORMALIZING BOTH SIDES BEFORE MATCHING KEEPS AN EXCLUSION\\n    (OR INCLUSION) FROM SILENTLY FAILING. sEE ghsa-H35F-9H28-MQ5C.\\n    \\n    wRAP A COMPILED PATTERN SO THAT MATCHING IS INSENSITIVE TO uNICODE\\n    NORMALIZATION FORM.\\n\\n    fILE NAMES WALKED FROM DISK (nfd ON MACos apfs/hfs+) AND PATTERNS FROM\\n    ``manifest.IN`` (TYPICALLY nfc) CAN DENOTE THE SAME FILE WHILE DIFFERING\\n    BYTE-FOR-BYTE. nORMALIZING BOTH SIDES BEFORE MATCHING KEEPS AN EXCLUSION\\n    (OR INCLUSION) FROM SILENTLY FAILING. sEE ghsa-H35F-9H28-MQ5C.\\n    \\n    wRAP A COMPILED PATTERN SO THAT MATCHING IS INSENSITIVE TO uNICODE\\n    NORMALIZATION FORM.\\n\\n    fILE NAMES WALKED FROM DISK (nfd ON MACos apfs/hfs+) AND PATTERNS FROM\\n    ``manifest.IN`` (TYPICALLY nfc) CAN DENOTE THE SAME FILE WHILE DIFFERING\\n    BYTE-FOR-BYTE. nORMALIZING BOTH SIDES BEFORE MATCHING KEEPS AN EXCLUSION\\n    (OR INCLUSION) FROM SILENTLY FAILING. sEE ghsa-H35F-9H28-MQ5C.\\n    \\n    wRAP A COMPILED PATTERN SO THAT MATCHING IS INSENSITIVE TO uNICODE\\n    NORMALIZATION FORM.\\n\\n    fILE NAMES WALKED FROM DISK (nfd ON MACos apfs/hfs+) AND PATTERNS FROM\\n    ``manifest.IN`` (TYPICALLY nfc) CAN DENOTE THE SAME FILE WHILE DIFFERING\\n    BYTE-FOR-BYTE. nORMALIZING BOTH SIDES BEFORE MATCHING KEEPS AN EXCLUSION\\n    (OR INCLUSION) FROM SILENTLY FAILING. sEE ghsa-H35F-9H28-MQ5C.\\n    \\n    wRAP A COMPILED PATTERN SO THAT MATCHING IS INSENSITIVE TO uNICODE\\n    NORMALIZATION FORM.\\n\\n    fILE NAMES WALKED FROM DISK (nfd ON MACos apfs/hfs+) AND PATTERNS FROM\\n    ``manifest.IN`` (TYPICALLY nfc) CAN DENOTE THE SAME FILE WHILE DIFFERING\\n    BYTE-FOR-BYTE. nORMALIZING BOTH SIDES BEFORE MATCHING KEEPS AN EXCLUSION\\n    (OR INCLUSION) FROM SILENTLY FAILING. sEE ghsa-H35F-9H28-MQ5C.\\n    \\n    wRAP A COMPILED PATTERN SO THAT MATCHING IS INSENSITIVE TO uNICODE\\n    NORMALIZATION FORM.\\n\\n    fILE NAMES WALKED FROM DISK (nfd ON MACos apfs/hfs+) AND PATTERNS FROM\\n    ``manifest.IN`` (TYPICALLY nfc) CAN DENOTE THE SAME FILE WHILE DIFFERING\\n    BYTE-FOR-BYTE. nORMALIZING BOTH SIDES BEFORE MATCHING KEEPS AN EXCLUSION\\n    (OR INCLUSION) F",
+"length": 121533,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/dir/di",
+"length": 16010,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('*.egg*.txt-info/**',)",
+"length": 23,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "(')>',)",
+"length": 7,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('excluded file leaked into manifest: standard file not found: should have one of README, README.rst, README.txt, README.md',)",
+"length": 126,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('*.rst',)",
+"length": 10,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('[',)",
+"length": 6,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('tatic/**',)",
+"length": 13,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('**/*.py ',)",
+"length": 13,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('**/*.py[cod]\\n    Matching is insensitive to Unicode normalization form: a pattern authored\\n    in one form matches a path stored on disk in another (and vice versa), so\\n    that an exclusion cannot be bypassed by an NFC/NFD mismatch.\\n\\n    Regression test for GHSA-h35f-9h28-mq5c.\\n    ',)",
+"length": 295,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('\\n        A ``global-exclude`` authored NFC must drop a file whose on-disk name\\n        is NFD: on macOS APFS/HFS+ the two are the same file, and even on\\n        case/normalization-exact filesystems the decomposed name can be\\n        committed and reach the build. Otherwise the file is published in the\\n        sdist despite the exclusion.\\n\\n        Regression test for GHSA-h35f-9h28-mq5c.\\n        **/*.CSS',)",
+"length": 419,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('.<',)",
+"length": 7,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('fooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo',)",
+"length": 307,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "(\"`-*standard file '-c' not found*\",)",
+"length": 37,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "(' ',)",
+"length": 6,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "(\"stan#@ file '-c' not found\",)",
+"length": 31,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('foo/**excluded file leaked into manifest: ',)",
+"length": 47,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('http://evil.comhttp://evil.com',)",
+"length": 35,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('-PRE[\\rNE]POST',)",
+"length": 19,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('ca\u00e9.txt',)",
+"length": 12,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('*.rb../',)",
+"length": 12,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('hello[!one>caf\u00e9.txtld',)",
+"length": 26,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('@@@@@@@@@@@@@@@@@@@@',)",
+"length": 25,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('__class__-',)",
+"length": 15,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('e/',)",
+"length": 7,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('d/**app/*.txt',)",
+"length": 18,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('**/*.',)",
+"length": 10,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('** ',)",
+"length": 8,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('**/caf\u00e9.\\n    Wrap a compiled pattern so that matching is insensitive to Unicode\\n    normalization form.\\n\\n    File names walked from disk (NFD on macOS APFS/HFS+) and patterns from\\n    ``MANIFEST.in`` (typically NFC) can denote the same file while differing\\n    byte-for-byte. Normalizing both sides before matching keeps an exclusion\\n    (or inclusion) from silently failing. See GHSA-h35f-9h28-mq5c.\\n    `xt',)",
+"length": 421,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('/**',)",
+"length": 8,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('standard file not found: should have one of README, README.rst, README.txt, README.md<',)",
+"length": 91,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('**/*.py[cod\\n        A ``global-exclude`` authored NFC must drop a file whose on-disk name\\n        is NFD: on macOS APFS/HFS+ the two are the same file, and even on\\n        case/normalization-exact filesystems the decomposed name can be\\n        committed and reach the build. Otherwise the file is published in the\\n        sdist despite the exclusion.\\n\\n        Regression test for GHSA-h35f-9h28-mq5c.\\n        \\n            ',)",
+"length": 436,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('*/*.p.py',)",
+"length": 13,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('**/foo/**/bar*.py[cod]',)",
+"length": 27,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('**/*.py?',)",
+"length": 13,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00%00\\n    Matching is insensitive to Unicode normalization form: a pattern authored\\n    in one form matches a path stored on disk in another (and vice versa), so\\n    that an exclusion cannot be bypassed by an NFC/NFD mismatch.\\n\\n    Regression test for GHSA-h35f-9h28-mq5c.\\n    ',)",
+"length": 343,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "(';e/**/*.py',)",
+"length": 15,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('excluded file leaked into manifest: excluded file leaked into manifest: ',)",
+"length": 77,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('**/*//.h',)",
+"length": 13,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('\\n    Matching is insensitive to Unicode normalizan form: a pattern authored\\n    in one form matches a path stored on disk in another (and vice versa), so\\n    that an exclusion cannot be bypassed by an NFC/NFD mismatch.\\n\\n    Regression test for GHSA-h35f-9h28-mq5c.\\n    *.rb',)",
+"length": 284,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "(\"caf'e\u0301standard file not found: should have one of README, README.rst, READMEstandard file '-c' not found.txt, README.md.txt\",)",
+"length": 128,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('\\n    Wrap a compiled pattern so that matching is insensitive to Unicode\\n    normalization form.\\n\\n    File names walked from disk (NFD on macOS APFS/HFS+) and patterns from\\n    ``standard file not found: should have one of README, README.rst, README.txt, README.mdMANIFEST.in`` (typically NFC) can denote the same file while differing\\n    byte-for-byte. Normalizing both sides before matching keeps an exclusion\\n    (or inclusion) from silently failing. See GHSA-h35f-9h28-mq5c.\\n    ',)",
+"length": 495,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('dist/*************************************************************************************************************************************************************************************************************************************************************************************************************',)",
+"length": 311,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('pyproj\\\\ct.tAoml',)",
+"length": 21,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "(']]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]',)",
+"length": 305,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('C.TXT',)",
+"length": 10,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('http://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://evil.comhttp://e",
+"length": 4505,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('\\nd/**',)",
+"length": 11,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('docs/page-?.t\\n',)",
+"length": 20,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('**/LICEN[ =*',)",
+"length": 17,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('**/]*.x',)",
+"length": 12,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('cafeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee\u0301.txt',)",
+"length": 313,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('**/Nstandard file not found: should have one of README, README.rst, README.txt, README.mdOTI{{CE*',)",
+"length": 102,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('(',)",
+"length": 6,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('\\n        a ``GLOBAL-EXCLUDE`` AUTHORED nfc MUST DROP A FILE WHOSE ON-DISK NAME\\n        IS nfd: ON MACos apfs/hfs+ THE TWO ARE THE SAME FILE, AND EVEN ON\\n        CASE/NORMALIZATION-EXACT FILESYSTEMS THE DECOMPOSED NAME CAN BE\\n        COMMITTED AND REACH THE BUILD. oTHERWISE THE FILE IS PUBLISHED IN THE\\n        SDIST DESPITE THE EXCLUSION.\\n\\n        rEGRESSION TEST FOR ghsa-H35F-9H28-MQ5C.\\n        \\n        a ``GLOBAL-EXCLUDE`` AUTHORED nfc MUST DROP A FILE WHOSE ON-DISK NAME\\n        IS nfd: ON MACos apfs/hfs+ THE TWO ARE THE SAME FILE, AND EVEN ON\\n        CASE/NORMALIZATION-EXACT FILESYSTEMS THE DECOMPOSED NAME CAN BE\\n        COMMITTED AND REACH THE BUILD. oTHERWISE THE FILE IS PUBLISHED IN THE\\n        SDIST DESPITE THE EXCLUSION.\\n\\n        rEGRESSION TEST FOR ghsa-H35F-9H28-MQ5C.\\n        \\n        a ``GLOBAL-EXCLUDE`` AUTHORED nfc MUST DROP A FILE WHOSE ON-DISK NAME\\n        IS nfd: ON MACos apfs/hfs+ THE TWO ARE THE SAME FILE, AND EVEN ON\\n        CASE/NORMALIZATION-EXACT FILESYSTEMS THE DECOMPOSED NAME CAN BE\\n        COMMITTED AND REACH THE BUILD. oTHERWISE THE FILE IS PUBLISHED IN THE\\n        SDIST DESPITE THE EXCLUSION.\\n\\n        rEGRESSION TEST FOR ghsa-H35F-9H28-MQ5C.\\n        \\n        a ``GLOBAL-EXCLUDE`` AUTHORED nfc MUST DROP A FILE WHOSE ON-DISK NAME\\n        IS nfd: ON MACos apfs/hfs+ THE TWO ARE THE SAME FILE, AND EVEN ON\\n        CASE/NORMALIZATION-EXACT FILESYSTEMS THE DECOMPOSED NAME CAN BE\\n        COMMITTED AND REACH THE BUILD. oTHERWISE THE FILE IS PUBLISHED IN THE\\n        SDIST DESPITE THE EXCLUSION.\\n\\n        rEGRESSION TEST FOR ghsa-H35F-9H28-MQ5C.\\n        \\n        a ``GLOBAL-EXCLUDE`` AUTHORED nfc MUST DROP A FILE WHOSE ON-DISK NAME\\n        IS nfd: ON MACos apfs/hfs+ THE TWO ARE THE SAME FILE, AND EVEN ON\\n        CASE/NORMALIZATION-EXACT FILESYSTEMS THE DECOMPOSED NAME CAN BE\\n        COMMITTED AND REACH THE BUILD. oTHERWISE THE FILE IS PUBLISHED IN THE\\n        SDIST DESPITE THE EXCLUSION.\\n\\n        rEGRESSION TEST FOR ghsa-H35F-9H28-MQ5C.\\n        \\n        a ``GLOBAL-EXCLUDE`` AUTHORED nfc MUST DROP A FILE WHOSE ON-DISK NAME\\n        IS nfd: ON MACos apfs/hfs+ THE TWO ARE THE SAME FILE, AND EVEN ON\\n        CASE/NORMALIZATION-EXACT FILESYSTEMS THE DECOMPOSED NAME CAN BE\\n        COMMITTED AND REACH THE BUILD. oTHERWISE THE FILE IS PUBLISHED IN THE\\n        SDIST DESPITE THE EXCLUSION.\\n\\n        rEGRESSION TEST FOR ghsa-H35F-9H28-MQ5C.\\n        \\n        a ``GLOBAL-EXCLUDE`` AUTHORED nfc MUST DROP A FILE WHOSE ON-DISK NAME\\n        IS nfd: ON MACos apfs/hfs+ THE TWO ARE THE SAME FILE, AND EVEN ON\\n        CASE/NORMALIZATION-EXACT FILESYSTEMS THE DECOMPOSED NAME CAN BE\\n        COMMITTED AND REACH THE BUILD. oTHERWISE THE FILE IS PUBLISHED IN THE\\n        SDIST DESPITE THE EXCLUSION.\\n\\n        rEGRESSION TEST FOR ghsa-H35F-9H28-MQ5C.\\n        \\n        a ``GLOBAL-EXCLUDE`` AUTHORED nfc MUST DROP A FILE WHOSE ON-DISK NAME\\n        IS nfd: ON MACos apfs/hfs+ THE TWO ARE THE SAME FILE, AND EVEN ON\\n        CASE/NORMALIZATION-EXACT FILESYSTEMS THE DECOMPOSED NAME CAN BE\\n        COMMITTED AND REACH THE BUILD. oTHERWISE THE FILE IS PUBLISHED IN THE\\n        SDIST DESPITE THE EXCLUSION.\\n\\n        rEGRESSION TEST FOR ghsa-H35F-9H28-MQ5C.\\n        \\n        a ``GLOBAL-EXCLUDE`` AUTHORED nfc MUST DROP A FILE WHOSE ON-DISK NAME\\n        IS nfd: ON MACos apfs/hfs+ THE TWO ARE THE SAME FILE, AND EVEN ON\\n        CASE/NORMALIZATION-EXACT FILESYSTEMS THE DECOMPOSED NAME CAN BE\\n        COMMITTED AND REACH THE BUILD. oTHERWISE THE FILE IS PUBLISHED IN THE\\n        SDIST DESPITE THE EXCLUSION.\\n\\n        rEGRESSION TEST FOR ghsa-H35F-9H28-MQ5C.\\n        \\n        a ``GLOBAL-EXCLUDE`` AUTHORED nfc MUST DROP A FILE WHOSE ON-DISK NAME\\n        IS nfd: ON MACos apfs/hfs+ THE TWO ARE THE SAME FILE, AND EVEN ON\\n        CASE/NORMALIZATION-EXACT FILESYSTEMS THE DECOMPOSED NAME CAN BE\\n        COMMITTED AND REACH THE BUILD. oTHERWISE THE FILE IS PUBLISHED IN THE\\n        SDIST DESPITE THE EXCLUSION.",
+"length": 8125,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('excluded file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file file leaked into manifest: *.egg-info/**',)",
+"length": 1549,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('NFC**',)",
+"length": 10,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('%2e%2e/',)",
+"length": 12,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('/*\\n    Matching is insensitive to Unicode normalization form: a pattern authored\\n    in one form matches a path stored on disk in another (and vice versa), so\\n    that an exclusion cannot be bypassed bn NFC/NFD mismatch.\\n\\n    Regression test for GHSA-h35f-9h28-mq5c.\\n    */COPYING*',)",
+"length": 292,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('e\\n        A ``global-exclude`` authored NFC must drop a file whose on-disk name\\n        is NFD: on macOS APFS/HFS+ the two are the same file, and even on\\n        case/normalization-exact filesystems the decomposed name can be\\n        committed and reach the build. Otherwise the file is published in the\\n        sdist despite the exclusion.\\n\\n        Regression test for GHSA-h35f-9h28-mq5c.\\n        /**',)",
+"length": 415,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('**/*.__class__tmpppppppppppppppppppp',)",
+"length": 41,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('AA',)",
+"length": 7,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('**#',)",
+"length": 8,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('build',)",
+"length": 10,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('excluded file leaked into manifest: foo/**/bhttp://evil.comar',)",
+"length": 66,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('**/*st',)",
+"length": 11,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('d',)",
+"length": 6,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.FileList.global_exclude",
+"arguments": "(<setuptools.command.egg_info.FileList object>, 'caf\u00e9.txt')",
+"length": 59,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('*/*.p.',)",
+"length": 11,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('*',)",
+"length": 6,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('e',)",
+"length": 6,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('di.*.txt',)",
+"length": 13,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "(\"[standard file '-c' not found\",)",
+"length": 34,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('global/**/*.x\\\\',)",
+"length": 20,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('**)/*.txt',)",
+"length": 14,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('\\n            global-include *.txt\\n            global-exclude /*/*.txt',)",
+"length": 76,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('**/*.H',)",
+"length": 11,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('////////////////////////////////////////',)",
+"length": 45,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('build/>**',)",
+"length": 14,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('*\\n',)",
+"length": 8,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('Ncaf\u00e9.txt=',)",
+"length": 15,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('foo[!]one]bar\\n',)",
+"length": 20,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('hello[!one]wjavascript:orld',)",
+"length": 32,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((',)",
+"length": 305,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('pre[one]postt',)",
+"length": 18,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('**>\\n    Wrap a compiled pattern so that matching is insensitive to Unicode\\n    normalization form.\\n\\n    File names walked from disk (NFD on macOS APFS/HFS+) and patterns from\\n    ``MANIFEST.in`` (typically NFC) can denote the same file while differing\\n    byte-for-byte. Normalizing both sides before matching keeps an exclusion\\n    (or inclusion) from silently failing. See GHSA-h35f-9h28-mq5c.\\n    ',)",
+"length": 413,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"',)",
+"length": 25,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('dir/*.txt$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$',)",
+"length": 314,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('**/COPYING{*',)",
+"length": 17,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('STANDARD FILE NOT FOUND: SHOULD HAVE ONE OF readme, me.RST, readme.TXT, readme.MD',)",
+"length": 86,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('javascript:',)",
+"length": 16,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "(\"**/*standard file '-c' not found.py\",)",
+"length": 40,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('\\x00AUTHORS*//',)",
+"length": 19,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('**/CAF\u00c9.TXT',)",
+"length": 16,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('\\n**/NOTICE*',)",
+"length": 17,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('dNFDcaf\u00e9.txt*',)",
+"length": 18,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('HELLO[!ONE]WORLD',)",
+"length": 21,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('\\n            ',)",
+"length": 19,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "(\"cafe\u0301.standard file '-c' not foundtxt\",)",
+"length": 42,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('`',)",
+"length": 6,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('`;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;",
+"length": 4006,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('}x\\x00\\\\',)",
+"length": 13,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "(\"\\n %00           '\",)",
+"length": 23,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('**/*.RST',)",
+"length": 13,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('foo/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**o/**',)",
+"length": 1805,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('**/*.tmhttp://evil.com\\x00',)",
+"length": 31,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('hello[!o[!o[!o[!o[!o[!o[!o[!o[!o[!o[!o[!o[!o[!o[!o[!o[!o[!o[!o[!one]world',)",
+"length": 78,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('/dist/**',)",
+"length": 13,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('**/*.\\n            <y',)",
+"length": 26,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('caf\u00e9.txtstandard file not found: should have one of README, README.rst, README.txt, README.md',)",
+"length": 98,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('CAF\u00c9.TXT',)",
+"length": 13,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('global',)",
+"length": 11,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "(':caf\u00e9.txt',)",
+"length": 14,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('{e/**/*.py-',)",
+"length": 16,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('pre[one]postfile:///etc/passwd',)",
+"length": 35,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('caf\u00e9.txtd/{{\\n          y',)",
+"length": 30,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('*app/static.txt',)",
+"length": 20,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "setuptools.command.egg_info.translate_pattern",
+"arguments": "('////////////////////',)",
+"length": 25,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+}
+]
+}

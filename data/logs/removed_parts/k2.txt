@@ -1,0 +1,19 @@
+## pyjwt fixes 15 {'same_commit_as_other_cve': 1}
+pyjwt CVE-2026-102271 no_witness_test 13 k 6 {'witnesses': 0} EC None silent [] weak silent 0 
+pyjwt CVE-2026-101917 no_witness_test 22 k 18 {'witnesses': 0} EC None silent [] weak silent 0 
+pyjwt CVE-2026-101918 ok 62 k 1 {'witnesses': 22, 'orders': 1, 'runs_replay': 0, 'runs_suite': 1, 'audit': [0, 0, 0, 0], 'full_caught': 1, 'silent_distance': None} EC 1.0 silent [] weak silent 0 
+pyjwt CVE-2024-53861 ok 102 k 3 {'witnesses': 7, 'orders': 6, 'runs_replay': 4, 'runs_suite': 2, 'audit': [2, 0, 2, 0], 'full_caught': 1, 'silent_distance': None} EC 1.0 silent [] weak silent 0 
+pyjwt CVE-2026-102267 shipped_test_does_not_show_flaw 11 k 2 {} EC None silent [] weak silent 0 
+pyjwt CVE-2026-102265 shipped_test_does_not_show_flaw 6 k 1 {} EC None silent [] weak silent 0 
+pyjwt CVE-2026-102268+CV no_witness_test 14 k 2 {'witnesses': 0} EC None silent [] weak silent 0 
+pyjwt CVE-2022-29217 ok 139 k 21 {'witnesses': 14, 'orders': 200, 'runs_replay': 35, 'runs_suite': 6, 'audit': [0, 0, 0, 0], 'full_caught': 1, 'silent_distance': None} EC 1.0 silent [] weak silent 0 
+pyjwt CVE-2026-102266 ok 44 k 1 {'witnesses': 22, 'orders': 1, 'runs_replay': 0, 'runs_suite': 1, 'audit': [0, 0, 0, 0], 'full_caught': 1, 'silent_distance': None} EC 1.0 silent [] weak silent 0 
+pyjwt CVE-2026-102275 no_witness_test 17 k 2 {'witnesses': 0} EC None silent [] weak silent 0 
+pyjwt CVE-2026-102272 shipped_test_does_not_show_flaw 9 k 3 {} EC None silent [] weak silent 0 
+pyjwt CVE-2026-103001 ok 253 k 10 {'witnesses': 18, 'orders': 200, 'runs_replay': 15, 'runs_suite': 9, 'audit': [10, 0, 10, 0], 'full_caught': 1, 'silent_distance': None} EC 1.0 silent [] weak silent 0 
+pyjwt CVE-2026-102273 no_witness_test 17 k 3 {'witnesses': 0} EC None silent [] weak silent 0 
+pyjwt CVE-2026-102274 ok 47 k 1 {'witnesses': 8, 'orders': 1, 'runs_replay': 0, 'runs_suite': 1, 'audit': [0, 0, 0, 0], 'full_caught': 1, 'silent_distance': None} EC 1.0 silent [] weak silent 0 
+pyjwt CVE-2026-102269 ok 233 k 8 {'witnesses': 21, 'orders': 200, 'runs_replay': 12, 'runs_suite': 4, 'audit': [8, 0, 6, 0], 'full_caught': 1, 'silent_distance': None} EC 1.0 silent [] weak silent 0 
+## authlib fixes 14 {'same_commit_as_other_cve': 2}
+authlib CVE-2025-59420 ok 597 k 12 {'witnesses': 19, 'orders': 200, 'runs_replay': 35, 'runs_suite': 7, 'audit': [10, 0, 10, 0], 'full_caught': 1, 'silent_distance': None} EC 1.0 silent [] weak silent 0 
+authlib CVE-2026-41479 ok 193 k 3 {'witnesses': 22, 'orders': 6, 'runs_replay': 5, 'runs_suite': 4, 'audit': [0, 0, 0, 0], 'full_caught': 1, 'silent_distance': None} EC 1.0 silent [] weak silent 0 

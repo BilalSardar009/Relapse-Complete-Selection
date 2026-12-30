@@ -1,0 +1,44 @@
+{
+"fix": "dulwich_c2446e51b4",
+"selection_inputs": 2,
+"held_out_inputs": 2,
+"one_pool_split": true,
+"inputs": [
+{
+"function": "dulwich.patch.get_summary",
+"arguments": "(<Commit b'fd4b3caba1bd85ec8810962331024cb76e88d25c'>,)",
+"length": 55,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "dulwich.patch.get_summary",
+"arguments": "(<Commit b'c50832c3e591d1be436438004b2807b72a5062c0'>,)",
+"length": 55,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "dulwich.patch.get_summary",
+"arguments": "(<Commit b'c9a70a38a550a1cf89a810fa05d2c1d03fc7891f'>,)",
+"length": 55,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+},
+{
+"function": "dulwich.patch.get_summary",
+"arguments": "(<Commit b'69c56d3ff530c3e720dd1c214a1119f924fdaecf'>,)",
+"length": 55,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "value"
+}
+]
+}

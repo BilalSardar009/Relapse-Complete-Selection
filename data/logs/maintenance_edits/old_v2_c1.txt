@@ -1,0 +1,36 @@
+asyncssh_3d515ba9ba RA 150 made {'R': 4, 'C': 5} run 9 weaker 4 minimal 1 20 s
+authlib_867e3f87b0 RA 74 made {'R': 40, 'C': 31} run 71 weaker 6 minimal 1 66 s
+authlib_95ad1f90ac RA 150 made {'R': 21, 'C': 28} run 49 weaker 26 minimal 5 14 s
+authlib_e0863d5129 RA 148 made {'R': 11, 'C': 17} run 28 weaker 6 minimal 1 20 s
+authlib_e3bd41cb29 RA 150 made {'R': 83, 'C': 60} run 120 weaker 10 minimal 2 48 s
+black_4937fe6cf2 RA 150 made {'R': 60, 'C': 85} run 145 weaker 1 minimal 1 90 s
+flask-cors_e970988bea RA 150 made {'R': 22, 'C': 29} run 51 weaker 3 minimal 2 43 s
+foreman-mcp-server_0f166d7e3e RA 68 made {'C': 13, 'R': 1} run 14 weaker 1 minimal 1 68 s
+gitpython_56806080c1 RA 150 made {'R': 31, 'C': 43} run 74 weaker 29 minimal 4 46 s
+jinja2_0668239dc6 RA 150 made {'R': 17, 'C': 14} run 31 weaker 8 minimal 1 14 s
+jinja2_716795349a RA 150 made {'R': 17, 'C': 14} run 31 weaker 8 minimal 1 14 s
+lxml-html-clean_2ef732667d RA 150 made {'C': 35, 'R': 25} run 60 weaker 34 minimal 4 22 s
+ERROR mistune_0938fb781d y
+    z=J.pools(info); z['env']['PYTHONPATH']='/home/claude/p10/rtw:'+z['env']['PYTHONPATH']; a=z['a']; z['P']=z['P'][:a]; base=J.ran(z,z['news'])[0]; old=J.ran(z,z['olds'])[0]; RA=frozenset(old-base); V=[]; rng=random.Random(nm)
+                                                                                                                                                                                             ~~~^~~~~
+TypeError: unsupported operand type(s) for -: 'NoneType' and 'NoneType'
+
+mistune_c7101fcbb6 RA 150 made {'R': 18, 'C': 30} run 48 weaker 13 minimal 2 14 s
+nltk_89fe2ec2c6 RA 150 made {'R': 78, 'C': 86} run 146 weaker 15 minimal 3 281 s
+plotai_bdcfb13484 RA 150 made {'R': 8, 'C': 8} run 16 weaker 3 minimal 1 81 s
+pyjwt_0c87c8c8b1 RA 150 made {'R': 14, 'C': 30} run 44 weaker 0 minimal 0 12 s
+pyjwt_33022c2552 RA 129 made {'R': 14, 'C': 15} run 29 weaker 10 minimal 1 9 s
+pyjwt_801cd12852 RA 150 made {'R': 66, 'C': 77} run 137 weaker 71 minimal 5 236 s
+pyjwt_8b4e233a22 RA 150 made {'R': 10, 'C': 23} run 33 weaker 16 minimal 2 14 s
+pyjwt_9c528670c4 RA 150 made {'C': 42, 'R': 36} run 78 weaker 18 minimal 3 24 s
+pyjwt_e6f4840100 RA 150 made {'R': 36, 'C': 34} run 70 weaker 3 minimal 1 21 s
+pymdown-extensions_b7bb4878d6 RA 79 made {'C': 53, 'R': 42} run 95 weaker 9 minimal 1 25 s
+restrictedpython_3b47440070 RA 6 made {'R': 20, 'C': 35} run 55 weaker 10 minimal 4 30 s
+restrictedpython_48a92c5bb6 RA 150 made {'R': 1} run 1 weaker 0 minimal 0 0 s
+scitokens_2d1cc9e42b RA 150 made {'R': 29, 'C': 46} run 75 weaker 16 minimal 1 40 s
+setuptools_dd9f436a36 RA 150 made {'R': 58, 'C': 74} run 132 weaker 21 minimal 1 184 s
+social-auth-core_dee7ad1785 RA 150 made {'R': 42, 'C': 44} run 86 weaker 13 minimal 2 64 s
+sqlparse_d1d8060274 RA 150 made {'R': 86, 'C': 116} run 176 weaker 36 minimal 4 65 s
+tornado_b39b892bf7 RA 150 made {'R': 109, 'C': 108} run 168 weaker 29 minimal 6 69 s
+virtualenv_d721ff140c RA 150 made {'R': 29, 'C': 37} run 66 weaker 3 minimal 2 45 s
+virtualenv_dec4cec5d1 RA 0 made {'R': 38, 'C': 22} run 60 weaker 0 minimal 0 47 s

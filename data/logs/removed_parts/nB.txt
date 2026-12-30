@@ -1,0 +1,37 @@
+## setuptools fixes 4 {}
+setuptools CVE-2025-47273 no_changed_test 0 k 4 {} [] 
+setuptools CVE-2022-40897 test_suite_unusable 8 k 1 {} [] 
+setuptools CVE-2026-59890 test_suite_unusable 3 k 6 {} [] 
+setuptools CVE-2024-6345 more_than_7_parts 0 k 11 {} [] 
+## markdown-it-py fixes 2 {}
+markdown-it-py CVE-2023-26302 ok 33 k 1 {'witnesses': 46, 'states': 3, 'relapse': 2, 'suite_runs': 2, 'audit': [0, 0], 'full_caught': 1, 'silent': 0, 'silent_smallest': []} [1.0, 1.0] 
+markdown-it-py CVE-2023-26303 no_witness_test 11 k 5 {'witnesses': 0} [] 
+## aiosmtpd fixes 2 {}
+aiosmtpd CVE-2024-34083 no_changed_test 0 k 1 {} [] 
+aiosmtpd CVE-2024-27305 test_suite_unusable 21 k 5 {} [] 
+## bleach fixes 1 {'before_2019-01-01': 1}
+bleach CVE-2021-23980 no_witness_test 24 k 4 {'witnesses': 0} [] 
+## datamodel-code-generator fixes 8 {'too_large_or_tangled': 3, 'not_on_default_branch': 1}
+datamodel-code-generator CVE-2026-55390 test_suite_unusable 38 k 7 {} [] 
+datamodel-code-generator CVE-2026-54655 more_than_7_parts 5 k 12 {} [] 
+datamodel-code-generator CVE-2026-54654 test_suite_unusable 7 k 7 {} [] 
+datamodel-code-generator CVE-2026-55403 more_than_7_parts 3 k 16 {} [] 
+datamodel-code-generator CVE-2026-55415 more_than_7_parts 5 k 12 {} [] 
+datamodel-code-generator CVE-2026-55389 more_than_7_parts 5 k 13 {} [] 
+datamodel-code-generator CVE-2026-54653 test_suite_unusable 9 k 6 {} [] 
+datamodel-code-generator CVE-2026-54656 more_than_7_parts 2 k 38 {} [] 
+## psd-tools fixes 2 {}
+psd-tools CVE-2026-59991 more_than_7_parts 1 k 9 {} [] 
+psd-tools CVE-2026-27809 more_than_7_parts 0 k 30 {} [] 
+## eml-parser fixes 1 {'no_python_source_change': 1, 'same_commit_as_other_cve': 2}
+eml-parser CVE-2026-55618+CVE more_than_7_parts 0 k 12 {} [] 
+## weasyprint fixes 3 {}
+weasyprint CVE-2025-68616 no_changed_test 0 k 2 {} [] 
+weasyprint CVE-2026-106443 shipped_test_does_not_show_flaw 26 k 3 {} [] 
+weasyprint CVE-2024-28184 no_changed_test 0 k 4 {} [] 
+## cairosvg fixes 4 {}
+cairosvg CVE-2021-21236 no_changed_test 0 k 4 {} [] 
+cairosvg CVE-2023-27586 no_changed_test 0 k 3 {} [] 
+cairosvg CVE-2026-107378 no_changed_test 0 k 6 {} [] 
+cairosvg CVE-2026-31899 no_changed_test 0 k 3 {} [] 
+## pyasn1 fixes 2 {'not_on_default_branch': 3}

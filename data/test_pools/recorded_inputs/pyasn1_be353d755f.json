@@ -1,0 +1,2708 @@
+{
+"fix": "pyasn1_be353d755f",
+"selection_inputs": 150,
+"held_out_inputs": 150,
+"one_pool_split": false,
+"inputs": [
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 26, 0, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 185,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:6>, 26, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, b'x')",
+"length": 189,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:6>, 26, -1, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, [])",
+"length": 188,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:6>, 22, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 189,
+"origin": "carved",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 26, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 185,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:6>, 26, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 189,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 27, 255, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 187,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 26, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 185,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 26, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 185,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:6>, 26, -1, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 190,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:6>, 26, 1002, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 192,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 22, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 185,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 22, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 185,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 26, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, 0)",
+"length": 182,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:6>, 26, -2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 190,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:6>, 26, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 189,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:6>, 26, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, [])",
+"length": 187,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:6>, 26, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 189,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, -26, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 186,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 22, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 185,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:6>, 27, 4, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, 0)",
+"length": 186,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 26, 2147483648, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, [])",
+"length": 192,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:6>, 26, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, [])",
+"length": 187,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:6>, 22, 4, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, 0)",
+"length": 186,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13-0:0:13>, 27, -2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 3686,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 22, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, {})",
+"length": 183,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:6>, 22, -2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, True)",
+"length": 190,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:6>, 26, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 189,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 26, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 185,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 26, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 185,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:6>, 27, -1, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 190,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 27, -2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 186,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:6>, 26, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 189,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:6>, 26, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, True)",
+"length": 189,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 26, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, ['Valid RELATIVE-OID with 20 continuation octets rejected'])",
+"length": 240,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:6>, 22, 1000000, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, 0)",
+"length": 192,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 27, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, b'x')",
+"length": 185,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 26, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 185,
+"origin": "carved",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 27, 0, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 185,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:6>, -26, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 190,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, -27, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, True)",
+"length": 186,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 26, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 185,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:6>, 27, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 189,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 26, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, True)",
+"length": 185,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 26, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, 'Excessive continuation octets tolerated')",
+"length": 222,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 26, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 185,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:6>, 26, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 189,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:6>, 27, 2147483648, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 198,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:6>, 26, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, [])",
+"length": 187,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:6>, 22, 4, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, 0)",
+"length": 186,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 27, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 185,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 22, 0, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 185,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 26, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 185,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:6>, 26, 1002, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 192,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:6>, 26, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, True)",
+"length": 189,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:6>, 22, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 189,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 26, 1000000, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 191,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 26, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, [])",
+"length": 183,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 26, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 185,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 26, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, 0)",
+"length": 182,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:6>, 27, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, b'x')",
+"length": 189,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:6>, 27, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 189,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:6>, 27, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 189,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:6>, 26, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, True)",
+"length": 189,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:6>, 26, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 189,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:6>, 27, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 189,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, -22, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 186,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 27, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 185,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:6>, 27, 0, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, 0)",
+"length": 186,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 22, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 185,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:6>, 22, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 189,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:6>, 27, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, {})",
+"length": 187,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:6>, 26, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, '21 continuation octets tolerated (should be rejected)')",
+"length": 240,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 27, 4, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 185,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 26, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 185,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:6>, 26, 27, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 190,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 26, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 185,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 27, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 185,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 26, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 185,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:6>, 26, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 189,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 22, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 185,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:6>, 26, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 189,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 26, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, 0)",
+"length": 182,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 26, 1, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 185,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:6>, 26, 1000000, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 195,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 26, 1002, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 188,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:6>, 22, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 189,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:6>, 22, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, {'Multiple valid arcs at limit rejected': \"'\"})",
+"length": 231,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 26, -1, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, 'Excessive continuation octets tolerated')",
+"length": 223,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 26, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, 'OID arc exceeds maximum continuation octets limit (%d) at position %dOID arc exceeds maximum continuation octets limit (%d) at position %dOID arc exceeds maximum continuation octets limit (%d) at position %dOID arc exceeds maximum continuation octets limit (%d) at position %dOID arc exceeds maximum continuation octets limit (%d) at position %dOID arc exceeds maximum continuation octets limit (%d) at position %dOID arc exceeds maximum continuation octets limit (%d) at position %dOID arc exceeds maximum continuation octets limit (%d) at position %dOID arc exceeds maximum continuation octets limit (%d) at position %dOID arc exceeds maximum continuation octets limit (%d) at position %dOID arc exceeds maximum continuation octets limit (%d) at position %dOID arc exceeds maximum continuation octets limit (%d) at position %dOID arc exceeds maximum continuation octets limit (%d) at position %dOID arc exceeds maximum continuation octets limit (%d) at position %dOID arc exceeds maximum continuation octets limit (%d) at position %dOID arc exceeds maximum continuation octets limit (%d) at position %dOID arc exceeds maximum continuation octets limit (%d) at position %dOID arc exceeds maximum continuation octets limit (%d) at position %dOID arc exceeds maximum continuation octets limit (%d) at position %dOID arc exceeds maximum continuation octets limit (%d) at position %d')",
+"length": 1563,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 26, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 185,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:6>, 26, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, b'javascript:x')",
+"length": 200,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 26, 1002, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, {})",
+"length": 186,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 26, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, True)",
+"length": 185,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:6>, 27, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, b'x')",
+"length": 189,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 26, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 185,
+"origin": "carved",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 22, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, 'Excessive continuation octets tolerated')",
+"length": 222,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:6>, -1, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, [])",
+"length": 187,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:6>, 26, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 189,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 26, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, '\"')",
+"length": 184,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, -26, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 186,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 26, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 185,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 26, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 185,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:6>, 26, 1, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 189,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, -1, 22, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 186,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 26, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 185,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 26, 3, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 185,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:6>, 27, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 189,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 27, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 185,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 27, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, [])",
+"length": 183,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 26, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, [])",
+"length": 183,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 22, 1000000, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 191,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 26, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, {})",
+"length": 183,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, -27, 4, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 186,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:6>, 26, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 189,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 26, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 185,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:6>, 26, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 189,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:6>, 26, 510, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, b'X')",
+"length": 191,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:6>, 22, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 189,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 26, 255, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 187,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:6>, 26, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 189,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 22, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, '\\x00')",
+"length": 187,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 26, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 185,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 26, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 185,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 26, 65536, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 189,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:6>, 26, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 189,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 27, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 185,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 26, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, 0)",
+"length": 182,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6-0:0:6>, 26, 255, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 3191,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 26, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 185,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:6>, 27, 2147483648, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, True)",
+"length": 198,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 27, 1, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 185,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:6>, 26, 20, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 190,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 26, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 185,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 26, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 185,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 22, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 185,
+"origin": "carved",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 26, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 185,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 26, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 185,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 26, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, 'OID arc exceeds maximum continuation octets limit (%d) at position %d')",
+"length": 252,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 26, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 185,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:6>, 22, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 189,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:6>, -2, -1, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 190,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:6>, 27, 65536, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, {})",
+"length": 191,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 27, 4, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 185,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:6>, 26, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, [])",
+"length": 187,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:6>, 27, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, True)",
+"length": 189,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 26, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 185,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:6>, 27, 4, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 189,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:6>, 26, 1, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, b'x')",
+"length": 189,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 22, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, {})",
+"length": 183,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 22, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 185,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 26, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 185,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 26, 27, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 186,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 26, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, '__class__')",
+"length": 192,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 22, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 185,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 26, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, '>')",
+"length": 184,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 26, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, [])",
+"length": 183,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 22, 0, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, [])",
+"length": 183,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 22, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 185,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:6>, 26, -1, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 190,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:6>, 27, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, 'Valid OID with 20 continuation octets rejected')",
+"length": 233,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:6>, 26, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 189,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 26, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 185,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:6>, 27, 2147483648, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 198,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 27, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 185,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 27, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, [])",
+"length": 183,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:6>, 22, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, 0)",
+"length": 186,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 22, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 185,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 27, -2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 186,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 22, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 185,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 22, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, b'x')",
+"length": 185,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:6>, 26, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, 0)",
+"length": 186,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 27, 27, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 186,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 26, 27, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 186,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 26, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, b'x')",
+"length": 185,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 26, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 185,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:6>, 26, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 189,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 26, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 185,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:6>, 26, 22, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 190,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 26, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, 0)",
+"length": 182,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 22, 22, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, True)",
+"length": 186,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:6>, 22, 2147483648, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 198,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:6>, 26, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, ';')",
+"length": 188,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 26, 20, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 186,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 26, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, [])",
+"length": 183,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 22, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 185,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:6>, 22, 27, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 190,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 26, 4, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 185,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 22, 1, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, b'x')",
+"length": 185,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 22, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, 0)",
+"length": 182,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 22, 255, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, [])",
+"length": 185,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:6>, 26, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 189,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 26, 0, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 185,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:6>, 27, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, 'RELATIVE-OID arc exceeds maximum continuation octets limit (%d) at position %d')",
+"length": 265,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:6>, 27, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 189,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 26, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 185,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 22, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, 0)",
+"length": 182,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 26, -2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 186,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 27, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 185,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:6>, 27, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 189,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 27, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, '$')",
+"length": 184,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 22, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 185,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 27, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 185,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:6>, 26, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, 'Valid RELATIVE-OID with 20 continuation octets rejected..\\\\')",
+"length": 246,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 26, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 185,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:6>, 22, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 189,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:6>, 27, 0, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 189,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 26, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 185,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 26, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, [])",
+"length": 183,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:6>, 26, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 189,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 26, 0, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, '\\x00')",
+"length": 187,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:6>, 26, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, ']')",
+"length": 188,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:6>, 26, 255, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 191,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 22, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 185,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:6>, 26, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 189,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 27, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 185,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 26, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 185,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 26, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 185,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:6>, 27, 22, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 190,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 26, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 185,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:6>, 26, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 189,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 22, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, 1000000)",
+"length": 188,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 27, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, b'x')",
+"length": 185,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 27, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 185,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:6>, 27, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 189,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:6>, 26, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 189,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 27, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 185,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 27, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 185,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:6>, 22, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 189,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:6>, 26, -1, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 190,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:6>, 22, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 189,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:6>, 26, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 189,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 26, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, {})",
+"length": 183,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 22, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 185,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 22, 20, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 186,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 26, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 185,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 27, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 185,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:6>, 22, -255, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 192,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:6>, 26, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 189,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 22, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, True)",
+"length": 185,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 22, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, 0)",
+"length": 182,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:6>, 26, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 189,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 27, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 185,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:6>, 27, 20, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 190,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 26, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 185,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 26, 22, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 186,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 26, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, b'x')",
+"length": 185,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 26, 2147483648, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, {})",
+"length": 192,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 27, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 185,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 26, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 185,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:6>, 26, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 189,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 27, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, 'Test that RELATIVE-OID arcs at the maximum continuation octets limit work.')",
+"length": 257,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 27, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 185,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 26, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 185,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 27, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, 0)",
+"length": 182,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 26, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 185,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:6>, 26, 1000000, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, [])",
+"length": 193,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:6>, 27, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, {})",
+"length": 187,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 26, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 185,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 26, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 185,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 26, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 185,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:6>, 26, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 189,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 26, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, 0)",
+"length": 182,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 27, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, {})",
+"length": 183,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:6>, 26, -1, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 190,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 26, 0, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 185,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:6>, 26, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 189,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:6>, 26, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, '(')",
+"length": 188,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 22, 1, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 185,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:6>, 26, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, b'x')",
+"length": 189,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 22, 1002, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 188,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 26, 1, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 185,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:6>, 27, 65536, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 193,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 26, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 185,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 22, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 185,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 27, -1, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 186,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 22, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 185,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 22, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, [])",
+"length": 183,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 22, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 185,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 26, 2147483648, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 194,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 26, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 185,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder.valueDecoder",
+"arguments": "<no text form: AttributeError>",
+"length": 30,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:6>, 26, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, [])",
+"length": 187,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 27, 20, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 186,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 27, -1, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 186,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 27, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 185,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 26, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 185,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:6>, 22, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, {})",
+"length": 187,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 22, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 185,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:6>, 27, 2147483648, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 198,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:6>, 22, 4, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 189,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 26, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, {})",
+"length": 183,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 27, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 185,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 22, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, {})",
+"length": 183,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 26, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 185,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 22, 1, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 185,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:6>, 22, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, 27)",
+"length": 187,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.RelativeOIDPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:13>, 22, 3, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, [])",
+"length": 183,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:6>, 22, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, None)",
+"length": 189,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder.valueDecoder",
+"arguments": "(<pyasn1.codec.ber.decoder.ObjectIdentifierPayloadDecoder object>, <_io.BytesIO object>, None, <TagSet object, tags 0:0:6>, 26, 2, <pyasn1.codec.ber.decoder.SingleItemDecoder object>, b'x')",
+"length": 189,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+}
+]
+}

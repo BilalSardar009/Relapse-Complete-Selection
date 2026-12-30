@@ -1,0 +1,114 @@
+pyjwt_180783930d CVE-2026-102272 record_no_input_shows_the_flaw 15 k 3 {'pass': 372, 'skip': 4} {} None f2p None ways None | one None None | cov None None | RCS None None | pool None
+pyjwt_ba4853a75f CVE-2026-101917 ok 74 k 18 {'pass': 38} {'W': 112, 'S': 613, 'V': 21} refusal f2p 6 ways [[5]] | one 1.0 0 | cov 1.0 1.0 | RCS 1.0 1 | pool 1.0
+pyjwt_0a795b8e1f CVE-2026-102267 record_no_input_shows_the_flaw 15 k 2 {'pass': 31} {} None f2p None ways None | one None None | cov None None | RCS None None | pool None
+virtualenv_dec4cec5d1 CVE-2026-22702 ok 53 k 3 {'pass': 122, 'skip': 2} {'V': 407} changed result f2p 150 ways [[2]] | one 1.0 0 | cov 1.0 1.0 | RCS 1.0 1 | pool 1.0
+virtualenv_a01ed3e2f2 CVE-2026-102930 record_no_input_shows_the_flaw 13 k 21 {'pass': 75} {} None f2p None ways None | one None None | cov None None | RCS None None | pool None
+virtualenv_2bfdc0230d CVE-2026-113724 record_no_input_shows_the_flaw 6 k 8 {'pass': 61, 'skip': 7} {} None f2p None ways None | one None None | cov None None | RCS None None | pool None
+virtualenv_d721ff140c CVE-2026-102937 ok 84 k 20 {'pass': 118, 'skip': 74} {'V': 933} changed result f2p 150 ways [[13]] | one 1.0 0 | cov 1.0 1.0 | RCS 1.0 1 | pool 1.0
+virtualenv_b0008a5888 CVE-2026-113715 record_no_call_recorded 71 k 8 {'pass': 266, 'skip': 82, 'fail': 19} None None f2p None ways None | one None None | cov None None | RCS None None | pool None
+virtualenv_d25f28699e CVE-2026-113721 ok 254 k 29 {'pass': 439, 'skip': 190, 'fail': 20} {'S': 781} refusal f2p 150 ways [[8]] | one 0.98 17 | cov 0.98 0.85 | RCS 1.0 1 | pool 1.0
+virtualenv_2519941bed CVE-2026-113722 record_no_input_shows_the_flaw 190 k 19 {'pass': 316, 'skip': 59} {'W': 600} None f2p None ways None | one None None | cov None None | RCS None None | pool None
+virtualenv_7babec66e0 CVE-2026-113714+ ok 108 k 17 {'pass': 184} {'S': 676} refusal f2p 150 ways [[15, 16, 17]] | one 1.0 0 | cov 1.0 1.0 | RCS 1.0 1 | pool 1.0
+strawberry-graphql_24c5e46d57 CVE-2026-107727 record_no_call_recorded 46 k 6 {'skip': 634, 'pass': 120, 'fail': 9} None None f2p None ways None | one None None | cov None None | RCS None None | pool None
+strawberry-graphql_2ebb79796c CVE-2026-107728 record_no_input_shows_the_flaw 80 k 7 {'pass': 274, 'skip': 361} {} None f2p None ways None | one None None | cov None None | RCS None None | pool None
+strawberry-graphql_526eb82b70 CVE-2025-22151 record_no_call_recorded 37 k 14 {} None None f2p None ways None | one None None | cov None None | RCS None None | pool None
+pyload-ng_33c55da084 CVE-2026-35459 record_no_call_recorded 13 k 16 {'pass': 17} None None f2p None ways None | one None None | cov None None | RCS None None | pool None
+pyload-ng_5823327d0b CVE-2025-61773 record_no_call_recorded 4 k 5 {} None None f2p None ways None | one None None | cov None None | RCS None None | pool None
+pyload-ng_f4e2d12416 CVE-2025-7346 record_no_call_recorded 2 k 2 {} None None f2p None ways None | one None None | cov None None | RCS None None | pool None
+pyload-ng_fe94451dcc CVE-2024-1240+CV record_no_call_recorded 2 k 10 {} None None f2p None ways None | one None None | cov None None | RCS None None | pool None
+pyload-ng_b76b6d4ee5 CVE-2026-33992 record_no_call_recorded 3 k 5 {} None None f2p None ways None | one None None | cov None None | RCS None None | pool None
+pyload-ng_695bb70cd8 CVE-2023-47890 record_no_call_recorded 4 k 4 {'fail': 2} None None f2p None ways None | one None None | cov None None | RCS None None | pool None
+pyload-ng_c035714c05 CVE-2023-0227 record_no_call_recorded 8 k 5 {'fail': 2} None None f2p None ways None | one None None | cov None None | RCS None None | pool None
+pyload-ng_c4cf995a28 CVE-2026-35463+C record_no_call_recorded 7 k 6 {'fail': 2} None None f2p None ways None | one None None | cov None None | RCS None None | pool None
+datamodel-code-generator_577d49569c CVE-2026-55415 record_no_call_recorded 29 k 12 {} None None f2p None ways None | one None None | cov None None | RCS None None | pool None
+datamodel-code-generator_2ff4a72b45 CVE-2026-55389 record_no_call_recorded 23 k 13 {} None None f2p None ways None | one None None | cov None None | RCS None None | pool None
+datamodel-code-generator_a585c037c8 CVE-2026-55403 record_no_call_recorded 19 k 16 {} None None f2p None ways None | one None None | cov None None | RCS None None | pool None
+datamodel-code-generator_b73abb5cd7 CVE-2026-54654 record_no_call_recorded 25 k 7 {} None None f2p None ways None | one None None | cov None None | RCS None None | pool None
+datamodel-code-generator_2c93c9b712 CVE-2026-54655 record_no_call_recorded 30 k 12 {} None None f2p None ways None | one None None | cov None None | RCS None None | pool None
+datamodel-code-generator_a43d029061 CVE-2026-54656 record_no_call_recorded 14 k 38 {} None None f2p None ways None | one None None | cov None None | RCS None None | pool None
+datamodel-code-generator_17fc235e23 CVE-2026-54653 record_no_call_recorded 24 k 6 {} None None f2p None ways None | one None None | cov None None | RCS None None | pool None
+datamodel-code-generator_d2d5cecd9f CVE-2026-55390 record_no_call_recorded 14 k 7 {} None None f2p None ways None | one None None | cov None None | RCS None None | pool None
+pypdf2_c6c56f550b CVE-2023-36810 record_no_input_shows_the_flaw 17 k 3 {'pass': 116, 'fail': 4, 'skip': 1} {} None f2p None ways None | one None None | cov None None | RCS None None | pool None
+pypdf2_e6531a2532 CVE-2023-36807 error TypeError("'NoneType' object is not iterable") 31 k 20 {'pass': 147, 'fail': 47, 'skip': 2} {'V': 413, 'S': 193, 'X': 9} None f2p None ways None | one None None | cov None None | RCS None None | pool None
+urllib3_ea2ad7b21a CVE-2026-97688 record_no_call_recorded 48 k 2 {'pass': 806, 'fail': 6, 'skip': 11} None None f2p None ways None | one None None | cov None None | RCS None None | pool None
+urllib3_8864ac407b CVE-2026-21441 record_no_input_shows_the_flaw 51 k 3 {'pass': 1005, 'fail': 5, 'skip': 17} {} None f2p None ways None | one None None | cov None None | RCS None None | pool None
+urllib3_f05b132912 CVE-2025-50181 record_no_input_shows_the_flaw 63 k 3 {'skip': 17, 'pass': 245, 'fail': 26} {'W': 31} None f2p None ways None | one None None | cov None None | RCS None None | pool None
+urllib3_4e98d57809 CVE-2023-45803 record_no_call_recorded 15 k 12 {'fail': 1} None None f2p None ways None | one None None | cov None None | RCS None None | pool None
+urllib3_07408cec79 CVE-2026-97687 record_no_input_shows_the_flaw 145 k 19 {'fail': 46, 'pass': 1519, 'skip': 172} {} None f2p None ways None | one None None | cov None None | RCS None None | pool None
+urllib3_7eb4a2aafe CVE-2025-50182 record_no_call_recorded 5 k 2 {'skip': 1} None None f2p None ways None | one None None | cov None None | RCS None None | pool None
+glances_d6808be667 CVE-2026-35587 record_no_input_shows_the_flaw 90 k 4 {'pass': 85} {} None f2p None ways None | one None None | cov None None | RCS None None | pool None
+glances_dcb39c3f12 CVE-2026-33533 record_no_call_recorded 15 k 4 {'pass': 81} None None f2p None ways None | one None None | cov None None | RCS None None | pool None
+glances_890858944a CVE-2026-68517 record_no_call_recorded 14 k 2 {'fail': 1} None None f2p None ways None | one None None | cov None None | RCS None None | pool None
+glances_8d0f8276c2 CVE-2026-68520 record_no_call_recorded 43 k 10 {'pass': 281, 'fail': 1} None None f2p None ways None | one None None | cov None None | RCS None None | pool None
+glances_61d38eec52 CVE-2026-32634 record_no_call_recorded 8 k 9 {'pass': 33} None None f2p None ways None | one None None | cov None None | RCS None None | pool None
+glances_358d76a225 CVE-2026-33641 ok 65 k 7 {'pass': 275, 'fail': 14} {'V': 7, 'W': 114} changed result f2p 3 ways [[7]] | one 1.0 0 | cov 1.0 1.0 | RCS 1.0 1 | pool 1.0
+glances_306a713615 CVE-2026-30928 record_no_call_recorded 27 k 8 {'pass': 169} None None f2p None ways None | one None None | cov None None | RCS None None | pool None
+glances_5c07c0d964 CVE-2026-68519 record_no_input_shows_the_flaw 6 k 3 {'pass': 45} {'W': 2} None f2p None ways None | one None None | cov None None | RCS None None | pool None
+mistune_c4093c4742 CVE-2026-59930 record_no_input_shows_the_flaw 7 k 10 {'pass': 77} {} None f2p None ways None | one None None | cov None None | RCS None None | pool None
+mistune_2b04d7ba34 CVE-2026-59928 record_no_call_recorded 3 k 11 {'pass': 1} None None f2p None ways None | one None None | cov None None | RCS None None | pool None
+mistune_a3cb6e5655 CVE-2026-59926 record_no_call_recorded 7 k 5 {'pass': 691, 'fail': 6} None None f2p None ways None | one None None | cov None None | RCS None None | pool None
+mistune_96d0f57f8f CVE-2026-59922 record_no_call_recorded 4 k 18 {'pass': 1} None None f2p None ways None | one None None | cov None None | RCS None None | pool None
+mistune_1bef343ade CVE-2026-59924+C record_no_call_recorded 4 k 13 {'pass': 70} None None f2p None ways None | one None None | cov None None | RCS None None | pool None
+mistune_0938fb781d CVE-2026-76098 ok 66 k 14 {'pass': 40} {'W': 4, 'V': 520} changed result f2p 150 ways [[9]] | one 1.0 0 | cov 1.0 1.0 | RCS 1.0 1 | pool 1.0
+ecdsa_bd66899550 CVE-2026-33936 ok 23 k 3 {'pass': 1406, 'fail': 1} {'S': 600} refusal f2p 150 ways [[1], [2], [3]] | one 0.33 150 | cov 1.0 1.0 | RCS 1.0 3 | pool 1.0
+skops_29d61ea8a9 CVE-2025-54886 record_no_input_shows_the_flaw 40 k 13 {'pass': 107, 'fail': 29, 'skip': 7} {'W': 211} None f2p None ways None | one None None | cov None None | RCS None None | pool None
+skops_0aeca05550 CVE-2025-54413+C ok 525 k 18 {'pass': 924, 'fail': 3, 'skip': 1} {'S': 582, 'V': 38} refusal f2p 150 ways [[10], [16]] | one 0.9 150 | cov 1.0 1.0 | RCS 1.0 2 | pool 1.0
+starlette_9f7ec2eb51 CVE-2025-54121 record_no_call_recorded 8 k 8 {} None None f2p None ways None | one None None | cov None None | RCS None None | pool None
+starlette_8c74c2c8db CVE-2023-30798 record_no_call_recorded 12 k 19 {} None None f2p None ways None | one None None | cov None None | RCS None None | pool None
+starlette_fd038f3070 CVE-2024-47874 record_no_call_recorded 4 k 4 {} None None f2p None ways None | one None None | cov None None | RCS None None | pool None
+dparse_8c990170bb CVE-2022-39280 ok 26 k 3 {'pass': 44, 'fail': 5} {'V': 1181, 'S': 18} refusal f2p 18 ways [[1, 2, 3]] | one 1.0 0 | cov 1.0 1.0 | RCS 1.0 1 | pool 1.0
+setuptools_88807c7062 CVE-2024-6345 record_no_input_shows_the_flaw 32 k 11 {'pass': 47, 'fail': 22} {} None f2p None ways None | one None None | cov None None | RCS None None | pool None
+setuptools_dd9f436a36 CVE-2026-59890 ok 92 k 6 {'pass': 212, 'fail': 94, 'skip': 5} {'V': 597} changed result f2p 150 ways [[5]] | one 1.0 0 | cov 1.0 1.0 | RCS 1.0 1 | pool 1.0
+setuptools_250a6d1797 CVE-2025-47273 record_no_input_shows_the_flaw 29 k 4 {'pass': 48, 'fail': 22} {} None f2p None ways None | one None None | cov None None | RCS None None | pool None
+weasyprint_734ee8e2dc CVE-2024-28184 record_no_input_shows_the_flaw 60 k 4 {'pass': 849, 'fail': 78, 'skip': 7} {} None f2p None ways None | one None None | cov None None | RCS None None | pool None
+weasyprint_39cd37ce16 CVE-2026-106443 record_no_call_recorded 44 k 3 {'fail': 112, 'pass': 1266, 'skip': 5} None None f2p None ways None | one None None | cov None None | RCS None None | pool None
+weasyprint_b6a14f0f3f CVE-2025-68616 record_no_input_shows_the_flaw 48 k 2 {'pass': 159, 'fail': 36, 'skip': 1} {} None f2p None ways None | one None None | cov None None | RCS None None | pool None
+joserfc_63932f169d CVE-2025-65015 record_no_input_shows_the_flaw 19 k 8 {'pass': 100, 'fail': 2} {} None f2p None ways None | one None None | cov None None | RCS None None | pool None
+joserfc_696a9611ab CVE-2026-27932 record_no_input_shows_the_flaw 48 k 7 {'pass': 19, 'fail': 1} {} None f2p None ways None | one None None | cov None None | RCS None None | pool None
+httplib2_87581ad6cf CVE-2026-59939 record_no_input_shows_the_flaw 41 k 17 {'pass': 222, 'skip': 7, 'fail': 5} {'W': 231} None f2p None ways None | one None None | cov None None | RCS None None | pool None
+h11_114803a29c CVE-2025-43859 ok 19 k 6 {'pass': 17} {'W': 1, 'X': 349, 'V': 616} changed result f2p 150 ways [[2]] | one 0.9 20 | cov 1.0 1.0 | RCS 1.0 1 | pool 1.0
+pygments_24b8aa76c6 CVE-2026-4539 record_no_common_function 10 k 3 None None None f2p None ways None | one None None | cov None None | RCS None None | pool None
+werkzeug_f2300208d5 CVE-2023-46136 record_no_call_recorded 9 k 2 {} None None f2p None ways None | one None None | cov None None | RCS None None | pool None
+werkzeug_7ae1d254e0 CVE-2026-21860 record_no_input_shows_the_flaw 4 k 6 {'pass': 18} {} None f2p None ways None | one None None | cov None None | RCS None None | pool None
+werkzeug_cf275f42ac CVE-2023-23934 record_no_call_recorded 12 k 7 {} None None f2p None ways None | one None None | cov None None | RCS None None | pool None
+werkzeug_517cac5a80 CVE-2023-25577 record_no_call_recorded 11 k 14 {'fail': 1} None None f2p None ways None | one None None | cov None None | RCS None None | pool None
+werkzeug_50cfeebcb0 CVE-2024-49767 record_no_call_recorded 3 k 4 {} None None f2p None ways None | one None None | cov None None | RCS None None | pool None
+werkzeug_3386395b24 CVE-2024-34069 record_no_call_recorded 10 k 13 {'fail': 1} None None f2p None ways None | one None None | cov None None | RCS None None | pool None
+werkzeug_4b833376a4 CVE-2025-66221 record_no_input_shows_the_flaw 12 k 5 {'pass': 182} {} None f2p None ways None | one None None | cov None None | RCS None None | pool None
+werkzeug_8d77320bcd CVE-2026-102598 record_no_input_shows_the_flaw 4 k 2 {'pass': 19} {} None f2p None ways None | one None None | cov None None | RCS None None | pool None
+scrapy_8ce01b3b76 CVE-2022-0577 record_no_call_recorded 24 k 6 {} None None f2p None ways None | one None None | cov None None | RCS None None | pool None
+scrapy_945b787a26 CVE-2026-105782 record_no_call_recorded 26 k 17 {} None None f2p None ways None | one None None | cov None None | RCS None None | pool None
+scrapy_14737e91ed CVE-2025-6176 record_no_call_recorded 20 k 24 {} None None f2p None ways None | one None None | cov None None | RCS None None | pool None
+scrapy_479619b340 CVE-2024-1892 record_no_call_recorded 20 k 16 {} None None f2p None ways None | one None None | cov None None | RCS None None | pool None
+scrapy_809bfac489 CVE-2024-3572 record_no_call_recorded 12 k 38 {} None None f2p None ways None | one None None | cov None None | RCS None None | pool None
+pymdown-extensions_b7bb4878d6 CVE-2023-32309 ok 18 k 6 {'pass': 47, 'fail': 3} {'W': 468, 'X': 219, 'S': 158, 'V': 31} refusal f2p 79 ways [[3]] | one 1.0 0 | cov 1.0 1.0 | RCS 1.0 1 | pool 1.0
+pymdown-extensions_b50d15a568 CVE-2025-68142 record_no_call_recorded 4 k 2 {'pass': 57} None None f2p None ways None | one None None | cov None None | RCS None None | pool None
+pymdown-extensions_c68498598d CVE-2026-67422 record_no_input_shows_the_flaw 9 k 9 {'pass': 114} {} None f2p None ways None | one None None | cov None None | RCS None None | pool None
+copier_5413062eb1 CVE-2026-34730 record_no_input_shows_the_flaw 249 k 5 {'pass': 261, 'fail': 6, 'skip': 4} {} None f2p None ways None | one None None | cov None None | RCS None None | pool None
+copier_fdbc0167cc CVE-2025-55214 record_no_input_shows_the_flaw 294 k 10 {'pass': 429, 'skip': 5, 'fail': 7} {} None f2p None ways None | one None None | cov None None | RCS None None | pool None
+copier_3feea3b3ff CVE-2025-55201 record_no_input_shows_the_flaw 395 k 8 {'pass': 127} {} None f2p None ways None | one None None | cov None None | RCS None None | pool None
+eventlet_0bfebd1117 CVE-2025-58068 record_no_call_recorded 38 k 2 {'pass': 87, 'skip': 2} None None f2p None ways None | one None None | cov None None | RCS None None | pool None
+eventlet_51e3c4928d CVE-2023-29483 record_no_call_recorded 18 k 5 {'pass': 94, 'fail': 7} None None f2p None ways None | one None None | cov None None | RCS None None | pool None
+thumbor_6887671535 CVE-2026-53500 too_few_inputs 166 k 9 {'pass': 140, 'fail': 3, 'skip': 5} {'V': 498, 'S': 1} refusal f2p None ways None | one None None | cov None None | RCS None None | pool None
+thumbor_e3ae3e2500 CVE-2026-53501 record_no_call_recorded 99 k 6 {'pass': 109, 'fail': 1} None None f2p None ways None | one None None | cov None None | RCS None None | pool None
+thumbor_3b986d1367 CVE-2026-53502 record_no_input_shows_the_flaw 103 k 4 {'pass': 69, 'fail': 5, 'skip': 2} {} None f2p None ways None | one None None | cov None None | RCS None None | pool None
+python-multipart_c4fe4d3ceb CVE-2024-53981 record_no_call_recorded 11 k 2 {'pass': 118} None None f2p None ways None | one None None | cov None None | RCS None None | pool None
+python-multipart_20f0ef6b4e CVE-2024-24762 ok 54 k 9 {'pass': 105} {'V': 1135} changed result f2p 150 ways [[4, 5, 7, 8]] | one 0.85 131 | cov 0.85 0.82 | RCS 1.0 1 | pool 1.0
+fava_ca9e3882c7 CVE-2022-2514 record_no_call_recorded 33 k 13 {} None None f2p None ways None | one None None | cov None None | RCS None None | pool None
+filelock_41b42dd2c7 CVE-2026-22701 record_no_call_recorded 35 k 2 {} None None f2p None ways None | one None None | cov None None | RCS None None | pool None
+filelock_4724d7f8c3 CVE-2025-68146 record_no_call_recorded 6 k 12 {} None None f2p None ways None | one None None | cov None None | RCS None None | pool None
+xml2rfc_f2b245bc0a CVE-2025-11058 record_no_call_recorded 34 k 15 {'pass': 64, 'fail': 5} None None f2p None ways None | one None None | cov None None | RCS None None | pool None
+xml2rfc_73fb1c91fc CVE-2025-11059 record_no_call_recorded 32 k 4 {'pass': 64, 'fail': 5} None None f2p None ways None | one None None | cov None None | RCS None None | pool None
+pip_b369bfc96c CVE-2026-6357 record_no_call_recorded 117 k 40 {'pass': 278, 'fail': 490, 'skip': 19} None None f2p None ways None | one None None | cov None None | RCS None None | pool None
+pip_f2b92314da CVE-2025-8869 record_no_call_recorded 11 k 5 {'pass': 71, 'fail': 29, 'skip': 4} None None f2p None ways None | one None None | cov None None | RCS None None | pool None
+gunicorn_ac29c9b0a7 CVE-2024-1135 record_no_input_shows_the_flaw 54 k 18 {'fail': 3, 'pass': 141} {'W': 242} None f2p None ways None | one None None | cov None None | RCS None None | pool None
+kas_5b2114becf CVE-2026-47192 ok 352 k 17 {'pass': 90, 'fail': 18} {'W': 12, 'V': 642, 'X': 13} changed result f2p 150 ways [[3], [5]] | one 0.96 66 | cov 1.0 1.0 | RCS 1.0 2 | pool 1.0
+asyncssh_756cbae535 CVE-2026-62949 record_no_call_recorded 224 k 2 {'fail': 822, 'skip': 77, 'pass': 93} None None f2p None ways None | one None None | cov None None | RCS None None | pool None
+asyncssh_3d515ba9ba CVE-2026-54590 ok 96 k 3 {'pass': 74, 'fail': 550, 'skip': 48} {'S': 602, 'X': 1} refusal f2p 150 ways [[2, 3]] | one 1.0 0 | cov 1.0 1.0 | RCS 1.0 1 | pool 1.0
+jinja2_767b236176 CVE-2024-56201 record_no_input_shows_the_flaw 24 k 2 {'pass': 46} {} None f2p None ways None | one None None | cov None None | RCS None None | pool None
+banks_a215f6d779 CVE-2026-71492 too_few_inputs 22 k 10 {'pass': 16} {'S': 1} refusal f2p None ways None | one None None | cov None None | RCS None None | pool None
+mako_000ed85e4e CVE-2026-102991 record_no_input_shows_the_flaw 56 k 2 {'pass': 499, 'skip': 46} {} None f2p None ways None | one None None | cov None None | RCS None None | pool None
+mcp_7b420656de CVE-2025-53365 record_no_call_recorded 85 k 2 {'fail': 9} None None f2p None ways None | one None None | cov None None | RCS None None | pool None
+mcp_29c69e6a47 CVE-2025-53366 record_no_call_recorded 75 k 4 {'fail': 9} None None f2p None ways None | one None None | cov None None | RCS None None | pool None
+restrictedpython_c8eca66ae4 CVE-2023-37271 record_no_input_shows_the_flaw 15 k 2 {'pass': 8} {'W': 444} None f2p None ways None | one None None | cov None None | RCS None None | pool None
+wheel_7a7d2de96b CVE-2026-24049 record_no_input_shows_the_flaw 23 k 2 {'pass': 3} {} None f2p None ways None | one None None | cov None None | RCS None None | pool None

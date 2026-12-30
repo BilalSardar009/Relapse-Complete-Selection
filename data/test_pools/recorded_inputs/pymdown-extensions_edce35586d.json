@@ -1,0 +1,1709 @@
+{
+"fix": "pymdown-extensions_edce35586d",
+"selection_inputs": 150,
+"held_out_inputs": 39,
+"one_pool_split": false,
+"inputs": [
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, 'Test Base 64 with unrestricted path.<p><img alt=\"piroot_pathcture\" src=\"../extensions/_assets/bg.png\" /></p>')",
+"length": 152,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>')",
+"length": 107,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '<p><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><`%2e%2e/<im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><i",
+"length": 16108,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '<p><img alt=\"Some windows path l<pl<pl<pl<pl<pl<pl<pl<pl<pl<pl<pl<pl<pl<pl<pl<pl<pl<pl<pl<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>ink\" src=\"f\\x00e:///c:/does_not_exist.png\" /></p>')",
+"length": 245,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.",
+"length": 18941,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>')",
+"length": 107,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>')",
+"length": 107,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '<p><img alt=\"picture\" src=\"..<p><img alt=\"pi/Test Base 64 with restricted path, but root adjusted to contained it.\" src=\"../extensions/_assets/bg.png\" />p>[t_extensions/_assets/bg.png\" /></p>')",
+"length": 235,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '<p><img alt=\"picture\" src=\"../test_extensions/_assets/bg.p<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>ng\" /><Base path for b64 to use to resolve paths - Default: \".\"-<p><img al<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>t=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>/p>')",
+"length": 358,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /><<p><img alt=\"Some windows path link\" src=\"file:///c:/does_not_exist.png\" /></p>/p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>../')",
+"length": 252,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsns\\rnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>')",
+"length": 1900,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '<p<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>[><img alt=\"picture\"\" src=\"../extensions/_assets/bg.png\" /></p>')",
+"length": 172,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><script>\\nvar str = \\'<img alt=\"picture\" src=\"_assets/bg.png\" />\\'\\n</script>\\n')",
+"length": 186,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\"<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>![picture](../extensions/_assets/bg.png)</p>')",
+"length": 207,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '<P><IMG ALT=\"PICTURE\" SRC=\"../EXTENSIONS/_ASSETS/BG.PNG\" /></%/%/%/%/%/%/%/%/%/%/%/%/%/%/%/%/%/%/%/%2E%2E/:bASE PATH<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p> FOR B64 TO USE. oPERATES AS RESTRICTED ROOT DIRECTORY AND A RELATIVE ANCHOR TO RESOLVE PATHS IF `RELATIVE_PATH` IS NOT DEFINED - dEFAULT: \".\"')",
+"length": 365,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>../')",
+"length": 110,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '../<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>')",
+"length": 110,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '<!-- ![.cture](_;Base path for b64 to use to resolve paths - Default: \".\"ts/bg.png) -->\\n<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>')",
+"length": 495,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '<p><img alt=\"Some windows path l<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>ink\" s\\n=\"f\\x00e:///c:/does_not_exist.png\" /></p>')",
+"length": 188,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>%00')",
+"length": 110,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" >')",
+"length": 102,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '))))))))))))))))))<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>))%00Base path for b64 to use. Operates as restricted root directory and a relative anchor to resolve paths if `relative_path` is not defined - Default: \".\"')",
+"length": 281,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=picture with cache busting\" src=\"_assets/bg.png?v2\" /></p>')",
+"length": 177,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, 'Restrict B64 paths such that they are under the base path (`base_path`); if `root_path` is provided, links must be under `root_path` instead - Default: True<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>.\\u202e')",
+"length": 270,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '<p><img alt=\"Some windows path link\" src=\"file://\\r\\n<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>does_not_exist.png\" /></p>')",
+"length": 186,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>')",
+"length": 107,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, 'Base path for b64 to use to resolve paths - Default: \".\"-<p><img al<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>t=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>')",
+"length": 227,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '<!-- ![PICTURE](_ASSETS/BG_.PNG) -->\\n<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p></p>')",
+"length": 208,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>')",
+"length": 145,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, 'Restrict B64 paths such that they are under the base path (`base_path`); if `root_path` is provided, links must be under `root_path` instead - Default: True<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>.')",
+"length": 264,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '<p><img alt=\"picture\" src=\"../extensio\\tns/_assets/bg.png\" /></p>')",
+"length": 109,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '<p><img alt=\"pict<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>ure\" s<Test Base 64 with restricted path, but root adjusted to contained it.c=\"../extensions/_assets/bg.png\" /></p>')",
+"length": 239,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>{\\t\\t\\t')",
+"length": 114,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '<p><img alt=\"picture\" <p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>src=\"../extensio\\tns/_assets/bg.png\" /></p>')",
+"length": 1369,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></__class__p>')",
+"length": 116,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>')",
+"length": 107,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '-----------------------------------------------------------------Root path to restrict links to if `base_path` is not sufficient. Ignored if not defined.<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------')",
+"length": 493,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>')",
+"length": 1304,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '<p><img alt=\"Some wi//ndows path link\" src=\"file:///c:/doe<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>s_not_exist.png\" /></p>[')",
+"length": 189,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /><<p><img alt=\"Some windows path link\" src=\"file:///c:/does_not_exist.png\" /></p>/p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>../')",
+"length": 252,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '<p><img alt=\"Some wi//ndows path link\" src=\"file:///c:/doe<p><img alt=\"pictur&e\" src=\"../extensions/_assets/bg.png\" /></p>s_not_exist.png\" /></p>')",
+"length": 189,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>')",
+"length": 107,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '<p><img\\u202e<lt=\"picture with cache bustin<p><n<p><n<p><n<p><n<p><n<p><n<p><n<p><n<p><n<p><n<p><n<p><n<p><n<p><n<p><n<p><n<p><n<p><n<p><n<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>g\" src=\"_assets/bg.png?v2\" /></p>')",
+"length": 278,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '<$Root path to restrict links to if `base_path` is not sufficient. Ignored if not defined.<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>')",
+"length": 197,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '<p><img alt=\"Some windows path l<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>ink\" src=\"f\\x00e:///c:/does_not_exist.png\" /></p>')",
+"length": 188,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '![picture](../extensions/_assets/bg.png)<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>')",
+"length": 147,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>')",
+"length": 107,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /><')",
+"length": 104,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '\\x00<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>')",
+"length": 111,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '-----------------------------------------------------------------Root path to restrict links to if `base_path` is not sufficient. Ignored if not defined.<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------')",
+"length": 550,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '<><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>../')",
+"length": 109,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, ']<p><img alt=\"pict<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>ure\" s<Test Base 64 with restricted path, but root adjusted to contained it.c=\"../extensions/_assets/bg.png\" /></p>')",
+"length": 240,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '<p><img alt=\"Some windows path link\" src=\"file:///c:/does_not<p><img alt=\"picturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturecturect",
+"length": 20181,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>')",
+"length": 1304,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '<p><img alt=\"p.icture\" src=\"../extensions/_assets/bg.png\" /><')",
+"length": 105,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '<p><img alt=\"Some windows path link\" src=\"file:///c:/does_not<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>_exist.png\" /></p>')",
+"length": 186,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>')",
+"length": 107,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>)')",
+"length": 108,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '<p><img alt=\"picture\" src=\"..<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>[t_extensions/_assets/bg.png\" /></p>__globals__')",
+"length": 183,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '<p><img alt=\"pict<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>ure\" s<Test Base 64 with restricted<p><img alt=\"Some windows path link\" src=\"fil<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>e:///c:/does_not_exist.png\" /></p> path, but root adjusted to contained it.c=\"../extensions/_assets/bg.png\" /></p>')",
+"length": 381,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>')",
+"length": 107,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>')",
+"length": 406,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '<p><img alt=\"picture\" src=\"..<!-- ![PICTURE](_ASSETS/BG_.PNG) -->\\n<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>/extensio\\tns/_assets/bg.png\" /></p>$')",
+"length": 211,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '{<!-- ![PICTURE](_ASSETS/BG_.PNG) -->\\n<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>')",
+"length": 146,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, 'restrict_path<P><IMG ALT=\"PICTURE\" SRC<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>=\"../EXTENSIONS/_ASSETS/BG.PNG\" /></P>')",
+"length": 183,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.",
+"length": 18944,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>')",
+"length": 107,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '<p><img alt=\"Some windows path link\" src=\"file:///c:/does_not<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>_exist.png\" /></p>')",
+"length": 186,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '/../<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>')",
+"length": 111,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '\\x00<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>{{')",
+"length": 113,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /><')",
+"length": 104,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '<p><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im",
+"length": 16172,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, 'Restrict B64 paths such that they are under the base path (`base_path`); if `root_path` is provided, links must be under `root_path` instead - Default: True<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>')",
+"length": 263,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '<p><img \\n\\u202e=\"Some windows path link\" src=\"fil<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>e:///c:does_not_exist.png\" /></p>')",
+"length": 190,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '<p><img alt=\"Some windows path l<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>ink\" src=\"f\\x00e:///c:/does_not_exist.png\" /></p>')",
+"length": 188,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '<p><img allllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>')",
+"length": 406,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '<p><img alt=\"picture\" src=\"..<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>[t_extensions/_assets/bg.png\" /></p>')",
+"length": 172,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '<p><im#g alt=\"Some windows path link\" src=\"file:///c:/does_not_e<p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>xist.png\" /></p>')",
+"length": 250,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.",
+"length": 18945,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>@')",
+"length": 108,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, 'Test Ba with restricted path, but root adjusted to contained it.<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>')",
+"length": 171,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>........................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................\\\\...........................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................\\t................................................................................................................................................",
+"length": 12402,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '<p><img alt=\"picture with cache bustin<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>g<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>\" src=\"_assets/bg.png?v2\" /></p>')",
+"length": 241,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>')",
+"length": 107,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '<p><img alllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>')",
+"length": 405,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '<<p><img alt=\"Some windows path link\" src=\"file://\\r\\n<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>does_not_exist.png\" /></p>p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>')",
+"length": 249,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '<!-- ![picture](_assets/bg.png) -->\\n<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>')",
+"length": 144,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '//\\x00<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>p>')",
+"length": 115,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '\\x00<p<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>')",
+"length": 174,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '__class__<p><img alt=\"Some windows path link\" src=\"fil<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>e:///c:/does_not_exist.png\" /></p>')",
+"length": 195,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '![picture](../extensions/_assets/bg.png)<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>')",
+"length": 147,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '<p><img alt=\"Some windows path link\" src=\"file://\\r\\n<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" />restrict_path</p>does_not_exist.png\" /></p>')",
+"length": 199,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>)')",
+"length": 108,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><script>\\nvar str = \\'<img alt=\"picture\" src=\"_assets/bg.png\" />\\'\\n</script>\\n')",
+"length": 186,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '<p><img alt=\"Some windows path link\" src=\"fil<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>e:///c:/does_not_exist.png\" /></p>')",
+"length": 186,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>=')",
+"length": 108,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '<p><img alt=\"pict<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>ure\" s<Test Base 64 with restricted path, but root adjusted to contained it.c=\"../extensions/_assets/bg.png\" /></p>')",
+"length": 239,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '#<p><img alt=\"Some windows path link\" src=\"file://\\r\\n<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>does_not_exist.png\" /></p>')",
+"length": 187,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.",
+"length": 18944,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '<p><img alt=\"picture\" src=\"../extensio<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>ns/_assets/bg.png\" /></<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>p>')",
+"length": 233,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '<p><img alt=\"picture\" src=\"../extensio<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>ns/_assets/bg.png\" /></<p><img alt=\"picture\" src=\"../extensions/_s/bg.png\" /></p>p>')",
+"length": 228,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '-----------------------------------------------------------------Root path to restrict linksto if `base_path` is not sufficient. Ignored if not defined.<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------')",
+"length": 490,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '<p><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><i\\\\><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im>file:///etc/passwd<im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im><im>",
+"length": 16118,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>')",
+"length": 1304,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '<p><img -alt=\"Some windows path l<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>ink\" src=\"f\\x00e:///c:/does_not_exist.png\" /></p>')",
+"length": 189,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '//<p><img allllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>')",
+"length": 408,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '<p><img alt=\"picture\"\\r\\n src=\"../extensions/_assets/bg.png\" /></p>=')",
+"length": 112,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, 'root_path<p><img alt=\"pict<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>ure\" s<Test Base 64 with restricted path, but root adjusted to contained it.c=\"../extensions/_assets/bg.png\" /></p>')",
+"length": 248,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>[..\\\\')",
+"length": 112,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, 'Base path for b64 to use to resolve Test Base 64 with unrestricted path.paths - Default: \".\"-<p><img al<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>t=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>')",
+"length": 263,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '\\'<p><img alt=\"Some windows path l<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>ink\" src=\"f\\x00e:///c:/does_not_exist.png\" /></p>')",
+"length": 190,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '<p><img alt=\"picture\" src=\"../extensions/_assets<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></bg.png\" /></p>]')",
+"length": 168,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '//<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>[')",
+"length": 110,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, 'Test Base 64 with restricted path, but root adjusted to contained it.<Test Base 64 with restricted path, but root adjusted to contained it.p><img alt=\"picture\" src=\"../test_extensions/_assets/bg.png\" /></p>')",
+"length": 250,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '\\x00<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>')",
+"length": 111,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, 'root_path<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>')",
+"length": 116,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '<p><img alt=\"picture\" src=\".././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././extensions/_assets/bg.png\" /></p>')",
+"length": 705,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, 'Base path for b64 to use to resolve paths - Default: \".\"-<p><img al<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>t=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>')",
+"length": 227,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>{{')",
+"length": 109,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '<p><img alt=\"picture with cache busting\" sr<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>c=\"_assets/bg.png?v2\" /></p>')",
+"length": 178,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '<p><img alt=\"picture\" src=\"../extensions/_Restrict B64 paths such that they are under the base path (`base_path`); if `root_path` is provided, links must be under `root_path` instead - Default: Trueassets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>')",
+"length": 326,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>')",
+"length": 1304,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '<p><img alt=\"pict<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>ure\" s<Test Base 64 with restricted path, but root adjusted to contained it.c=\"../extensions/_assets/bg.png\" /></p>')",
+"length": 239,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '![picture](../extensio{ns/_assets/bg.png)<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>')",
+"length": 148,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '<!-- ![PICTURE](_ASSETS/BG_.PNG) -->\\n<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>')",
+"length": 145,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>')",
+"length": 107,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '<\\t><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>=')",
+"length": 109,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '<p><img alt=\"picture\" src=\"../test_extensions/_assets/bg.p<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>ng\" /></p>')",
+"length": 175,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '--<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>p>')",
+"length": 707,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '<p><img alt=\"picture\" src=\"../exteo<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>ns/_assets/bg.png\" /></<p><img alt=\"picture\" src=\"..xtensions/_assets/bg.png\" /></p>p>')",
+"length": 228,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '`<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>')",
+"length": 108,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>../')",
+"length": 110,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '<p><img alt=\"picture\" src=\"../extensio<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>ns/_assets/bg.png\" /></<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>p>{')",
+"length": 234,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '<p><img alt=\"Some windows path link\" src=\"fil<p><img alt=/ure\" src=\"../extensions/_assets/bg.png\" /></p>e:///c:/does_not_exist.png\" /></p>')",
+"length": 182,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '<p><img alt=\"Some windows path l<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>ink\" src=\"f\\x00e:///c:/does_not_exist.png\" /><../<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>/p>')",
+"length": 254,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><script>\\nvar str = \\'<img alt=\"picture\" src=\"_asseBase path forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh forh for b64 to use to resolve paths - Default: \".\":g.png\" />\\'\\n</script>\\n')",
+"length": 1734,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '<p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><i.mg alt=\"picture with cache busting\" src=\"_assets/bg.png?v2\" /></p>')",
+"length": 179,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '<p><img alt=\"picture with cache busting\" sr<p><img alt=\" picture\" src=\"../extensions/_assets/bg.png\" /></p>c=\"_assets/bg.png?v2\" /></p>')",
+"length": 179,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>')",
+"length": 107,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" sc=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.p",
+"length": 18943,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '<p><img alt=\"picture\" src=\"../extensio<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>ns/_assets///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////",
+"length": 4268,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '))))))))))))))))))<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>))<p><img alt=\"Some wi//ndows path link\" src=\"file:///c:/doe<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>s_not_exist.png\" /></p>%00')",
+"length": 274,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></%/%/%/%/%/%/%/%/%/%/%/%/%/%/%/%/%/%/%/%2e%2e/:')",
+"length": 151,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '\\n<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>')",
+"length": 109,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, 'Restrict B64 paths such that they are under the base path (`base_path`); if `root_path` is provided, links must be under `root_path` instead - Default: True![picture](../extensions/_assets/bg.png)<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>')",
+"length": 303,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /><Base path for b64 to use. Operates as restricted root directory and a relative anchor to resolve paths if `relative_path` is not defined - Default: \".\"/p>')",
+"length": 258,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '%00<p><img alt=\"picture\" src=\"..<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>[t_extensions/_assets/bg.png\" /></p>')",
+"length": 175,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p/></p/></p/></p/></p/></p/></p;A></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p/></p",
+"length": 20223,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '\\\\%00<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>\"')",
+"length": 113,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '<<p><img alt=\"Some wi//ndows path link\" src=\"file:///c:/doe<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>s_not_exist.png\" /></p>')",
+"length": 189,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '<p><img alt=\"picture\" src=\"../extens<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>ions/_assets/bg.png\" /></p>')",
+"length": 170,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>javascript:')",
+"length": 118,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>&')",
+"length": 108,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>')",
+"length": 107,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '.<P><IMG ALT=\"sOME WINDOWS PATH LINK\" SRC=\"FILE:///C:/DOES_N<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>OT_EXIST.PNG\" /></P>')",
+"length": 187,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>.')",
+"length": 108,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.",
+"length": 252044,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '<p><img alt=\"picture__class__\" src=\"../extensions/_assets/bg.png\" /></p>')",
+"length": 116,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '<p><img alt=\"picture\" src=\"../test_extensions/_assets/bg.<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>png\" /></p>')",
+"length": 175,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '<p><img alt=\"Some windows path link\" src=\"file:///c:/does_not_exist.png\" /></p><p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>')",
+"length": 186,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>')",
+"length": 107,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '<p><img alt=\"Some windows path link\" src=\"file:///c:/does_n<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>ot_exist.png\" /></p>')",
+"length": 186,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '<p><img alt=\" cture\" src=\"../extensions/_assets/bg.png\" /></p>')",
+"length": 106,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '%2e%2e/<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>')",
+"length": 114,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>')",
+"length": 107,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>')",
+"length": 107,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '\"<p><<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>')",
+"length": 407,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '<p><img alt=\"Some windows path link\" src=\"file:///c:/doe<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>s_not_exist.png\" /></p>')",
+"length": 186,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>')",
+"length": 107,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p><!-- ![picture](_assets/bg.png) -->\\n')",
+"length": 144,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '<Test Base 64 with unrestricted path.p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>')",
+"length": 143,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>')",
+"length": 107,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '<p><img alt=\"pic<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>ture\" src=\"../extensions/_assets/bg.png\" /></p>')",
+"length": 170,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '<p><img alt=\"picture\" src=\"../extensions/_assets/bg.pn\\r\\ng\" /></p>javascript:')",
+"length": 122,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>')",
+"length": 107,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>')",
+"length": 107,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '<p><img alt=\"pictue\" src=\"../extensions/_assets/bg.png\" /></p>')",
+"length": 106,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '<p><img alt=\"picture <p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>with cache busting\" src=\"_assets/bg.png?v2\" /></p>')",
+"length": 178,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>')",
+"length": 107,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '<p><img alt=\"picture\" src=\\t\"../extensions/_assets/bg.png\" /></p>')",
+"length": 109,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '<&\\'<img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>')",
+"length": 108,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '<p><img alt=\"picture with cache busting\" src=\"_as<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>sets/bg.png?v2\" /></p>')",
+"length": 178,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '<p><img al\\u202e<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p<script>\\nvar str = \\'<img alt=cture\" src=\"_assets/bg.png\" />\\'\\n</script>\\n>=\"picture\" src=\"../test_extensions/_assets/bg.png\" /></p>')",
+"length": 256,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>')",
+"length": 107,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '<p><img alt=\"Some windows path link\" src=\"file:///c:/does_not_exist.png\" /></p<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>>Restrict B64 paths such that they are under the base path (`base_path`); if `root_path` is provided, links must be under `root_path` instead - Default: True')",
+"length": 342,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>')",
+"length": 107,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '<p><img alt=\"pictur\\x00\" src=\"../extensions/_assets/bg.png\" /></p>')",
+"length": 110,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>')",
+"length": 107,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "pymdownx.b64.B64Postprocessor.run",
+"arguments": "(<pymdownx.b64.B64Postprocessor object>, '<P><IMG ALT=\"PICTURE WITH CACHE BUSTING\" SRC=\"_ASSETS/BG.PNG?V2\" /></<p><img alt=\"picture\" src=\"../extensions/_assets/bg.png\" /></p>P>')",
+"length": 178,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+}
+]
+}

@@ -1,0 +1,1889 @@
+{
+"fix": "authlib_6b1813e439",
+"selection_inputs": 150,
+"held_out_inputs": 59,
+"one_pool_split": false,
+"inputs": [
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature._validate_json_jws",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, b'aGVsbG8', b'hello', {'protected': 'eyJhbGciOiJIUzI1NiIsImtpZCI6ImEifQ', 'signature': 'N0D7yzKcqT-mwGU2cakyXjiTx-xnlROC_ZTBJ6V9J1E', 'header': {'kid': 'a', 'crit': ['kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid']}, 'payload': 'aGVsbG8'}, 'secret')",
+"length": 3760,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature._validate_json_jws",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, b'hello_', b'ello', {'protected': 'eyJhbGciOiJIUzI1NiIsImtpZCI6ImEifQ', 'signature': 'N0D7yzKcqT-mwGU2cakyXjiTx-xnlROC_ZTBJ6V9J1E', 'header': {'kid': 'a', 'crit': ['kid']}, 'payload': ']'}, 'sc\\rt')",
+"length": 251,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature.serialize_compact",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, {'alg': 'HS256', 'crit': ['kid', ')']}, b'hello', 'secresecrett')",
+"length": 118,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature.serialize_compact",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, {'alg': 'HS256', 'crit': ['kid']}, b'', 'secret')",
+"length": 102,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature.serialize_compact",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, {'alg': 'HS256', 'invalid': '1', 'crit': ['{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{",
+"length": 8125,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature.serialize_json",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, {'protected': {'alg': 'HS256', 'kid': 'a'}, 'header': {'kid': 'a', 'crit': ['kid']}}, b')', 'secret')",
+"length": 154,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature._validate_json_jws",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, b'{aGVsbG8', b'hello', {'protected': 'eyJhbGciOiJIUzI1NiIsImtpZCI6ImEifQ', 'signature': 'N0D7yzKcqT-mwGU2cakyXjiTx-xnlROC_ZTBJ6V9J1E', 'header': {'kid': 'a', 'crit': ['kid']}, 'payload': 'aGVsbG8'}, 'secret')",
+"length": 261,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature._validate_json_jws",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, b'', b'hello', {'protected': 'eyJhbGciOiJIUzI1NiIsImtpZCI6ImEifQ', 'signature': 'N0D7yzKcqT-mwGU2cakyXjiTx-xnlROC_ZTBJ6V9J1E', 'header': {'kid': 'a', 'crit': ['kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid']}, 'payload': 'aGVsbG8'}, 'secret')",
+"length": 3753,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature._validate_json_jws",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, b'aGVsbG8', b'', {'protected': 'eyJhbGciOiJIUzI1NiIsImtpZCI6ImEifQ', 'signature': 'N0D7yzKcqT-mwGU2cakyXjiTx-xnlROC_ZTBJ6V9J1E', 'header': {'kid': 'a', 'crit': ['kid']}, 'payload': 'aGVsbG8'}, 'secret')",
+"length": 255,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature._validate_json_jws",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, b'{aGVsbG8', b'hehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehehello', {'protected': 'eyJhbGciOiJIUzI1NiIsImtpZCI6ImEifQ', 'signature': 'N0D7yzKcqT-mwGU2cakyXjiTx-xnlROC_ZTBJ6V9J1E', 'header': {'kid': 'a', 'crit': ['kid'], '}': 'eyJhbGciOiJIUzI1NiIsImNyaXQiOlsia2lkIl19.aGVsbG8.RVimhJH2LRGAeHy0ZcbR9xsgKhzhxIBkHs7S_TDgWvc'}, 'payload': 'aGVsbG8'}, 'secret')",
+"length": 960,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature.serialize_compact",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, {'alg': 'HS256', 'invalid': '1', 'crit': ['invalid', 'crit']}, b'.hello', 'secret')",
+"length": 136,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature.serialize_json",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, {'protected': {'alg': 'HS256', 'kid': 'a'}, 'header': {'kid': ']', 'crit': ['kid']}}, b'hello', 'secret')",
+"length": 158,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature._validate_json_jws",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, b'aGVsbG8', b'hell\"o', {'protected': 'eyJhbGciOiJIUzI1NiIsImtpZCI6ImEifQ', 'signature': 'N0D7yzKcqT-mwGU2cakyXjiTx-xnlROC_ZTBJ6V9J1E', 'header': {'kid': 'a', 'crit': ['kid']}, 'payload': 'aGVsbG8'}, 'secret')",
+"length": 261,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature.serialize_json",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, {'protected': {'alg': 'HS256', 'kid': '%00_'}, 'header': {'kid': 'a', 'crit': ['kid']}}, b'(hello', 'secret')",
+"length": 162,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature.serialize_compact",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, {'alg': 'HS256', 'invalid': '1', 'crit': ['{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{",
+"length": 8120,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature.serialize_compact",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, {'alg': 'HS256', 'crit': ['aGVsbG8kid']}, b'\\x00', 'seinvalid_crit_header_parameter_name1//')",
+"length": 146,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature.serialize_compact",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, {'alg': 'HS256', 'crit': ['kid']}, b'=hello', 'secret')",
+"length": 108,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature.serialize_json",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, {'protected': {'alg': 'HS256', 'kid': 'a'}, 'header': {'kid': 'a', 'crit': ['kid']}}, b'hello', 'seeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+"length": 4157,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature.serialize_json",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, {'protected': {'alg': 'HS256', 'kid': 'a'}, 'header': {'kid': 'a', 'crit': []}}, b'hellolololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololololo', 'secret')",
+"length": 751,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature.serialize_json",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, {'protected': {'alg': 'HS256', 'kid': 'a'}, 'header': {'kid': 'a', 'crit': []}}, b'hello', 'secret')",
+"length": 153,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature.serialize_json",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, {'protected': {'alg': 'HS256', 'kid': 'a'}, 'header': {'kid': 'a', 'crit': ['kid']}}, b'HELLO', 'secret')",
+"length": 158,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature.serialize_json",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, {'protected': {'alg': 'HS256', 'kid': '%00_'}, 'header': {'kid': 'a', 'crit': ['kid']}}, b'hello', 'crit::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::')",
+"length": 459,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature.serialize_compact",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, {'alg': 'PS256', 'crit': \"Reject 'crit' when found in the unprotected header (RFC 7515 \u00a74.1.11).\"}, 'hello', '-----BEGIN RSA PRIVATE KEY-----\\nMIIEogIBAAKCAQEApF1JaMSN8TEsh4N4O/5SpEAVLivJyLH+Cgl3OQBPGgJkt8cg\\n49oasl+5iJS+VdrILxWM9/JCJyURpUuslX4Eb4eUBtQ0x5BaPa8+S2NLdGTaL7nB\\nOO8o8n0C5FEUU+qlEip79KE8aqOj+OC44VsIquSmOvWIQD26n3fCVlgwoRBD1gzz\\nsDOeaSyzpKrZR851Kh6rEmF2qjJ8jt6EkxMsRNACmBomzgA4M1TTsisSUO87444p\\ne35Z4/n5c735o2fZMrGgMwiJNh7rT8SYxtIkxngioiGnwkxGQxQ4NzPAHg+XSY0J\\n04pNm7KqTkgtxyrqOANJLIjXlR+U9SQ90NjHVQIDAQABAoIBABuBPOKaWcJt3yzC\\nNGGduoif7KtwSnEaUA+v69KPGa2Zju8uFHPssKD+4dZYRc2qMeunKJLpaGaSjnRh\\nyHyvvOBJCN1nr3lhz6gY5kzJTfwpUFXCOPJlGy4Q+2Xnp4YvcvYqQ9n5DVovDiZ8\\nvJOBn16xqpudMPLHIa7D5LJ8SY76HBjE+imTXw1EShdh5TOV9bmPFQqH6JFzowRH\\nhyH2DPHuyHJj6cl8FyqJw5lVWzG3n6Prvk7bYHsjmGjurN35UsumNAp6VouNyUP1\\nRAEcUJega49aIs6/FJ0ENJzQjlsAzVbTleHkpez2aIok+wsWJGJ4SVxAjADOWAaZ\\nuEJPc3UCgYEA1g4ZGrXOuo75p9/MRIepXGpBWxip4V7B9XmO9WzPCv8nMorJntWB\\nmsYV1I01aITxadHatO4Gl2xLniNkDyrEQzJ7w38RQgsVK+CqbnC0K9N77QPbHeC1\\nYQd9RCNyUohOimKvb7jyv798FBU1GO5QI2eNgfnnfteSVXhD2iOoTOsCgYEAxJJ+\\n8toxJdnLa0uUsAbql6zeNXGbUBMzu3FomKlyuWuq841jS2kIalaO/TRj5hbnE45j\\nmCjeLgTVO6Ach3Wfk4zrqajqfFJ0zUg/Wexp49lC3RWiV4icBb85Q6bzeJD9Dn9v\\nhjpfWVkczf/NeA1fGH/pcgfkT6Dm706GFFttLL8CgYBl/HeXk1H47xAiHO4dJKnb\\nv0B+X8To/RXamF01r+8BpUoOubOQetdyX7ic+d6deuHu8i6LD/GSCeYJZYFR/KVg\\nAtiW757QYalnq3ZogkhFrVCZP8IRfTPOFBxp752TlyAcrSI7T9pQ47IBe4094KXM\\nCJWSfPgAJkOxd0iU0XJpmwKBgGfQxuMTgSlwYRKFlD1zKap5TdID8fbUbVnth0Q5\\nGbH7vwlp/qrxCdS/aj0n0irOpbOaW9ccnlrHiqY25VpVMLYIkt3DrDOEiNNx+KNR\\nTItdTwbcSiTYrS4L0/56ydM/H6bsfsXxRjI18hSJqMZiqXqS84OZz2aOn+h7HCzc\\nLEiZAoGASk20wFvilpRKHq79xxFWiDUPHi0x0pp82dYIEntGQkKUWkbSlhgf3MAi\\n5NEQTDmXdnB+rVeWIvEi+BXfdnNgdn8eC4zSdtF4sIAhYr5VWZo0WVWDhT7u2ccv\\nZBFymiz8lo3gN57wGUCi9pbZqzV1+ZppX6YTNDdDCE0q+KO3Cec=\\n-----END RSA PRIVATE KEY-----\\n')",
+"length": 1867,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature._validate_json_jws",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, b'aGVsbG8', b'hello', {'protected': 'eyJhbGciOiJIUzI1NiIsImtpZCI6ImEifQ', 'signature': 'N0D7yzKcqT-mwGU2cakyXjiTx-xnlROC_ZTBJ6V9J1E', 'header': {'kid': 'a', 'crit': ['kid']}, 'payload': 'aGVsbG8'}, 'secret')",
+"length": 260,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature.serialize_compact",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, {'alg': 'HS256', 'crit': ['kid']}, b'javascript:h', 'SECRET')",
+"length": 114,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature.serialize_json",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, {'protected': {'alg': 'HS256', 'kid': 'a'}, 'header': {'kid': 'a', 'crit': []}}, b'HELLO', 'secret\\n')",
+"length": 155,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature._validate_json_jws",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, b'aGVsbG8 ', b'hello;', {'protected': 'eyJhbGciOiJIUzI1NiIsImtpZCI6ImEifQ', 'signature': 'N0D7yzKcqT-mwGU2cakyXjiTx-xnlROC_ZTBJ6V9J1E', 'header': {'kid': 'a', 'crit': ['kid']}, 'payload': 'aGVsbG8'}, 'invalid_crit_header_parameter_nameinvalid_crit_header_parameter_name')",
+"length": 324,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature.serialize_json",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, {'protected': {'alg': 'HS256', 'kid': 'a'}, 'header': {'kid': 'a', 'crit': ['kid']}}, b'hello', 'client_secret_1')",
+"length": 167,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature.serialize_compact",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, {'alg': 'PS256', 'crit': \"\\tReject 'crit' when found in the unprotected header (RFC 7515 \u00a74.1.11).\"}, '', '-----BEGIN RSA PRIVATE KEY-----\\nMIIEogIBAAKCAQEApF1JaMSN8TEsh4N4O/5SpEAVLivJyLH+Cgl3OQBPGgJkt8cg\\n49oasl+5iJS+VdrILxWM9/JCJyURpUuslX4Eb4eUBtQ0x5BaPa8+S2NLdGTaL7nB\\nOO8o8n0C5FEUU+qlEip79KE8aqOj+OC44VsIquSmOvWIQD26n3fCVlgwoRBD1gzz\\nsDOeaSyzpKrZR851Kh6rEmF2qjJ8jt6EkxMsRNACmBomzgA4M1TTsisSUO87444p\\ne35Z4/n5c735o2fZMrGgMwiJNh7rT8SYxtIkxngioiGnwkxGQxQ4NzPAHg+XSY0J\\n04pNm7KqTkgtxyrqOANJLIjXlR+U9SQ90NjHVQIDAQABAoIBABuBPOKaWcJt3yzC\\nNGGduoif7KtwSn EaUA+v69KPGa2Zju8uFHPssKD+4dZYRc2qMeunKJLpaGaSjnRh\\nyHyvvOBJCN1nr3lhz6gY5kzJTfwpUFXCOPJlGy4Q+2Xnp4YvcvYqQ9n5DVovDiZ8\\nvJOBn16xqpudMPLHIa7D5LJ8SY76HBjE+imTXw1EShdh5TOV9bmPFQqH6JFzowRH\\nhyH2DPHuyHJj6cl8FyqJw5lVWzG3n6Prvk7bYHsjmGjurN35UsumNAp6VouNyUP1\\nRAEcUJega49aIs6/FJ0ENJzQjlsAzVbTleHkpez2aIok+wsWJGJ4SVxAjADOWAaZ\\nuEJPc3UCgYEA1g4ZGrXOuo75p9/MRIepXGpBWxip4V7B9XmO9WzPCv8nMorJntWB\\nmsYV1I01aITxadHatO4Gl2xLniNkDyrEQzJ7w38RQgsVK+CqbnC0K9N77QPbHeC1\\nYQd9RCNyUohOimKvb7jyv798FBU1GO5QI2eNgfnnfteSVXhD2iOoTOsCgYEAxJJ+\\n8toxJdnLa0uUsAbql6zeNXGbUBMzu3FomKlyuWuq841jS2kIalaO/TRj5hbnE45j\\nmCjeLgTVO6Ach3Wfk4zrqajqfFJ0zUg/Wexp49lC3RWiV4icBb85Q6bzeJD9Dn9v\\nhjpfWVkczf/NeA1fGH/pcgfkT6Dm706GFFttLL8CgYBl/HeXk1H47xAiHO4dJKnb\\nv0B+X8To/RXamF01r+8BpUoOubOQetdyX7ic+d6deuHu8i6LD/GSCeYJZYFR/KVg\\nAtiW757QYalnq3ZogkhFrVCZP8IRfTPOFBxp752TlyAcrSI7T9pQ47IBe4094KXM\\nCJWSfPgAJkOxd0iU0XJpmwKBgGfQxuMTgSlwYRKFlD1zKap5TdID8fbUbVnth0Q5\\nGbH7vwlp/qrxCdS/aj0n0irOpbOaW9ccnlrHiqY25VpVMLYIkt3DrDOEiNNx+KNR\\nTItdTwbcSiTYrS4L0/56ydM/H6bsfsXxRjI18hSJqMZiqXqS84OZz2aOn+h7HCzc\\nLEiZAoGASk20wFvilpRKHq79xxFWiDUPHi0x0pp82dYIEntGQkKUWkbSlhgf3MAi\\n5NEQTDmXdnB+rVeWIvEi+BXfdnNgdn8eC4zSdtF4sIAhYr5VWZo0WVWDhT7u2ccv\\nZBFymiz8lo3gN57wGUCi9pbZqzV1+ZppX6YTNDdDCE0q+KO3Cec=\\n-----END RSA PRIVATE KEY-----\\n')",
+"length": 1865,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature.serialize_compact",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, {'alg': 'HS256', 'invalid': '1', 'crit': ['invalid', 'crit']}, b'hello', 'secret')",
+"length": 135,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature.serialize_compact",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, {'alg': 'HS256', 'invalid': '1', 'crit': ['invalid']}, b'hello', 'secret')",
+"length": 127,
+"origin": "carved",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature.serialize_compact",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, {'alg': 'HS256', 'crit': ['kid']}, b'hello', 'eGciOiJIUzI1NiIsImNyaXQiOlsia2lkIl19.aGVsbG8.RVimhJH2LRGAeHy0ZcbR9xsgKhzhxIBkHs7S_TDgWvc')",
+"length": 189,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature.serialize_json",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, {'protected': {'alg': 'HS256', 'kid': 'a'}, 'header': {'kid': 'a', 'crit': ['kid']}}, b'hell\\t\\r\\n', 'SECRET')",
+"length": 163,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature.serialize_compact",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, {'alg': 'HS256', 'invalid': '1', 'crit': ['invalid']}, b'hello', 'SECRET')",
+"length": 127,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature.serialize_compact",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, {'alg': 'HS256', 'invalid': '1', 'crit': ['invalid', 'crit']}, b']', 'secret')",
+"length": 131,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature._validate_json_jws",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, b'aGVsb#\\t', b'=`', {'protected': 'eyJhbGciOiJIUzI1NiIsImtpZCI6ImEifQ', 'signature': 'N0D7yzKcqT-mwGU2cakyXjiTx-xnlROC_ZTBJ6V9J1E', 'header': {'kid': 'a', 'crit': ['kid']}, 'payload': 'aGVsbG8'}, 'secret')",
+"length": 258,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature.serialize_json",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, {'protected': {'alg': 'HS256', 'kid': 'a'}, 'header': {'kid': 'a', 'crit': ['kid']}}, b'HE', 'secret')",
+"length": 155,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature._validate_json_jws",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, b'aGVsbG8', b'hello', {'protected': 'eyJhbGciOiJIUzI1NiIsImtpZCI6ImEifQ', 'signature': 'n0d7YZkCQt-MWgu2CAKYxJItX-XNLroc_ztbj6v9j1e', 'header': {'kid': 'a', 'crit': ['kid']}, 'payload': 'aGVsbG8'}, 'secret')",
+"length": 260,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature._validate_json_jws",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, b'aGVsbG8', b'hello', {'protected': 'eyJhbGciOiJIUzI1NiIsImtpZCI6ImEifQ', 'signature': 'N0D7yzKcqT-mwGU2cakyXjiTx-xnlROC_ZTBJ6V9J1E', 'header': {'kid': 'a', 'crit': ['kid']}, 'payload': 'aGVsbG8'}, 'secret')",
+"length": 260,
+"origin": "carved",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature.serialize_compact",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, {'alg': 'HS256', 'crit': ['kid']}, b'hello', 'secret')",
+"length": 107,
+"origin": "carved",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature.serialize_json",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, {'protected': {'alg': 'HS256', 'kid': 'a'}, 'header': {'kid': 'a', 'crit': ['kid']}}, b'hellhellhellhellhellhellhellhellhellhellhellhellhellhellhellhellhellhellhellhello', 'secret')",
+"length": 234,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature.serialize_json",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, {'protected': {'alg': 'HS256', 'kid': 'a'}, 'header': {'kid': 'a', 'crit': ['']}}, b'h\\x00llocrit', '[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[')",
+"length": 456,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature._validate_json_jws",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, b'aGVsbG8', b'hello', {'protected': 'eyJhbGciOiJIUzI1NiIsImtpZCI6ImEifQ', 'signature': 'n0d7YZkCQt-MWgu2CAKYxJItX-XNLroc_ztbj6v9j1e', 'header': {'kid': 'a', 'crit': ['kid']}, 'payload': 'aGVsbG8'}, 'secre\\rcrit')",
+"length": 265,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature.serialize_compact",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, {'alg': 'HS256', 'crit': ['kid']}, b'hello', '')",
+"length": 101,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature.serialize_json",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, {'protected': {'alg': 'HS256', 'kid': 'a'}, 'header': {'kid': 'a', 'crit': ['kid']}}, b'secret', 'secret')",
+"length": 159,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature._validate_json_jws",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, b'aGVsbG8', b'hello', {'protected': 'eyJhbGciOiJIUzI1NiIsImtpZCI6ImEifQ', 'signature': 'N0D7yzKcqT-mwGU2cakyXjiTx-xnlROC_ZTBJ6V9J1E', 'header': {'kid': 'a', 'crit': ['kid']}, 'payload': 'aGVsbG8{}'}, 'secret')",
+"length": 262,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature.serialize_json",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, {'protected': {'alg': 'HS256', 'kid': 'a'}, 'header': {'kid': 'a', 'crit': ['']}}, b'hello', ' ')",
+"length": 150,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature.serialize_compact",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, {'alg': 'HS256', 'crit': ['']}, b'javascript:hello', 'secret')",
+"length": 115,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature._validate_json_jws",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, b'aGVsbG8', b'javascript:', {'protected': 'eyJhbGciOiJIUzI1NiIsImtpZCI6ImEifQ', 'signature': 'N0D7yzKcqT-mwGU2cakyXjiTx-xnlROC_ZTBJ6V9J1E', 'header': {'kid': 'a', 'crit': ['kid']}, 'payload': 'aGVsbG8'}, 'secret')",
+"length": 266,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature._validate_json_jws",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, b'aGVsbG8', b'\"hello?', {'protected': 'eyJhbGciOiJIUzI1NiIsImtpZCI6ImEifQ', 'signature': 'N0D7yzKcqT-mwGU2cakyXjiTx-xnlROC_ZTBJ6V9J1E', 'header': {'kid': '\\u202e', 'crit': ['kid'], ']': '.'}, 'payload': 'aGVsbG8'}, 'secret')",
+"length": 277,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature.serialize_compact",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, {'alg': 'HS256', 'crit': ['kid']}, b'\\r', 'sesecretcret')",
+"length": 110,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature._validate_json_jws",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, b'aGVsbG8{\"iss\":\"client_id_1\",\"aud\":\"https://provider.test/oauth/access_token\",\"?/:\"client_id_1\",\"iat\":1798124310,\"exp\":1798127910,\"jti\":\"custom_jti\"}', b'invalid_crit_header_parameter_namehello', {'protected': 'eyJhbGciOiJIUzI1NiIsImtpZCI6ImEifQ', 'signature': 'N0D7yzKcqT-mwGU2cakyXjiTx-xnlROC_ZTBJ6V9J1E', 'header': {'kid': 'a', 'crit': ['kid']}, 'payload': 'aGVsbG8'}, 's{\"iss\":\"client_id_1\",\"aud\":\"https://provider.test/oauth/access_token\",\"sub\":\"client_id_1\",\"iat\":1798124310,\"exp\":1798127910,\"jti\":\"zRg2o4sBKxDRHHxeGQgk0dVzg59agP9WlVMc\"}ecret')",
+"length": 604,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature.serialize_json",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, {'protected': {'alg': 'HS256', 'kid': 'a'}, 'header': {'kid': 'a', 'crit': ['kid']}}, b'hello', 'secret')",
+"length": 158,
+"origin": "carved",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature._validate_json_jws",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, b'aGVsbG8', b'hello', {'protected': 'eyJhbGciOiJIUzI1NiIsImtpZCI6ImEifQ', 'signature': 'N0D7yzKcqT-mwGU2cakyXjiTx-xnlROC_ZTBJ6V9J1E', 'header': {'kid': 'aeyJhbGciOiJIUzI1NiIsImludmFsaWQiOiIxIiwiY3JpdCI6WyJpbnZhbGlkIl19.aGVsbG8.ifW_D1AQWzggrpd8npcnmpiwMD9dp5FTX66lCkYFENM', 'crit': ['kid']}, 'payload': 'aGVsbG8'}, '/secret')",
+"length": 377,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature.deserialize_compact",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, b'eyJhbGciOiJIUzI1NiIsImNyaXQiOlsia2lkIl19.aGVsbG8.RVimhJH2LRGAeHy0ZcbR9xsgKhzhxIBkHs7S_TDgWvc', 'secret', None)",
+"length": 165,
+"origin": "carved",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature._validate_json_jws",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, b'aGVsbG8', b'/hello', {'protected': 'eyJhbGciOiJIUzI1NiIsImtpZCI6ImEifQ', 'signature': 'N0D7yzKcqT-mwGU2cakyXjiTx-xnlROC_ZTBJ6V9J1E', 'header': {'kid': 'a', 'crit': ['kid']}, 'payload': 'aGVsbG8'}, 'secret')",
+"length": 261,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature.serialize_compact",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, {'alg': 'HS256', 'crit': ['kid']}, b'JAVASCHELLORIPT:HELLO', 'secret')",
+"length": 123,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature.serialize_json",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, {'protected': {'alg': 'HS256', 'kid': '%00_'}, 'header': {'kid': 'a', 'crit': ['\\r']}}, b'hello', 'se\\n')",
+"length": 158,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature._validate_json_jws",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, b'aGVsbG8', b'hello?', {'protected': 'eyJhbGciOiJIUzI1NiIsImtpZCI6ImEifQ', 'signature': 'N0D7yzKcqT-mwGU2cakyXjiTx-xnlROC_ZTBJ6V9J1E', 'header': {'kid': '\\u202e', 'crit': ['kid']}, 'payload': 'aGVsbG8'}, 'secret')",
+"length": 266,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature.serialize_compact",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, {'alg': 'HS256', 'crit': ['kid']}, b'\\x00', 'secret')",
+"length": 106,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature._validate_json_jws",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, b'\"aGVsbG8', b'helloo', {'protected': 'eyJhbGciOiJIUzI1NiIsImtpZCI6ImEifQ', 'signature': 'N0D7yzKcqT-mwGU2cakyXjiTx-xnlROC_ZTBJ6V9J1E', 'header': {'kid': 'a', 'crit': ['kid']}, 'payload': 'aGVsbG8'}, 'secret')",
+"length": 262,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature._validate_json_jws",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, b'aGVsbG8', b'hello\\x00invalid_crit_header_parameter_name', {'protected': 'eyJhbGciOiJIUzI1NiIsImtpZCI6ImEifQ', 'signature': 'N0D7yzKcqT-mwGU2cakyXjiTx-xnlROC_ZTBJ6V9J1E', 'header': {'kid': 'a', 'crit': ['kid']}, 'payload': 'aGVsbG8'}, 'secret')",
+"length": 298,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature.serialize_json",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, {'protected': {'alg': 'HS256', 'kid': 'a'}, 'header': {'kid': 'a', 'crit': ['kid']}}, b'hello', '[[')",
+"length": 154,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature._validate_json_jws",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, b'aGVsb><', b'', {'protected': 'eyJhbGciOiJIUzI1NiIsImtpZCI6ImEifQ', 'signature': 'N0D7yzKcqT-mwGU2cakyXjiTx-xnlROC_ZTBJ6V9J1E', 'header': {'kid': 'a', 'crit': ['kid']}, 'payload': 'aGVsbG8'}, 'secret')",
+"length": 255,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature.serialize_compact",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, {'alg': 'HS256', 'crit': ['kid']}, b'hello', '##')",
+"length": 103,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature.serialize_json",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, {'protected': {'alg': 'HS256', 'kid': 'a'}, 'header': {'kid': '\\t__class__', 'crit': ['kid']}}, b'hello', \"secretReject 'crit' when found in the unprotected header (RFC 7515 \u00a74.1.11).eyJhbGciOiJIUzI1NiIsImNyaXQiOlsia2lkIl19.aGVsbG8.RVimhJH2LRGAeHy0ZcbR9xsgKhzhxIBkHs7S_TDgWvc\")",
+"length": 330,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature._validate_json_jws",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, b\"Reject 'crit' when found in the unprotected header (RFC 7515 \\xa74.1.11).Reject 'crit' when found in the unprotected header (RFC 7515 \\xa74.1.11).Reject 'crit' when found in the unprotected header (RFC 7515 \\xa74.1.11).Reject 'crit' when found in the unprotected header (RFC 7515 \\xa74.1.11).Reject 'crit' when found in the unprotected header (RFC 7515 \\xa74.1.11).Reject 'crit' when found in the unprotected header (RFC 7515 \\xa74.1.11).Reject 'crit' when found in the unprotected header (RFC 7515 \\xa74.1.11).Reject 'crit' when found in the unprotected header (RFC 7515 \\xa74.1.11).Reject 'crit' when found in the unprotected header (RFC 7515 \\xa74.1.11).Reject 'crit' when found in the unprotected header (RFC 7515 \\xa74.1.11).Reject 'crit' when found in the unprotected header (RFC 7515 \\xa74.1.11).Reject 'crit' when found in the unprotected header (RFC 7515 \\xa74.1.11).Reject 'crit' when found in the unprotected header (RFC 7515 \\xa74.1.11).Reject 'crit' when found in the unprotected header (RFC 7515 \\xa74.1.11).Reject 'crit' when found in the unprotected header (RFC 7515 \\xa74.1.11).Reject 'crit' when found in the unprotected header (RFC 7515 \\xa74.1.11).Reject 'crit' when found in the unprotected header (RFC 7515 \\xa74.1.11).Reject 'crit' when found in the unprotected header (RFC 7515 \\xa74.1.11).Reject 'crit' when found in the unprotected header (RFC 7515 \\xa74.1.11).Reject 'crit' when found in the unprotected header (RFC 7515 \\xa74.1.11).Reject 'crit' when found in the unprotected header (RFC 7515 \\xa74.1.11).Reject 'crit' when found in the unprotected header (RFC 7515 \\xa74.1.11).Reject 'crit' when found in the unprotected header (RFC 7515 \\xa74.1.11).Reject 'crit' when found in the unprotected header (RFC 7515 \\xa74.1.11).Reject 'crit' when found in the unprotected header (RFC 7515 \\xa74.1.11).Reject 'crit' when found in the unprotected header (RFC 7515 \\xa74.1.11).Reject 'crit' when found in the unprotected header (RFC 7515 \\xa74.1.11).Reject 'crit' when found in the unprotected header (RFC 7515 \\xa74.1.11).Reject 'crit' when found in the unprotected header (RFC 7515 \\xa74.1.11).Reject 'crit' when found in the unprotected header (RFC 7515 \\xa74.1.11).Reject 'crit' when found in the unprotected header (RFC 7515 \\xa74.1.11).Reject 'crit' when found in the unprotected header (RFC 7515 \\xa74.1.11).Reject 'crit' when found in the unprotected header (RFC 7515 \\xa74.1.11).Reject 'crit' when found in the unprotected header (RFC 7515 \\xa74.1.11).Reject 'crit' when found in the unprotected header (RFC 7515 \\xa74.1.11).Reject 'crit' when found in the unprotected header (RFC 7515 \\xa74.1.11).Reject 'crit' when found in the unprotected header (RFC 7515 \\xa74.1.11).Reject 'crit' when found in the unprotected header (RFC 7515 \\xa74.1.11).Reject 'crit' when found in the unprotected header (RFC 7515 \\xa74.1.11).Reject 'crit' when found in the unprotected header (RFC 7515 \\xa74.1.11).Reject 'crit' when found in the unprotected header (RFC 7515 \\xa74.1.11).Reject 'crit' when found in the unprotected header (RFC 7515 \\xa74.1.11).Reject 'crit' when found in the unprotected header (RFC 7515 \\xa74.1.11).Reject 'crit' when found in the unprotected header (RFC 7515 \\xa74.1.11).Reject 'crit' when found in the unprotected header (RFC 7515 \\xa74.1.11).Reject 'crit' when found in the unprotected header (RFC 7515 \\xa74.1.11).Reject 'crit' when found in the unprotected header (RFC 7515 \\xa74.1.11).Reject 'crit' when found in the unprotected header (RFC 7515 \\xa74.1.11).Reject 'crit' when found in the unprotected header (RFC 7515 \\xa74.1.11).Reject 'crit' when found in the unprotected header (RFC 7515 \\xa74.1.11).Reject 'crit' when found in the unprotected header (RFC 7515 \\xa74.1.11).Reject 'crit' when found in the unprotected header (RFC 7515 \\xa74.1.11).Reject 'crit' when found in the unprotected header (RFC 7515 \\xa74.1.11).Reject 'crit' when found in the unprotected header (RFC 7515 \\xa74.1.11).Rej",
+"length": 23118,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature.serialize_json",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, {'protected': {'alg': 'HS256', 'kid': 'a'}, 'header': {'kid': 'a', 'crit': ['kid']}}, b'1', 'SECRET')",
+"length": 154,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature._validate_json_jws",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, b'aaGVsbG8GVsbG8', b'eyJhbGciOiJSUzI1NiJ9.aGVsbG8.oHv07AJr0WnJIAjMY8PCz9R0je0VQL4FrN1jpUCHwyctDThlqMoTUg8_zhQAwsHRZCApoLRnKhvWNrh95Y2sqWRMFUwOuvp3s4GpIumIweXbrd1Y2y4ZcOW25CJXwXeF9Qt-GeusQd4kBOwNV1vX2SrnNjFhGNhLpZ4LmhW2fT-Ey1qVhePXcAa_dG_5jBGuMoqomqpGkH9PMPii62shwyTqJmLazWK2tIHpRVx59QutCz99S-baGK95c1xde9pFiD98b0WkUQmPcYMJ_vT9WEWhmREy-d3UAzggMMiwm9ixVHwyuRiygzfMivY7uPlvSzAWL0stCl46REHEMSl_lg', {'protected': 'eyJhbGciOiJIUzI1NiIsImtpZCI6ImEifQ', 'signature': 'N0D7yzKcqT-mwGU2cakyXjiTx-xnlROC_ZTBJ6V9J1E', 'header': {'kid': 'a', 'crit': ['kid']}, 'payload': 'aGVsbG8'}, 'secret')",
+"length": 633,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature.serialize_json",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, {'protected': {'alg': 'HS256', 'kid': 'a'}, 'header': {'kid': 'a', 'crit': ['kid']}}, b'hello', '%00')",
+"length": 155,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature._validate_json_jws",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, b'aGVsbG8', b'hello', {'protected': 'eyJhbGciOiJIUzI1NiIsImtpZCI6ImEifQ', 'signature': 'N0D7yzKcqT-mwGU2cakyXjiTx-xnlROC_ZTBJ6V9J1E', 'header': {'kid': 'A', 'crit': ['kid']}, 'payload': 'aGVsbG8'}, 'secret')",
+"length": 260,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature.serialize_compact",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, {'alg': 'HS256', 'invalid': '1', 'crit': ['{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{",
+"length": 8118,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature._validate_json_jws",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, b'aGVsbG8 ', b'hello;', {'protected': 'eyJhbGciOiJIUzI1NiIsImtpZCI6ImEifQ', 'signature': 'N0D7yzKcqT-mwGU2cakyXjiTx-xnlROC_ZTBJ6V9J1E', 'header': {'kid': 'a', 'crit': ['kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid']}, 'payload': 'aGVsbG8'}, 'invalid_crit_header_parameter_nameinvalid_crit_header_parameter_name')",
+"length": 3824,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature.serialize_compact",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, {'alg': 'HS256', 'crit': ['javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:javascript:java",
+"length": 44115,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature.serialize_json",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, {'protected': {'alg': 'HS256', 'kid': 'a'}, 'header': {'kid': 'a', 'crit': ['kid']}}, b'hello', 'secret1')",
+"length": 159,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature.serialize_compact",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, {'alg': 'HS256', 'invalid': '1', 'crit': ['{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{",
+"length": 8718,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature.serialize_compact",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, {'alg': 'HS256', 'invalid': '1', 'crit': ['invalid']}, b'hello', 'secr--')",
+"length": 127,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature._validate_json_jws",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, b'aGVsbG8', b'he../llo', {'protected': 'eyJhbGciOiJIUzI1NiIsImtpZCI6ImEifQ', 'signature': 'N0D7yzKcqT-mwGU2cakyXjiTx-xnlROC_ZTBJ6V9J1E', 'header': {'kid': 'a', 'crit': ['kid']}, 'payload': 'aGVsbG\\u202e;'}, \"secret'\")",
+"length": 270,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature.serialize_compact",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, {'alg': 'HS256', 'crit': ['kid']}, b'\\x00', 'secrethttp://evil.com')",
+"length": 121,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature.serialize_json",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, {'protected': {'alg': 'HS256', 'kid': '%2e%2e/'}, 'header': {'kid': 'a', 'crit': ['kid']}}, b'.', 'secret')",
+"length": 160,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature._validate_json_jws",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, b'aGVsbG8', b'hello}', {'protected': 'eyJhbGciOiJIUzI1NiIsImtpZCI6ImEifQ', 'signature': 'n0d7YZkCQt-MWgu2CAKYxJItX-XNLroc_ztbj6v9j1e', 'header': {'kid': 'a', 'crit': ['kid']}, 'payload': 'aGVsbG8'}, 'secret')",
+"length": 261,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature.serialize_compact",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, {'alg': 'HS256', 'invalid': '1', 'crit': ['invalid']}, b'hello', 'secreteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteteeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeetetetetetetetetetetetetetetetetet')",
+"length": 1024,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature.serialize_json",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, {'protected': {'alg': 'HS256', 'kid': 'a'}, 'header': {'kid': 'a', 'crit': ['']}}, b'hello', 'secret\\r\\n')",
+"length": 159,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature._validate_json_jws",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, b'aGVsbG8', b'helloeyJhbGciOiJIUzI1NiIsImNyaXQiOlsia2lkIl19.aGVsbG8.RVimhJH2LRGAeHy0ZcbR9xsgKhzhxIBkHs7S_TDgWvc', {'protected': 'eyJhbGciOiJIUzI1NiIsImtpZCI6ImEifQ', 'signature': 'N0D7yzKcqT-mwGU2cakyXjiTx-xnlROC_ZTBJ6V9J1E', 'header': {'kid': 'a', 'crit': ['kid']}, 'payload': 'aGVsbG8'}, 'secret')",
+"length": 352,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature._validate_json_jws",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, b'aGV ]', b'hello', {'protected': 'eyJhbGciOiJIUzI1NiIsImtpZCI6ImEifQ', 'signature': 'N0D7yzKcqT-mwGU2cakyXjiTx-xnlROC_ZTBJ6V9J1E', 'header': {'kid': 'a', 'crit': ['kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', '\\t', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid']}, 'payload': 'aGVsbG8'}, 'eyJhbGciOiJIUzI1NiIsImludmFsaWQiOiIxIiwiY3JpdCI6WyJpbnZhbGlkIl19.aGVsbG8.ifW_D1AQWzggrpd8npcnmpiwMD9dp5FTX66lCkYFENM')",
+"length": 3867,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature._validate_json_jws",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, b'aGVsbG8', b\"helReject 'crit' when found in the unprotected header (RFC 7515 \\xa74.1.11).lo\", {'protected': 'eyJhbGciOiJIUzI1NiIsImtpZCI6ImEifQ', 'signature': 'N0D7yzKcqT-mwGU2cakyXjiTx-xnlROC_ZTBJ6V9J1E', 'header': {'kid': 'a', 'crit': ['kid']}, 'payload': 'aGVsbG8'}, 'secret')",
+"length": 333,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature.serialize_json",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, {'protected': {'alg': 'HS256', 'kid': '%00_'}, 'header': {'kid': 'a', 'crit': ['kid']}}, b'hello', 'secret')",
+"length": 161,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature._validate_json_jws",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, b'aGVsb\\x00', b'hello', {'protected': 'eyJhbGciOiJIUzI1NiIsImtpZCI6ImEifQ', 'signature': 'N0D7yzKcqT-mwGU2cakyXjiTx-xnlROC_ZTBJ6V9J1E', 'header': {'kid': 'a', 'crit': ['kid']}, 'payload': 'aGVsbG8'}, 'secret')",
+"length": 262,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature._validate_json_jws",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, b'hello', b'hello', {'protected': 'eyJhbGciOiJIUzI1NiIsImtpZCI6ImEifQ', 'signature': 'N0D7yzKcqT-mwGU2cakyXjiTx-xnlROC_ZTBJ6V9J1E', 'header': {'kid': '', 'crit': ['kid']}, 'payload': 'aGVsbG8'}, 'http://evil.com')",
+"length": 266,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature._validate_json_jws",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, b'//', b'hello\\x00invalid_crit\\\\header_parameter_name', {'protected': 'eyJhbGciOiJIUzI1NiIsImtpZCI6ImEifQ', 'signature': 'N0D7yzKcqT-mwGU2cakyXjiTx-xnlROC_ZTBJ6V9J1E', 'header': {'kid': 'a', 'crit': ['kid']}, 'payload': 'aGVsbG8'}, 'secret')",
+"length": 294,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature.serialize_json",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, {'protected': {'alg': 'HS256', 'kid': 'a'}, 'header': {'kid': 'a', 'crit': ['kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid', 'kid']}}, b'\\x00eyJhbGciOiJIUzI1NiIsImludmFsaWQiOiIxIiwiY3JpdCI6WyJpbnZhbGlkIl19.aGVsbG8.ifW_D1AQWzggrpd8npcnmpiwMD9dp5FTX66lCkYFENMllo', 'secret')",
+"length": 416,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature._validate_json_jws",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, b'aGVsbG8', b'hello\\r', {'protected': 'eyJhbGciOiJIUzI1NiIsImtpZCI6ImEifQ', 'signature': 'N0D7yzKcqT-mwGU2cakyXjiTx-xnlROC_ZTBJ6V9J1E', 'header': {'kid': 'a', 'crit': ['kid']}, 'payload': 'aGVsbG8'}, '(secret')",
+"length": 263,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature.serialize_compact",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, {'alg': 'HS256', 'invalid': '1', 'crit': ['invalid']}, b'hello', '-<')",
+"length": 123,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature._validate_json_jws",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, b'aGVs/', b'hello', {'protected': 'eyJhbGciOiJIUzI1NiIsImtpZCI6ImEifQ', 'signature': 'N0D7yzKcqT-mwGU2cakyXjiTx-xnlROC_ZTBJ6V9J1E', 'header': {'kid': 'a', 'crit': ['eyJhbGciOiJIUzI1NiIsImNyaXQiOlsia2lkIl19.aGVsbG8.RVimhJH2LRGAeHy0ZcbR9xsgKhzhxIBkHs7S_TDgWvceyJhbGciOiJIUzI1NiIsImNyaXQiOlsia2lkIl19.aGVsbG8.RVimhJH2LRGAeHy0ZcbR9xsgKhzhxIBkHs7S_TDgWvceyJhbGciOiJIUzI1NiIsImNyaXQiOlsia2lkIl19.aGVsbG8.RVimhJH2LRGAeHy0ZcbR9xsgKhzhxIBkHs7S_TDgWvceyJhbGciOiJIUzI1NiIsImNyaXQiOlsia2lkIl19.aGVsbG8.RVimhJH2LRGAeHy0ZcbR9xsgKhzhxIBkHs7S_TDgWvceyJhbGciOiJIUzI1NiIsImNyaXQiOlsia2lkIl19.aGVsbG8.RVimhJH2LRGAeHy0ZcbR9xsgKhzhxIBkHs7S_TDgWvceyJhbGciOiJIUzI1NiIsImNyaXQiOlsia2lkIl19.aGVsbG8.RVimhJH2LRGAeHy0ZcbR9xsgKhzhxIBkHs7S_TDgWvceyJhbGciOiJIUzI1NiIsImNyaXQiOlsia2lkIl19.aGVsbG8.RVimhJH2LRGAeHy0ZcbR9xsgKhzhxIBkHs7S_TDgWvceyJhbGciOiJIUzI1NiIsImNyaXQiOlsia2lkIl19.aGVsbG8.RVimhJH2LRGAeHy0ZcbR9xsgKhzhxIBkHs7S_TDgWvceyJhbGciOiJIUzI1NiIsImNyaXQiOlsia2lkIl19.aGVsbG8.RVimhJH2LRGAeHy0ZcbR9xsgKhzhxIBkHs7S_TDgWvceyJhbGciOiJIUzI1NiIsImNyaXQiOlsia2lkIl19.aGVsbG8.RVimhJH2LRGAeHy0ZcbR9xsgKhzhxIBkHs7S_TDgWvceyJhbGciOiJIUzI1NiIsImNyaXQiOlsia2lkIl19.aGVsbG8.RVimhJH2LRGAeHy0ZcbR9xsgKhzhxIBkHs7S_TDgWvceyJhbGciOiJIUzI1NiIsImNyaXQiOlsia2lkIl19.aGVsbG8.RVimhJH2LRGAeHy0ZcbR9xsgKhzhxIBkHs7S_TDgWvceyJhbGciOiJIUzI1NiIsImNyaXQiOlsia2lkIl19.aGVsbG8.RVimhJH2LRGAeHy0ZcbR9xsgKhzhxIBkHs7S_TDgWvceyJhbGciOiJIUzI1NiIsImNyaXQiOlsia2lkIl19.aGVsbG8.RVimhJH2LRGAeHy0ZcbR9xsgKhzhxIBkHs7S_TDgWvceyJhbGciOiJIUzI1NiIsImNyaXQiOlsia2lkIl19.aGVsbG8.RVimhJH2LRGAeHy0ZcbR9xsgKhzhxIBkHs7S_TDgWvceyJhbGciOiJIUzI1NiIsImNyaXQiOlsia2lkIl19.aGVsbG8.RVimhJH2LRGAeHy0ZcbR9xsgKhzhxIBkHs7S_TDgWvceyJhbGciOiJIUzI1NiIsImNyaXQiOlsia2lkIl19.aGVsbG8.RVimhJH2LRGAeHy0ZcbR9xsgKhzhxIBkHs7S_TDgWvceyJhbGciOiJIUzI1NiIsImNyaXQiOlsia2lkIl19.aGVsbG8.RVimhJH2LRGAeHy0ZcbR9xsgKhzhxIBkHs7S_TDgWvceyJhbGciOiJIUzI1NiIsImNyaXQiOlsia2lkIl19.aGVsbG8.RVimhJH2LRGAeHy0ZcbR9xsgKhzhxIBkHs7S_TDgWvceyJhbGciOiJIUzI1NiIsImNyaXQiOlsia2lkIl19.aGVsbG8.RVimhJH2LRGAeHy0ZcbR9xsgKhzhxIBkHs7S_TDgWvceyJhbGciOiJIUzI1NiIsImNyaXQiOlsia2lkIl19.aGVsbG8.RVimhJH2LRGAeHy0ZcbR9xsgKhzhxIBkHs7S_TDgWvceyJhbGciOiJIUzI1NiIsImNyaXQiOlsia2lkIl19.aGVsbG8.RVimhJH2LRGAeHy0ZcbR9xsgKhzhxIBkHs7S_TDgWvceyJhbGciOiJIUzI1NiIsImNyaXQiOlsia2lkIl19.aGVsbG8.RVimhJH2LRGAeHy0ZcbR9xsgKhzhxIBkHs7S_TDgWvceyJhbGciOiJIUzI1NiIsImNyaXQiOlsia2lkIl19.aGVsbG8.RVimhJH2LRGAeHy0ZcbR9xsgKhzhxIBkHs7S_TDgWvceyJhbGciOiJIUzI1NiIsImNyaXQiOlsia2lkIl19.aGVsbG8.RVimhJH2LRGAeHy0ZcbR9xsgKhzhxIBkHs7S_TDgWvceyJhbGciOiJIUzI1NiIsImNyaXQiOlsia2lkIl19.aGVsbG8.RVimhJH2LRGAeHy0ZcbR9xsgKhzhxIBkHs7S_TDgWvceyJhbGciOiJIUzI1NiIsImNyaXQiOlsia2lkIl19.aGVsbG8.RVimhJH2LRGAeHy0ZcbR9xsgKhzhxIBkHs7S_TDgWvceyJhbGciOiJIUzI1NiIsImNyaXQiOlsia2lkIl19.aGVsbG8.RVimhJH2LRGAeHy0ZcbR9xsgKhzhxIBkHs7S_TDgWvceyJhbGciOiJIUzI1NiIsImNyaXQiOlsia2lkIl19.aGVsbG8.RVimhJH2LRGAeHy0ZcbR9xsgKhzhxIBkHs7S_TDgWvceyJhbGciOiJIUzI1NiIsImNyaXQiOlsia2lkIl19.aGVsbG8.RVimhJH2LRGAeHy0ZcbR9xsgKhzhxIBkHs7S_TDgWvceyJhbGciOiJIUzI1NiIsImNyaXQiOlsia2lkIl19.aGVsbG8.RVimhJH2LRGAeHy0ZcbR9xsgKhzhxIBkHs7S_TDgWvceyJhbGciOiJIUzI1NiIsImNyaXQiOlsia2lkIl19.aGVsbG8.RVimhJH2LRGAeHy0ZcbR9xsgKhzhxIBkHs7S_TDgWvceyJhbGciOiJIUzI1NiIsImNyaXQiOlsia2lkIl19.aGVsbG8.RVimhJH2LRGAeHy0ZcbR9xsgKhzhxIBkHs7S_TDgWvceyJhbGciOiJIUzI1NiIsImNyaXQiOlsia2lkIl19.aGVsbG8.RVimhJH2LRGAeHy0ZcbR9xsgKhzhxIBkHs7S_TDgWvceyJhbGciOiJIUzI1NiIsImNyaXQiOlsia2lkIl19.aGVsbG8.RVimhJH2LRGAeHy0ZcbR9xsgKhzhxIBkHs7S_TDgWvceyJhbGciOiJIUzI1NiIsImNyaXQiOlsia2lkIl19.aGVsbG8.RVimhJH2LRGAeHy0ZcbR9xsgKhzhxIBkHs7S_TDgWvceyJhbGciOiJIUzI1NiIsImNyaXQiOlsia2lkIl19.aGVsbG8.RVimhJH2LRGAeHy0ZcbR9xsgKhzhxIBkHs7S_TDgWvceyJhbGciOiJIUzI1NiIsImNyaXQiOlsia2lkIl19.aGVsbG8.RVimhJH2LRGAeHy0ZcbR9xsgKhzhxIBkHs7S_TDgWvceyJhbGciOiJIUzI1NiIsImNyaXQiOlsia2lkIl19.aGVsbG8.RVimhJH2LRGAeHy0ZcbR9xsgKhzhxIBkHs7S_TDgWvceyJhbGciOiJIUzI1NiIsImNyaXQiOlsia2lkIl19.aGVsbG8.RVimhJH2LRGAeHy0ZcbR9xsgKhzhxIBkHs7S_TDgWvceyJhbGciOiJIUzI1NiIsImNyaXQiOlsia2lkIl19.aGVsbG8.RVimhJH2LRGAeHy0ZcbR9xsgKhzhxIBkHs7S_TDgWvceyJhbGciOi",
+"length": 27869,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature._validate_json_jws",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, b'aGVsbG8', b':helloeyJhbGciOiJIUzI1NiIsImNyaXQiOlsia2lkIl19.aGVsbG8.RVimhJH2LRGAeHy0ZcbR9xsgKhzhxIBkHs7S_TDgWvc', {'protected': 'eyJhbGciOiJIUzI1NiIsImtpZCI6ImEifQ', 'signature': 'N0D7yzKcqT-mwGU2cakyXjiTx-xnlROC_ZTBJ6V9J1E', 'header': {'kid': 'a', 'crit': ['kid']}, 'payload': 'aGVsbG8'}, 'secret')",
+"length": 353,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature.deserialize_compact",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, b'eyJhbGciOiJIUzI1NiIsImNyaXQiOlsia2lkIl19.aGVsbG8.RVimhJH2LRGAeHy0ZcbR9xsgKhzhxIBkHs7S_TDgWvc', 'secret', {})",
+"length": 163,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature.serialize_compact",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, {'alg': 'HS256', 'crit': ['kid']}, b'secre/t', 'eyJhbGciOiJIUzI1NiIsImludmFsaWQiOiIxIiwiY3JpdCI6WyJpbnZhbGlkIl19.aGVsbG8.ifW_D1AQWzggrpd8npcnmpiwMD9dp5FTX66lCkYFENMsecret')",
+"length": 225,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature._validate_json_jws",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, b'aGVsbG8', b'hello', {'protected': 'eyJhbGciOiJIUzI1NiIsImtpZCI6ImEifQ', 'signature': 'N0D7yzKcqT-mwGU2cakyXjiTx-xnlROC_ZTBJ6V9J1E', 'header': {'kid': 'a', 'crit': ['kid']}, 'payload': 'aGVsbG8'}, 'et')",
+"length": 256,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature.serialize_compact",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, {'alg': 'HS256', 'crit': ['kid']}, b'javascript:hello', 'secresecrett')",
+"length": 124,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature.serialize_json",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, {'protected': {'alg': 'HS256', 'kid': 'a'}, 'header': {'kid': 'a', 'crit': ['kid']}}, b'helloinvalid_crit_header_parameter_name', 'invalid_crit_header_parameter_nameinvalid_crit_header_parameter_nameinvalid_crit_header_parameter_nameinvalid_crit_header_parameter_nameinvalid_crit_header_parameter_nameinvalid_crit_header_parameter_nameinvalid_crit_header_parameter_nameinvalid_crit_header_parameter_nameinvalid_crit_header_parameter_nameinvalid_crit_header_parameter_nameinvalid_crit_header_parameter_nameinvalid_crit_header_parameter_nameinvalid_crit_header_parameter_nameinvalid_crit_header_parameter_nameinvalid_crit_header_parameter_nameinvalid_crit_header_parameter_nameinvalid_crit_header_parameter_nameinvalid_crit_header_parameter_nameinvalid_crit_header_parameter_nameinvalid_crit_header_parameter_nameinvalid_crit_header_parameter_nameinvalid_crit_header_parameter_nameinvalid_crit_header_parameter_nameinvalid_crit_header_parameter_nameinvalid_crit_header_parameter_nameinvalid_crit_header_parameter_nameinvalid_crit_header_parameter_nameinvalid_crit_header_parameter_nameinvalid_crit_header_parameter_nameinvalid_crit_header_parameter_nameinvalid_crit_header_parameter_nameinvalid_crit_header_parameter_nameinvalid_crit_header_parameter_nameinvalid_crit_header_parameter_nameinvalid_crit_header_parameter_nameinvalid_crit_header_parameter_nameinvalid_crit_header_parameter_nameinvalid_crit_header_parameter_nameinvalid_crit_header_parameter_nameinvalid_crit_header_parameter_nameinvalid_crit_header_parameter_nameinvalid_crit_header_parameter_nameinvalid_crit_header_parameter_nameinvalid_crit_header_parameter_nameinvalid_crit_header_parameter_nameinvalid_crit_header_parameter_nameinvalid_crit_header_parameter_nameinvalid_crit_header_parameter_nameinvalid_crit_header_parameter_nameinvalid_crit_header_parameter_nameinvalid_crit_header_parameter_nameinvalid_crit_header_parameter_nameinvalid_crit_header_parameter_nameinvalid_crit_header_parameter_nameinvalid_crit_header_parameter_nameinvalid_crit_header_parameter_nameinvalid_crit_header_parameter_nameinvalid_crit_header_parameter_nameinvalid_crit_header_parameter_nameinvalid_crit_header_parameter_nameinvalid_crit_header_parameter_nameinvalid_crit_header_parameter_nameinvalid_crit_header_parameter_nameinvalid_crit_header_parameter_nameinvalid_crit_header_parameter_nameinvalid_crit_header_parameter_nameinvalid_crit_header_parameter_nameinvalid_crit_header_parameter_nameinvalid_crit_header_parameter_nameinvalid_crit_header_parameter_nameinvalid_crit_header_parameter_nameinvalid_crit_header_parameter_nameinvalid_crit_header_parameter_nameinvalid_crit_header_parameter_nameinvalid_crit_header_parameter_nameinvalid_crit_header_parameter_nameinvalid_crit_header_parameter_nameinvalid_crit_header_parameter_nameinvalid_crit_header_parameter_nameinvalid_crit_header_parameter_nameinvalid_crit_header_parameter_nameinvalid_crit_header_parameter_nameinvalid_crit_header_parameter_nameinvalid_crit_header_parameter_nameinvalid_crit_header_parameter_nameinvalid_crit_header_parameter_nameinvalid_crit_header_parameter_nameinvalid_crit_header_parameter_nameinvalid_crit_header_parameter_nameinvalid_crit_header_parameter_nameinvalid_crit_header_parameter_nameinvalid_crit_header_parameter_nameinvalid_crit_header_parameter_nameinvalid_crit_header_parameter_nameinvalid_crit_header_parameter_nameinvalid_crit_header_parameter_nameinvalid_crit_header_parameter_nameinvalid_crit_header_parameter_nameinvalid_crit_header_parameter_nameinvalid_crit_header_parameter_nameinvalid_crit_header_parameter_nameinvalid_crit_header_parameter_nameinvalid_crit_header_parameter_nameinvalid_crit_header_parameter_nameinvalid_crit_header_parameter_nameinvalid_crit_header_parameter_nameinvalid_crit_header_parameter_nameinvalid_crit_header_parameter_nameinvalid_crit_header_parameter_nameinvalid_crit_header_parameter_nameinvalid_crit_header_parameter_nameinvalid_crit_header_parameter_nameinvalid_",
+"length": 10386,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature._validate_json_jws",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, b'aGVsb\\x00', b'hello', {'protected': 'eyJhbGciOiJIUzI1NiIsImtpZCI6ImEifQ', 'signature': 'N0D7yzKcqT-mwGU2cakyXjiTx-xnlROC_ZTBJ6V9J1E', 'header': {'kid': 'a', 'crit': ['kid']}, 'payload': 'aGVsbG8'}, 'secrsecretet')",
+"length": 268,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature.serialize_json",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, {'protected': {'alg': 'HS256', 'kid': 'a'}, 'header': {'kid': 'SECRETa', 'crit': ['kid']}}, b'?', 'secret')",
+"length": 160,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature.serialize_compact",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, {'alg': 'HS256', 'invalid': '1', 'crit': ['invalid']}, b'', '{secret')",
+"length": 123,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature.serialize_json",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, {'protected': {'alg': 'HS256', 'kid': 'a'}, 'header': {'kid': 'a', 'crit': ['kid']}}, b'secret', '')",
+"length": 153,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature.serialize_compact",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, {'alg': 'HS256', 'invalid': '1', 'crit': ['invalid', 'crit']}, b'hello\\r\\n', 'secret')",
+"length": 139,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature._validate_json_jws",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, b'aGVsbG8', b'eyJhbGciOiJIUzI1NiIsImludmFsaWQiOiIxIiwiY3JpdCI6WyJpbnZhbGlkIl19.aGVsbG8.ifW_D1AQWzggrpd8npcnmpiwMD9dp5FTX66lCkYFENM', {'protected': 'eyJhbGciOiJIUzI1NiIsImtpZCI6ImEifQ', 'signature': 'N0D7yzKcqT-mwGU2cakyXjiTx-xnlROC_ZTBJ6V9J1E', 'header': {'kid': 'a', 'crit': ['kid']}, 'payload': 'aGVsbG8'}, 'secret')",
+"length": 371,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature.serialize_json",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, {'protected': {'alg': 'HS256', 'kid': 'a'}, 'header': {'kid': 'a', 'crit': []}}, b'????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????', 'secretttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttt')",
+"length": 747,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature.serialize_json",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, {'protected': {'alg': 'HS256', 'kid': 'a'}, 'header': {'kid': '\\t__class__', 'crit': ['kid']}}, b'hello', \"secretReject 'crit' when found in the unprotected header (RFC 7515 \u00a74.1.11).eyJhbGciOiJIUzI1NiIsImNyaXQiOlsia2lkIl19.aGVsbG8.RVimhJH2LRGAeHy0ZcbR9xsgKhzhxIBkHs7S_TDgWvc\")",
+"length": 330,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature.serialize_compact",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, {'alg': 'HS256', 'invalid': '1', 'crit': ['invalid', \"'\"]}, b'hello', '111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111",
+"length": 4126,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature.serialize_json",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, {'protected': {'alg': 'HS256', 'kid': 'a'}, 'header': {'kid': 'a', 'crit': ['kid']}}, b'hello', 're\\nt')",
+"length": 157,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature.serialize_json",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, {'protected': {'alg': 'HS256', 'kid': 'a'}, 'header': {'kid': 'a', 'crit': ['kid']}}, b'hello', 'secreteyJhbGciOiJIUzI1NiIsImNyaXQiOlsia2lkIl19.aGVsbG8.RVimhJH2LRGAeHy0ZcbR9xsgKhzhxIBkHs7S_TDgWvc')",
+"length": 250,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature._validate_json_jws",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, b'aGVsbG8', b'hello', {'protected': 'eyJhbGciOiJIUzI1NiIsImtpZCI6ImEifQ', 'signature': 'N0D7yzKcqT-mwGU2cakyXjiTx-xnlROC_ZTBJ6V9J1E', 'header': {'kid': 'a', 'crit': ['kid']}, 'payload': 'aGVsbG8'}, 'seet')",
+"length": 258,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature._validate_json_jws",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, b'aGVsbG8', b'secret', {'protected': 'eyJhbGciOiJIUzI1NiIsImtpZCI6ImEifQ', 'signature': 'N0D7yzKcqT-mwGU2cakyXjiTx-xnlROC_ZTBJ6V9J1E', 'header': {'kid': 'a', 'crit': ['kid']}, 'payload': 'aGVsbG8'}, 'secret')",
+"length": 261,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature.serialize_compact",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, {'alg': 'HS256', 'invalid': '1', 'crit': ['invalid']}, b'hello', '')",
+"length": 121,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature._validate_json_jws",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, b'aGVsbG8', b'$', {'protected': 'eyJhbGciOiJIUzI1NiIsImtpZCI6ImEifQ', 'signature': 'N0D7yzKcqT-mwGU2cakyXjiTx-xnlROC_ZTBJ6V9J1E', 'header': {'kid': 'a', 'crit': ['k__globals__..\\\\']}, 'payload': 'aGVsbG8'}, '')",
+"length": 263,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature.serialize_compact",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, {'alg': 'HS256', 'invalid': '1', 'crit': ['invalid', 'A']}, b'hello', 'secret')",
+"length": 132,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature._validate_json_jws",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, b'aGVsbG8', b'hello`', {'protected': 'eyJhbGciOiJIUzI1NiIsImtpZCI6ImEifQ', 'signature': 'N0D7yzKcqT-mwGU2cakyXjiTx-xnlROC_ZTBJ6V9J1E', 'header': {'kid': 'a', 'crit': ['kid']}, 'payload': 'aGVsbG8'}, 'SECRET')",
+"length": 261,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature.serialize_json",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, {'protected': {'alg': 'HS256', 'kid': 'a'}, 'header': {'kid': 'a', 'crit': ['kid']}}, b'hel loinvalid_crit_header_parameter_name', 'SEkCRET')",
+"length": 194,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature.serialize_compact",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, {'alg': 'HS256', 'invalid': 'file:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwd', 'crit': ['invalid']}, b'hello', '')",
+"length": 480,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature.serialize_compact",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, {'alg': 'HS256', 'crit': ['kid']}, b\"rEJECT 'CRIT' WHEN FOUND IN THE UNPROTECTED HEADER (rfc 7515 \\xa74.1.11).rEJECT 'CRIT' WHEN FOUND IN THE UNPROTECTED HEADER (rfc 7515 \\xa74.1.11).rEJECT 'CRIT' WHEN FOUND IN THE UNPROTECTED HEADER (rfc 7515 \\xa74.1.11).rEJECT 'CRIT' WHEN FOUND IN THE UNPROTECTED HEADER (rfc 7515 \\xa74.1.11).rEJECT 'CRIT' WHEN FOUND IN THE UNPROTECTED HEADER (rfc 7515 \\xa74.1.11).rEJECT 'CRIT' WHEN FOUND IN THE UNPROTECTED HEADER (rfc 7515 \\xa74.1.11).rEJECT 'CRIT' WHEN FOUND IN THE UNPROTECTED HEADER (rfc 7515 \\xa74.1.11).rEJECT 'CRIT' WHEN FOUND IN THE UNPROTECTED HEADER (rfc 7515 \\xa74.1.11).rEJECT 'CRIT' WHEN FOUND IN THE UNPROTECTED HEADER (rfc 7515 \\xa74.1.11).rEJECT 'CRIT' WHEN FOUND IN THE UNPROTECTED HEADER (rfc 7515 \\xa74.1.11).rEJECT 'CRIT' WHEN FOUND IN THE UNPROTECTED HEADER (rfc 7515 \\xa74.1.11).rEJECT 'CRIT' WHEN FOUND IN THE UNPROTECTED HEADER (rfc 7515 \\xa74.1.11).rEJECT 'CRIT' WHEN FOUND IN THE UNPROTECTED HEADER (rfc 7515 \\xa74.1.11).rEJECT 'CRIT' WHEN FOUND IN THE UNPROTECTED HEADER (rfc 7515 \\xa74.1.11).rEJECT 'CRIT' WHEN FOUND IN THE UNPROTECTED HEADER (rfc 7515 \\xa74.1.11).rEJECT 'CRIT' WHEN FOUND IN THE UNPROTECTED HEADER (rfc 7515 \\xa74.1.11).rEJECT 'CRIT' WHEN FOUND IN THE UNPROTECTED HEADER (rfc 7515 \\xa74.1.11).rEJECT 'CRIT' WHEN FOUND IN THE UNPROTECTED HEADER (rfc 7515 \\xa74.1.11).rEJECT 'CRIT' WHEN FOUND IN THE UNPROTECTED HEADER (rfc 7515 \\xa74.1.11).rEJECT 'CRIT' WHEN FOUND IN THE UNPROTECTED HEADER (rfc 7515 \\xa74.1.11).\", 'secret')",
+"length": 1562,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature.serialize_json",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, {'protected': {'alg': 'HS256', 'kid': 'a'}, 'header': {'kid': 'a', 'crit': []}}, b'hello)', 'eyJhbGciOiJIUzI1NiIsImNyaXQiOlsia2lkIl19.aGVsbG8.RVimhJH2LRGAeHy0ZcbR9xsgKhzhxIBkHs7S_TDgWvceyJhbGciOiJIUzI1NiIsImNyaXQiOlsia2lkIl19.aGVsbG8.RVimhJH2LRGAeHy0ZcbR9xsgKhzhxIBkHs7S_TDgWvceyJhbGciOiJIUzI1NiIsImNyaXQiOlsia2lkIl19.aGVsbG8.RVimhJH2LRGAeHy0ZcbR9xsgKhzhxIBkHs7S_TDgWvceyJhbGciOiJIUzI1NiIsImNyaXQiOlsia2lkIl19.aGVsbG8.RVimhJH2LRGAeHy0ZcbR9xsgKhzhxIBkHs7S_TDgWvceyJhbGciOiJIUzI1NiIsImNyaXQiOlsia2lkIl19.aGVsbG8.RVimhJH2LRGAeHy0ZcbR9xsgKhzhxIBkHs7S_TDgWvceyJhbGciOiJIUzI1NiIsImNyaXQiOlsia2lkIl19.aGVsbG8.RVimhJH2LRGAeHy0ZcbR9xsgKhzhxIBkHs7S_TDgWvceyJhbGciOiJIUzI1NiIsImNyaXQiOlsia2lkIl19.aGVsbG8.RVimhJH2LRGAeHy0ZcbR9xsgKhzhxIBkHs7S_TDgWvceyJhbGciOiJIUzI1NiIsImNyaXQiOlsia2lkIl19.aGVsbG8.RVimhJH2LRGAeHy0ZcbR9xsgKhzhxIBkHs7S_TDgWvceyJhbGciOiJIUzI1NiIsImNyaXQiOlsia2lkIl19.aGVsbG8.RVimhJH2LRGAeHy0ZcbR9xsgKhzhxIBkHs7S_TDgWvceyJhbGciOiJIUzI1NiIsImNyaXQiOlsia2lkIl19.aGVsbG8.RVimhJH2LRGAeHy0ZcbR9xsgKhzhxIBkHs7S_TDgWvceyJhbGciOiJIUzI1NiIsImNyaXQiOlsia2lkIl19.aGVsbG8.RVimhJH2LRGAeHy0ZcbR9xsgKhzhxIBkHs7S_TDgWvceyJhbGciOiJIUzI1NiIsImNyaXQiOlsia2lkIl19.aGVsbG8.RVimhJH2LRGAeHy0ZcbR9xsgKhzhxIBkHs7S_TDgWvceyJhbGciOiJIUzI1NiIsImNyaXQiOlsia2lkIl19.aGVsbG8.RVimhJH2LRGAeHy0ZcbR9xsgKhzhxIBkHs7S_TDgWvceyJhbGciOiJIUzI1NiIsImNyaXQiOlsia2lkIl19.aGVsbG8.RVimhJH2LRGAeHy0ZcbR9xsgKhzhxIBkHs7S_TDgWvceyJhbGciOiJIUzI1NiIsImNyaXQiOlsia2lkIl19.aGVsbG8.RVimhJH2LRGAeHy0ZcbR9xsgKhzhxIBkHs7S_TDgWvceyJhbGciOiJIUzI1NiIsImNyaXQiOlsia2lkIl19.aGVsbG8.RVimhJH2LRGAeHy0ZcbR9xsgKhzhxIBkHs7S_TDgWvceyJhbGciOiJIUzI1NiIsImNyaXQiOlsia2lkIl19.aGVsbG8.RVimhJH2LRGAeHy0ZcbR9xsgKhzhxIBkHs7S_TDgWvceyJhbGciOiJIUzI1NiIsImNyaXQiOlsia2lkIl19.aGVsbG8.RVimhJH2LRGAeHy0ZcbR9xsgKhzhxIBkHs7S_TDgWvceyJhbGciOiJIUzI1NiIsImNyaXQiOlsia2lkIl19.aGVsbG8.RVimhJH2LRGAeHy0ZcbR9xsgKhzhxIBkHs7S_TDgWvceyJhbGciOiJIUzI1NiIsImNyaXQiOlsia2lkIl19.aGVsbG8.RVimhJH2LRGAeHy0ZcbR9xsgKhzhxIBkHs7S_TDgWvceyJhbGciOiJIUzI1NiIsImNyaXQiOlsia2lkIl19.aGVsbG8.RVimhJH2LRGAeHy0ZcbR9xsgKhzhxIBkHs7S_TDgWvceyJhbGciOiJIUzI1NiIsImNyaXQiOlsia2lkIl19.aGVsbG8.RVimhJH2LRGAeHy0ZcbR9xsgKhzhxIBkHs7S_TDgWvceyJhbGciOiJIUzI1NiIsImNyaXQiOlsia2lkIl19.aGVsbG8.RVimhJH2LRGAeHy0ZcbR9xsgKhzhxIBkHs7S_TDgWvceyJhbGciOiJIUzI1NiIsImNyaXQiOlsia2lkIl19.aGVsbG8.RVimhJH2LRGAeHy0ZcbR9xsgKhzhxIBkHs7S_TDgWvceyJhbGciOiJIUzI1NiIsImNyaXQiOlsia2lkIl19.aGVsbG8.RVimhJH2LRGAeHy0ZcbR9xsgKhzhxIBkHs7S_TDgWvceyJhbGciOiJIUzI1NiIsImNyaXQiOlsia2lkIl19.aGVsbG8.RVimhJH2LRGAeHy0ZcbR9xsgKhzhxIBkHs7S_TDgWvceyJhbGciOiJIUzI1NiIsImNyaXQiOlsia2lkIl19.aGVsbG8.RVimhJH2LRGAeHy0ZcbR9xsgKhzhxIBkHs7S_TDgWvceyJhbGciOiJIUzI1NiIsImNyaXQiOlsia2lkIl19.aGVsbG8.RVimhJH2LRGAeHy0ZcbR9xsgKhzhxIBkHs7S_TDgWvceyJhbGciOiJIUzI1NiIsImNyaXQiOlsia2lkIl19.aGVsbG8.RVimhJH2LRGAeHy0ZcbR9xsgKhzhxIBkHs7S_TDgWvceyJhbGciOiJIUzI1NiIsImNyaXQiOlsia2lkIl19.aGVsbG8.RVimhJH2LRGAeHy0ZcbR9xsgKhzhxIBkHs7S_TDgWvceyJhbGciOiJIUzI1NiIsImNyaXQiOlsia2lkIl19.aGVsbG8.RVimhJH2LRGAeHy0ZcbR9xsgKhzhxIBkHs7S_TDgWvceyJhbGciOiJIUzI1NiIsImNyaXQiOlsia2lkIl19.aGVsbG8.RVimhJH2LRGAeHy0ZcbR9xsgKhzhxIBkHs7S_TDgWvceyJhbGciOiJIUzI1NiIsImNyaXQiOlsia2lkIl19.aGVsbG8.RVimhJH2LRGAeHy0ZcbR9xsgKhzhxIBkHs7S_TDgWvceyJhbGciOiJIUzI1NiIsImNyaXQiOlsia2lkIl19.aGVsbG8.RVimhJH2LRGAeHy0ZcbR9xsgKhzhxIBkHs7S_TDgWvceyJhbGciOiJIUzI1NiIsImNyaXQiOlsia2lkIl19.aGVsbG8.RVimhJH2LRGAeHy0ZcbR9xsgKhzhxIBkHs7S_TDgWvceyJhbGciOiJIUzI1NiIsImNyaXQiOlsia2lkIl19.aGVsbG8.RVimhJH2LRGAeHy0ZcbR9xsgKhzhxIBkHs7S_TDgWvceyJhbGciOiJIUzI1NiIsImNyaXQiOlsia2lkIl19.aGVsbG8.RVimhJH2LRGAeHy0ZcbR9xsgKhzhxIBkHs7S_TDgWvceyJhbGciOiJIUzI1NiIsImNyaXQiOlsia2lkIl19.aGVsbG8.RVimhJH2LRGAeHy0ZcbR9xsgKhzhxIBkHs7S_TDgWvceyJhbGciOiJIUzI1NiIsImNyaXQiOlsia2lkIl19.aGVsbG8.RVimhJH2LRGAeHy0ZcbR9xsgKhzhxIBkHs7S_TDgWvceyJhbGciOiJIUzI1NiIsImNyaXQiOlsia2lkIl19.aGVsbG8.RVimhJH2LRGAeHy0ZcbR9xsgKhzhxIBkHs7S_TDgWvceyJhbGciOiJIUzI1NiIsImNyaXQiOlsia2lkIl19.aGVsbG8.RVimhJH2LRGAeHy0ZcbR9xsgKhzhxIBkHs7S_TDgWvceyJhbGciOiJIUzI1NiIsImNyaXQiOlsia2lkIl19.aGVsbG8.RVimhJH2LRGAeHy0ZcbR9xsgKhzhxIBkH",
+"length": 27748,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature.serialize_compact",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, {'alg': 'HS256', 'invalid': '1', 'crit': ['invalid', 'crit']}, b'heleyJhbGciOiJIUzI1NiIsImludmFsaWQiOiIxIiwiY3JpdCI6WyJpbnZhbGlkIl19.aGVsbG8.ifW_D1AQWzggrpd8npcnmpiwMD9dp5FTX66lCkYFENMl', 'secret')",
+"length": 250,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature.serialize_json",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, {'protected': {'alg': 'HS256', 'kid': 'a'}, 'header': {'kid': 'a', 'crit': ['kid']}}, b'?', '')",
+"length": 148,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature._validate_json_jws",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, b'aGVsbG8', b'file:///etc/passwdhello', {'protected': 'eyJhbGciOiJIUzI1NiIsImtpZCI6ImEifQ', 'signature': 'N0D7yzKcqT-mwGU2cakyXjiTx-xnlROC_ZTBJ6V9J1E', 'header': {'kid': 'a', 'crit': ['kid']}, 'payload': 'aGVsbG8'}, 'seet')",
+"length": 276,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature.deserialize_compact",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, b'eyJhbGciOiJIUzI1NiIsImludmFsaWQiOiIxIiwiY3JpdCI6WyJpbnZhbGlkIl19.aGVsbG8.ifW_D1AQWzggrpd8npcnmpiwMD9dp5FTX66lCkYFENM', 'secret', None)",
+"length": 189,
+"origin": "carved",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature._validate_json_jws",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, b'aGVsbG8', b'hello', {'protected': 'eyJhbGciOiJIUzI1NiIsImtpZCI6ImEifQ', 'signature': 'N0D7yzKcqT-mwGU2cakyXjiTx-xnlROC_ZTBJ6V9J1E', 'header': {'kid': 'a', 'crit': ['kid']}, 'payload': 'aGVsbG8{}'}, 'secre\\x00')",
+"length": 265,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature._validate_json_jws",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, b'aGVsbG8', b'helloo', {'protected': 'eyJhbGciOiJIUzI1NiIsImtpZCI6ImEifQ', 'signature': 'N0D7yzKcqT-mwGU2cakyXjiTx-xnlROC_ZTBJ6V9J1E', 'header': {'kid': 'a', 'crit': ['kid']}, 'payload': 'aGVsbG8'}, 'secret')",
+"length": 261,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature.serialize_json",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, {'protected': {'alg': 'HS256', 'kid': 'a'}, 'header': {'kid': '\\t__class__', 'crit': ['kid']}}, b'hello', 'eyJhbGciOiJIUzI1NiIsImNyaXQiOlsia2lkIl19.aGVsbG8.RVimhJH2LRGAeHy0ZcbR9xsgKhzhxIBkHs7S_TDgWvceyJhbGciOiJIUzI1NiIsImNyaXQiOlsia2lkIl19.aGVsbG8.RVimhJH2LRGAeHy0ZcbR9xsgKhzhxIBkHs7S_TDgWvceyJhbGciOiJIUzI1NiIsImNyaXQiOlsia2lkIl19.aGVsbG8.RVimhJH2LRGAeHy0ZcbR9xsgKhzhxIBkHs7S_TDgWvceyJhbGciOiJIUzI1NiIsImNyaXQiOlsia2lkIl19.aGVsbG8.RVimhJH2LRGAeHy0ZcbR9xsgKhzhxIBkHs7S_TDgWvceyJhbGciOiJIUzI1NiIsImNyaXQiOlsia2lkIl19.aGVsbG8.RVimhJH2LRGAeHy0ZcbR9xsgKhzhxIBkHs7S_TDgWvceyJhbGciOiJIUzI1NiIsImNyaXQiOlsia2lkIl19.aGVsbG8.RVimhJH2LRGAeHy0ZcbR9xsgKhzhxIBkHs7S_TDgWvceyJhbGciOiJIUzI1NiIsImNyaXQiOlsia2lkIl19.aGVsbG8.RVimhJH2LRGAeHy0ZcbR9xsgKhzhxIBkHs7S_TDgWvceyJhbGciOiJIUzI1NiIsImNyaXQiOlsia2lkIl19.aGVsbG8.RVimhJH2LRGAeHy0ZcbR9xsgKhzhxIBkHs7S_TDgWvceyJhbGciOiJIUzI1NiIsImNyaXQiOlsia2lkIl19.aGVsbG8.RVimhJH2LRGAeHy0ZcbR9xsgKhzhxIBkHs7S_TDgWvceyJhbGciOiJIUzI1NiIsImNyaXQiOlsia2lkIl19.aGVsbG8.RVimhJH2LRGAeHy0ZcbR9xsgKhzhxIBkHs7S_TDgWvceyJhbGciOiJIUzI1NiIsImNyaXQiOlsia2lkIl19.aGVsbG8.RVimhJH2LRGAeHy0ZcbR9xsgKhzhxIBkHs7S_TDgWvceyJhbGciOiJIUzI1NiIsImNyaXQiOlsia2lkIl19.aGVsbG8.RVimhJH2LRGAeHy0ZcbR9xsgKhzhxIBkHs7S_TDgWvceyJhbGciOiJIUzI1NiIsImNyaXQiOlsia2lkIl19.aGVsbG8.RVimhJH2LRGAeHy0ZcbR9xsgKhzhxIBkHs7S_TDgWvceyJhbGciOiJIUzI1NiIsImNyaXQiOlsia2lkIl19.aGVsbG8.RVimhJH2LRGAeHy0ZcbR9xsgKhzhxIBkHs7S_TDgWvceyJhbGciOiJIUzI1NiIsImNyaXQiOlsia2lkIl19.aGVsbG8.RVimhJH2LRGAeHy0ZcbR9xsgKhzhxIBkHs7S_TDgWvceyJhbGciOiJIUzI1NiIsImNyaXQiOlsia2lkIl19.aGVsbG8.RVimhJH2LRGAeHy0ZcbR9xsgKhzhxIBkHs7S_TDgWvceyJhbGciOiJIUzI1NiIsImNyaXQiOlsia2lkIl19.aGVsbG8.RVimhJH2LRGAeHy0ZcbR9xsgKhzhxIBkHs7S_TDgWvceyJhbGciOiJIUzI1NiIsImNyaXQiOlsia2lkIl19.aGVsbG8.RVimhJH2LRGAeHy0ZcbR9xsgKhzhxIBkHs7S_TDgWvceyJhbGciOiJIUzI1NiIsImNyaXQiOlsia2lkIl19.aGVsbG8.RVimhJH2LRGAeHy0ZcbR9xsgKhzhxIBkHs7S_TDgWvceyJhbGciOiJIUzI1NiIsImNyaXQiOlsia2lkIl19.aGVsbG8.RVimhJH2LRGAeHy0ZcbR9xsgKhzhxIBkHs7S_TDgWvceyJhbGciOiJIUzI1NiIsImNyaXQiOlsia2lkIl19.aGVsbG8.RVimhJH2LRGAeHy0ZcbR9xsgKhzhxIBkHs7S_TDgWvceyJhbGciOiJIUzI1NiIsImNyaXQiOlsia2lkIl19.aGVsbG8.RVimhJH2LRGAeHy0ZcbR9xsgKhzhxIBkHs7S_TDgWvceyJhbGciOiJIUzI1NiIsImNyaXQiOlsia2lkIl19.aGVsbG8.RVimhJH2LRGAeHy0ZcbR9xsgKhzhxIBkHs7S_TDgWvceyJhbGciOiJIUzI1NiIsImNyaXQiOlsia2lkIl19.aGVsbG8.RVimhJH2LRGAeHy0ZcbR9xsgKhzhxIBkHs7S_TDgWvceyJhbGciOiJIUzI1NiIsImNyaXQiOlsia2lkIl19.aGVsbG8.RVimhJH2LRGAeHy0ZcbR9xsgKhzhxIBkHs7S_TDgWvceyJhbGciOiJIUzI1NiIsImNyaXQiOlsia2lkIl19.aGVsbG8.RVimhJH2LRGAeHy0ZcbR9xsgKhzhxIBkHs7S_TDgWvceyJhbGciOiJIUzI1NiIsImNyaXQiOlsia2lkIl19.aGVsbG8.RVimhJH2LRGAeHy0ZcbR9xsgKhzhxIBkHs7S_TDgWvceyJhbGciOiJIUzI1NiIsImNyaXQiOlsia2lkIl19.aGVsbG8.RVimhJH2LRGAeHy0ZcbR9xsgKhzhxIBkHs7S_TDgWvceyJhbGciOiJIUzI1NiIsImNyaXQiOlsia2lkIl19.aGVsbG8.RVimhJH2LRGAeHy0ZcbR9xsgKhzhxIBkHs7S_TDgWvceyJhbGciOiJIUzI1NiIsImNyaXQiOlsia2lkIl19.aGVsbG8.RVimhJH2LRGAeHy0ZcbR9xsgKhzhxIBkHs7S_TDgWvceyJhbGciOiJIUzI1NiIsImNyaXQiOlsia2lkIl19.aGVsbG8.RVimhJH2LRGAeHy0ZcbR9xsgKhzhxIBkHs7S_TDgWvceyJhbGciOiJIUzI1NiIsImNyaXQiOlsia2lkIl19.aGVsbG8.RVimhJH2LRGAeHy0ZcbR9xsgKhzhxIBkHs7S_TDgWvceyJhbGciOiJIUzI1NiIsImNyaXQiOlsia2lkIl19.aGVsbG8.RVimhJH2LRGAeHy0ZcbR9xsgKhzhxIBkHs7S_TDgWvceyJhbGciOiJIUzI1NiIsImNyaXQiOlsia2lkIl19.aGVsbG8.RVimhJH2LRGAeHy0ZcbR9xsgKhzhxIBkHs7S_TDgWvceyJhbGciOiJIUzI1NiIsImNyaXQiOlsia2lkIl19.aGVsbG8.RVimhJH2LRGAeHy0ZcbR9xsgKhzhxIBkHs7S_TDgWvceyJhbGciOiJIUzI1NiIsImNyaXQiOlsia2lkIl19.aGVsbG8.RVimhJH2LRGAeHy0ZcbR9xsgKhzhxIBkHs7S_TDgWvceyJhbGciOiJIUzI1NiIsImNyaXQiOlsia2lkIl19.aGVsbG8.RVimhJH2LRGAeHy0ZcbR9xsgKhzhxIBkHs7S_TDgWvceyJhbGciOiJIUzI1NiIsImNyaXQiOlsia2lkIl19.aGVsbG8.RVimhJH2LRGAeHy0ZcbR9xsgKhzhxIBkHs7S_TDgWvceyJhbGciOiJIUzI1NiIsImNyaXQiOlsia2lkIl19.aGVsbG8.RVimhJH2LRGAeHy0ZcbR9xsgKhzhxIBkHs7S_TDgWvceyJhbGciOiJIUzI1NiIsImNyaXQiOlsia2lkIl19.aGVsbG8.RVimhJH2LRGAeHy0ZcbR9xsgKhzhxIBkHs7S_TDgWvceyJhbGciOiJIUzI1NiIsImNyaXQiOlsia2lkIl19.aGVsbG8.RVimhJH2LRGAeHy0ZcbR9xsgKhzhxIBkHs7S_TDgWvceyJhbGciOiJIUzI1NiIsImNyaXQiOlsia2lkIl19.aGVsbG8.RVimhJH2LRGAeHy0Zcb",
+"length": 368162,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature.serialize_compact",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, {'alg': 'HS256', 'crit': '['}, b'\\x00', 'secret')",
+"length": 102,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature._validate_json_jws",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, b'secret', b'hello', {'protected': 'eyJhbGciOiJIUzI1NiIsImtpZCI6ImEifQ', 'signature': 'n0d7YZkCQt-MWgu2CAKYxJItX-XNLroc_ztbj6v9j1e', 'header': {'kid': 'a', 'crit': ['kid']}, 'payload': 'aGVsbG8'}, 'secret')",
+"length": 259,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature._validate_json_jws",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, b'aGVsbG8', b'hello', {'protected': 'eyJhbGciOiJIUzI1NiIsImtpZCI6ImEifQ', 'signature': 'N0D7yzKcqT-mwGU2cakyXjiTx-xnlROC_ZTBJ6V9J1E', 'header': {'kid': 'a', 'crit': ['kid']}, 'payload': 'aGVsbG8'}, '/secret')",
+"length": 261,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature._validate_json_jws",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, b'\\n', b'hello\\r', {'protected': 'eyJhbGciOiJIUzI1NiIsImtpZCI6ImEifQ', 'signature': 'N0D7yzKcqT-mwGU2cakyXjiTx-xnlROC_ZTBJ6V9J1E', 'header': {'kid': 'a', 'crit': ['kid']}, 'payload': 'aGVsbG8'}, '@(secret')",
+"length": 259,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature._validate_json_jws",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, b'aGVsbG8', b'helloinvalid_crit_header_parameter_name', {'protected': 'eyJhbGciOiJIUzI1NiIsImtpZCI6ImEifQ', 'signature': 'N0D7yzKcqT-mwGU2cakyXjiTx-xnlROC_ZTBJ6V9J1E', 'header': {'kid': 'a', 'crit': ['kid']}, 'payload': 'aGVsbG8'}, 'secret')",
+"length": 294,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature.serialize_json",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, {'protected': {'alg': 'HS256', 'kid': 'a'}, 'header': {'kid': 'a', 'crit': ['']}}, b'`', '{{secret')",
+"length": 153,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature.serialize_compact",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, {'alg': 'HS256', 'crit': ['kid']}, b'111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111', 's{\"iss\":\"client_id_1\",\"aud\":\"https://provider.test/oauth/access_token\",\"sub\":\"client_id_1\",\"iat\":1798124310,\"exp\":1798127910,\"jti\":\"zRg2o4sBKxDRHHxeGQgk0dVzg59agP9WlVMc\"}secretecret')",
+"length": 577,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature.serialize_compact",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, {'alg': 'HS256', 'crit': ['kid']}, b'', 'secret.')",
+"length": 103,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature._validate_json_jws",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, b'aGVsbG8', b'hello', {'protected': 'eyJhbGciOiJIUzI1NiIsImtpZCI6ImEifQ', 'signature': 'N0D7yzKcqT-mwGU2cakyXjiTx-xnlROC_ZTBJ6V9J1E', 'header': {'kid': 'a', 'crit': ['kid']}, 'payload': 'aGVsbG8'}, '__class____class____class____class_______________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class__')",
+"length": 733,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature._validate_json_jws",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, b'aGVsbG8', b'hello', {'protected': 'eyJhbGciOiJIUzI1NiIsImtpZCI6ImEifQ', 'signature': 'N0D7yzKcqT-mwGU2cakyXjiTx-xnlROC_ZTBJ6V9J1E', 'header': {'kid': 'a', 'crit': ['kid']}, 'payload': 'aGVsbG8'}, '__class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class____class__')",
+"length": 434,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature.serialize_json",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, {'protected': {'alg': 'HS256', 'kid': 'a'}, 'header': {'kid': 'a', 'crit': ['kid']}}, b'hellhellhellhellhellhellhellhellhellhellhellhellhellhellhellhellhellhellhellhell..\\\\o', 'secret')",
+"length": 238,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature.deserialize_compact",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, b'eyJhbGciOiJIUzI1NiIsImludmFsaWQiOiIxIiwiY3JpdCI6WyJpbnZhbGlkIl19.aGVsbG8.ifW_D1AQWzggrpd8npcnmpiwMD9dp5FTX66lCkYFENM', 'secret', 0)",
+"length": 186,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature.serialize_compact",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, {'alg': 'HS256', 'invalid': '1', 'crit': ['invalid']}, b'hell/', '')",
+"length": 121,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature._validate_json_jws",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, b'aGV', b'hellolo', {'protected': 'eyJhbGciOiJIUzI1NiIsImtpZCI6ImEifQ', 'signature': 'N0D7yzKcqT-mwGU2cakyXjiTx-xnlROC_ZTBJ6V#127.0.0.11E', 'header': {'kid': 'a', 'crit': ['kid']}, 'payload': 'aGVsbG8'}, 's__globals__ecret')",
+"length": 277,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature.serialize_json",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, {'protected': {'alg': 'HS256', 'kid': 'a'}, 'header': {'kid': 'a', 'crit': ['kid']}}, b'hello', '[[}]]]]]]]]]]]]]]]]]]]]')",
+"length": 175,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature.serialize_json",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, {'protected': {'alg': 'HS256', 'kid': 'A'}, 'header': {'kid': 'a', 'crit': ['kid']}}, b'hello', 'secret')",
+"length": 158,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature.serialize_json",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, {'protected': {'alg': 'HS256', 'kid': 'a'}, 'header': {'kid': 'a', 'crit': ['']}}, b'HELLO', 'secret')",
+"length": 155,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature.serialize_compact",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, {'alg': 'HS256', 'crit': ['kid']}, b'\\x00', 'se..\\\\=ret')",
+"length": 110,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature.serialize_json",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, {'protected': {'alg': 'HS256', 'kid': 'a'}, 'header': {'kid': 'a', 'crit': ['kid']}}, b'helloinvalid_crit_header_parameter_name', 'SEkCRET')",
+"length": 193,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature.serialize_compact",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, {'alg': 'HS256', 'invalid': '1', 'crit': ['invalid']}, b'heyJhbGciOeyJhbGciOiJIUzI1NiIsImNyaXQiOlsia2lkIl19.aGVsbG8.RVimhJH2LRGAeHy0ZcbR9xsgKhzhxIBkHs7S_TDgWvciJIUzI1NiIsImludmFsaWQiOiIxIiwiY3JpdCI6WyJpbnZhbGlkIl19.aGVsbG8.ifW_D1AQWzggrpd8npcnmpiwMD9dp5FTX66lCkYFENMello', 'secret')",
+"length": 335,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature._validate_json_jws",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, b'aG?{\"name\":\"hi\"}/G8', b'he<llo', {'protected': 'eyJhbGciOiJIUzI1NiIsImtpZCI6ImEifQ', 'signature': 'N0D7yzKcqT-mwGU2cakyXjiTx-xnlROC_ZTBJ6V9J1E', 'header': {'kid': 'a', 'crit': ['kid']}, 'payload': 'aGVsbG8'}, 'secret')",
+"length": 273,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature.serialize_json",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, {'protected': {'alg': 'HS256', 'kid': 'a'}, 'header': {'kid': 'a', 'crit': ['kid']}}, b'helhellolo', 'secret{{')",
+"length": 165,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature.serialize_json",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, {'protected': {'alg': 'HS256', 'kid': 'a'}, 'header': {'kid': 'a', 'crit': ['kid']}}, b'hello', '\\u202esecret')",
+"length": 164,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature.serialize_json",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, {'protected': {'alg': 'HS256', 'kid': 'a'}, 'header': {'kid': 'a', 'crit': ['kid']}}, b'hello', '')",
+"length": 152,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature.serialize_compact",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, {'alg': 'HS256', 'invalid': '1', 'crit': ['invalid']}, b'hello', 'secret{{{{{{{{{{{{{{{{{{{{')",
+"length": 147,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature._validate_json_jws",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, b'{\"iat\":1798124321}', b'hello', {'protected': 'eyJhbGciOiJIUzI1NiIsImtpZCI6ImEifQ', 'signature': 'N0D7yzKcqT-mwGU2cakyXjiTx-xnlROC_ZTBJ6V9J1E', 'header': {'kid': 'a', 'crit': ['kid']}, 'payload': 'aGVsbG8'}, 'secret')",
+"length": 271,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature._validate_json_jws",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, b'aGVsbG8', b'hello', {'protected': 'eyJhbGciOiJIUzI1NiIsImtpZCI6ImEifQ', 'signature': 'N0D7yzKcqT-mwGU2cakyXjiTx-xnlROC_ZTBJ6V9J1E', 'header': {'kid': 'a', 'crit': ['kid']}}, 'secret')",
+"length": 238,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature._validate_json_jws",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, b'aGVsbG8', b'', {'protected': 'eyJhbGciOiJIUzI1NiIsImtpZCI6ImEifQ', 'signature': 'N0D7yzKcqT-mwGU2cakyXjiTx-xnlROC_ZTBJ6V9J1E', 'header': {'kid': 'a', 'crit': ['kid']}, 'payload': 'aGVsbG8'}, 'secreteyJhbGciOiJIUzI1NiIsImNyaXQiOlsia2lkIl19.aGVsbG8.RVimhJH2LRGAeHy0ZcbR9xsgKhzhxIBkHs7S_TDgWvc')",
+"length": 347,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature._validate_json_jws",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, b'aGVsbG8', b'hello', {'protected': 'eyJhbGciOiJIUzI1NiIsImtpZCI6ImEifQ', 'signature': 'N0D7yzKcqT-mwGU2cakyXjiTx-xnlROC_ZTBJ6V9J1E', 'header': {'kid': 'a', 'crit': ['kid']}, 'payload': 'aGVsbG8'}, 's(critt')",
+"length": 261,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature._validate_json_jws",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, b'aGVsbG8', b'hello', {'protected': 'eyJhbGciOiJIUzI1NiIsImtpZCI6ImEifQ', 'signature': 'N0D7yzKcqT-mwGU2cakyXjiTx-xnlROC_ZTBJ6V9J1E', 'header': {'kid': 'a', 'crit': ['kid']}, 'payload': 'aGVsbG8'}, 'secre{\"iss\":\"client_id_1\",\"aud\":\"https://provider.test/oauth/access_token\",\"sub\":\"client_id_1\",\"iat\":1798124310,\"exp\":1798127910,\"jti\":\"MDGRT2Qp52dOIl0uQNf4j33OToFNiY5XoP71\"}t')",
+"length": 429,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature._validate_json_jws",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, b'aGVsbG8bG8bG8bG8bG8bG8bG8bG8bG8bG8bG8bG8bG8bG8bG8bG8bG8bG8bG8bG8', b'hllo', {'protected': 'eyJhbGciOiJIUzI1NiIsImtpZCI6ImEifQ', 'signature': 'N0D7yzKcqT-mwGU2cakyXjiTx-xnlROC_ZTBJ6V9J1E', 'header': {'kid': 'a', 'crit': ['kid']}, 'payload': 'aGVsbG8'}, 'secret')",
+"length": 316,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature.serialize_json",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, {'protected': {'alg': 'HS256', 'kid': 'a'}, 'header': {'kid': 'a', 'crit': ['kid']}}, b'', 'secret')",
+"length": 153,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature.serialize_json",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, {'protected': {'alg': 'HS256', 'kid': 'a'}, 'header': {'kid': 'a', 'crit': ['kid']}}, b'hello', 'secretinvalid_crit_header_parameter_kname')",
+"length": 193,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature._validate_json_jws",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, b'aGVsbG8', b'invalid_crit_headparameter_name..............................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................",
+"length": 4286,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature._validate_json_jws",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, b'aGVsbG8', b'h.lo', {'protected': 'eyJhbGciOiJIUzI1NiIsImtpZCI6ImEifQ', 'signature': 'N0D7yzKcqT-mwGU2cakyXjiTx-xnlROC_ZTBJ6V9J1E', 'header': {'kid': 'a', 'crit': ['kid']}, 'payload': 'aGVsbG8'}, 'secret')",
+"length": 259,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature._validate_json_jws",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, b'aGVsbG8', b'hello', {'protected': 'eyJhbGciOiJIUzI1NiIsImtpZCI6ImEifQ', 'signature': 'N0D7yzKcqT-mwGU2cakyXjiTx-xnlROC_ZTBJ6V9J1E', 'header': {'kid': 'a', 'crit': []}, 'payload': 'aGVsbG8'}, 'secret')",
+"length": 255,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature.serialize_json",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, {'protected': {'alg': 'HS256', 'kid': 'a'}, 'header': {'kid': 'a', 'crit': ['kid']}}, b'{\"custom\":\"foo\"}', 'secret')",
+"length": 169,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature._validate_json_jws",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, b\"aGV:Reject 'crit' when found in the unprotected header (RFC 7515 \\xa74.1.11).\", b'hello', {'protected': 'eyJhbGciOiJIUzI1NiIsImtpZCI6ImEifQ', 'signature': 'N0D7yzKcqT-mwGU2cakyXjiTx-xnlROC_ZTBJ6V9J1E', 'header': {'kid': 'a', 'crit': ['kid']}}, '-')",
+"length": 303,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature._validate_json_jws",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, b'aGVsbG8', b'}}', {'protected': 'eyJhbGciOiJIUzI1NiIsImtpZCI6ImEifQ', 'signature': 'N0D7yzKcqT-mwGU2cakyXjiTx-xnlROC_ZTBJ6V9J1E', 'header': {'kid': 'a', 'crit': ['kid']}, 'payload': 'aGVsbG8'}, 'secret')",
+"length": 257,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature._validate_json_jws",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, b'aGVsbG8', b'hello', {'protected': 'eyJhbGciOiJIUzI1NiIsImtpZCI6ImEifQ', 'signature': 'N0D7yzKcqT-mwGU2cakyXjiTx-xnlROC_ZTBJ6V9J1E', 'header': {'kid': 'a', 'crit': ['kid']}, 'payload': 'aGVsbG8'}, '{\"iss\":\"foo\"secret}')",
+"length": 273,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature.serialize_compact",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, {'alg': 'HS256', 'invalid': '1', 'crit': ['invalid']}, b'..\\\\hello', 'secret')",
+"length": 131,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature._validate_json_jws",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, b'aGVs\\\\}8', b'hello', {'protected': 'eyJhbGciOiJIUzI1NiIsImtpZCI6ImEifQ', 'signature': 'N0D7yzKcqT-mwGU2cakyXjiTx-xnlROC_ZTBJ6V9J1E', 'header': {'kid': 'a', 'crit': ['kid']}, 'payload': 'aGVsbG8'}, 'secret')",
+"length": 261,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature.serialize_json",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, {'protected': {'alg': 'HS256', 'kid': 'a'}, 'header': {'kid': 'a', 'crit': ['kid']}}, b'\\rello', 'secret')",
+"length": 159,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature._validate_json_jws",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, b'aGVsbG8', b'hello', {'protected': 'eyJhbGciOiJIUzI1NiIsImtpZCI6ImEifQ', 'signature': 'N0D7yzKcqT-mwGU2cakyXjiTx-xnlROC_ZTBJ6V9J1E', 'header': {'kid': 'a', 'crit': ['kid']}, 'payload': 'aGVsbG8'}, 'hlo')",
+"length": 257,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature.serialize_json",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, {'protected': {'alg': 'HS256', 'kid': 'a'}, 'header': {'kid': 'a', 'crit': ['kid']}}, b'helloooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo', 'secret')",
+"length": 457,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature.serialize_json",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, {'protected': {'alg': 'HS256', 'kid': 'a'}, 'header': {'kid': 'a', 'crit': ['kid']}}, b'heeyJhbGciOiJIUzI1NiIsImNyaXQiOlsia2lkIl19.aGVsbG8.RVimhJH2LRGAeHy0ZcbR9xsgKhzhxIBkHs7S_TDgWvcllo', 'secret')",
+"length": 250,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature.deserialize_compact",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, b'eyJhbGciOiJIUzI1NiIsImNyaXQiOlsia2lkIl19.aGVsbG8.RVimhJH2LRGAeHy0ZcbR9xsgKhzhxIBkHs7S_TDgWvc', 'secret', 0)",
+"length": 162,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature.serialize_json",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, {'protected': {'alg': 'HS256', 'kid': 'a'}, 'header': {'kid': 'a', 'crit': ['kid']}}, b' lo', 'secret')",
+"length": 156,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature._validate_json_jws",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, b'aGVsbG8?', b'hello', {'protected': 'eyJhbGciOiJIUzI1NiIsImtpZCI6ImEifQ', 'signature': 'N0D7yzKcqT-mwGU2cakyXjiTx-xnlROC_ZTBJ6V9J1E', 'header': {'kid': 'a', 'crit': ['kid']}, 'payload': 'aGVsbG8'}, 'secret')",
+"length": 261,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature.serialize_json",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, {'protected': {'alg': 'HS256', 'kid': 'a'}, 'header': {'kid': 'a', 'crit': ['kid']}}, b'hello', 'set')",
+"length": 155,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature._validate_json_jws",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, b'1aGVsbG8', b'hello', {'protected': 'eyJhbGciOiJIUzI1NiIsImtpZCI6ImEifQ', 'signature': 'N0D7yzKcqT-mwGU2cakyXjiTx-xnlROC_ZTBJ6V9J1E', 'header': {'kid': 'a', 'crit': ['kid']}, 'payload': 'aGVsbG8'}, 'secret')",
+"length": 261,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature._validate_json_jws",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, b'aGVsbG8127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0",
+"length": 36268,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature.serialize_json",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, {'protected': {'alg': 'HS256', 'kid': 'a'}, 'header': {'kid': 'a', 'crit': ['kid']}}, b'{\"iss\":\"client_id_1\",\"aud\":\"https://provider.test/oauth/access_token\",\"sub\":\"client_id_1\",\"iat\":1798124310,\"exp\":1798127910,\"name\":\"Foo\",\"jti\":\"onGr7pSURUsCe1PW5tf1ZFrH6pAtYRyGplxs\"}', 'secret')",
+"length": 335,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature.serialize_json",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, {'protected': {'alg': 'HS256', 'kid': 'a'}, 'header': {'kid': 'a', 'crit': ['kid']}, '$': '<'}, b'hello', 'secret')",
+"length": 168,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature._validate_json_jws",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, b'aGVsbG8', b'hello', {'protected': 'eyJhbGciOiJIUzI1NiIsImtpZCI6ImEifQ', 'signature': 'N0D7yzKcqT-mwGU2cakyXjiTx-xnlROC_ZTBJ6V9J1E', 'header': {'kid': 'a', 'crit': ['kid']}, 'payload': 'aGVsbG8'}, 'SECRET')",
+"length": 260,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature._validate_json_jws",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, b'\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n', b'hello', {'protected': 'eyJhbGciOiJIUzI1NiIsImtpZCI6ImEifQ', 'signature': 'N0D7yzKcqT-mwGU2cakyXjiTx-xnlROC_ZTBJ6V9J1E', 'header': {'kid': 'a', 'crit': ['kid']}, 'payload': 'aGVsbG8'}, 'secret')",
+"length": 333,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature._validate_json_jws",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, b'@aGVsbG8', b'hello', {'protected': 'eyJhbGciOiJIUzI1NiIsImtpZCI6ImEifQ', 'signature': 'N0D7yzKcqT-mwGU2cakyXjiTx-xnlROC_ZTBJ6V9J1E', 'header': {'kid': 'a', 'crit': ['kid']}, 'payload': 'aGVsbG8'}, 'secret')",
+"length": 261,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature._validate_json_jws",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, b'aGVsbG8', b'HELLO', {'protected': 'eyJhbGciOiJIUzI1NiIsImtpZCI6ImEifQ', 'signature': 'N0D7yzKcqT-mwGU2cakyXjiTx-xnlROC_ZTBJ6V9J1E', 'header': {'kid': 'a', 'crit': ['kid']}, 'payload': 'aGVsbG8'}, 'secret')",
+"length": 260,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature._validate_json_jws",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, b'hello', b'hello', {'protected': 'eyJhbGciOiJIUzI1NiIsImtpZCI6ImEifQ', 'signature': 'N0D7yzKcqT-mwGU2cakyXjiTx-xnlROC_ZTBJ6V9J1E', 'header': {'kid': 'a', 'crit': ['kid']}, 'payload': 'aGVsbG8'}, 'secret')",
+"length": 258,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature._validate_json_jws",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, b'aGVsbG8', b'hello', {'protected': 'eyJhbGciOiJIUzI1NiIsImtpZCI6ImEifQ', 'signature': 'N0D7yzKcqT-mwGU2cakyXjiTx-xnlROC_ZTBJ6V9J1E', 'header': {'kid': 'a', 'crit': ['kid']}, 'payload': 'aGVsbG8'}, 'secretfile:///etc/passwd')",
+"length": 278,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature._validate_json_jws",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, b'ahelloGVsbG8', b'hello', {'protected': 'eyJhbGciOiJIUzI1NiIsImtpZCI6ImEifQ', 'signature': ' ', 'header': {'kid': 'a', 'crit': ['kid']}, 'payload': 'aGVsbG8'}, 'secret')",
+"length": 223,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature.serialize_json",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, {'protected': {'alg': 'HS256', 'kid': 'a'}, 'header': {'kid': 'a', 'crit': ['kid']}}, b'hell\\n[', 'secret')",
+"length": 160,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature._validate_json_jws",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, b'-aGVsbG8', b'hello', {'protected': 'eyJhbGciOiJIUzI1NiIsImtpZCI6ImEifQ', 'signature': 'N0D7yzKcqT-mwGU2cakyXjiTx-xnlROC_ZTBJ6V9J1E', 'header': {'kid': 'a', 'crit': ['kid']}, 'payload': 'aGVsbG8'}, 'secret')",
+"length": 261,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature._validate_json_jws",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, b'aGVsbG8', b'hello', {'protected': 'eyJhbGciOiJIUzI1NiIsImtpZCI6ImEifQ', 'signature': 'N0D7yzKcqT-mwGU2cakyXjiTx-xnlROC_ZTBJ6V9J1E', 'header': {'kid': 'a', 'crit': ['kid ']}, 'payload': 'aGVsbG8'}, 'secret')",
+"length": 261,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature._validate_json_jws",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, b'aGVsbG8', b'javascript:hello', {'protected': 'eyJhbGciOiJIUzI1NiIsImtpZCI6ImEifQ', 'signature': 'N0D7yzKcqT-mwGU2cakyXjiTx-xnlROC_ZTBJ6V9J1E', 'header': {'kid': 'a', 'crit': ['kid']}, 'payload': 'aGVsbG8'}, 'secreyJhbGciOiJIUzI1NiIsImludmFsaWQiOiIxIiwiY3JpdCI6WyJpbnZhbGlkIl19.aGVsbG8.ifW_D1AQWzggrpd8npcnmpiwMD9dp5FTX66lCkYFENMet')",
+"length": 387,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature._validate_json_jws",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, b'aGVsbG8', b'`', {'protected': 'eyJhbGciOiJIUzI1NiIsImtpZCI6ImEifQ', 'signature': 'N0D7yzKcqT-mwGU2cakyXjiTx-xnlROC_ZTBJ6V9J1E', 'header': {'kid': 'a', 'crit': ['kid']}, 'payload': 'aGVsbG8'}, 'secret')",
+"length": 256,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature.serialize_json",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, {'protected': {'alg': 'HS256', 'kid': 'a'}, 'header': {'kid': 'a', 'crit': ['kid']}}, b'hello', '[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[')",
+"length": 452,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature.serialize_json",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, {'protected': {'alg': 'HS256', 'kid': 'a'}, 'header': {'kid': 'a', 'crit': ['kid']}}, b'hello', 'secret:')",
+"length": 159,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature.serialize_json",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, {'protected': {'alg': 'HS256', 'kid': 'a'}, 'header': {'kid': 'a', 'crit': ['kid']}}, b')hello', 'secret')",
+"length": 159,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature._validate_json_jws",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, b'aGVsbG8', b'helloello', {'protected': 'eyJhbGciOiJIUzI1NiIsImtpZCI6ImEifQ', 'signature': 'N0D7yzKcqT-mwGU2cakyXjiTx-xnlROC_ZTBJ6V9J1E', 'header': {'kid': 'a', 'crit': ['kid']}, 'payload': 'aGVsbG8'}, 'secret')",
+"length": 264,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature._validate_json_jws",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, b'aGVsbG8', b'hello', {'protected': 'eyJhbGciOiJIUzI1NiIsImtpZCI6ImEifQ', 'signature': 'N0D7yzKcqT-mwGU2cakyXjiTx-xnlROC_ZTBJ6V9J1E', 'header': {'kid': 'a', 'crit': ['kid']}, 'payload': 'aGVsbG8'}, 'secret')",
+"length": 260,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature._validate_json_jws",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, b'eyJhbGciOiJIUzI1NiIsImludmFsaWQiOiIxIiwiY3JpdCI6WyJpbnZhbGlkIl19.aGVsbG8.ifW_D1AQWzggrpd8npcnmpiwMD9dp5FTX66lCkYFENMaGVsbG8', b'hello', {'protected': 'eyJhbGciOiJIUzI1NiIsImtpZCI6ImEifQ', 'signature': 'N0D7yzKcqT-mwGU2cakyXjiTx-xnlROC_ZTBJ6V9J1E', 'header': {'kid': 'a', 'crit': ['kid']}, 'payload': 'aGVsbG8'}, 'secret')",
+"length": 376,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature.serialize_json",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, {'protected': {'alg': 'HS256', 'kid': 'a'}, 'header': {'kid': 'a', 'crit': ['kid']}}, b'hello', \"Reject 'crit' when found in the unprotected header (RFC 7515 \u00a74.1.11).Reject 'crit' when found in the unprotected header (RFC 7515 \u00a74.1.11).Reject 'crit' when found in the unprotected header (RFC 7515 \u00a74.1.11).Reject 'crit' when found in the unprotected header (RFC 7515 \u00a74.1.11).Reject 'crit' when found in the unprotected header (RFC 7515 \u00a74.1.11).Reject 'crit' when found in the unprotected header (RFC 7515 \u00a74.1.11).Reject 'crit' when found in the unprotected header (RFC 7515 \u00a74.1.11).Reject 'crit' when found in the unprotected header (RFC 7515 \u00a74.1.11).Reject 'crit' when found in the unprotected header (RFC 7515 \u00a74.1.11).Reject 'crit' when found in the unprotected header (RFC 7515 \u00a74.1.11).Reject 'crit' when found in the unprotected header (RFC 7515 \u00a74.1.11).Reject 'crit' when found in the unprotected header (RFC 7515 \u00a74.1.11).Reject 'crit' when found in the unprotected header (RFC 7515 \u00a74.1.11).Reject 'crit' when found in the unprotected header (RFC 7515 \u00a74.1.11).Reject 'crit' when found in the unprotected header (RFC 7515 \u00a74.1.11).Reject 'crit' when found in the unprotected header (RFC 7515 \u00a74.1.11).Reject 'crit' when found in the unprotected header (RFC 7515 \u00a74.1.11).Reject 'crit' when found in the unprotected header (RFC 7515 \u00a74.1.11).Reject 'crit' when found in the unprotected header (RFC 7515 \u00a74.1.11).Reject 'crit' when found in the unprotected header (RFC 7515 \u00a74.1.11).\")",
+"length": 1552,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature._validate_json_jws",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, b'{\"iss\":\"client_id_1\",\"aud\":\"https://provider.test/oauth/access_token\",\"sub\":\"client_id_1\",\"iat\":1798124310,\"exp\":1798127910,\"jti\":\"hXkQVmFtCQ9uZwJ9lkIoLs9VRMoXDlePTCsE\"}', b'hello', {'protected': 'eyJhbGciOiJIUzI1NiIsImtpZCI6ImEifQ', 'signature': 'N0D7yzKcqT-mwGU2cakyXjiTx-xnlROC_ZTBJ6V9J1E', 'header': {'kid': 'a', 'crit': ['kid', '\\n']}, 'payload': 'aGVsbG8'}, '>secret')",
+"length": 429,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature.serialize_json",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, {'protected': {'alg': 'HS256', 'kid': 'a'}, 'header': {'kid': 'a', 'crit': ['kid']}}, b'\\r\\n', 'secret')",
+"length": 157,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature._validate_json_jws",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, b'aGVsbG8', b'hell\\t', {'protected': 'eyJhbGciOiJIUzI1NiIsImtpZCI6ImEifQ', 'signature': 'N0D7yzKcqT-mwGU2cakyXjiTx-xnlROC_ZTBJ6V9J1E', 'header': {'kid': 'a', 'crit': ['kid']}, 'payload': 'aGVsbG8'}, 'secret')",
+"length": 261,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature._validate_json_jws",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, b'', b'hello&', {'protected': 'eyJhbGciOiJIUzI1NiIsImtpZCI6ImEifQ', 'signature': 'N0D7yzKcqT-mwGU2cakyXjiTx-xnlROC_ZTBJ6V9J1E', 'header': {'kid': 'a', 'crit': ['kid']}, 'payload': 'aGVsbG8'}, 'secret')",
+"length": 254,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature.serialize_compact",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, {'alg': 'HS256', 'crit': ['kid']}, b'secret', 'secret')",
+"length": 108,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature._validate_json_jws",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, b'aGVsb8', b'hello', {'protected': 'eyJhbGciOiJIUzI1NiIsImtpZCI6ImEifQ', 'signature': 'N0D7yzKcqT-mwGU2cakyXjiTx-xnlROC_ZTBJ6V9J1E', 'header': {'kid': 'a', 'crit': ['kid']}, 'payload': 'aGVsbG8'}, 'secret')",
+"length": 259,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature.serialize_json",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, {'protected': {'alg': 'HS256', 'kid': \"aReject 'crit' when found in the unprotected header (RFC 7515 \u00a74.1.11).\"}, 'header': {'kid': 'a', 'crit': ['kid']}}, b'hello{{', 'secret')",
+"length": 230,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "authlib.jose.rfc7515.jws.JsonWebSignature._validate_json_jws",
+"arguments": "(<authlib.jose.rfc7515.jws.JsonWebSignature object>, b'aGVsbG8', b'hello', {'protected': 'eyJhbGciOiJIUzI1NiIsImtpZCI6ImEifQ', 'signature': 'N0D7yzKcqT-mwGU2cakyXjiTx-xnlROC_ZTBJ6V9J1E', 'header': {'kid': 'a', 'crit': ['kid']}, 'payload': 'aGVsbG8'}, 'secret')",
+"length": 260,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+}
+]
+}

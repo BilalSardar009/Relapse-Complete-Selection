@@ -1,0 +1,125 @@
+{
+"fix": "restrictedpython_3b47440070",
+"selection_inputs": 6,
+"held_out_inputs": 7,
+"one_pool_split": true,
+"inputs": [
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "(<class 'tests.test_Guards._ExposedFormatterSubclass'>, 'format')",
+"length": 65,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "(<class 'string.Formatter'>, 'vformat')",
+"length": 39,
+"origin": "carved",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "(<class 'tests.test_Guards._ExposedFormatterSubclass'>, 'get_field')",
+"length": 68,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "(<class 'string.Formatter'>, 'get_value')",
+"length": 41,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "(<string.Formatter object>, 'get_field')",
+"length": 40,
+"origin": "carved",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "(<string.Formatter object>, 'vformat')",
+"length": 38,
+"origin": "carved",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "(<module 'string' from '/usr/local/lib/python3.13/string.py'>, 'Formatter')",
+"length": 75,
+"origin": "carved",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "(<class 'string.Formatter'>, 'format')",
+"length": 38,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "(<string.Formatter object>, 'get_value')",
+"length": 40,
+"origin": "carved",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "(<class 'tests.test_Guards._ExposedFormatterSubclass'>, 'vformat')",
+"length": 66,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "(<class 'tests.test_Guards._ExposedFormatterSubclass'>, 'get_value')",
+"length": 68,
+"origin": "carved",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "(<string.Formatter object>, 'format')",
+"length": 37,
+"origin": "carved",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "RestrictedPython.Guards.safer_getattr",
+"arguments": "(<class 'string.Formatter'>, 'get_field')",
+"length": 41,
+"origin": "carved",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+}
+]
+}

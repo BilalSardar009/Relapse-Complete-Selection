@@ -1,0 +1,2249 @@
+{
+"fix": "virtualenv_d25f28699e",
+"selection_inputs": 150,
+"held_out_inputs": 99,
+"one_pool_split": false,
+"inputs": [
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1122/test_venv_redirect_skips_unrep7/env\u0085name/pyvenv.cfg),)",
+"length": 101,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.seed.embed.via_app_data.pip_install.base.ScriptMakerCustom._write_script",
+"arguments": "(<virtualenv.seed.embed.via_app_data.pip_install.base.ScriptMakerCustom object>, {'pip3', 'pip', 'pip-3.13'}, b'#!/tmp/pytest-of-root/pytest-1111/test_creator_replaces_generate15/env/bin/python\\n', b\"# -*- coding: utf-8 -*-\\nimport re\\nimport sys\\nif __name__ == '__main__':\\n    from pip._internal.cli.main import main\\n    sys.argv[0] = re.sub(r'(-script\\\\.pyw|\\\\.exe)?$', '', sys.argv[0])\\n    sys.exit(main())\\n\", ['>'], 'py')",
+"length": 430,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1122/test_venv_redirect_skips_unrep18/old/pyvenv.cfg),)",
+"length": 97,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1122/test_venv_redirect_skips_unrep13/old/pyvenv.cfg),)",
+"length": 97,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1124/activation-tester-env0/'\";&&e-$ !%`|>__VIRTUAL_NAME__[1]\u00e8\u0440\u0442\ud83d\ude92\u265e\u4e2d\u7247-j/pyvenv.cfg),)",
+"length": 126,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1122/test_venv_redirect_skips_unrep18/old/pyvenv.cfg),)",
+"length": 97,
+"origin": "carved",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1122/test_venv_redirect_forced_keep0/env/pyvenv.cfg),)",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1122/test_venv_redirect_auto_keeps_0/old/pyvenv.cfg),)",
+"length": 96,
+"origin": "carved",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1122/test_venv_redirect_env_var_and4/env/pyvenv.cfg),)",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1122/test_venv_redirect_opted_out_i0/env/pyvenv.cfg),)",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1122/test_venv_redirect_skips_unrep18/env\u001ename/pyvenv.cfg),)",
+"length": 102,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.seed.embed.via_app_data.pip_install.base.ScriptMakerCustom._write_script",
+"arguments": "(<virtualenv.seed.embed.via_app_data.pip_install.base.ScriptMakerCustom object>, {'pip3', 'pip', 'pip-3.13'}, b'#!/tmp/pytest-of-root/pytest-1111/test_creator_replaces_generate15/env/bin/python\\n', b\"# -*- coding: utf-8 -*-\\nimport re\\nimport sys\\nif __name__ == '__main__':\\n    from pip._internal.cli.main import main\\n    sys.argv[0] = re.sub(r'(-script\\\\.pyw|\\\\.exe)?$', '', sys.argv[0])\\n    sys.exit(main())\\n\", [], 'py')",
+"length": 427,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1122/test_venv_redirect_skips_unrep2/env\u000bname/pyvenv.cfg),)",
+"length": 101,
+"origin": "carved",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1122/test_venv_redirect_forced_keep6/env/pyvenv.cfg),)",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.seed.embed.via_app_data.pip_install.base.ScriptMakerCustom._write_script",
+"arguments": "(<virtualenv.seed.embed.via_app_data.pip_install.base.ScriptMakerCustom object>, {'pip3', 'pip', 'pip-3.13'}, b'#!/tmp/pytest-of-root/pytest-1111/test_creator_replaces_generate15/env/bin/python\\n', b\"# -*- coding: utf-8 -#!/tmp/pytest-of-root/pytest-1111/test_creator_replaces_generate15/env/bin/python\\n*-\\nimport re\\nimport sys\\nif __name__ == '__main__':\\n    from pip._internal.cli.main import main\\n    sys.argv[0] = re.sub(r'(-script\\\\.pyw|\\\\.exe)?$', '', sys.argv[0])\\n    sys.exit(main())\\n\", [], 'py')",
+"length": 510,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.seed.embed.via_app_data.pip_install.base.ScriptMakerCustom._write_script",
+"arguments": "(<virtualenv.seed.embed.via_app_data.pip_install.base.ScriptMakerCustom object>, {'pip3', 'pip', 'pip-3.13'}, b'.exe', b\"# -*- coding: utf-8 -*-\\nimport re\\nimport sys\\nif __name__ == '__main__':\\n    from pip._internal.cli.main import main\\n    sys.argv[0] = re.sub(r'(-script\\\\.pyw|\\\\.exe)?$', '', sys.argv[0])\\n    sys.exit(main())\\n\", ['pyvenv.cfg'], 'py')",
+"length": 360,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1122/test_venv_redirect_forced_move1/old/pyvenv.cfg),)",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1122/test_venv_redirect_forced_keep2/env/pyvenv.cfg),)",
+"length": 96,
+"origin": "carved",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.seed.embed.via_app_data.pip_install.base.ScriptMakerCustom._write_script",
+"arguments": "(<virtualenv.seed.embed.via_app_data.pip_install.base.ScriptMakerCustom object>, {'pip3', 'pip', 'pip-3.13'}, b'.exe.exe', b\"# -*- coding: utf-8 -*-\\nimport re\\nimport sys\\nif __name__ == '__main__':\\n    from pip._internal.cli.main import main\\n    sys.argv[0] = re.sub(r'(-script\\\\.pyw|\\\\.exe)?$', '', sys.argv[0])\\n    sys.exit(main())\\n\", [], 'py')",
+"length": 352,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1122/test_venv_redirect_skips_unrep14/old/pyvenv.cfg),)",
+"length": 97,
+"origin": "carved",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1122/test_venv_redirect_forced_move2/new/pyvenv.cfg),)",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.seed.embed.via_app_data.pip_install.base.ScriptMakerCustom._write_script",
+"arguments": "(<virtualenv.seed.embed.via_app_data.pip_install.base.ScriptMakerCustom object>, {'pip3', 'pip', 'pip-3.13'}, b'#!/tmp/pytest-of-root/pytest-1111/test_creator_replaces_generate15/env/bin/python\\n', b\"file# -*- coding: utf-8 -*-\\nimport re\\nimport sys\\nif __name__ == '__main__':\\n    from pip._internal.cli.main import main\\n    sys.argv[0] = re.sub(r'(-script\\\\.pyw|\\\\.exe)?$', '', sys.argv[0])\\n    sys.exit(main())\\n\", [], 'py')",
+"length": 431,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1122/test_venv_redirect_skips_unrep21/old/pyvenv.cfg),)",
+"length": 97,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1122/test_venv_redirect_forced_keep6/.venv/pyvenv.cfg),)",
+"length": 98,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1122/test_venv_redirect_auto_skips_0/env/pyvenv.cfg),)",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1122/test_venv_redirect_skips_unrep12/old/pyvenv.cfg),)",
+"length": 97,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1122/test_venv_redirect_skips_unrep5/env\u001dname/pyvenv.cfg),)",
+"length": 101,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.seed.embed.via_app_data.pip_install.base.ScriptMakerCustom._write_script",
+"arguments": "(<virtualenv.seed.embed.via_app_data.pip_install.base.ScriptMakerCustom object>, {'pip3', 'pip', 'pip-3.13'}, b'#!/tmp/pytest-of-root/pytest-1111/test_creator_replaces_generate15/env/bin/python\\n', b\"# -*- coding: utf-8 -*-\\nimport re\\nimport sys\\nif __name__ == '__main__':\\n    from pip._internal.cli.main import main\\n    sys.argv[0] = re.sub(r'(-script\\\\.pyw|\\\\.exe)?$', '', sys.argv[0])\\n    sys.exit(main())\\n\", ['--pip'], 'py')",
+"length": 434,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.seed.embed.via_app_data.pip_install.base.ScriptMakerCustom._write_script",
+"arguments": "(<virtualenv.seed.embed.via_app_data.pip_install.base.ScriptMakerCustom object>, {'pip3', 'pip', 'pip-3.13'}, b'#!/tmp/pytest-of-root/pytest-1111/test_creator_replaces_generate15/env/bin/python\\n', b\"# -*- coding: utf-8 -*-\\nimport re\\nimport sys\\nif __name__ == '__main__':\\n    from pip._internal.cli.main import main\\n    sys.argv[0] = re.sub(r'(-script\\\\.pyw|\\\\.exe)?$', '', sys.argv[0])\\n    sys.exit(main())\\n\", ['\\r\\n'], 'py')",
+"length": 433,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1124/activation-tester-env3/'\";&&e-$ !%`|>__VIRTUAL_NAME__[1]\u00e8\u0440\u0442\ud83d\ude92\u265e\u4e2d\u7247-j/pyvenv.cfg),)",
+"length": 126,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.seed.embed.via_app_data.pip_install.base.ScriptMakerCustom._write_script",
+"arguments": "(<virtualenv.seed.embed.via_app_data.pip_install.base.ScriptMakerCustom object>, {'pip3', 'pip', 'pip-3.13'}, b'#!/tmp/pytest-of-root/p.gitignoreytest-1111/test_creator_replaces_generate15/env/bin/python\\n', b\"# -*- coding: utf-8 -*-\\nimport re\\nimport sys\\nif __name__ == '__main__':\\n    from pip._internal.cli.main import main\\n    sys.argv[0] = re.sub(r'(-script\\\\.pyw|\\\\.exe)?$', '', sys.argv[0])\\n    sys.exit(main())\\n\", [], 'py')",
+"length": 437,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1122/test_venv_redirect_skips_unrep18/env\u001ename/pyvenv.cfg),)",
+"length": 102,
+"origin": "carved",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1122/test_venv_redirect_skips_unrep17/env\u001dname/pyvenv.cfg),)",
+"length": 102,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1122/test_venv_redirect_opted_out_i0/env/pyvenv.cfg),)",
+"length": 96,
+"origin": "carved",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.seed.embed.via_app_data.pip_install.base.ScriptMakerCustom._write_script",
+"arguments": "(<virtualenv.seed.embed.via_app_data.pip_install.base.ScriptMakerCustom object>, {'pip3', 'pip', 'pip-3.13'}, b'#!/tmp/pytest-of-root/pytest-1111/test_creator_replaces_generate15/env/bin/python\\n', b\"# -*- coding: utf-8 -*-\\nimport re\\nimport sys\\nif __name__ == '__main__':\\n    from pip._internal.cli.main import main\\n    sys.argv[0] = re.sub(r'(-script\\\\.pyw|\\\\.exe)?$', '', sys.argv[0])\\n    sys.exit(main())\\n\", [], 'p\\n')",
+"length": 428,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1122/test_venv_redirect_forced_keep0/env/pyvenv.cfg),)",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.seed.embed.via_app_data.pip_install.base.ScriptMakerCustom._write_script",
+"arguments": "(<virtualenv.seed.embed.via_app_data.pip_install.base.ScriptMakerCustom object>, {'pip3', 'pip', 'pip-3.13'}, b'#!/tmp/pytest-of-root/pytest-1111/test_creator_replaces_generate15/env/bin/python\\n', b\"# -*- coding: utf-8 -*-\\nimport re\\nimport sys\\nif __name__ == '__main__':\\n    from pip._internal.cli.main import main\\n    sys.argv[0] = re.sub(r'(-script\\\\.pyw|\\\\.exe)?$', '', sys.argv[0])\\n    sys.exit(main())\\n\", ['activate'], 'py')",
+"length": 437,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1122/test_venv_redirect_forced_keep6/.venv/pyvenv.cfg),)",
+"length": 98,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1122/test_venv_redirect_forced_move2/old/pyvenv.cfg),)",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1122/test_venv_redirect_skips_unrep20/old/pyvenv.cfg),)",
+"length": 97,
+"origin": "carved",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.seed.embed.via_app_data.pip_install.base.ScriptMakerCustom._write_script",
+"arguments": "(<virtualenv.seed.embed.via_app_data.pip_install.base.ScriptMakerCustom object>, {'pip3', 'pip', 'pip-3.13'}, b'#!/tmp/pytest-of-root/pytest-1111/test_creator_replaces_generate15/env/bin/python\\n', b'.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.original.o",
+"length": 36227,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.seed.embed.via_app_data.pip_install.base.ScriptMakerCustom._write_script",
+"arguments": "(<virtualenv.seed.embed.via_app_data.pip_install.base.ScriptMakerCustom object>, {'pip3', 'pip', 'pip-3.13'}, b'#!/tmp/pytest-of-root/pytest-1111/test_creator_races_generate15/env/bin/python\\n', b\"# -*- coding: utf-8 -*-\\nimport re\\nimport sys\\nif __name__ == '__main__':\\n    from pip._internal.cli.main import main\\n    sys.argv[0] = re.sub(r'(-script\\\\.pyw|\\\\.exe)?$', '', sys.argv[0])\\n    sys.exit(main())\\n\", [], 'py')",
+"length": 424,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.seed.embed.via_app_data.pip_install.base.ScriptMakerCustom._write_script",
+"arguments": "(<virtualenv.seed.embed.via_app_data.pip_install.base.ScriptMakerCustom object>, {'pip3', 'pip', 'pip-3.13'}, b'#!/tmp/pytest-of-root/pytest-1111/test_creator_replaces_generate15/env/bin/python\\n', b\"# -*- coding: utf-8 -*-\\nimport re\\nimport sys\\nif __name__ == '__main__':\\n    from pip._internal.cli.main import mainpy\\n    sys.argv[0] = re.sub(r'(-script\\\\.pyw|\\\\.exe)?$', '', sys.argv[0])\\n    sys.exit(main())\\n\", [], 'py')",
+"length": 429,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.seed.embed.via_app_data.pip_install.base.ScriptMakerCustom._write_script",
+"arguments": "(<virtualenv.seed.embed.via_app_data.pip_install.base.ScriptMakerCustom object>, {'pip3', 'pip', 'pip-3.13'}, b'#!/tmp/pytest-of-root/pytest-1111/test_creator_replaces_generate15/env/bin/python\\n', b\"# -*- coding: utf-8 -*-\\nimpor#!/tmp/pytest-of-root/pytest-1111/test_creator_replaces_generate15/env/bin/python\\nt re\\nimport sys\\nif __name__ == '__main__':\\n    from pip._internal.cli.main import main\\n    sys.argv[0] = re.sub(r'(-script\\\\.pyw|\\\\.exe)?$', '', sys.argv[0])\\n    sys.exit(main())\\n\", [], 'py')",
+"length": 510,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1122/test_venv_redirect_env_var_and2/env/pyvenv.cfg),)",
+"length": 96,
+"origin": "carved",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1122/test_venv_redirect_forced_move1/new/pyvenv.cfg),)",
+"length": 96,
+"origin": "carved",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1122/test_venv_redirect_skips_unrep7/env\u0085name/pyvenv.cfg),)",
+"length": 101,
+"origin": "carved",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1122/test_venv_redirect_skips_unrep13/old/pyvenv.cfg),)",
+"length": 97,
+"origin": "carved",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.seed.embed.via_app_data.pip_install.base.ScriptMakerCustom._write_script",
+"arguments": "(<virtualenv.seed.embed.via_app_data.pip_install.base.ScriptMakerCustom object>, {'pip3', 'pip', 'pip-3.13'}, b'#!/tmp/pytest-of-root/pytest-1111/test_creator_replaces_generate15/env/bin/python\\n', b'\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t', ['.original'], 'py')",
+"length": 823,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1122/test_venv_redirect_skips_unrep22/ env/pyvenv.cfg),)",
+"length": 98,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.seed.embed.via_app_data.pip_install.base.ScriptMakerCustom._write_script",
+"arguments": "(<virtualenv.seed.embed.via_app_data.pip_install.base.ScriptMakerCustom object>, {'pip3', 'pip', 'pip-3.13'}, b'#!/tmp/pytest-of-root/pytest-1111/test_creator_replaces_generate15/env/bin/python\\n', b\"# -*- coding: utf-8 -*-\\nimport re\\nimport sys\\nif __name__ == '__main__':\\n    from pip._internal.cli.main import main\\n    sys.argv[0] = re.sub(r'(-script\\\\.pyw|\\\\.exe)?$', '', sys.argv[0])\\n    sys.exit(main())\\n\", [], 'kindpy')",
+"length": 431,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1122/test_venv_redirect_skips_unrep3/env\fname/pyvenv.cfg),)",
+"length": 101,
+"origin": "carved",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1122/test_venv_redirect_skips_unrep20/old/pyvenv.cfg),)",
+"length": 97,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1122/test_venv_redirect_opted_out_i0/env/pyvenv.cfg),)",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.seed.embed.via_app_data.pip_install.base.ScriptMakerCustom._write_script",
+"arguments": "(<virtualenv.seed.embed.via_app_data.pip_install.base.ScriptMakerCustom object>, {'pip3', 'pip', 'pip-3.13'}, b'original#!/tmp/pytest-of-root/pytest-1111/test_creator_replaces_generate15/env/bin/python\\n', b\"# -*- coding: utf-8 -*-\\nimport re\\nimport sys\\nif __name__ == '__main__':\\n    from pip._internal.cli.main import main\\n    sys.argv[0] = re.sub(r'(-script\\\\.pyw|\\\\.exe)?$', '', sys.argv[0])\\n    sys.exit(main())\\n\", [\"'\"], 'py')",
+"length": 438,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1122/test_venv_redirect_skips_unrep3/env\fname/pyvenv.cfg),)",
+"length": 101,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.seed.embed.via_app_data.pip_install.base.ScriptMakerCustom._write_script",
+"arguments": "(<virtualenv.seed.embed.via_app_data.pip_install.base.ScriptMakerCustom object>, {'pip3', 'pip', 'pip-3.13'}, b'#!/tmp/pytest-of-root/pytest-1111/test_creator_replaces_generate15/env/bin/python\\n', b\"# -*- coding: utf-8 -*-\\nimport re\\nimport sys\\nif __name__ == '__main__':\\n    from pip._internal.cli.main import main\\n    sys.argv[0] = re.sub(r'(-script\\\\.pyw|\\\\.exe)?$', '', sys.argv[0])\\n    sys.exit(main())\\n\", ['\\n'], 'PY')",
+"length": 431,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.seed.embed.via_app_data.pip_install.base.ScriptMakerCustom._write_script",
+"arguments": "(<virtualenv.seed.embed.via_app_data.pip_install.base.ScriptMakerCustom object>, {'pip3', 'pip', 'pip-3.13'}, b'#!/tmp/pytest-of-root/pytest-1111/test_crepyator_replaces_generate15/env/bin/python\\n', b\"# -*- coding: utf-8 -*-\\nimport re\\nimport sys\\nif __name__ == '__main__':\\n    from pip._internal.cli.main import main\\n    sys.argv[0] = re.sub(r'(-script\\\\.pyw|\\\\.exe)?$', '', sys.argv[0])\\n    sys.exit(main())\\n\", [], 'py')",
+"length": 429,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1122/test_venv_redirect_forced_keep4/env/pyvenv.cfg),)",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1122/test_venv_redirect_skips_unrep17/env\u001dname/pyvenv.cfg),)",
+"length": 102,
+"origin": "carved",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1122/test_venv_redirect_skips_unrep3/env\fname/pyvenv.cfg),)",
+"length": 101,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1122/test_venv_redirect_skips_unrep16/old/pyvenv.cfg),)",
+"length": 97,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.seed.embed.via_app_data.pip_install.base.ScriptMakerCustom._write_script",
+"arguments": "(<virtualenv.seed.embed.via_app_data.pip_install.base.ScriptMakerCustom object>, {'pip3', 'pip', 'pip-3.13'}, b'#\\\\/pytest-of-root/pytest-1111/test_creator_replaces_generate15/env/bin/python\\n', b\"# -*- coding: utf-8 -*-\\nimport re\\nimport sys\\nif __name__ == '__main__':\\n    from pip._internal.cli.main import main\\n    sys.argv[0] = re.sub(r'(-script\\\\.pyw|\\\\.exe)?$', '', sys.argv[0])\\n    sys.exit(main())\\n\", ['?'], 'py')",
+"length": 427,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.seed.embed.via_app_data.pip_install.base.ScriptMakerCustom._write_script",
+"arguments": "(<virtualenv.seed.embed.via_app_data.pip_install.base.ScriptMakerCustom object>, {'pip3', 'pip', 'pip-3.13'}, b'#!/tmp/pytest-of-root/pytest-1111/test_creator_replaces_generate15/env/bin/python\\n', b\"# -*- coding: utf-8 -*-\\nimport re\\nimport sys\\nif __name__ == '__main__':\\n    from pip._internal.cli.main import main\\n    sys.argv[0] = re.sub(r'(-script\\\\.pyw|\\\\.exe)?$', '', sys.argv[0])\\n    sys.exit(main())\\n#\", [], 'py')",
+"length": 428,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1122/test_venv_redirect_skips_unrep18/env\u001ename/pyvenv.cfg),)",
+"length": 102,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1122/test_venv_redirect_skips_unrep18/env\u001ename/pyvenv.cfg),)",
+"length": 102,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1122/test_venv_redirect_env_var_and4/env/pyvenv.cfg),)",
+"length": 96,
+"origin": "carved",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1122/test_venv_redirect_forced_keep1/env/pyvenv.cfg),)",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1122/test_venv_redirect_forced_move1/old/pyvenv.cfg),)",
+"length": 96,
+"origin": "carved",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.seed.embed.via_app_data.pip_install.base.ScriptMakerCustom._write_script",
+"arguments": "(<virtualenv.seed.embed.via_app_data.pip_install.base.ScriptMakerCustom object>, {'pip3', 'pip', 'pip-3.13'}, b'#!/tmp/pytest-of-root/pytest-1111/test_creator_replaces_generate15/env/bin/python\\n', b\"# -*- coding: utf-8 -*-\\nimport re\\nimport sys\\nif __name__ == '__main__':\\n    from pip._internal.cli.main import main\\n    sys.argv[0] = re.sub(r'(-script\\\\.pyw|\\\\.exe)?$', '', sys.argv[0])\\n    sys.exit(main())\\n@\", [], 'py')",
+"length": 428,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1122/test_venv_redirect_env_var_and0/env/pyvenv.cfg),)",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1122/test_venv_redirect_forced_keep4/env/pyvenv.cfg),)",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.seed.embed.via_app_data.pip_install.base.ScriptMakerCustom._write_script",
+"arguments": "(<virtualenv.seed.embed.via_app_data.pip_install.base.ScriptMakerCustom object>, {'pip3', 'pip', 'pip-3.13'}, b'#!/tmp/pytest-of-root/pytest-1111/test_creator_replaces_generate15/env/bin/python\\n', b\"# -*- coding: utf-8 -*-\\nimport re\\nimport sys\\nif __name__ == '__main__':\\n    from pip._internal.cli.main import main\\n    sys.argv[0] = re.sub(r'(-script\\\\.pyw|\\\\.exe)?$', '', sys.argv[0])\\n    sys.exit(main())\\n\", ['nt'], 'py')",
+"length": 431,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1122/test_clear_recovers_non_file_c0/pyvenv.cfg),)",
+"length": 92,
+"origin": "carved",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.seed.embed.via_app_data.pip_install.base.ScriptMakerCustom._write_script",
+"arguments": "(<virtualenv.seed.embed.via_app_data.pip_install.base.ScriptMakerCustom object>, {'pip3', 'pip', 'pip-3.13'}, b'#!/tmp/pytest-of-root/pytest-1111/test_creator_replaces_generate15/env/bin/python\\n', b\"# -*- coding: utf-8 -*-\\nimport re\\nimport sys\\nif __name__ == '__main__':\\n    from pip._internal.cli.main import main\\n    sys.argv[0] = re.sub(r'(-script\\\\.pyw|\\\\.exe)?$', '', sys.argv[0])\\n    sys.exit(main())\\n\", ['creator_name'], 'py<')",
+"length": 442,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.seed.embed.via_app_data.pip_install.base.ScriptMakerCustom._write_script",
+"arguments": "(<virtualenv.seed.embed.via_app_data.pip_install.base.ScriptMakerCustom object>, {'pip3', 'pip', 'pip-3.13'}, b'=#!/tmp/pytest-of-root/pytest-1111/test_creator_replaces_generate15/env/bin/python\\n', b\"# -*- coding: utf-8 -*-\\nimport re\\nimport sys\\nif __name__ == '__main__':\\n    from pip._internal.cli.main import main\\n    sys.argv[0] = re.sub(r'(-script\\\\.pyw|\\\\.exe)?$', '', sys.argv[0])\\n    sys.exit(main())\\n\", [], 'py')",
+"length": 428,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1122/test_venv_redirect_skips_unrep17/old/pyvenv.cfg),)",
+"length": 97,
+"origin": "carved",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1124/activation-tester-env3/'\";&&e-$ !%`|>__VIRTUAL_NAME__[1]\u00e8\u0440\u0442\ud83d\ude92\u265e\u4e2d\u7247-j/pyvenv.cfg),)",
+"length": 126,
+"origin": "carved",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1122/test_venv_redirect_skips_unrep19/old/pyvenv.cfg),)",
+"length": 97,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1122/test_venv_redirect_env_var_and1/env/pyvenv.cfg),)",
+"length": 96,
+"origin": "carved",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.seed.embed.via_app_data.pip_install.base.ScriptMakerCustom._write_script",
+"arguments": "(<virtualenv.seed.embed.via_app_data.pip_install.base.ScriptMakerCustom object>, {'pip3', 'pip', 'pip-3.13'}, b'#!/tmp/pytest-of-root/pytest-1111/test_creator_replaces_generate15/env/bin/python\\n', b\"# -*- coding: utf-8 -*-\\nimport re# -*- coding: utf-8 -*-\\nimport re\\nimport sys\\nif __name__ == '__main__':\\n    from pip._internal.cli.main import main\\n    sys.argv[0] = re.sub(r'(-script\\\\.pyw|\\\\.exe)?$', '', sys.argv[0])\\n    sys.exit(main())\\n\\nimport sys\\nif __name__ == '__main__':\\n    from pip._internal.cli.main import main\\n    sys.argv[0] = re.sub(r'(-script\\\\.pyw|\\\\.exe)?$', '', sys.argv[0])\\n    sys.exit(main())\\n\", [], 'py')",
+"length": 642,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1122/test_venv_redirect_skips_unrep15/env\fname/pyvenv.cfg),)",
+"length": 102,
+"origin": "carved",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1122/test_venv_redirect_env_var_and0/env/pyvenv.cfg),)",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.seed.embed.via_app_data.pip_install.base.ScriptMakerCustom._write_script",
+"arguments": "(<virtualenv.seed.embed.via_app_data.pip_install.base.ScriptMakerCustom object>, {'pip3', 'pip', 'pip-3.13'}, b'python3.9#!/tmp/pytest-of-root/pytest]activate1/test_creator_replaces_generate15/env/bin/python\\n', b\"# -*- coding: utf-8 -*-\\nimport re\\nimport sys\\nif __name__ == '__main__':\\n    from pip._internal.cli.main import main\\n    sys.argv[0] = re.sub(r'(-script\\\\.pyw|\\\\.exe)?$', '', sys.argv[0])\\n    sys.exit(main())\\n\", [], 'py')",
+"length": 441,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.seed.embed.via_app_data.pip_install.base.ScriptMakerCustom._write_script",
+"arguments": "(<virtualenv.seed.embed.via_app_data.pip_install.base.ScriptMakerCustom object>, {'pip3', 'pip', 'pip-3.13'}, b'#!/tmp/pytest-of-root/pytest-1111/test_creator_replaces_generate15/env/bin/python\\n', b\"# -*- coding: utf-8 -*-\\nimport re\\nimport sys\\nif __name__ == '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__m '__main__':\\n    from pip._internal.cli.main import main\\n    sys.argv[0] = re.sub(r'(-script\\\\.pyw|\\\\.exe)?$', '', sys.argv[0])\\n    sys.exit(main())\\n\", [], 'py')",
+"length": 1922,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.seed.embed.via_app_data.pip_install.base.ScriptMakerCustom._write_script",
+"arguments": "(<virtualenv.seed.embed.via_app_data.pip_install.base.ScriptMakerCustom object>, {'pip3', 'pip', 'pip-3.13'}, b'#!/tmp/pytest-of-root/pytest-1111/test_creator_replaces_generate15/env/bin/python\\n', b\"# -*- coding: utf-8 -*-\\nimport re\\nimport sys\\nif __name__ == '__main__':\\n    from pip._internal.cli.main import main\\n    sys.argv[0] = re.sub(r'(-script\\\\.pyw|\\\\.exe)?$', '', sys.argv[0])\\n    sys.exit(main())\\n\", ['%00'], 'py')",
+"length": 432,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.seed.embed.via_app_data.pip_install.base.ScriptMakerCustom._write_script",
+"arguments": "(<virtualenv.seed.embed.via_app_data.pip_install.base.ScriptMakerCustom object>, {'pip3', 'pip', 'pip-3.13'}, b'_', b\"# -*- coding: utf-8 -*-\\nimport re\\nimport sys\\nif __name__ == '__main__':\\n    from pip._internal.cli.main import main\\n    sys.argv[0] = re.sub(r'(-script\\\\.pyw|\\\\.exe)?$', '', sys.argv[0])\\n    sys.exit(main())\\n\", [], '\\n')",
+"length": 345,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1122/test_venv_redirect_skips_unrep8/env\u2028name/pyvenv.cfg),)",
+"length": 101,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.seed.embed.via_app_data.pip_install.base.ScriptMakerCustom._write_script",
+"arguments": "(<virtualenv.seed.embed.via_app_data.pip_install.base.ScriptMakerCustom object>, {'pip3', 'pip', 'pip-3.13'}, b'{#!/tmp/pytest-of-root/pytest-1111/test_creator_replaces_generate15/env/bin/python\\n', b'#!/tmp/pytest-of-root/pytest-1111/test_creator_replaces_generate15/env/bin/python\\n', [], 'py')",
+"length": 296,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1122/test_venv_redirect_forced_keep6/env/pyvenv.cfg),)",
+"length": 96,
+"origin": "carved",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.seed.embed.via_app_data.pip_install.base.ScriptMakerCustom._write_script",
+"arguments": "(<virtualenv.seed.embed.via_app_data.pip_install.base.ScriptMakerCustom object>, {'pip3', 'pip', 'pip-3.13'}, b'#!/tmp/pytest-of-root/pytest-1111/test_creator_replaces_generate15/env/bin/python\\n', b\"# -*- coding: utf-8 -*-\\nimport re\\nimport sys\\nif __name__ == '__main__':\\n    from pip._internal.cli.main import main\\n    sys.argv[0] = re.sub(r'(-script\\\\.pyw|\\\\.exe)?$', '', sys.argv[0])\\n    sys.exit(main())\\n\", [], 'py')",
+"length": 427,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.seed.embed.via_app_data.pip_install.base.ScriptMakerCustom._write_script",
+"arguments": "(<virtualenv.seed.embed.via_app_data.pip_install.base.ScriptMakerCustom object>, {'pip3', 'pip', 'pip-3.13'}, b'#!/tmp/pytest-of-root/pytest-1111/test_creator_replaces_generate15/env/bin/python\\n', b\"# -*- coding: utf-8 -*-\\nimport re\\nimport sys\\nif __name__ == '__main__':\\n    from pip._internal.cli.main import main\\n    sys.argv[0] = re.sub(r'(-script\\\\.pyw|\\\\.exe)?$', '', sys.argv[0])\\n    sys.exit(main())\\n\", [], 'requires venv and symlinks')",
+"length": 451,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1122/test_venv_redirect_skips_unrep20/env\u2028name/pyvenv.cfg),)",
+"length": 102,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.seed.embed.via_app_data.pip_install.base.ScriptMakerCustom._write_script",
+"arguments": "(<virtualenv.seed.embed.via_app_data.pip_install.base.ScriptMakerCustom object>, {'pip3', 'pip', 'pip-3.13'}, b'#!/tmp/pytest-of-root/pytest-1111\\t/test_creator_replaces_generate15/env/bin/python\\n', b\"empty# -*- coding: utf-8 -*-\\nimport re\\nimport sys\\nif __name__ == '__main__':\\n    from pip._internal.cli.main import main\\n    sys.argv[0] = re.sub(r'(-script\\\\.pyw|\\\\.exe)?$', '', sys.argv[0])\\n    sys.exit(main())\\n\", [], 'py')",
+"length": 434,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.seed.embed.via_app_data.pip_install.base.ScriptMakerCustom._write_script",
+"arguments": "(<virtualenv.seed.embed.via_app_data.pip_install.base.ScriptMakerCustom object>, {'pip3', 'pip', 'pip-3.13'}, b'#!/tmp/pytest-of-root/pytest-1111/test_creator_replaces_generate15/env/bin/python\\n', b\"# -*- coding: utf-8 -*-\\nimport re\\nimport sys\\nif __name__ == '__main__':\\n    from pip._internal.cli.main import main\\n    sys.argv[0] = re.sub(r'(-script\\\\.pyw|\\\\.exe)?$', '', sys.argv[0])\\n    sys.exit(main())\\n\", [], 'pyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy')",
+"length": 726,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1122/test_venv_redirect_skips_unrep23/old/pyvenv.cfg),)",
+"length": 97,
+"origin": "carved",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1122/test_venv_redirect_skips_unrep22/ env/pyvenv.cfg),)",
+"length": 98,
+"origin": "carved",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.seed.embed.via_app_data.pip_install.base.ScriptMakerCustom._write_script",
+"arguments": "(<virtualenv.seed.embed.via_app_data.pip_install.base.ScriptMakerCustom object>, {'pip3', 'pip', 'pip-3.13'}, b'Python 3.9 is unavailable#!/tmp/pytest-of-root/pytest-1111/test_creator_replaces_generate15/env/bin/python\\n', b\"# -*- coding: utf-8 -*-\\nimport re\\nimport sys\\nif __name__ == '__main__':\\n    from pip._internal.cli.main import main\\n    sys.argv[0] = re.sub(r'(-script\\\\.pyw|\\\\.exe)?$', '', sys.argv[0])\\n    sys.exit(main())\\n\", ['Python 3.9 is unava le'], 'py')",
+"length": 476,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.seed.embed.via_app_data.pip_install.base.ScriptMakerCustom._write_script",
+"arguments": "(<virtualenv.seed.embed.via_app_data.pip_install.base.ScriptMakerCustom object>, {'pip3', 'pip', 'pip-3.13'}, b'#!/tmp/pytes__class__t-of-root/pytest-1111/test_creator_replaces_generate15/env/bin/python\\n', b\"# -*- coding: utf-8 -*-\\nimport re\\nimport sys\\nif __name__ == '__main__':\\n    from pip._internal.cli.main import main\\n    sys.argv[0] = re.sub(r'(-script\\\\.pyw|\\\\.exe)?$', '', sys.argv[0])\\n    sys.exit(main())\\n\", [], 'py')",
+"length": 436,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.seed.embed.via_app_data.pip_install.base.ScriptMakerCustom._write_script",
+"arguments": "(<virtualenv.seed.embed.via_app_data.pip_install.base.ScriptMakerCustom object>, {'pip3', 'pip', 'pip-3.13'}, b'#!/tmp/pytest-of-root/pytest-1111/test_creator_replaces_generate15/env/bin/python\\n', b\"# -*- coding: utf-8 -*-\\nimport re\\nimport sys\\nif __name__ == '__main__':\\n    from pip._internal.cli.main import main\\n    sys.argv[0] = re.sub(r'(-script\\\\.pyw|\\\\.exe)?$', '', sys.argv[0])\\n    sys.exit(main())\\n\", [], 'py')",
+"length": 427,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1122/test_venv_redirect_env_var_and0/env/pyvenv.cfg),)",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1122/test_venv_redirect_skips_unrep17/old/pyvenv.cfg),)",
+"length": 97,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.seed.embed.via_app_data.pip_install.base.ScriptMakerCustom._write_script",
+"arguments": "(<virtualenv.seed.embed.via_app_data.pip_install.base.ScriptMakerCustom object>, {'pip3', 'pip', 'pip-3.13'}, b'#!/tmp/pytest-of-root/pytest-1111/test_creator_replaces_generate15/env/bin/python\\n', b\"# -*- coding: utf-8 -*-\\nimport re\\nimport sys\\nif __name__ == '__main__':\\n    from pip._internal.cli.main import main\\n    sys.argv[0] = re.sub(r'(-script\\\\.pyw|\\\\.exe)?$', '', sys.argv[0])\\n    sys.exit(main())\\n\", ['`'], 'py')",
+"length": 430,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1122/test_venv_redirect_skips_unrep22/old/pyvenv.cfg),)",
+"length": 97,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1122/test_venv_redirect_skips_unrep9/env\u2029name/pyvenv.cfg),)",
+"length": 101,
+"origin": "carved",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1122/test_venv_redirect_skips_unrep23/old/pyvenv.cfg),)",
+"length": 97,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.seed.embed.via_app_data.pip_install.base.ScriptMakerCustom._write_script",
+"arguments": "(<virtualenv.seed.embed.via_app_data.pip_install.base.ScriptMakerCustom object>, {'pip3', 'pip', 'pip-3.13'}, b'#!/tmp/pytest-of-roo\\rpytest-1111/test_creator_replaces_generate15/env/bin/python\\n', b\"# -*- coding: utf-8 -*-\\nimport re\\nimport sys\\nif __name__ == '__main__':\\n    from pip._internal.cli.main import main\\n    sys.argv[0] = re.sub(r'(-script\\\\.pyw|\\\\.exe)?$', '', sys.argv[0])\\n    sys.exit(main())\\n\", [], 'py')",
+"length": 427,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1124/activation-tester-env0/'\";&&e-$ !%`|>__VIRTUAL_NAME__[1]\u00e8\u0440\u0442\ud83d\ude92\u265e\u4e2d\u7247-j/pyvenv.cfg),)",
+"length": 126,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1122/test_venv_redirect_skips_unrep11/env /pyvenv.cfg),)",
+"length": 98,
+"origin": "carved",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1122/test_venv_redirect_auto_keeps_0/new/pyvenv.cfg),)",
+"length": 96,
+"origin": "carved",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1124/activation-tester-env0/'\";&&e-$ !%`|>__VIRTUAL_NAME__[1]\u00e8\u0440\u0442\ud83d\ude92\u265e\u4e2d\u7247-j/pyvenv.cfg),)",
+"length": 126,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.seed.embed.via_app_data.pip_install.base.ScriptMakerCustom._write_script",
+"arguments": "(<virtualenv.seed.embed.via_app_data.pip_install.base.ScriptMakerCustom object>, {'pip3', 'pip', 'pip-3.13'}, b'#!/tmp/pytest-of-root/pytest-1111/test_creator_replaces_generate15/env/bin/python\\n', b\"# -*- coding: utf-8 -*-\\nimport re\\nimport sys\\nif __name__ == '__main__':\\n    from pip._internal.cli.main import main\\n    sys.argv[0] = re.sub(r'(-script\\\\.pyw|\\\\.exe)?$', '', sys.argv[0])\\n    sys.exit(main())\\n\", ['requires symlinks'], \"# -*- coding: utf-8 -*-\\nimport re\\nimport sys\\nif __name__ == '__main__':\\n    from pip._internal.cli.main import main\\n    sys.argv[0] = re.sub(r'(-script\\\\.pyw|\\\\.exe)?$', '', sys.argv[0])\\n    sys.exit(main())\\n\")",
+"length": 659,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1122/test_venv_redirect_forced_keep0/env/pyvenv.cfg),)",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1122/test_venv_redirect_env_var_and0/env/pyvenv.cfg),)",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1122/test_venv_redirect_skips_unrep20/old/pyvenv.cfg),)",
+"length": 97,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1124/activation-tester-env0/'\";&&e-$ !%`|>__VIRTUAL_NAME__[1]\u00e8\u0440\u0442\ud83d\ude92\u265e\u4e2d\u7247-j/pyvenv.cfg),)",
+"length": 126,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1122/test_venv_redirect_forced_move2/old/pyvenv.cfg),)",
+"length": 96,
+"origin": "carved",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.seed.embed.via_app_data.pip_install.base.ScriptMakerCustom._write_script",
+"arguments": "(<virtualenv.seed.embed.via_app_data.pip_install.base.ScriptMakerCustom object>, {'pip3', 'pip', 'pip-3.13'}, b'#!/tmp/pytest-of-root/pytest-1111/test_creator_replaces_generate15/env/bin/python\\n', b'', [], 'pyxb')",
+"length": 214,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1122/test_venv_redirect_skips_unrep17/env\u001dname/pyvenv.cfg),)",
+"length": 102,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.seed.embed.via_app_data.pip_install.base.ScriptMakerCustom._write_script",
+"arguments": "(<virtualenv.seed.embed.via_app_data.pip_install.base.ScriptMakerCustom object>, {'pip3', 'pip', 'pip-3.13'}, b'#!/tmp/pytest-of-root/pytest-1111/test_creator_replaces_generate15/env/bin/python\\n', b\"# -*- coding: \\n -*-\\nimport re\\nimport sys\\nif __name__ == '__main__':\\n    from pip._internal.cli.main import main\\n    sys.argv[0] = re.sub(r'(-script\\\\.pyw|\\\\.exe)?$', '', sys.argv[0])\\n    sys.exit(main())\\n\", ['<'], 'py')",
+"length": 427,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1122/test_venv_redirect_forced_move2/new/pyvenv.cfg),)",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.seed.embed.via_app_data.pip_install.base.ScriptMakerCustom._write_script",
+"arguments": "(<virtualenv.seed.embed.via_app_data.pip_install.base.ScriptMakerCustom object>, {'pip3', 'pip', 'pip-3.13'}, b'#!/tmp/pytest-of-root/pytest-1111/test_cpyrecpyrecpyrecpyrecpyrecpyrecpyrecpyrecpyrecpyrecpyrecpyrecpyrecpyrecpyrecpyrecpyrecpyrecpyrecpyreator_replaces_generate15/env/bin/python\\n', b\"# -*- coding: utf-8 -*-\\nimport re\\nimport sys\\nif __name__ == '__main__':\\n    from pip._internal.cli.main import main\\n    sys.argv[0] = re.sub(r'(-script\\\\.pyw|\\\\.exe)?$', '', sys.argv[0])\\n    sys.exit(main())\\n\", [], 'py')",
+"length": 524,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.seed.embed.via_app_data.pip_install.base.ScriptMakerCustom._write_script",
+"arguments": "(<virtualenv.seed.embed.via_app_data.pip_install.base.ScriptMakerCustom object>, {'pip3', 'pip', 'pip-3.13'}, b'127.0.0.1', b\"# -*- coding: utf-8 -*-\\nimport re\\nimport sys\\nif __name__ == '__main__':\\n    from pip._internal.cli.main import main\\n    sys.argv[0] = re.sub(r'(-script\\\\.pyw|\\\\.exe)?$', '', sys.argv[0])\\n    sys.exit(main())\\n\", [], 'py')",
+"length": 353,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.seed.embed.via_app_data.pip_install.base.ScriptMakerCustom._write_script",
+"arguments": "(<virtualenv.seed.embed.via_app_data.pip_install.base.ScriptMakerCustom object>, {'pip3', 'pip', 'pip-3.13'}, b'#!/tmp/pytest-of-root/pytest-1111/test_creator_replaces_generate15/env/bin/python\\n', b\"# -*- coding: utf-8 -*-\\nimport re\\nimport sys\\nif __name__ == '__main__':\\n    from pip._internal.cli.main import main\\n    sys.argv[0] = re.sub(r'(-script\\\\.pyw|\\\\.exe)?$', '', sys.argv[0])\\n    sys.exit(main())\\n\", [], '')",
+"length": 425,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.seed.embed.via_app_data.pip_install.base.ScriptMakerCustom._write_script",
+"arguments": "(<virtualenv.seed.embed.via_app_data.pip_install.base.ScriptMakerCustom object>, {'pip3', 'pip', 'pip-3.13'}, b'#!/tmp/pytest-of-root/pytest-1111/test_creator_replaces_generate15/env/bin/python\\n', b\"# -*- coding: utf-8 -*-\\nimport re\\nimport sys\\nif __name__ == '__main__':\\n    from pip._internal.cli.main import main\\n    sys.argv[0] = re.sub(r'(-script\\\\.pyw|\\\\.exe)?$', '', sys.argv[0])\\n    sys.exit(main())\\n\", [], 'py')",
+"length": 427,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.seed.embed.via_app_data.pip_install.base.ScriptMakerCustom._write_script",
+"arguments": "(<virtualenv.seed.embed.via_app_data.pip_install.base.ScriptMakerCustom object>, {'pip3', 'pip', 'pip-3.13'}, b'#!/tmp/pytest-of-root/pytest-1111/test_creator_replaces_generate15/env/bin/python\\n', b'ensure_withinensure_withinensure_withinensure_withinensure_withinensure_withinensure_withinensure_withinensure_withinensure_withinensure_withinensure_withinensure_withinensure_withinensure_withinensure_withinensure_withinensure_withinensure_withinensure_within', ['<'], 'py')",
+"length": 475,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1122/test_venv_redirect_skips_unrep13/old/pyvenv.cfg),)",
+"length": 97,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1122/test_venv_redirect_skips_unrep15/old/pyvenv.cfg),)",
+"length": 97,
+"origin": "carved",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1122/test_venv_redirect_env_var_and0/env/pyvenv.cfg),)",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1122/test_venv_redirect_forced_keep0/env/pyvenv.cfg),)",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1122/test_venv_redirect_env_var_and3/env/pyvenv.cfg),)",
+"length": 96,
+"origin": "carved",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.seed.embed.via_app_data.pip_install.base.ScriptMakerCustom._write_script",
+"arguments": "(<virtualenv.seed.embed.via_app_data.pip_install.base.ScriptMakerCustom object>, {'pip3', 'pip', 'pip-3.13'}, b'#!/tmp/pytest-of-root/pytest-1111/test_creator_replaces_generate15/env/bin/python\\n', b\"# -*- coding: utf-8 -*-\\nimport re\\nimport sys\\nif __name__ == '__main__':\\n    from pip._internal.cli.main import main\\n    sys.argv[0] = re.sub(r'(-script\\\\.pyw|\\\\.exe)?$', '', sys.argv[0])\\n    sys.exit(main())\\n\", ['environment directory '], 'py')",
+"length": 451,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.seed.embed.via_app_data.pip_install.base.ScriptMakerCustom._write_script",
+"arguments": "(<virtualenv.seed.embed.via_app_data.pip_install.base.ScriptMakerCustom object>, {'pip3', 'pip', 'pip-3.13'}, b'#!/tmp/pytest-of-root/pytest-1111/test_creator_replaces_generate15/env/bin/python\\n', b\"# -*- coding: utf-8 -*-\\nimport re\\nimport sys\\nif __name__ == '__main__':\\n    from pip._internal.cli.main import main\\n    sys.argv[0] = re.sub(r'(-script\\\\.pyw|\\\\.exe)?$', '', sys.argv[0])\\n    sys.exit(main())\\n\", [], 'replacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplacereplace",
+"length": 28425,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1122/test_venv_redirect_skips_unrep1/env\rname/pyvenv.cfg),)",
+"length": 101,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.seed.embed.via_app_data.pip_install.base.ScriptMakerCustom._write_script",
+"arguments": "(<virtualenv.seed.embed.via_app_data.pip_install.base.ScriptMakerCustom object>, {'pip3', 'pip', 'pip-3.13'}, b'#!/tmp/pytest-of-root/pytest-1111/test_creator_replaces_generate15/env/bin/python\\n', b\"# -*- coding: utf-8 -*-\\nimport re\\nimport sys\\nif __name__ == '__main__':\\n    #!/tmp/pytest-of-root/pytest-1111/test_creator_replaces_generate15/env/bin/python\\nfrom pip._internal.cli.main import main\\n    sys.argv[0] = re.sub(r'(-script\\\\.pyw|\\\\.exe)?$', '', sys.argv[0])\\n    sys.exit(main())\\n\", [], 'py')",
+"length": 510,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.seed.embed.via_app_data.pip_install.base.ScriptMakerCustom._write_script",
+"arguments": "(<virtualenv.seed.embed.via_app_data.pip_install.base.ScriptMakerCustom object>, {'pip3', 'pip', 'pip-3.13'}, b'#!/tmp/pytest-of-root/pytest-1111/test_creator_replaces_generate15/env/bin/python\\n', b\"# -*- coding: utf-8 -*-\\nimport re\\nimport sys\\nif __name__ == '__main__':\\n    from pip._internal.cli.main import main\\n    sys.argv[0] = re.sub(r'(-script\\\\.pyw|\\\\.exe)?$', '', sys.argv[0])\\n    sys.exit(main())\\n\", ['environment directory is not a real directory'], 'py')",
+"length": 474,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.seed.embed.via_app_data.pip_install.base.ScriptMakerCustom._write_script",
+"arguments": "(<virtualenv.seed.embed.via_app_data.pip_install.base.ScriptMakerCustom object>, {'pip3', 'pip', 'pip-3.13'}, b'replace environment directory junction %s#!/tmp/pytest-of-root/pytest-1111/test_creator_replaces_generate15/env/bin/python\\n', b\"# -*- coding: utf-8 -*-\\nimport re\\nimport sys\\nif __name__ == '__main__':\\n    from pip._internal.cli.main import main\\n    sys.argv[0] = re.sub(r'(-script\\\\.pyw|\\\\.exe)?$', '', sys.argv[0])\\n    sys.exit(main())\\n\", [], 'py')",
+"length": 468,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.seed.embed.via_app_data.pip_install.base.ScriptMakerCustom._write_script",
+"arguments": "(<virtualenv.seed.embed.via_app_data.pip_install.base.ScriptMakerCustom object>, {'pip3', 'pip', 'pip-3.13'}, b'#!/tmp/pytest-of-root/pytest-1111/test_creator_replaces_generate15/env/bin/python\\n', b\"# -*- coding: utf-8 -*-\\nimport re\\nimport sys\\nif __name__ == '__main__':\\n    from pip._internal.cli.main import main\\n    sys.argv[0] = re.sub(r'(-script\\\\.pyw|\\\\.exe)?$', '', sys.argv[0])\\n    sys.exit(main())\\n\", ['requires symlinks'], 'py')",
+"length": 446,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.seed.embed.via_app_data.pip_install.base.ScriptMakerCustom._write_script",
+"arguments": "(<virtualenv.seed.embed.via_app_data.pip_install.base.ScriptMakerCustom object>, {'pip3', 'pip', 'pip-3.13'}, b'#!/tmp/pytest-of-root/pytest-1111/test_creator_replaces_generate15/env/bin/python\\n', b\"# -*- coding: utf-8 -*-\\nimport re\\nimport sys\\nif __name__ == '__main__':\\n    from pip._internal.cli.main import main\\n    sys.argv[0] = re.sub(r'(-script\\\\.pyw|\\\\.exe)?$', '', sys.argv[0])\\n    sys.exit(main())\\n<\", [], 'py')",
+"length": 428,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1122/test_venv_redirect_forced_move1/old/pyvenv.cfg),)",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.seed.embed.via_app_data.pip_install.base.ScriptMakerCustom._write_script",
+"arguments": "(<virtualenv.seed.embed.via_app_data.pip_install.base.ScriptMakerCustom object>, {'pip3', 'pip', 'pip-3.13'}, b'#!/tmp/pytest-of-root/pytest-1111/test_creator_replaces_generate15/env/bin/python\\n', b\"# -*- coding: utf-8 -*-\\nimport re\\nimport sys\\nif __name__ == '__main__':\\n    from pip._internal.cli.main import main\\n    sys.argv[0] = re.sub(r'(-script\\\\.pyw|\\\\.exe)?$', '', sys.argv[0])\\n    sys.exit(main())\\n\", [], 'danglingdanglingdanglingdanglingdanglingdangligdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdanglingdangling')",
+"length": 2824,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1122/test_venv_redirect_skips_unrep12/env\nname/pyvenv.cfg),)",
+"length": 102,
+"origin": "carved",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1122/test_venv_redirect_skips_unrep8/env\u2028name/pyvenv.cfg),)",
+"length": 101,
+"origin": "carved",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1124/activation-tester-env0/'\";&&e-$ !%`|>__VIRTUAL_NAME__[1]\u00e8\u0440\u0442\ud83d\ude92\u265e\u4e2d\u7247-j/pyvenv.cfg),)",
+"length": 126,
+"origin": "carved",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1124/activation-tester-env1/'\";&&e-$ !%`|>__VIRTUAL_NAME__[1]\u00e8\u0440\u0442\ud83d\ude92\u265e\u4e2d\u7247-j/pyvenv.cfg),)",
+"length": 126,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.seed.embed.via_app_data.pip_install.base.ScriptMakerCustom._write_script",
+"arguments": "(<virtualenv.seed.embed.via_app_data.pip_install.base.ScriptMakerCustom object>, {'pip3', 'pip', 'pip-3.13'}, b'#!/tmp/pytest-of-root/pytest-1111/test_creator_replaces_generate15/env/bin/python\\n', b\"# -*- co co co co co co co co co co co co co co co co co co co coding: utf-8 -*-\\nimport re\\nimport sys\\nif __name__ == '__main__':\\n    from pip._internal.cli.main import main\\n    sys.argv[0] = re.sub(r'(-script\\\\.pyw|\\\\.exe)?$', '', sys.argv[0])\\n    sys.exit(main())\\n\", [], 'py')",
+"length": 484,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.seed.embed.via_app_data.pip_install.base.ScriptMakerCustom._write_script",
+"arguments": "(<virtualenv.seed.embed.via_app_data.pip_install.base.ScriptMakerCustom object>, {'pip3', 'pip', 'pip-3.13'}, b'#!/tmp/pytest-of-root/pytest-1111/test_creator_replaces_generate15/env/bin/python\\n', b\"# -*- coding: utf-8 -*-\\nimport re\\nimport sys\\nif __name__ == '__main__':\\n    from pip._internal.cli.main import main\\n    sys.argv[0] = re.sub(r'(-script\\\\.pyw|\\\\.exe)?$', '', sys.argv[0])\\n    sys.exit(main())\\n\", ['--python'], '.exe[')",
+"length": 440,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1122/test_venv_redirect_skips_unrep21/old/pyvenv.cfg),)",
+"length": 97,
+"origin": "carved",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1122/test_venv_redirect_skips_unrep5/env\u001dname/pyvenv.cfg),)",
+"length": 101,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.seed.embed.via_app_data.pip_install.base.ScriptMakerCustom._write_script",
+"arguments": "(<virtualenv.seed.embed.via_app_data.pip_install.base.ScriptMakerCustom object>, {'pip3', 'pip', 'pip-3.13'}, b'#!/tmp/pytest-of-root/pytest-1111/test_creator_replaces_generate15/env/bin/python\\n', b\"# -*- coding: ugeneratedtf-8 -*-\\nimport re\\nimport sys\\nif __name__ == '__main__':\\n    from pip._internal.cli.main import main\\n    sys.argv[0] = re.sub(r'(-script\\\\.pyw|\\\\.exe)?$', '', sys.argv[0])\\n    sys.exit(main())\\n\", [], 'py')",
+"length": 436,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1111/test_creator_replaces_generate17/env/pyvenv.cfg),)",
+"length": 97,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1111/test_creator_replaces_generate11/env/pyvenv.cfg),)",
+"length": 97,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1111/test_creator_replaces_generate8/env/pyvenv.cfg),)",
+"length": 96,
+"origin": "carved",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1111/test_creator_replaces_generate8/env/pyvenv.cfg),)",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1111/test_creator_replaces_generate1/env/pyvenv.cfg),)",
+"length": 96,
+"origin": "carved",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1122/test_venv_redirect_forced_move0/new/pyvenv.cfg),)",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1111/test_creator_replaces_generate17/env/pyvenv.cfg),)",
+"length": 97,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1111/test_creator_replaces_generate17/env/pyvenv.cfg),)",
+"length": 97,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1122/test_venv_redirect_skips_unrep17/old/pyvenv.cfg),)",
+"length": 97,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1122/test_venv_redirect_forced_move0/new/pyvenv.cfg),)",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1111/test_no_preimport_threading0/pyvenv.cfg),)",
+"length": 89,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1122/test_venv_redirect_forced_keep1/env/pyvenv.cfg),)",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1122/test_clear_recovers_non_file_c1/pyvenv.cfg),)",
+"length": 92,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1122/test_venv_redirect_env_var_and1/env/pyvenv.cfg),)",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1122/test_clear_recovers_non_file_c1/pyvenv.cfg),)",
+"length": 92,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1122/test_venv_redirect_forced_keep1/env/pyvenv.cfg),)",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1122/test_venv_redirect_auto_keeps_0/old/pyvenv.cfg),)",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1111/test_creator_replaces_generate11/env/pyvenv.cfg),)",
+"length": 97,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1111/test_creator_replaces_generate11/env/pyvenv.cfg),)",
+"length": 97,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1111/test_creator_replaces_generate4/env/pyvenv.cfg),)",
+"length": 96,
+"origin": "carved",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1111/test_creator_replaces_generate11/env/pyvenv.cfg),)",
+"length": 97,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1122/test_venv_redirect_forced_keep0/env/pyvenv.cfg),)",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1122/test_venv_redirect_auto_skips_0/env/pyvenv.cfg),)",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1117/test_app_data_parallel_ok0/env2/pyvenv.cfg),)",
+"length": 92,
+"origin": "carved",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1122/test_venv_redirect_forced_keep3/env/pyvenv.cfg),)",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1117/test_app_data_parallel_ok0/env2/pyvenv.cfg),)",
+"length": 92,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1111/test_creator_replaces_generate17/env/pyvenv.cfg),)",
+"length": 97,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1117/test_seed_image_compiles_in_is1/env/pyvenv.cfg),)",
+"length": 96,
+"origin": "carved",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1122/test_venv_redirect_forced_move0/new/pyvenv.cfg),)",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1122/test_venv_redirect_forced_keep4/env/pyvenv.cfg),)",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1111/test_creator_replaces_generate10/env/pyvenv.cfg),)",
+"length": 97,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1111/test_creator_replaces_generate5/env/pyvenv.cfg),)",
+"length": 96,
+"origin": "carved",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1117/test_app_data_parallel_ok0/env1/pyvenv.cfg),)",
+"length": 92,
+"origin": "carved",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1122/test_venv_redirect_auto_skips_0/env/pyvenv.cfg),)",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1122/test_venv_redirect_env_var_and3/env/pyvenv.cfg),)",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1111/test_creator_replaces_generate10/env/pyvenv.cfg),)",
+"length": 97,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1111/test_creator_replaces_generate3/env/pyvenv.cfg),)",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1117/test_app_data_parallel_ok0/env2/pyvenv.cfg),)",
+"length": 92,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1111/test_creator_replaces_generate17/env/pyvenv.cfg),)",
+"length": 97,
+"origin": "carved",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1111/test_creator_replaces_generate10/env/pyvenv.cfg),)",
+"length": 97,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1111/test_creator_replaces_generate17/env/pyvenv.cfg),)",
+"length": 97,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1122/test_clear_recovers_non_file_c1/pyvenv.cfg),)",
+"length": 92,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1111/test_creator_replaces_generate8/env/pyvenv.cfg),)",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1111/test_creator_replaces_generate7/env/pyvenv.cfg),)",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1122/test_venv_redirect_forced_move2/new/pyvenv.cfg),)",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1111/test_creator_replaces_generate4/env/pyvenv.cfg),)",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1122/test_venv_redirect_env_var_and4/env/pyvenv.cfg),)",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1111/test_creator_replaces_generate17/env/pyvenv.cfg),)",
+"length": 97,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1122/test_venv_redirect_forced_move2/old/pyvenv.cfg),)",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1111/test_creator_replaces_generate2/env/pyvenv.cfg),)",
+"length": 96,
+"origin": "carved",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1122/test_venv_redirect_skips_unrep11/env /pyvenv.cfg),)",
+"length": 98,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1117/test_app_data_parallel_ok0/env2/pyvenv.cfg),)",
+"length": 92,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1122/test_venv_redirect_forced_keep3/env/pyvenv.cfg),)",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1122/test_venv_redirect_env_var_and0/env/pyvenv.cfg),)",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1122/test_clear_recovers_non_file_c1/pyvenv.cfg),)",
+"length": 92,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1122/test_venv_redirect_auto_keeps_0/old/pyvenv.cfg),)",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1122/test_venv_redirect_forced_keep2/env/pyvenv.cfg),)",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1111/test_creator_replaces_generate3/env/pyvenv.cfg),)",
+"length": 96,
+"origin": "carved",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1122/test_venv_redirect_skips_unrep22/old/pyvenv.cfg),)",
+"length": 97,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1111/test_creator_replaces_generate11/env/pyvenv.cfg),)",
+"length": 97,
+"origin": "carved",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1122/test_venv_redirect_skips_unrep15/env\fname/pyvenv.cfg),)",
+"length": 102,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1122/test_venv_redirect_forced_keep3/env/pyvenv.cfg),)",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1122/test_clear_recovers_non_file_c1/pyvenv.cfg),)",
+"length": 92,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1111/test_creator_replaces_generate8/env/pyvenv.cfg),)",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1122/test_venv_redirect_env_var_and4/env/pyvenv.cfg),)",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1117/test_app_data_parallel_ok0/env2/pyvenv.cfg),)",
+"length": 92,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1122/test_clear_recovers_non_file_c0/pyvenv.cfg),)",
+"length": 92,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1111/test_no_preimport_threading0/pyvenv.cfg),)",
+"length": 89,
+"origin": "carved",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1111/test_creator_replaces_generate4/env/pyvenv.cfg),)",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1111/test_no_preimport_threading0/pyvenv.cfg),)",
+"length": 89,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1122/test_clear_recovers_non_file_c0/pyvenv.cfg),)",
+"length": 92,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1122/test_venv_redirect_skips_unrep17/old/pyvenv.cfg),)",
+"length": 97,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1122/test_venv_redirect_env_var_and1/env/pyvenv.cfg),)",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1122/test_venv_redirect_skips_unrep11/env /pyvenv.cfg),)",
+"length": 98,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1122/test_venv_redirect_forced_keep4/env/pyvenv.cfg),)",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1122/test_venv_redirect_forced_move2/new/pyvenv.cfg),)",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1111/test_creator_replaces_generate10/env/pyvenv.cfg),)",
+"length": 97,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1117/test_seed_image_compiles_in_is0/env/pyvenv.cfg),)",
+"length": 96,
+"origin": "carved",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1111/test_creator_replaces_generate8/env/pyvenv.cfg),)",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1111/test_creator_replaces_generate11/env/pyvenv.cfg),)",
+"length": 97,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1117/test_seed_image_compiles_in_is1/env/pyvenv.cfg),)",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1122/test_venv_redirect_auto_keeps_0/new/pyvenv.cfg),)",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1111/test_creator_replaces_generate3/env/pyvenv.cfg),)",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1111/test_creator_replaces_generate18/env/pyvenv.cfg),)",
+"length": 97,
+"origin": "carved",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1111/test_creator_replaces_generate15/env/pyvenv.cfg),)",
+"length": 97,
+"origin": "carved",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1122/test_venv_redirect_auto_keeps_0/old/pyvenv.cfg),)",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1122/test_venv_redirect_forced_keep1/env/pyvenv.cfg),)",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1111/test_creator_replaces_generate16/env/pyvenv.cfg),)",
+"length": 97,
+"origin": "carved",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1111/test_creator_replaces_generate10/env/pyvenv.cfg),)",
+"length": 97,
+"origin": "carved",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1122/test_venv_redirect_forced_keep6/env/pyvenv.cfg),)",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1117/test_seed_image_compiles_in_is0/env/pyvenv.cfg),)",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1122/test_venv_redirect_env_var_and1/env/pyvenv.cfg),)",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1122/test_venv_redirect_skips_unrep17/old/pyvenv.cfg),)",
+"length": 97,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1122/test_venv_redirect_forced_keep6/env/pyvenv.cfg),)",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1122/test_clear_recovers_non_file_c0/pyvenv.cfg),)",
+"length": 92,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1122/test_venv_redirect_forced_move2/old/pyvenv.cfg),)",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1111/test_creator_replaces_generate9/env/pyvenv.cfg),)",
+"length": 96,
+"origin": "carved",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1111/test_creator_replaces_generate7/env/pyvenv.cfg),)",
+"length": 96,
+"origin": "carved",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "virtualenv.create.pyenv_cfg.PyEnvCfg.write",
+"arguments": "(PyEnvCfg(path=/tmp/pytest-of-root/pytest-1122/test_venv_redirect_forced_move1/old/pyvenv.cfg),)",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+}
+]
+}

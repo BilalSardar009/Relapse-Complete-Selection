@@ -1,0 +1,26 @@
+fickling_9f309ab834 CVE-2026-22612 ok 96 k 3 ok adv 12 f2p 25 ways [[1], [2], [3]] | one 0.33 25 | cov 1.0 1.0 | RCS 1.0 3 | pool 1.0 
+werkzeug_3386395b24 CVE-2024-34069 ok 65 k 13 no changed test adv 14 f2p 7 ways [[5], [6], [8], [10]] | one 0.78 7 | cov 0.88 0.88 | RCS 0.88 4 | pool 0.88 
+werkzeug_cf275f42ac time limit
+strawberry-graphql_24c5e46d57 CVE-2026-107727 ok 811 k 6 ok adv 0 f2p 11 ways [[2]] | one 1.0 0 | cov 1.0 1.0 | RCS 1.0 1 | pool 1.0 
+oauthlib_40b0ab56da CVE-2026-49265 too_few_f2p_tests 4 k 4 no changed test adv 0 f2p None ways None | one None None | cov None None | RCS None None | pool None 
+pyload-ng_33c55da084 CVE-2026-35459 too_few_f2p_tests 7 k 16 no changed test adv 0 f2p None ways None | one None None | cov None None | RCS None None | pool None 
+aiohttp_c4d77c3533 CVE-2026-34513 too_few_f2p_tests 50 k 8 only interface failures adv 0 f2p None ways None | one None None | cov None None | RCS None None | pool None 
+jupyter-server_6cbee8d65e CVE-2026-44727 too_few_f2p_tests 56 k 6 only interface failures adv 0 f2p None ways None | one None None | cov None None | RCS None None | pool None 
+datamodel-code-generator_577d49569c CVE-2026-55415 too_few_f2p_tests 182 k 12 only interface failures adv 0 f2p None ways None | one None None | cov None None | RCS None None | pool None 
+picklescan_b999763468 CVE-2026-53875 ok 71 k 2 ok adv 0 f2p 10 ways [[1]] | one 1.0 0 | cov 1.0 1.0 | RCS 1.0 1 | pool 1.0 
+pypdf2_c6c56f550b time limit
+marshmallow_d24a0c9df0 CVE-2025-68480 too_few_f2p_tests 10 k 12 changed tests do not show the flaw adv 0 f2p None ways None | one None None | cov None None | RCS None None | pool None 
+aiohttp_6a4f668281 CVE-2026-123817 too_few_f2p_tests 29 k 5 only interface failures adv 0 f2p None ways None | one None None | cov None None | RCS None None | pool None 
+aiohttp_47fb6ae354 CVE-2026-59881 ok 193 k 2 ok adv 0 f2p 13 ways [[1, 2]] | one 1.0 0 | cov 1.0 1.0 | RCS 1.0 1 | pool 1.0 
+datamodel-code-generator_2ff4a72b45 CVE-2026-55389 ok 772 k 13 ok adv 0 f2p 26 ways [[10], [11]] | one 0.55 26 | cov 0.92 0.85 | RCS 1.0 2 | pool 1.0 
+urllib3_ea2ad7b21a CVE-2026-97688 too_few_f2p_tests 33 k 2 only interface failures adv 0 f2p None ways None | one None None | cov None None | RCS None None | pool None 
+pypdf_6b10556d13 CVE-2026-102999 ok 204 k 13 ok adv 0 f2p 18 ways [[3]] | one 1.0 0 | cov 1.0 1.0 | RCS 1.0 1 | pool 1.0 
+glances_d6808be667 CVE-2026-35587 too_few_f2p_tests 15 k 4 no changed test adv 0 f2p None ways None | one None None | cov None None | RCS None None | pool None 
+picklescan_a01c58d5dd CVE-2026-53872 too_few_f2p_tests 6 k 2 changed tests do not show the flaw adv 0 f2p None ways None | one None None | cov None None | RCS None None | pool None 
+pypdf_9b23ac3c96 CVE-2023-46250 too_few_f2p_tests 4 k 11 no changed test adv 0 f2p None ways None | one None None | cov None None | RCS None None | pool None 
+fickling_e8408615b6 CVE-2026-14534 too_few_f2p_tests 39 k 3 no changed test adv 0 f2p None ways None | one None None | cov None None | RCS None None | pool None 
+mistune_c4093c4742 CVE-2026-59930 ok 67 k 10 ok adv 0 f2p 11 ways [[6]] | one 1.0 0 | cov 1.0 1.0 | RCS 1.0 1 | pool 1.0 
+glances_dcb39c3f12 CVE-2026-33533 too_few_f2p_tests 8 k 4 no changed test adv 0 f2p None ways None | one None None | cov None None | RCS None None | pool None 
+virtualenv_a01ed3e2f2 CVE-2026-102930 too_few_f2p_tests 19 k 21 only interface failures adv 0 f2p None ways None | one None None | cov None None | RCS None None | pool None 
+aiohttp_a555ab698e CVE-2026-128127 too_few_f2p_tests 28 k 20 only interface failures adv 0 f2p None ways None | one None None | cov None None | RCS None None | pool None 
+Terminated

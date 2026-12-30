@@ -1,0 +1,7 @@
+nltk CVE-2026-33236 ok 64 k 5 refusal f2p 150 min [[1], [2]] | one 0.6 0.6 150 | cov 1.0 1.0 size 2 6 / 14 | RCS 1.0 size 2 runs 12 | random 0.67 | pool 1.0
+dulwich CVE-2026-42305 ok 134 k 15 changed result f2p 150 min [[7], [8], [9]] | one 0.85 0.8 150 | cov 0.99 0.93 size 4 13 / 19 | RCS 1.0 size 3 runs 18 | random 0.9 | pool 1.0
+nltk CVE-2026-81723 ok 1046 k 26 refusal f2p 19 min [[9], [18], [24, 25], [8, 9, 10]] | one 0.87 0.84 19 | cov 1.0 1.0 size 5.23 44 / 47 | RCS 0.96 size 4 runs 88 | random 0.92 | pool 1.0
+gitpython CVE-2026-67323 ok 167 k 30 refusal f2p 150 min [[3], [24], [29], [30], [10]] | one 0.63 0.47 150 | cov 0.97 0.97 size 5 27 / 54 | RCS 0.97 size 4 runs 30 | random 0.84 | pool 0.97
+gitpython CVE-2026-78679 ok 271 k 19 refusal f2p 150 min [[1], [17], [19]] | one 0.47 0.38 150 | cov 0.66 0.65 size 2.13 7 / 16 | RCS 0.72 size 3 runs 38 | random 0.62 | pool 0.72
+nltk CVE-2026-12876 ok 892 k 35 refusal f2p 135 min [[3]] | one 0.96 0.95 113 | cov 1.0 1.0 size 4 12 / 37 | RCS 0.95 size 1 runs 27 | random 0.96 | pool 1.0
+skops CVE-2025-54413+C ok 382 k 18 refusal f2p 150 min [[10], [16], [6, 14]] | one 0.96 0.93 150 | cov 0.96 0.93 size 1 0 / 27 | RCS 1.0 size 2 runs 22 | random 0.98 | pool 1.0

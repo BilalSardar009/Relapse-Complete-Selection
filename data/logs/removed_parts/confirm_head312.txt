@@ -1,0 +1,10 @@
+today fad2222c 2026-12-21
+unchanged: passed 2801 failed 25 ['tests/clients/test_django/test_oauth_client.py::test_authorize_access_token_rejects_logout_state', 'tests/clients/test_django/test_oauth_client.py::test_logout_redirect', 'tests/clients/test_django/test_oauth_client.py::test_logout_redirect_missing_endpoint']
+ property 28802 1 passed, 1 warning in 0.06s
+ property 28490 1 passed, 1 warning in 0.08s
+ property 27962 1 passed, 1 warning in 0.07s
+ property 62706 1 passed, 1 warning in 0.17s
+28802 fix lost today: passed 2801 new failures 0 [] | property: 1 failed, 1 warning in 0.09s
+28490 fix lost today: passed 2801 new failures 0 [] | property: 1 failed, 1 warning in 0.13s
+27962 fix lost today: passed 2801 new failures 0 [] | property: 1 failed, 1 warning in 0.31s
+62706 fix lost today: passed 2800 new failures 1 ['tests/jose/test_jws.py::test_too_long_deflate_content'] | property: 1 failed, 1 warning in 0.20s

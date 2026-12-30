@@ -1,0 +1,2708 @@
+{
+"fix": "virtualenv_dec4cec5d1",
+"selection_inputs": 150,
+"held_out_inputs": 150,
+"one_pool_split": true,
+"inputs": [
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-866/session-app-data0/py_info/2/ca82002802891f6c2520d3b6f06b56590d509a9209c52fcbb960292385a549a2.lock\\\\')",
+"length": 182,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////A')",
+"length": 654,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-866/session-app-data0/py_info/2/2854f0\\u202e41d3676e64bdb9385dc5ca972b7ac87faa399dd8ed95e8cb1c032533dd.lock')",
+"length": 186,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-866/session-app-data0/py_info/2/7dd903db1599da5fd41b2f3c870265f2a06c46069d9d39df6026304d9dc4758__class__=.lock\"')",
+"length": 190,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-865/test_base_bootstrap_via_pip_in0/app-data/py_info/2/613c49a73a2227936c3a44b212d9d59203932d3665b401ad64e08b70bbf9.lock')",
+"length": 199,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-866/session-app-data0/py_info/2/9dc7bfa058373ad50a467b73edd9aa4b7d099734748e3 58d7db2200ff8c1d-.lock')",
+"length": 179,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-865/test_base_bootstrap_via_pip_in1/app-data/py_info/2\\nda7c49a73a2227936c3a44b212d9d592039352d3665b401ad64e08b70bbf9.lock<')",
+"length": 202,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-866/session-app-data0/py_info/2/337997eca5f2de199e6fa483981ac64de666fa944ecb756ada5cf3d3f6d47f76.lock#')",
+"length": 181,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-865/test_base_bootstrap_via_pip_in0/app-data/py_info/2/613da7c49a73a2227936c3a44b212d9d59203932d3665b401ad64e08b70bbf9.lock')",
+"length": 202,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-866/session-app-data0/py_info/2/ca82002802891f6c2520d3b6f06b56590d509a9209c52fcbb9602923127.0.0.1.0.1.0.1.0.1.0.1.0.1.0.1.0.1.0.1.0.1.0.1.0.1.0.1.0.1.0.1.0.1.0.1.0.1.0.1.0.185a549a2.lock')",
+"length": 265,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/../ \\r\\r')",
+"length": 61,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-866/session-app-data0/py_info/2/ca82002802891f6c2520d3b6f06b56590d509a9209c52fcbb960292385a549a2.lock\\r\\n')",
+"length": 184,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-866/session-app-data0/py_info/2/653705edfb30a160ceb05fd0ea4d2427b10b3b1f702eee9ef5c3e3d80a\\u202e7b0fb8.lock')",
+"length": 186,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////')",
+"length": 352,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-865/test_base_bootstrap_via_pip_in2/app-data/py_info/2/ca82002802891f6c2520d3b6f06b56590d509a920\"9c52fcbb960292385a549a2.lock')",
+"length": 204,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-866/session-app-data0/py_info/2/337997A>f2de199e6fa483981ac64de666fa944ecb756ada5cf3d3f6d47f76.lock')",
+"length": 178,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-865/test_base_bootstrap_via_pip_in0/app-data/py_info/2/613da7c49a73a222793\\n__class__a44b212d9d592039352d3665b401ad64e08b70bbf9.lock<')",
+"length": 212,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-866/session-app-data0/py_info/2/.lock ')",
+"length": 117,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-865/test_base_bootstrap_via_pip_in3/app-data/py_info/2/ca82002802891f6c2520d3b6f06b56590d509a9209c52fcbb960292385a549a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.a2.lock')",
+"length": 1100,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-864/test_reentrant_file_lock_is_th0/target.lock>')",
+"length": 127,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-866/session-app-data0/py_info/2/613da7c49a73a2227936c3a44b212d9d592039352d3665b401ad64e08b70bbf9.lock')",
+"length": 180,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-866/session-app-data0/py_info/2/ca82002802891f6c2520d3b6f06b56590d509a9209c52fcbb960292385a549a2.lock\\t')",
+"length": 182,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '//127.0.0.1')",
+"length": 63,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-866/session-app-data0/py_info/2/337997eca5f2de199e6fa483981ac64de666fa944ecb75cf3d3f6d47f76.lock')",
+"length": 175,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-865/session-app-data0/py_info/2/.lock\\t')",
+"length": 118,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-865/test_base_bootstrap_via_pip_in3/app-data/py_info/2/ca82002802891f6c2520d3b\\t6f06b56590d509a9209c52fcbb960292385a].49a2.lock..\\\\')",
+"length": 210,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, \"/tmp/pytest-of-root/pytest-866/session-app-data0/py_info/2/9dc7bfa058373ad50a467b'73edd9aa4b7d099734748e316858d7db2200ff8c1d.lock\")",
+"length": 181,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-865/test_base_bootstrap_via_pip_in2/app-data/py_info/2/613da7c49a73a2227936c3a44b212 9d592039352d3665b401ad64e08b70bbf9.lock')",
+"length": 203,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-866/session-app-data0/py_info/2/653705edfb30a160ceb05fd0ea4d242777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777b10b3b1f702eee9ef5c3e3d80a7b0fb8.lock$')",
+"length": 480,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-865/test_base_bootstrap_via_pip_in0/app-data/py_info/2/613da7c449a73a2227936c-__class__4b212d9d592039352d3665b401ad64e08b70bbf9.lock>')",
+"length": 212,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-865/test_base_bootstrap_via_pip_in1/app-data/py_info/2/613da7\\r\\n127.0.0.149a73a2227936c3a44b212d9d592039352d3665b401ad64e08b70bbf9.lock')",
+"length": 215,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-865/session-app-data0/py_info/2/.lockk')",
+"length": 117,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-866/session-app-data0/py_info/2/ca82002802891f6c2520d3b6f06b5\\r\\n6590d509a9209c52fcbb960292385a549a2.lockckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckck",
+"length": 8182,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-865/session-app-data0/py_info/2/613da7c49a73a2227936c3a44b212d9d592039352d3665b40e08b70bbf9.lock')",
+"length": 175,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-865/test_base_bootstrap_via_pip_in0/app-data/py_info/2/613da7c49a73a2227936c3a44b212d9d592039352d3665b401ad64e08b70bbf9.lock')",
+"length": 203,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp//pytest-of-root/pytest-866/session-app-data0/py_info/2/ca82002802891f6c2520d3b6f06b56590d509a92__class__\\r\\nc52fcbb9 292385a549a2.lock')",
+"length": 191,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-866/session-app-data0/py_info/ ..\\\\dd903db1599da5fd41b2f3c870265f2a06c46069d9d39df6026304d9dc47584.lock\\\\')",
+"length": 184,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-866/session-app-data0/py_info/2/ca82002802891f6c2520d3b6f<[6590d509a9209c52fcbb960292385a549a2.lock')",
+"length": 178,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-865/test_base_bootstrap_via_pip_in1/app-data/py_info/2/613da7c49a73a2227936c3a44b212d9d592039352d3665b401ad64e08b70bbf9.lock&?')",
+"length": 205,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-864/test_reentrant_file_lock_is_th0/target.ck')",
+"length": 124,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, \"/tmp/pytest-of-root/pytest-865/session-app-data0/py_info/2/613da7c49a73a@'936c3a44b212d9d592039352d3665b401ad64e08b70bbf9.lockjavascript:\")",
+"length": 189,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-865/test_base_bootstrap_via_pip_in3/app-data/py_info/2/ca8200[>802891f6c2520d3b6f06b56590d509a9209c52fcbb9602923a549a2.lock')",
+"length": 202,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '../../')",
+"length": 58,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-866/session-app-data0/py_info/2/653705ed\\x00__class__0a160ceb05fd0ea4d2427b10b3b1f702eee9e]f5c3e3d80a7b0fb8.lock')",
+"length": 191,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-865/session-app-data0/py_info/2/613da7c49a73a2227936c3a44b212d9d5352d3665b401ad64e08b70bbf9.lock')",
+"length": 175,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-866/session-app-data0/py_info/2/ca820#&02891f6c2520d3b6\\r06b56590d509a929c52fcbb960292385a549a2.lock')",
+"length": 179,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-865/test_base_bootstrap_via_pip_in1/app-data/py_info/2/613da7c49a73a2227936c3a44b212d9d592039352d3665b401ad64e08b70bbf9.lock&')",
+"length": 204,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-866/session-app-data0/py_info/2/ca82002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002002802891f6c2520d3b6f06b56590d509a9209c52fcbb960292385a549a2.lock:')",
+"length": 1078,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-865/test_base_bootstrap_via_pip_in3/app-data/py_info/2/613da7c49a73a2227936c3a44\\x00b212d9d592039352d3665b401ad64e08b70bbf9.lock__globals__')",
+"length": 218,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-864//session-app-data0/py_info/2/.lock')",
+"length": 117,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-865/test_base_bootstrap_via_pip_in2/app-data/py_info/2/ca82002802891f6c2520d3b6f06b56590d509a9209c52fcbb960292385a549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549a",
+"length": 21693,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-865/test_base_bootstrap_via_pip_in1/app-data/py_info/2/ca82]{2891f6c2520d3b6f06b56590d509a9209c52fcbb960292385a549a2.lock')",
+"length": 200,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-866/session-app-data0/py_info/2/337997eca5f2de199e6fa483981ac64de666fa944ecb756ada5cf3d3f6d47f76.lock')",
+"length": 180,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '////////////////////////////////////////')",
+"length": 92,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '//')",
+"length": 54,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-866/session-app-data0/py_info/2/ca82002802891f6c2520d3b6f06b56590d509a92__class__\\r\\nc52\\\\cbb9 292385a549a2.lock')",
+"length": 191,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-866/session-app-data0/py_info/2/9dc7bfa058373ad50a467b73edd9aa4b7d099734748e316858d7db2200ff8c1d.lock')",
+"length": 180,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '////[')",
+"length": 57,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-865/test_base_bootstrap_via_pip_in0/app-data/py_info/2/613da7c49a73a2227936c-__class__4b212d9d592039352d3665b401ad64e08b70bbf9.lock>')",
+"length": 211,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-866/session-app-data0/py_info/2/ca82002802891f6c2520d3b6f06b56590d509a92__class__\\r\\nc52fcbb9 292385a549a2.lock')",
+"length": 190,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-865/test_base_bootstrap_via_pip_in0/app-data/py_info/2/ca82002802891f6c2520d3b6f06b56590d509a9209c52fcbb960292385a549a2.lock')",
+"length": 203,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-865/test_base_bootstrap_via_pip_in3/app-data/py_info/2/ca820028028.f6c2520d3b6f06b56590d509a9209c52fcbb960292385a549a2.lock')",
+"length": 202,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-864/test_reentrant_file_lock_is_th0/target.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt..lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lock\\n>')",
+"length": 1024,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-866/session-app-data0/py_info/2/7dd903db1599da5fd41b2f3c870265f2a06c46069d9d39df6026304d9dc47584.lock {{')",
+"length": 183,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-865/test_base_bootstrap_via_pip_in0/app-data/py_info/2/ca82002802891520d3b6f06b56590d509a9209c52fcbb960292385a549a2.lockjavascript:')",
+"length": 210,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-866/session-app-data0/py_info/2/7dd903db1599da5fd41b2f3c870265f2a06c46069d9d39df6026304d9dc\\n84.lock:')",
+"length": 180,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '//tmp/pytest-of-root/pytest-866/session-app-data0/py_info/2/337997eca5f 99e6fa483981ac64de666fa944ecb756ada5cf3d3f6d47f76.lock')",
+"length": 178,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-865/session-app-data0/py_info/2/613da7cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc49a73a2227936c3a44b212d9d592039352d3665b401ad64e08b70bbf9.lockjavascript:')",
+"length": 490,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-865/test_base_bootstrap_via_pip_in0/app-data/py_info/2/613da7c49a73a222793\\n__class__a44b212d9d592039352d3665b401ad64e08b70bbf9.lock')",
+"length": 211,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-866/session-app-data0/py_info/2/7dd903db1599da5fd41b2f3c870265f2a06c46\\u202e069d9d39df6026304d9dc47584.lock')",
+"length": 186,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '//12_#.0.')",
+"length": 61,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-866/session-app-data0/py_info/2/ca82002802891f6c2520d3b6f06b56590d509a9209c52fcbb960292385a549a2.lock:}')",
+"length": 182,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-866/session-app-data0/py_info/2/613da7c49a73a2227936c3a44b212d9d592039352d3665b401ad64e08b70bbf9.l{ock')",
+"length": 181,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../.././../../../../../')",
+"length": 951,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-866/session-app-data0/py_info/2/9dc7bfa058373ad50a467b73edd.a4b7d099734748e316858d7db2200ff8c1d.lock')",
+"length": 179,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-866/session-app-data0/py_info/2/653705edfb30a160ceb05f\\n0ea4d2427b10b3\\t1f702eee9ec3e3d80a7b0fb8.lock')",
+"length": 180,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-866/session-app-data0/py_info/2/7dd903db1599da5fd41b2f3c870265f2a06c46069d9d39df6026304d9dc47584.lock ')",
+"length": 181,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-865/test_base_bootstrap_via_pip_in1/app-data/py_info/2/613da7c49a73a2227936c3a44b212d9d5920393565b401ad64e08b70bbf9.lock')",
+"length": 199,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-865/test_base_bootstrap_via_pip_in1/app-data/py_info/2/ca82002802891f6c2520d3b6f06b56590d509a9209c52fcbb960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b9660b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b960b96",
+"length": 16198,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-866/session-app-data0/py_info/2/ca82002802891f6c2520d3b6f06b5\\r\\n6590d509a9209c52fcbb960292385a549a2.lockckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckckck",
+"length": 8183,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-865/session-app-data0/py_info/2/613da7c49a73a2227936c3a44b212dd592039352d3665b401__globals__ad64e08b70bbf9.lock')",
+"length": 190,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-865/session-app-data0/py_info/2/613da7cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc.cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc49a73a2227936c3a44b212d9d592039352d3665b401ad64e08b70bbf9.lockjavascript:')",
+"length": 487,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-865/test_base_bootstrap_via_pip_in1/app-data/py_info/2/613da7c49a73a222 6c3a44b212d9d592039352d3665b401ad64e08b70bbf9.lock')",
+"length": 201,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '//tmp/pytest-of-root/pytest-865/test_base_bootstrap_via_pip_in2/app-data/py_info/2/ca82002802891f6c2520d3b6f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06b56590d509a9209c52fcbb960292385a549a2.lock')",
+"length": 1101,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-865/test_base_bootstrap_via_pip_in3/app-data/py_info/2/ca820028028.f6c2520d3b6f06b56590d509a9209c5:javascript:cbb960292385a549a2.lock')",
+"length": 212,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, \"/tmp/pytest-of-root/pytest-864/test_reentrant_file_lock_is_th0/?'elock\")",
+"length": 122,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-866/session-app-data0/py_info/2/7dd903db1599da5fd41b2f3c870265f2a06c46069d9d39df6026304d9dc47584.lock:')",
+"length": 181,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-865/test_base_bootstrap_via_pip_in0/app-data/py_info/2/ca82002802891f6c2520d3b6f06b56590d509a9209c52fcbb960292385a549a2.lock=')",
+"length": 204,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-866/session-app-data0/py_info/2/337997eca5f2de199e6fa483981ac64de666fa944ecb756ada5cf3d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f6d47f76.lock\\r\\n')",
+"length": 1679,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-865/session-app-data0/py_info/2/613da7c49a73a2227\\x00{6c3\\r\\na44b212d9d592039352d3665b401ad64e08b70bbf9.lock')",
+"length": 187,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-866/session-app-data0/py_info/2/7dd903db1599da5fd2f3c870265f2a06c46069d9d39df6026304d9dc4\\x00lock')",
+"length": 176,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-866/session-app-data0/py_info/2/9dc7bfa058373ad50a467b73edd9aa4b7d099A734748e316858d7db2200ff8c1d.lock')",
+"length": 181,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-866/session-app-data0/py_info/2/.lock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202elock\\u202e')",
+"length": 3112,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-865/test_base_bootstrap_via_pip_in3/app-data/py_info/2/ca82002802891f6c2520d3b6f06b56590d509a9209c52fcbb960292385a549a2.lock..\\\\..\\\\')",
+"length": 211,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-865/test_base_bootstrap_via_pip_in1/app-data/py_info/2/613da7c49a73a2227936c3a44b212d9d592039352d3665b401ad64e08b70bbf9.lock<')",
+"length": 204,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-865/test_base_bootstrap_via_pip_in0/app-data/py_info/2/ca8200280289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912\\x00289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128",
+"length": 16200,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-865/test_base_bootstrap_via_pip_in2/app-data/py_info/2/ca82002802891f6c2520d3b6f06b56590d509\\nc52fcbb960292385a549a2.lock')",
+"length": 200,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/////')",
+"length": 57,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-866/session-app-data0/py_info/2/653705edfb30a160ceb05fd0ea4d2427b10b3b1f702eee9ef5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3e3d80a7b0fb8.lock')",
+"length": 1376,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-866/session-app-data0/py_info/2/653705edfb30a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a160ceb05fd0ea4d2427b10b3b1f702eee9ef5c3e3d80a7b0fb8.lock')",
+"length": 1675,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-865/test_base_bootstrap_via_pip_in3/app-data/py_info/2/ca8200280289120d3b6f06b56590d509a9209c52fcbb960292385a549a2.lock$')",
+"length": 199,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-866/session-app-data0/py_info/2/.lock__globals__')",
+"length": 127,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-866/session-app-data0/py_info/2/9dc7bfa058373ad50a467b73edd9aa4b7d099734748e316858d7db2200ff8c1d.lock%00')",
+"length": 183,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////')",
+"length": 652,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-866/session-app-data0/py_info/2/9dc7b8373ad-`7b73edd9aa4b7d099734748e316858d7db2200ff8c1d.lock')",
+"length": 173,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-866/session-app-data0/py_info/2/613da7c49a73a2227936c3a44b212d9d592039352d3665b401ad64e08b7\\\\.lock;')",
+"length": 178,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-866/session-app-data0/py_info/2/337997eca5f2de199e6fa483981ac64de666fa944ecb756ada5cf3d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d\"3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f6d47f76.lock\\r\\n')",
+"length": 1680,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-864/test_reentrant_file_lock_is_th0/target.lock)__class__')",
+"length": 136,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-866/session-app-data0/py_info/2/337997eca5f2de199e6fa483981ac64de666fa944ecb756ada5cf3d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63_d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f6d47f76.lock\\r\\n')",
+"length": 1680,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-866/session-app-data0/py_info/2/7dd903db1599da5fd41b2f3c870265f2a06c46069d9d39df60263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263266326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326304d9dc47584.lock')",
+"length": 1072,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, \"/tmp/pytest-of-root/pytest-866/session-app-data0/py_info/2/.lock'\")",
+"length": 117,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-865/test_base_bootstrap_via_pip_in0/app-data/py_info/2/ca82002802891.2520-d3b6f06b56590d509a9209c52fcbb9602 85a549a2.lock')",
+"length": 200,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-865/test_base_bootstrap_via_pip_in2/app-data/py_info/2/ca82002802891f6c2520d3b6f06b56590d509a9209c52fcbb960292385a549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa54&\\\\49aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549aa549a2.lock')",
+"length": 1697,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-866/session-app-data0/py_info/2/7dd903db1599da5fd41b2f3c870265f2a06c46069d9d39df6026304d9dc47584.lock')",
+"length": 180,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-866/session-app-data0/py_info/2/337997eca5f2de199e483981ac64de666fa944ecb756ada5cf3d3f6d47f76.lock ')",
+"length": 178,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-866/session-app-data0/py_info/2/7dd903db1599da5fd41b2f3c870265f2a06c46069d9d39df602632632632632632632632632632632632632632632632632632632632632632632632632632632632632632632632632632632632632632632632632632632632632632632632632632632632632632632632632632632632632632632632632632632632632632632632632632632632632632632632632632632632632632632632632632632632632632632632632632632632632632632632632632632632632632632632632632632632632632632632632632632632632632632632632632632632632632632632632632632632632632632632632632632632632632632632632632632632632632632632632632632632632632632632632632632632632632632632632632632632632632632javascript:(326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326304d9dc47584.lock')",
+"length": 1088,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-865/session-app-data0/py_info/2/613da7c49a73a2227936c3a44b212d9d592039352d3665b401ad64e08b70bbf9.lock')",
+"length": 180,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-866/session-app-data0/py_info/2/9dc7bfa058373a\\ra467b73edd9aa4b7d099734748e316858d7db2200ff8c1d.lock#')",
+"length": 180,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-865/test_base_bootstrap_via_pip_in0/app-data/py_info/2/ca82002802891f6c2520d3b6f06b56590d509a9209c52fcbb960292385a54 .lock')",
+"length": 201,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-865/test_base_bootstrap_via_pip_in3/app-data/py_info/2/613da7c49a73a222-7936c3a44b212d592039352d3665b401ad64e08b70bbf9.lock')",
+"length": 202,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-865/test_base_bootstrap_via_pip_in2/app-data/py_info/2/ca82002802891f6c2520d3b6f06b56590d509a9209c52fcbb96}0292385a549a2.lockA')",
+"length": 205,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-866/session-app-data0/py_info/2/653705edfb30a160ceb05fd0ea4d2427b10b3b1f702eee9ef5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3f5c3e3d80a7b0fb8.lock]')",
+"length": 1377,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-865/test_base_bootstrap_via_pip_in3/app-data/py_info/2/ca82[002802891\\t2520d3b6f06b56590d509a9209c52fcbb960292385a549a2.lock')",
+"length": 203,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-865/test_base_bootstrap_via_pip_in0/app-data/py_info/2/613da7c49a73a2227936c3a44b212d9d592039352d3665b4 4e08b70bbf9.lock')",
+"length": 199,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/')",
+"length": 53,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-866/session-app-data0/py_info/2/39a37236b845bb1a673f1e5d9f0f476bd3c2c38ce7758310__globals__1f2dc221290a0bc4.lock')",
+"length": 191,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-865/test_base_bootstrap_via_pip_in0/app-data/py_info/2/ca82002802891f6c2520d3b6f06b56590d509a9209c52fcbb96.292385a549a2.lock')",
+"length": 203,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-866/session-app-data0/py_info/2/7djavascript:d903db1599da5fd41b2.$c870265f2a06c46069d9d39df6026304d9dc .lock')",
+"length": 187,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-866/session-app-data0/py_info/2/2854f041d3676e64bdb9385dc5b7ac87faa399dd8ed95e8cb1c032533dd.lock')",
+"length": 175,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-864/test_reentrant_file_lock_is_th0/target.lock;')",
+"length": 127,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-865/test_base_bootstrap_via_pip_in2/app-data/py_info/2/613da7c49a73a22\\x003a44b212d9d592039352d3665b401ad64e08b70bbf9.lock}')",
+"length": 202,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-865/test_base_bootstrap_via_pip_in1/app-data/py_info/2/ca82002802891f6c2520d3b6f06b56590d509a9209c52fcbb960292385a549a2.lock')",
+"length": 203,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-865/session-app-data0/py_info/2/613da7c49a73a2227936c3a44b212d9d592039352d3665b401__globals__ad64_ad64e08b70bbf9.lock')",
+"length": 196,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-866/session-app-data0/py_info/2/9dc7bfa058373ad50a467b73edd9aa4b7d099734748e316858d7db2200ffc1d.lock')",
+"length": 179,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-866/session-app-data0/py_info/2/39a37236b845bb1a673f1e5d9f0f476bd3c2c38ce77583101f2dc221290a0bc4.lock')",
+"length": 180,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-865/test_base_bootstrap_via_pip_in3/app-data/py_info/2a7c49a73a2227936c3a44b212d9d592039352d3665b401ad64e08b70bbf9.lock\"')",
+"length": 199,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-866/session-app-data0/py_info/2/ca82002802891f6c2520d3b6f06b56590d509a9209c52fcbb9602923127.0.0.185a5494949494949494949494949494949494949494949494949494949494949494949494949494949494949494949494949494949494949494949494949494949494949494949494949494949494949494949494949494949494949494949494949494949494949494949494949494949494949494949494949494949494949494949494949494949494949494949494949494949494949494949494949494949494949494949494949494949494949494949494949494949494949494949494949494949494949494949494949494949494949494949494949494949494949494949494949494949494949494949494949494949494949494949494949494949494949494949494949494949494949494949494949494949494949494949494949494949494949494949494949a2.lock:')",
+"length": 788,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-865/test_base_bootstrap_via_pip_in0/app-data/py_info/2/ca82002802891f6c2520d3b6f06b56590d509a9209c52fcbb96.292385a549a2.lock__globals__')",
+"length": 214,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-866/session-app-data0/py_info/2/.lock')",
+"length": 116,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-865/test_base_bootstrap_via_pip_in2/app-data/py_info/2/ca820091f6c2520d3b6f06b56590d509a9209c52fcbb960292385a549a2.lock:')",
+"length": 199,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-866/session-app-data0/py_info/2/2854f041d3676e64bdb9385dc5ca972b7ac87faa399dd8ed95e8cb1c032533dd.lock')",
+"length": 180,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-866/session-app-data0/py_info/2/653705edfb30a160ceb05fd0ea4d2427b10b3b1f702eee9ef5c3e3d80a7b0fb8.lo\\n')",
+"length": 180,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-866/session-app-data0/py_info/2/7dd903db1599da5fd41b2f3c870265f2a06c46069d9d39df6026304d9dc47584.lockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockock__class__ockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockockock')",
+"length": 1086,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-865/session-app-data0/py_info/2/613da7c49a73a2227936c3a44b212d9d592039352d3665b401ad64e08b70bbf9.l')",
+"length": 177,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-865/session-app-data0/py_info/2/613da7c49a73a2227936c3a44b212d9d592039352d3665b401ad;64e08b70bbf9.lock')",
+"length": 181,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-865/test_base_bootstrap_via_pip_in3/app-data/py_info/2/ca820028028.f6c2520d3b6f06b56590d509a9209c52fcbb96029238:>49a2.lock')",
+"length": 201,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-866/session-app-data0/py_info/2/613da7c49a7\\na2227936a44b212d9d592039352d3665b401ad64e08b70bbf9.lock')",
+"length": 179,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-865/test_base_bootstrap_via_pip_in3/app-data/py_info/2/ca8200[>802891f6c2520d3b6f06b56590d509a9209c52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52f52",
+"length": 12201,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-866/session-app-data0/py_info/2/9dc7bfa058373ad50a467b73edd9aa4b777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777d099734748e316858d7db2200ff8c1d.lock')",
+"length": 479,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-866/session-app-data0/py_info/2/7dd9[03db1599da5fd41b2f3c870265f2a06c46\\u202e069d9d39df6026304d9dc47584.lock')",
+"length": 187,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-865/test_base_bootstrap_via_pip_in2/app-data/py_info/2/ca820028\\t891f6c2520d3b6f06b56590d509a9209c52fcb960292385a549a2.lock')",
+"length": 202,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-866/session-app-data0/py_info/2/613da7c49a73a2227936c3a44b212d9d592039352d3665b401ad64e08b70bbf9.lock;')",
+"length": 181,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '../?\\t')",
+"length": 58,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-866/session-app-data0/py_info/2/2854f041d3676e64bdb9385dc5ca972b7ac87faa399dd8ed95e8cb1c032533dd.lock%00')",
+"length": 183,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-866/session-app-data0/py_info/2/39a37236b845bb1a673f1e5d9f0f476b\\x003c2c38ce77583101f2dc221290a0bc4.lock')",
+"length": 183,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-866/session-app-data0/py_info/2/39a37236b845bb1a673f1e5d9f0f470f476bd3c2c38ce77583101f2dc221290a0bc4.lock')",
+"length": 184,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-865/test_base_bootstrap_via_pip_in2/app-data/py_info/2/ca820028\\t891f6c2520d3b6f06b56590d509a9209c52fcbb960292385a549a2.lock')",
+"length": 203,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '//tmp/pytest-of-root/pytest-866/session-app-data0/py_info/2/653705edfb30a160ceb05fd0ea4d2427b10b3b1f702eee9ef5c3e3d80a7b0fb8.lo\\n')",
+"length": 181,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-864/test_reentrant_file_lock_is_th0/target.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lt.lock\\n>')",
+"length": 1026,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-865/test_base_bootstrap_via_pip_in1/app-data/py_info/2/613da7c49a73a2227936c3a44b212d9d592039352d3665b401ad64e08b70bbf9.lock')",
+"length": 203,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-866/session-app-data0/py_info/2/2854f041d3676e64bdb9db9385dc5ca972b7ac87faa399dd__globals__8)\\n5e8cb1c032533dd.lock')",
+"length": 194,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-866/session-app-data0/py_info/ ..\\\\dd903599da5fd41b2f3c870265f2a06c46069d9d39df6026304d9dc47584.lock')",
+"length": 179,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-866/session-app-data0/py_info/2/9dc7bfa058373ad-`7b73edd9aa4b7d099734748e316858d7db2200ff8c1d.lock')",
+"length": 177,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-864/session-app-data0/py_info/2/.lock(')",
+"length": 117,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-865/test_base_bootstrap_via_pip_in2/app-data/py_info/2/613da7c49a73a2227936c3a44b212d9d59\\x00352d3665b401ad64e08b70bbf9.lock')",
+"length": 203,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, \"/tmp/pytest-of-root/pytest-866/session-app-data0/py_info/2/.l.\\\\k'\")",
+"length": 118,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-866/session-app-data0/py_info/2/2854f041d3676e64bdb9385dc5ca972b7ac87faa399dd8ed95e8cb1c032533dd.lock_')",
+"length": 181,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '../../`')",
+"length": 59,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-864/test_reentrant_file_lock_is_th0/target.lock')",
+"length": 126,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-866/session-app-data0/py_info/2/653705edfb30a160ceb05fd0ea4d242777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777b10b3b1f702eee9ef5c3e3d80a7b0fb8.lock')",
+"length": 479,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-866/session-app-data0/py_info/2/7dd903db1599da5fd41b2f3c870265f2a06c46069d9d39df6026304d9dc47584.lock\"ock\"')",
+"length": 185,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '//127.0[.0.1')",
+"length": 64,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-866/session-app-data0/py_info/2/33799\\nf2de199e6fa483981ac64de666fa944ecb756ada5cf3d3f6d47f76.lock#')",
+"length": 178,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../.././../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../')",
+"length": 951,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-865/test_base_bootstrap_via_pip_in3/app-data/py_info/2/ca82002802891f6c2520d3b6f06b56590d509a9209c52fcbb960292385a549a2.lock')",
+"length": 203,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-864/test_reentrant_file_lock_is_th0/targe\\rock\\t')",
+"length": 127,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-866/session-app-data0/py_info/2/7dd903db1599da5fd41b2f3c870265f2a06c46069d9d39df6026304d9dc47584.lock\"')",
+"length": 181,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-864/session-app-data0/py_info/2/.lock\\r\\n')",
+"length": 120,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-866/session-app-data0/py_info/2/653705ed\\x00__class__a160ceb05fd0ea4d2427b10b3b1f702eee9ef5c3e3d80a7b0fb8.lock')",
+"length": 189,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, \"/tmp/pytest-of-root/pytest-864/test_reentrant_file_lock_is_th0/?'et.lock\")",
+"length": 124,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-865/test_base_bootstrap_via_pip_in3/app-data/py_info/2/ca8200[>802891f6c2520d3b6f06b56590d509a9209c52fcbb960292385a549a2.lock')",
+"length": 204,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-865/test_base_bootstrap_via_pip_in2/app-data/py_info/2/613da7c49a73a2227936c3a44b212d9d5&9\\x00352d3665b401ad64e08b70bbf9.lock')",
+"length": 204,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-864/session-app-data0/py_info/2/.////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////lock__class__')",
+"length": 725,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-866/session-app-data0/py_info/2/ca82002802891f6c2520d3b6f<[6590d509a92:{52fcbb960292385a549a2.lock')",
+"length": 177,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-866/session-app-data0/py_info/2/2854f041d3676e64bdb9385dc2b7ac87faa399dd8ed\\n95e8cb1c032533dd.lock')",
+"length": 177,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-864/session-app-data0/py_info/2/.lock')",
+"length": 116,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-865/session-app-data0/py_info/2/613da7c49a73a2227936c3a44b212d9;&592039352d3665b401ad64e08b70bbf9.lock%00')",
+"length": 184,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-865/test_base_bootstrap_via_pip_in2/app-data/py_info/2/ca82002802891f6c2520d3b6f06b56590d509a9209c52fcbb9600292385a549a2.lock')",
+"length": 204,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-866/session-app-data0/py_info/2/337997eca5f2de199e6fa483981ac64de666a944ecb756ada5cf3d3f6d47f76.lock#')",
+"length": 180,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-865/test_base_bootstrap_via_pip_in2/app-data/py_info/2/ca82002802891f6c2520d3b6f06b56590d5$09a9209c52fcbb960292385a549a2.lock')",
+"length": 204,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-866/session-app-data0/py_info/2/613da7c49a73a2227227936c3a44b212d9d592039352d3665b401ad64e08b70bbf9.lock')",
+"length": 183,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-866/session-app-data0/py_info/2/2854f041d3676e64bdb9385dc5ca972b7ac87faa399dd8ed95e8cb1c032533dd.lock_)')",
+"length": 182,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-865/test_base_bootstrap_via_pip_in1/app-data/py_info/2/613da7c49a73a222 6c3a44b212d9d592039352d3665b401ad64e08b70bbf9.lock.')",
+"length": 202,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-865/test_base_bootstrap_via_pip_in2/app-data/py_info/2/ca82002802891f6c2520d3b6f06b56590d509a9209c52fcbb960292385a549a2.lock[')",
+"length": 204,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-865/test_base_bootstrap_via_pip_in3/app-data/py_info/2/613da7c49a73a2227936c3a44\\x00b212d9d592039352d3\\\\b401ad64e08b70bbf9.lock')",
+"length": 206,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-865/session-app-data0/py_info/2/613da7c49a73a2227936c3a44b212d9d592039352d3665b401ad64e08b70bbf9.lockkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk",
+"length": 4186,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../.././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././././../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../')",
+"length": 1550,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-866/session-app-data0/py_info/2/39a37235bb1a673f1e5d9f0f476bd3c2c38ce77583101f2d221290a0bc4.lock')",
+"length": 175,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-866/session-app-data0/py_info/2/2854f0\\u202e41d3676e64bdb9385dc5ca972b7ac87faa399dd8ed95e8cb1c032533\\x00&d.lock')",
+"length": 190,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-866/session-app-data0/py_info/2/653705edfb30a160ceb05fd0ea4d2427b10b3b1f7029ef5c3e3d80a7b0fb8.lock$')",
+"length": 178,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-866/session-app-data0/py_info//////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////",
+"length": 4179,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-866/session-app-data0/py_info/2/337997eca5f2de199e6fa483981ac64de666fa944ecb756ada5cf3d3f6d47f76.lock ')",
+"length": 181,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-865/test_base_bootstrap_via_pip_in2/app-data/py_info/2/ca82002802891f6c2520d3b6f06b56590d509a9209c52fcbb960292385a549a2.lock__globals__')",
+"length": 214,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-866/session-app-data0/py_info/2/7dd903db1599da5fd41b2f3c870265f2a06c46069d9d39df60263\\tc47584.lk\"[')",
+"length": 177,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../')",
+"length": 952,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '//tmp/pytest-of-root/pytest-866/session-app-data0/py_info/2/337997eca5f2de199e6fa483981ac64de666fa944ecb756ada5cf3d3f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d43f6d4",
+"length": 20176,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-866/session-app-data0/py_info/2/ca82002802891f6c2520d3b6f06b56590d50\\r09c52fcbb960292385a549a2.lock.')",
+"length": 179,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-866/session-app-data0/py_info/2/39a37236b845bb1a673f1e5d9f0f476bd3c2c38ce77583101f2d221290a0bc4.lock')",
+"length": 179,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-865/test_base_bootstrap_via_pip_in2/app-data/py_info/2/ca82002802891f6c2520@}06b56590d509a9209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209209c52fcbb960292385a549a2.lock')",
+"length": 1097,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-866/session-app-data0/py_info/2/653705edfb30a160ce%00b05fd0ea4d2427b10b3b1f702eee9ef5c3e3d80a7b0fb8.lock')",
+"length": 183,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-866/session-app-data0/py_info/2/7dd903db1599da5fd41b2f3c870265f2a06c46069d9d39df6026304d9dc4\\x00lock')",
+"length": 179,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-865/test_base_bootstrap_via_pip_in0/app-data/py_info/2/ca82002802891f6c2520d3b6f06b56590d509a9209c52fcbb9602 85a549a2.lock')",
+"length": 201,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-866/session-app-data0/py_info/2/ca82002802891f6c2520d3b6f06b56590d509a9209c52fcbb960292385a549a2.lock\\\\{{')",
+"length": 184,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-866/session-app-data0/py_info/2/2854f041d3676e64bdb9385dc5ca972b7ac87faa399dd8ed95e8c\\x00032533dd.lococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococococ",
+"length": 8179,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-866/session-app-data0/py_info/2\\rca82002802891f6c2520d3b6f06b56590d509a9209c52fcbb960292385a549a2.lock\\r\\n')",
+"length": 185,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-866/session-app-data0/py_info/2\\x00k')",
+"length": 115,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-866/session-app-data0/py_info/2/613da7c49a73(\\u202e7936c3a44b2192039352d3665b401ad64e08b70bbf9.lock')",
+"length": 178,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-866/session-app-data0/py_info/2/39a37236b845bb1a673f1e5d9f0f476bd3c2c38ce77583101f2dc221290a0bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc40bc4.lock')",
+"length": 1376,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '////\\r\\n[.')",
+"length": 62,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-866/session-app-data0/py_info/2/337997eca5f2de199e6fa483981ac64de666fa944ecb756ada5cf3d3f6d47f76.llllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllock')",
+"length": 479,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-866/session-app-data0/py_info/2/9dc7bfa058373ad50a467b73edd9aa4b77777777777777777777777777777777777777777777777777]\\x00777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777d099734748e316858d7db2200ff8c1d.lock')",
+"length": 483,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-865/test_base_bootstrap_via_pip_in1/app-data/py_info/2/613da7c49a73a2227936c3a44b212d9d592039352d3665b401ad64e08b70bbf9.lockjavascript:')",
+"length": 214,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-866/session-app-data0/py_info/2/65377777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777705edfb30a160ceb05fd0ea4d2427b10b3b1f702eee9ef5c3e]&0a7b0fb8.lock')",
+"length": 478,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-866/session-app-data0/py_info/2/337997eca5f2de199e6fa483981ac64de666fa944ecb756ada5cf3d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f63d3f6d47f76.lock\\r\\n')",
+"length": 2277,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-866/session-app-data0/py_info/2/9dc7bfa058373ad50a467b73edd9aa4b7d099734748e3 58d7db2200ff8c1d.lock.')",
+"length": 179,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-865/test_base_bootstrap_via_pip_in2/app-data/py_info/2/ca82002802891f6c2520d3b6f06b56590d509a9209c52fcbb960292385a549a2.lock')",
+"length": 203,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-866/session-app-data0/py_info/2/653705edfb30a160ceb05fd0ea4d2427b10b3b1f702eee9ef5c3e]&0a7b0fb8.lock')",
+"length": 179,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-865/test_base_bootstrap_via_pip_in2/app-data/py_info/2/ca8?2002802891f6c2520d3b6f06b56590d509a9209c52fcbb960292385a549a2.lock')",
+"length": 204,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-866/session-app-data0/py_info/2/2854f041d3676e64bdb9385dc5ca972b7..\\\\ac87faa399dd8ed95e8cb1c032533dd.lock')",
+"length": 184,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-866/session-app-data0/py_info/2/ca82002802891f6c2520d3b6f06b56590d509a9209c52fcbb960292385a549a2.lock:')",
+"length": 181,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-865/test_base_bootstrap_via_pip_in2/app-data/py_info/2/ca8?2002802891f6c2520d3b6f06b56590d509a9209c52fcbb960292385a549a2.lock\\x00')",
+"length": 208,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-865/test_base_bootstrap_via_pip_in0/app-data/py_info/2/ca82002802891f6c2520d3b6f06b56590d509a127.0.0.1?c52fcbb960292385a549a2.lock')",
+"length": 209,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-865/session-app-data0/py_info/2/613da7c49a73a2227936c3a44b212d9d592039352d3665b401__globals__ad64e08b70bbf9.lock')",
+"length": 191,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, \"/tmp/pytest-of-root/pytest-865/test_base_bootstrap_via_pip_in2/app-data/py_info/2/613da7c49a73a2227936c3a44b212d9d592039352d3&'01ad64e08b70bbf9.lock\")",
+"length": 200,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-865/test_base_bootstrap_via_pip_in2/app-data/py_info/2/613da7c49a73<a2227936c3a44b212 9d592039352d3665b401ad64e08b70bbf9.lock')",
+"length": 204,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-865/test_base_bootstrap_via_pip_in2/app-data/py_info/2/ca82002802891f6c2520d3b6f06b56590d5$09a9209c52fcbb960292385a549a2.lockjavascript:')",
+"length": 215,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-865/test_base_bootstrap_via_pip_in3/app-data/py_info/2/ca82002802891\\t2520d3b6f06b56590d509a9209c52fcbb960292385a549a2.lock')",
+"length": 202,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-866/session-app-data0/py_info/2/2854f041d3676e64bdb9385dc2b7ac87faa399dd8ed95e8cb1c032533dd.lock127.0.0.1')",
+"length": 184,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-866/session-app-data0/py_info/2/2854f041d3676e64bdb9385dc5ca972b7ac87faa399dd8ed95e8cb1c032533dd.lock\\r\\n')",
+"length": 184,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-864/session-app-data0/py_info/2/.lock__globals__')",
+"length": 127,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-865/test_base_bootstrap_via_pip_in0/app-data/py_info/2/ca82002802891f6c2} d3b6f06b56590d509a9209c52fcbb960292385a549a2.lockjavascript:')",
+"length": 213,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-865/test_base_bootstrap_via_pip_in3/app-data/py_info/2/613da7c49a73a2227936c3a44b212d9d592039352d3665b401ad64e08b70bbf9.lock')",
+"length": 203,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-866/session-app-data0/py_info/2/653705ed\\x00__class__0a160ceb05fd0ea4d2427b10b3b1f702eee9ef5c3e3d80a7b0fb8.lock')",
+"length": 190,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-865/test_base_bootstrap_via_pip_in0/app-data/py_info/2/ca82002802891f6c2520d3b6f06b56590d509a9209c52fcbb960292385a549a2.lockjavascript:')",
+"length": 214,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-865/test_base_bootstrap_via_pip_in2/app-data/py_info/2/613da7c49a73a2227936c3a44b212d9d592039352d3665b401ad64e08b70bbf9.lock')",
+"length": 203,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-865/test_base_bootstrap_via_pip_in0/app-data/py_info/2/613da7c49a73a2227936c3a44b212d9d592039352d3665b401ad64e08b70bbf9.lock ')",
+"length": 204,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-865/test_base_bootstrap_via_pip_in3/app-data/py_info/2/6\\n7c49a73a2227936c3a44b212d9d5920393\\t3665b401ad64e08b70bbf9.lock')",
+"length": 200,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-866/session-app-data0/py_info/2/2854f041d3676e64bdb9385dc5ca972b7ac87faa399dd8ed95e8cb1c032533dd.lock@')",
+"length": 181,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-866/session-app-data0/py_info/2/2854f041d3676e64bdb9385dc5ca972b7ac87.a399dd8ed95e8cb1c032533dd.lock')",
+"length": 179,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-865/test_base_bootstrap_via_pip_in2/app-data/py_info/2/ca82002802891f6c2520d3b6f06b56__globals__?d509a9209c52fcbb960292385a549a2.lock:')",
+"length": 213,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-866/session-app-data0/py_info/2/39a37236b845bb1a673f1e5d9f0f470f476bd3c2c38ce77583101f2dc221290a0bc4.lock#')",
+"length": 185,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-866/session-app-data0/py_info/2/2854f0\\\\76e64bdb9385dc5ca972b7ac87faa399dd8{{}8cb1c032533dd.lock')",
+"length": 175,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-866/session-app-data0/py_info/2/9dc7bfa058373ad50a467b73edd9aa4b777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777d099734748e316858d7db2200ff8c1d.lock?')",
+"length": 480,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-866/session-app-data0/py_info/2/613da7c49a73a2227936c3a44b212d9d5999999999999999999992039352d3665b401ad64e08b70bbf9.lock')",
+"length": 199,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-866/session-app-data0/py_info/2/653705edfb30a160ceb05fd0ea4d2427b10b3b1f702eee9ef5c3e3d80a7b0fb8.lo\\n-')",
+"length": 181,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '//tmp/pytest-of-root/pytest-865/test_base_bootstrap_via_pip_in2/app-data/py_info/2/ca82002802891f6c2520d3b6f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f\"06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06f06b56590d509a9209c52fcbb960292385a549a2.lock')",
+"length": 1102,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-865/test_base_bootstrap_via_pip_in2/app-data/py_info/2/613da7c49a73a222793333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333336c3a44b212d9d592039352d3665b401ad64e08b70bbf9.lock')",
+"length": 502,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '////////////////////')",
+"length": 72,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-866/session-app-data0/py_info/2/613da7c49a73a2227936c3a44b212d9d592039352d3665b\\x0064e08b70bbf9.lock]')",
+"length": 180,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-866/session-app-data0/py_info/2/ca82002802891f6c2520d3b6[(b56590d509a9209c52fcbb960292385a549a2.lock:')",
+"length": 180,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-865/session-app-data0/py_info/2/613da7c49a73a2227\\x00{6c3a44b212d9d592039352d3665b401ad64e08b70bbf9.lock')",
+"length": 183,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-866/session-app-data0/py_info/2/.lock&')",
+"length": 117,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-865/test_base_bootstrap_via_pip_in2/app-data/py_info#__class__82002802891f6c2520d3b6f06b56590d509a9209c52fcbb960292385a549a2.lock')",
+"length": 208,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-865/test_base_bootstrap_via_pip_in3/app-data/py_info/2/ca82002802891f6c2520d3b6f06b56590d509a9209c52fcbb960292385a5495a5495a5495a5495a5495a5495a5495a5495a5495a5495a5495a5495a5495a5495a5495a5495a5495a5495a5495a549a2.lock')",
+"length": 298,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '../?')",
+"length": 56,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-866/session-app-data0/py_info/2/ca82002802891f6c2520d3b6f06b56590d509a9209c52fcbb960292385a549a2.lock')",
+"length": 180,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-865/test_base_bootstrap_via_pip_in3/app-data/py_info/2/613da7c49a73a2227936c3a44b212d9d592039352d3665b401ad64e08b70bbf99999999999999999999.lock')",
+"length": 222,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-866/session-app-data0/py_info/2/613da7c49a73a2227936c3a44b212d9d592039352d3665b\\x0064e08b70bbf9.lock')",
+"length": 179,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-866/session-app-data0/py_info/2/7dd903db1599da5fd41b2f?3c870265f2a06c46069d9d39df6026304d9dc47584.lock\"')",
+"length": 182,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '../')",
+"length": 55,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-865/session-app-data0/py_info/2/.lock')",
+"length": 116,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-865/test_base_bootstrap_via_pip_in3/app-data/py_info/2/6\\n7c49a73a22279\\\\c3a44b212d9d5920393\\t3665b401ad64e08b70bbf9.lock')",
+"length": 200,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////')",
+"length": 653,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-865/test_base_bootstrap_via_pip_in2/app-data/py_info/2/ca82002802891f6c2520d3b6f06b56590d509a9209c52fcbb960292385a549a2.lock:')",
+"length": 204,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-866/session-app-data0/py_info/2/653705edfb30a160ceb05fd0ea4d2427b10b3b1f7029ef5c3e3d80a7b0fb8.lock')",
+"length": 177,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-866/session-app-data0/py_info/2/.l\\t')",
+"length": 115,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-865/test_base_bootstrap_via_pip_in3/app-data/py_info/2/613d49a73a2227c3a44b212d9d592039352d3665b401ad64e08b70bbf9.lock')",
+"length": 197,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-865/test_base_bootstrap_via_pip_in3/app-data/py_info/2/ca8200[>802891f6c2520d3b6f06b565909a9209c52fcbb960292385a549a2.lock')",
+"length": 201,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-866/session-app-data0/py_info/2/653705edfb30a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a160ceb05fd0ea4d2427b10b3b1f702eee9ef5c3e3d80a7b0fb8.lock')",
+"length": 1670,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-866/session-app-data0/py_info/2/2854f041d3676e64bdb9385dc5ca972b7ac87faa399dd8ed95e8cb1c033dd.lock')",
+"length": 177,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-865/test_base_bootstrap_via_pip_in1/app-data/py_info/2/613da7c49a73a2227936c3a44b212d9d592039352d3665b401ad64e08b70bbf9.lock&(')",
+"length": 205,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-866/session-app-data0/py_info/2/337997eca5f2de199e6fa483981ac64de666fa944ecb756ada5cf3d3f6d47f76.[lock')",
+"length": 181,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-865/test_base_bootstrap_via_pip_in3/app-data/py_info/2/613da7c49a73a2227936c3a44b212d9d592039352\\x0065b401ad64e08b70bbf9.lock\"')",
+"length": 205,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-866/session-app-data0/py_info/2/ca82002802891f6c2520d3b6f06b56590d509a9209c52fcbb960292385a549a2.lock\\r\\n\\u202e')",
+"length": 190,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-865/test_base_bootstrap_via_pip_in3/app-data/py_info/2/[{{a7c49a73a2227936c3a44b212d9d592039352d3665b401ad64e08b70bbf9.lock.')",
+"length": 203,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '../=')",
+"length": 56,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-866/session-app-data0/py_info/2/7dd903db1599da5fd41b2f3c870265f2a06c46069d9d39df60263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263263326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326326304d9dc47584.lock')",
+"length": 1078,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-866/session-app-data0/py_info/2/9dc7bfa058373ad50a467b73edd9aa4b77777777777777777777777777777777777777777777777777777777777777777777777777\\n777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777d099734748e316858d7db2200ff8c1d.lock')",
+"length": 480,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-866/session-app-data0/py_info/2/ca82002802891f6c2520d3b6f06b56590d509a9209c52fcbb960292385a549a2.lock(')",
+"length": 181,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-865/test_base_bootstrap_via_pip_in3/app-data/py_info/2/ca82002802891f6c2520d3b6f06b56590d509a9209c52fcbb960292385a549a2.lock\\u202e')",
+"length": 209,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-866/session-app-data0/py_info/2/7dd903db1599da5fd\\t41b2f3c870265f2a06c46069d9d39df6026304d9dc47584.lock\"')",
+"length": 183,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '../ ')",
+"length": 56,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-866/session-app-data0/py_info/2/653705edfb30a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a163\"0a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a1630a160ceb05fd0ea4d2427b10b3b1f702eee9ef5c3e3d80a7b0fb8.lock')",
+"length": 1676,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-866/session-app-data0/py_info/2/653705edfb30a160ceb05fd0ea4d2427b10b3b1f702eee9ef5c3e3d80a7b0fb8.lock')",
+"length": 180,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-865/test_base_bootstrap_via_pip_in1/app-data/py_info/2/ca82002802891f6c2520d3b6f06b56590d509a9209c52fcbb960292385a549a2.lock_')",
+"length": 204,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-866/session-app-data0/py_info/2/653705edfb30a160ceb05fd0ea4d242`7b10b3b1f702eee9ef5c3e3d80a7b.lock__globals__')",
+"length": 188,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-866/session-app-data0/py_info/2/ca82002802891f6c2520d3b6f06b56590d50\\r09c52fcbb960292385a549a2.lock')",
+"length": 178,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-866/session-app-data0/py_info/2/33799\\r\\n7eca5f2de199e6fa483981ac64de666fa944ecb756ada5cf3d3f6d47f76.lock')",
+"length": 184,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-865/test_base_bootstrap_via_pip_in0/app-data/py_info/2/ca82002802891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289128912891289",
+"length": 16199,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+},
+{
+"function": "virtualenv.util.lock._CountedFileLock.__init__",
+"arguments": "(<virtualenv.util.lock._CountedFileLock object>, '/tmp/pytest-of-root/pytest-866/session-app-data0/py_info/2/ca82002802891f6c2520d3b6f06b56590d509a9209c52fcbb9999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999\\x00(99999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999",
+"length": 4185,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "effects"
+}
+]
+}

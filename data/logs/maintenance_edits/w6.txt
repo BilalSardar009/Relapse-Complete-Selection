@@ -1,0 +1,20 @@
+ERROR dparse_8c990170bb k,o,w,f,s) for k,o,w,s in ops.generate(z['news'][f],q,sorted(ch)) if k in 'WR']
+                                   ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/claude/p7/ops.py", line 114, in generate
+    V=[(k,o,y) for k,o,y in variants(x,p)]
+                            ~~~~~~~~^^^^^
+  File "/home/claude/p7/ops.py", line 73, in variants
+    if isinstance(n.args[0],ast.Constant) and isinstance(n.args[0].value,(str,bytes)):
+                  ~~~~~~^^^
+IndexError: list index out of range
+
+aiohttp_e4ae01c207 RA 150 made {'R': 51, 'W': 52} run 103 weaker 4 minimal 1 102 s
+social-auth-core_1bfacdd037 RA 150 made {'R': 36, 'W': 36} run 72 weaker 2 minimal 1 70 s
+social-auth-core_4d332820e6 RA 150 made {'R': 4, 'W': 11} run 15 weaker 2 minimal 1 12 s
+urllib3_24d7b67eac RA 150 made {'R': 5, 'W': 14} run 19 weaker 7 minimal 1 9 s
+urllib3_cd770b059b RA 150 made {'R': 71, 'W': 62} run 122 weaker 11 minimal 1 59 s
+virtualenv_7babec66e0 RA 150 made {'R': 52, 'W': 102} run 154 weaker 0 minimal 0 108 s
+virtualenv_d25f28699e RA 60 made {'R': 98, 'W': 160} run 220 weaker 4 minimal 1 265 s
+waitress_9e0b8c801e RA 93 made {'R': 164, 'W': 257} run 260 weaker 4 minimal 1 63 s
+sqlparse_53ff44b53e RA 150 made {'R': 59, 'W': 111} run 74 weaker 0 minimal 0 904 s
+skops_0aeca05550 RA 150 made {'R': 49, 'W': 63} run 106 weaker 6 minimal 3 901 s

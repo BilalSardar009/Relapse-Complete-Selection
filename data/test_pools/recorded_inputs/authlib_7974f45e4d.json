@@ -1,0 +1,1529 @@
+{
+"fix": "authlib_7974f45e4d",
+"selection_inputs": 150,
+"held_out_inputs": 19,
+"one_pool_split": false,
+"inputs": [
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, {})",
+"length": 16,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, {})",
+"length": 16,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, None)",
+"length": 18,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, False)",
+"length": 19,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, 0)",
+"length": 15,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, {})",
+"length": 16,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, {})",
+"length": 16,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, 0)",
+"length": 15,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, [])",
+"length": 16,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, {})",
+"length": 16,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, None)",
+"length": 18,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, False)",
+"length": 19,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, 0)",
+"length": 15,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, None)",
+"length": 18,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, [])",
+"length": 16,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, 0)",
+"length": 15,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, 0)",
+"length": 15,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, 0)",
+"length": 15,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, None)",
+"length": 18,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, None)",
+"length": 18,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, False)",
+"length": 19,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, False)",
+"length": 19,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, False)",
+"length": 19,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, 0)",
+"length": 15,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, None)",
+"length": 18,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, None)",
+"length": 18,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, {})",
+"length": 16,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, 0)",
+"length": 15,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, 0)",
+"length": 15,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, 0)",
+"length": 15,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, {})",
+"length": 16,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, None)",
+"length": 18,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, None)",
+"length": 18,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, False)",
+"length": 19,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "<no text form: IndexError>",
+"length": 26,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, 0)",
+"length": 15,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, None)",
+"length": 18,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, {})",
+"length": 16,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, {})",
+"length": 16,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, {})",
+"length": 16,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, 0)",
+"length": 15,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, None)",
+"length": 18,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, {})",
+"length": 16,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, None)",
+"length": 18,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, [])",
+"length": 16,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, [])",
+"length": 16,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, False)",
+"length": 19,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, 0)",
+"length": 15,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, 0)",
+"length": 15,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, [])",
+"length": 16,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, False)",
+"length": 19,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, {})",
+"length": 16,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, {})",
+"length": 16,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, [])",
+"length": 16,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, None)",
+"length": 18,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, 0)",
+"length": 15,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, {})",
+"length": 16,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, {})",
+"length": 16,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, {})",
+"length": 16,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, 0)",
+"length": 15,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, {})",
+"length": 16,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, 0)",
+"length": 15,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, {})",
+"length": 16,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, [])",
+"length": 16,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, 0)",
+"length": 15,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, [])",
+"length": 16,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, [])",
+"length": 16,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, None)",
+"length": 18,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, 0)",
+"length": 15,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, {})",
+"length": 16,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, 0)",
+"length": 15,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, [])",
+"length": 16,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, {})",
+"length": 16,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, {})",
+"length": 16,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, 0)",
+"length": 15,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, None)",
+"length": 18,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, False)",
+"length": 19,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, False)",
+"length": 19,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, 0)",
+"length": 15,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, [])",
+"length": 16,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, False)",
+"length": 19,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, {})",
+"length": 16,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, None)",
+"length": 18,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, None)",
+"length": 18,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, False)",
+"length": 19,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, [])",
+"length": 16,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "<no text form: IndexError>",
+"length": 26,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, False)",
+"length": 19,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, {})",
+"length": 16,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, 0)",
+"length": 15,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, None)",
+"length": 18,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, [])",
+"length": 16,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, False)",
+"length": 19,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, {})",
+"length": 16,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, 0)",
+"length": 15,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, {})",
+"length": 16,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, {})",
+"length": 16,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, [])",
+"length": 16,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, None)",
+"length": 18,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, [])",
+"length": 16,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, {})",
+"length": 16,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, 0)",
+"length": 15,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, False)",
+"length": 19,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, 0)",
+"length": 15,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, False)",
+"length": 19,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, None)",
+"length": 18,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, {})",
+"length": 16,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, [])",
+"length": 16,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, None)",
+"length": 18,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, None)",
+"length": 18,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, False)",
+"length": 19,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, None)",
+"length": 18,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, None)",
+"length": 18,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, None)",
+"length": 18,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, {})",
+"length": 16,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, False)",
+"length": 19,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, [])",
+"length": 16,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, {})",
+"length": 16,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, [])",
+"length": 16,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, {})",
+"length": 16,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, b'')",
+"length": 17,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, [])",
+"length": 16,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, None)",
+"length": 18,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, {})",
+"length": 16,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, [])",
+"length": 16,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, {})",
+"length": 16,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, [])",
+"length": 16,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, 0)",
+"length": 15,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, False)",
+"length": 19,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, {})",
+"length": 16,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, 0)",
+"length": 15,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, None)",
+"length": 18,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, None)",
+"length": 18,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, False)",
+"length": 19,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, None)",
+"length": 18,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, 0)",
+"length": 15,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, 0)",
+"length": 15,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, 0)",
+"length": 15,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, 0)",
+"length": 15,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, 0)",
+"length": 15,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, b'')",
+"length": 17,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, [])",
+"length": 16,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, [])",
+"length": 16,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, 0)",
+"length": 15,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, [])",
+"length": 16,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, None)",
+"length": 18,
+"origin": "carved",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, [])",
+"length": 16,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, None)",
+"length": 18,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, [])",
+"length": 16,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, None)",
+"length": 18,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, None)",
+"length": 18,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, [])",
+"length": 16,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, None)",
+"length": 18,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, None)",
+"length": 18,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, None)",
+"length": 18,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, None)",
+"length": 18,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, 0)",
+"length": 15,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, False)",
+"length": 19,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, b'')",
+"length": 17,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, None)",
+"length": 18,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, None)",
+"length": 18,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, None)",
+"length": 18,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, None)",
+"length": 18,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, 0)",
+"length": 15,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, None)",
+"length": 18,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, [])",
+"length": 16,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, None)",
+"length": 18,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, False)",
+"length": 19,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+},
+{
+"function": "authlib.oauth2.rfc6750.token.BearerTokenGenerator.get_allowed_scope",
+"arguments": "(<Client 1>, 0)",
+"length": 15,
+"origin": "mutated",
+"with_fix": "ret",
+"without_fix": "ret",
+"compared": "type"
+}
+]
+}

@@ -1,0 +1,19 @@
+gunicorn_ac29c9b0a7 CVE-2024-1135 no_loss 45 k 18 no changed test adv 15 f2p 7 ways None | one None None | cov None None | RCS None None | pool None 
+pypdf_afba8080e1 CVE-2026-71870 no_loss 107 k 21 changed tests do not show the flaw adv 10 f2p 5 ways None | one None None | cov None None | RCS None None | pool None 
+glances_63b7da2889 CVE-2026-32611 no_loss 133 k 11 changed tests do not show the flaw adv 12 f2p 6 ways None | one None None | cov None None | RCS None None | pool None 
+pypdf_77d7b8d7cf CVE-2026-27025 no_loss 360 k 13 ok adv 12 f2p 28 ways None | one None None | cov None None | RCS None None | pool None 
+psd-tools_6c0a78f195 CVE-2026-27809 no_loss 120 k 30 changed tests do not show the flaw adv 12 f2p 6 ways None | one None None | cov None None | RCS None None | pool None 
+urllib3_f05b132912 CVE-2025-50181 no_loss 162 k 3 only interface failures adv 8 f2p 4 ways None | one None None | cov None None | RCS None None | pool None 
+mistune_1bef343ade CVE-2026-59924+C no_loss 104 k 13 ok adv 10 f2p 23 ways None | one None None | cov None None | RCS None None | pool None 
+urllib3_4e98d57809 CVE-2023-45803 no_loss 116 k 12 ok adv 16 f2p 29 ways None | one None None | cov None None | RCS None None | pool None 
+picklescan_70c1c6c31b CVE-2025-71323+C ok 66 k 7 changed tests do not show the flaw adv 15 f2p 7 ways [[1], [2], [3], [4], [5], [6]] | one 0.16 7 | cov 0.46 0.35 | RCS 1.0 6 | pool 1.0 
+glances_ea4cf2f54f CVE-2026-62982 ok 114 k 6 changed tests do not show the flaw adv 10 f2p 5 ways [[1]] | one 0.89 3 | cov 1.0 1.0 | RCS 1.0 1 | pool 1.0 
+mistune_a3cb6e5655 CVE-2026-59926 no_loss 42 k 5 no changed test adv 14 f2p 7 ways None | one None None | cov None None | RCS None None | pool None 
+glances_61d38eec52 CVE-2026-32634 no_loss 117 k 9 ok adv 8 f2p 16 ways None | one None None | cov None None | RCS None None | pool None 
+fickling_9f309ab834 CVE-2026-22612 no_loss 114 k 3 ok adv 12 f2p 25 ways None | one None None | cov None None | RCS None None | pool None 
+pypdf_6b10556d13 CVE-2026-102999 no_loss 161 k 13 ok adv 0 f2p 18 ways None | one None None | cov None None | RCS None None | pool None 
+picklescan_b999763468 CVE-2026-53875 no_loss 87 k 2 ok adv 0 f2p 10 ways None | one None None | cov None None | RCS None None | pool None 
+datamodel-code-generator_2ff4a72b45 CVE-2026-55389 no_loss 352 k 13 ok adv 0 f2p 26 ways None | one None None | cov None None | RCS None None | pool None 
+strawberry-graphql_24c5e46d57 CVE-2026-107727 ok 1321 k 6 ok adv 0 f2p 11 ways [] | one 1.0 0 | cov 1.0 1.0 | RCS 0.0 0 | pool 1.0 
+mistune_c4093c4742 CVE-2026-59930 ok 106 k 10 ok adv 0 f2p 11 ways [[6]] | one 1.0 0 | cov 1.0 1.0 | RCS 1.0 1 | pool 1.0 
+aiohttp_47fb6ae354 CVE-2026-59881 no_loss 205 k 2 ok adv 0 f2p 13 ways None | one None None | cov None None | RCS None None | pool None 

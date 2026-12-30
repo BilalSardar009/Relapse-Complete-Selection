@@ -1,0 +1,84 @@
+## social-auth-core fixes 4 {'too_large_or_tangled': 1}
+social-auth-core CVE-2026-57175 ok 441 k 32 {'ships_test': True, 'full_noticed': 10, 'judge1': 'ok', 'judge2': 'no_witness', 'witnesses1': 7, 'witnesses2': 0, 'orders': 200, 'runs_replay': 44, 'runs_suite': 9, 'audit': [1, 0, 0, 0], 'full_caught': 1, 'silent_distance': None} EC 1.0 silent [] weak silent 0 
+social-auth-core CVE-2026-57177 test_suite_unusable 61 k 3 {'ships_test': True} EC None silent [] weak silent 0 
+social-auth-core CVE-2026-57178 ok 216 k 2 {'ships_test': True, 'full_noticed': 2, 'judge1': 'ok', 'judge2': 'ok', 'witnesses1': 14, 'witnesses2': 40, 'orders': 2, 'runs_replay': 1, 'runs_suite': 2, 'audit': [0, 0, 0, 0], 'full_caught': 1, 'silent_distance': None} EC 1.0 silent [] weak silent 0 
+social-auth-core CVE-2026-57176 ok 455 k 17 {'ships_test': True, 'full_noticed': 5, 'judge1': 'ok', 'judge2': 'ok', 'witnesses1': 42, 'witnesses2': 40, 'orders': 200, 'runs_replay': 29, 'runs_suite': 6, 'audit': [4, 0, 3, 0], 'full_caught': 1, 'silent_distance': None} EC 1.0 silent [] weak silent 0 
+## websockets fixes 1 {}
+websockets CVE-2021-33880 ok 1082 k 6 {'ships_test': True, 'full_noticed': 0, 'silent_distance': None} EC 0.0 silent [] weak silent 0 
+## anyio fixes 3 {}
+anyio CVE-2026-64847 ok 167 k 1 {'ships_test': True, 'full_noticed': 0, 'silent_distance': None} EC 0.0 silent [] weak silent 0 
+anyio CVE-2026-63349 ok 168 k 1 {'ships_test': True, 'full_noticed': 0, 'silent_distance': None} EC 0.0 silent [] weak silent 0 
+anyio CVE-2026-63374 ok 180 k 5 {'ships_test': True, 'full_noticed': 0, 'silent_distance': None} EC 0.0 silent [] weak silent 0 
+## idna fixes 1 {}
+idna CVE-2024-3651 ok 14 k 1 {'ships_test': False, 'full_noticed': 0, 'silent_distance': None} EC 0.0 silent [] weak silent 0 
+## radicale fixes 0 {'not_on_default_branch': 2, 'before_2020-01-01': 2}
+## zeep fixes 1 {}
+zeep CVE-2026-58501 no_relapse_input 65 k 21 {'ships_test': True, 'full_noticed': 6, 'judge1': 'only interface failures', 'judge2': 'no_witness', 'witnesses1': 0, 'witnesses2': 0} EC None silent [] weak silent 0 
+## python-jose no records KeyError('python-jose')
+## limited-shell fixes 0 {'before_2020-01-01': 2}
+## banks fixes 2 {'too_large_or_tangled': 1}
+banks CVE-2026-71492 no_relapse_input 222 k 10 {'ships_test': True, 'full_noticed': 6, 'judge1': 'only interface failures', 'judge2': 'ok', 'witnesses1': 0, 'witnesses2': 0} EC None silent [] weak silent 0 
+banks CVE-2026-107716 ok 1163 k 20 {'ships_test': True, 'full_noticed': 8, 'judge1': 'ok', 'judge2': 'ok', 'witnesses1': 52, 'witnesses2': 0, 'orders': 21, 'runs_replay': 20, 'runs_suite': 11, 'audit': [0, 0, 0, 0], 'full_caught': 1, 'silent_distance': None} EC 1.0 silent [] weak silent 0 
+## scitokens fixes 3 {}
+## anyio fixes 3 {}
+anyio CVE-2026-64847 changed_tests_do_not_pass_here 82 k 1 {'ships_test': True} EC None silent [] weak silent 0 
+anyio CVE-2026-63349 changed_tests_do_not_pass_here 84 k 1 {'ships_test': True} EC None silent [] weak silent 0 
+anyio CVE-2026-63374 changed_tests_do_not_pass_here 58 k 5 {'ships_test': True} EC None silent [] weak silent 0 
+## websockets fixes 1 {}
+websockets CVE-2021-33880 changed_tests_do_not_pass_here 197 k 6 {'ships_test': True} EC None silent [] weak silent 0 
+## scitokens fixes 3 {}
+scitokens CVE-2026-32716 ok 732 k 6 {'ships_test': True, 'full_noticed': 2, 'judge1': 'ok', 'judge2': 'ok', 'witnesses1': 17, 'witnesses2': 1, 'orders': 200, 'runs_replay': 9, 'runs_suite': 6, 'audit': [8, 0, 10, 0], 'full_caught': 1, 'silent_distance': None} EC 1.0 silent [] weak silent 0 
+scitokens CVE-2026-32714 ok 812 k 8 {'ships_test': True, 'full_noticed': 5, 'judge1': 'ok', 'judge2': 'no_witness', 'witnesses1': 36, 'witnesses2': 0, 'orders': 200, 'runs_replay': 11, 'runs_suite': 8, 'audit': [3, 0, 0, 0], 'full_caught': 1, 'silent_distance': None} EC 1.0 silent [] weak silent 0 
+scitokens CVE-2026-32727 ok 557 k 10 {'ships_test': True, 'full_noticed': 4, 'judge1': 'ok', 'judge2': 'ok', 'witnesses1': 20, 'witnesses2': 40, 'orders': 200, 'runs_replay': 9, 'runs_suite': 3, 'audit': [0, 0, 0, 0], 'full_caught': 1, 'silent_distance': None} EC 1.0 silent [] weak silent 0 
+## jupyter-core fixes 1 {'not_on_default_branch': 1}
+jupyter-core CVE-2025-30167 changed_tests_do_not_pass_here 39 k 19 {'ships_test': True} EC None silent [] weak silent 0 
+## xml2rfc fixes 2 {}
+xml2rfc CVE-2025-11059 test_suite_unusable 21 k 4 {'ships_test': False} EC None silent [] weak silent 0 
+xml2rfc CVE-2025-11058 test_suite_unusable 6 k 15 {'ships_test': False} EC None silent [] weak silent 0 
+## kas fixes 3 {}
+kas CVE-2026-54548 test_suite_mostly_broken_here 159 k 1 {'ships_test': False} EC None silent [] weak silent 0 
+kas CVE-2026-47192 test_suite_mostly_broken_here 310 k 17 {'ships_test': False} EC None silent [] weak silent 0 
+kas CVE-2026-47191 test_suite_mostly_broken_here 284 k 1 {'ships_test': False} EC None silent [] weak silent 0 
+## django-anymail fixes 0 {'before_2020-01-01': 2}
+## tornado fixes 1 {'before_2020-01-01': 1, 'not_on_default_branch': 5}
+tornado CVE-2025-47287 ok 1029 k 16 {'ships_test': True, 'full_noticed': 5, 'judge1': 'ok', 'judge2': 'ok', 'witnesses1': 32, 'witnesses2': 40, 'orders': 104, 'runs_replay': 60, 'runs_suite': 20, 'audit': [0, 0, 0, 0], 'full_caught': 1, 'silent_distance': 2} EC 0.9615384615384616 silent [([1, 11], True)] weak silent 0 
+## web3 fixes 1 {}
+web3 CVE-2026-40072 changed_tests_do_not_pass_here 393 k 35 {'ships_test': True} EC None silent [] weak silent 0 
+## fava fixes 1 {'no_python_source_change': 2}
+fava CVE-2022-2514 test_suite_unusable 28 k 13 {'ships_test': False} EC None silent [] weak silent 0 
+## piccolo fixes 2 {}
+piccolo CVE-2023-41885 test_suite_unusable 20 k 1 {'ships_test': False} EC None silent [] weak silent 0 
+piccolo CVE-2023-47128 test_suite_unusable 8 k 11 {'ships_test': True} EC None silent [] weak silent 0 
+## yt-dlp fixes 10 {}
+yt-dlp CVE-2024-38519 no_relapse_input 539 k 18 {'ships_test': True, 'full_noticed': 111, 'judge1': 'changed tests do not show the flaw', 'judge2': 'test_suite_unusable', 'witnesses1': 0, 'witnesses2': 0} EC None silent [] weak silent 0 
+## guarddog fixes 3 {'not_on_default_branch': 1}
+guarddog CVE-2022-23530 test_suite_unusable 23 k 2 {'ships_test': False} EC None silent [] weak silent 0 
+guarddog CVE-2026-22871 test_suite_unusable 11 k 1 {'ships_test': False} EC None silent [] weak silent 0 
+guarddog CVE-2026-22870 test_suite_unusable 3 k 15 {'ships_test': False} EC None silent [] weak silent 0 
+## mcp fixes 3 {'not_on_default_branch': 3}
+mcp CVE-2025-66416 ok 96 k 1 {'ships_test': True, 'full_noticed': 3, 'judge1': 'ok', 'judge2': 'test_suite_unusable', 'witnesses1': 6, 'witnesses2': 0, 'orders': 1, 'runs_replay': 0, 'runs_suite': 1, 'audit': [0, 0, 0, 0], 'full_caught': 1, 'silent_distance': None} EC 1.0 silent [] weak silent 0 
+mcp CVE-2025-53365 changed_tests_do_not_pass_here 26 k 2 {'ships_test': True} EC None silent [] weak silent 0 
+mcp CVE-2025-53366 changed_tests_do_not_pass_here 19 k 4 {'ships_test': True} EC None silent [] weak silent 0 
+## pip fixes 3 {'not_on_default_branch': 1}
+pip CVE-2025-8869 test_suite_mostly_broken_here 107 k 5 {'ships_test': True} EC None silent [] weak silent 0 
+pip CVE-2026-1703 test_suite_mostly_broken_here 102 k 1 {'ships_test': True} EC None silent [] weak silent 0 
+pip CVE-2026-6357 test_suite_mostly_broken_here 166 k 40 {'ships_test': True} EC None silent [] weak silent 0 
+## langgraph-checkpoint-sqlite fixes 3 {'same_commit_as_other_cve': 1}
+langgraph-checkpoint-sqlite CVE-2025-67644 changed_tests_do_not_pass_here 50 k 36 {'ships_test': True} EC None silent [] weak silent 0 
+langgraph-checkpoint-sqlite CVE-2025-8709+CVE- ok 78 k 5 {'ships_test': True, 'full_noticed': 2, 'judge1': 'ok', 'judge2': 'no_witness', 'witnesses1': 54, 'witnesses2': 0, 'orders': 120, 'runs_replay': 0, 'runs_suite': 1, 'audit': [0, 0, 0, 0], 'full_caught': 1, 'silent_distance': None} EC 1.0 silent [] weak silent 0 
+langgraph-checkpoint-sqlite CVE-2026-71433 test_suite_unusable 79 k 25 {'ships_test': True} EC None silent [] weak silent 0 
+DONE
+## fickling fixes 8 {}
+fickling CVE-2026-22612 test_suite_mostly_broken_here 37 k 3 {'ships_test': True} EC None silent [] weak silent 0 
+fickling CVE-2026-22608 test_suite_mostly_broken_here 33 k 1 {'ships_test': True} EC None silent [] weak silent 0 
+fickling CVE-2026-22609 test_suite_mostly_broken_here 32 k 1 {'ships_test': True} EC None silent [] weak silent 0 
+fickling CVE-2025-67747 test_suite_mostly_broken_here 36 k 1 {'ships_test': True} EC None silent [] weak silent 0 
+fickling CVE-2026-22606 test_suite_mostly_broken_here 35 k 1 {'ships_test': True} EC None silent [] weak silent 0 
+fickling CVE-2026-14535 test_suite_mostly_broken_here 29 k 13 {'ships_test': True} EC None silent [] weak silent 0 
+fickling CVE-2026-14534 test_suite_mostly_broken_here 62 k 3 {'ships_test': False} EC None silent [] weak silent 0 
+fickling CVE-2026-22607 test_suite_mostly_broken_here 38 k 1 {'ships_test': True} EC None silent [] weak silent 0 
+## markdown-it-py fixes 2 {}
+markdown-it-py CVE-2023-26302 ok 79 k 1 {'ships_test': True, 'full_noticed': 1, 'judge1': 'ok', 'judge2': 'no_witness', 'witnesses1': 37, 'witnesses2': 0, 'orders': 1, 'runs_replay': 0, 'runs_suite': 1, 'audit': [0, 0, 0, 0], 'full_caught': 1, 'silent_distance': None} EC 1.0 silent [] weak silent 0 
+markdown-it-py CVE-2023-26303 no_relapse_input 39 k 5 {'ships_test': True, 'full_noticed': 1, 'judge1': 'only interface failures', 'judge2': 'no_witness', 'witnesses1': 0, 'witnesses2': 0} EC None silent [] weak silent 0 
+## strawberry-graphql fixes 3 {'too_large_or_tangled': 1, 'no_python_source_change': 1}
+Terminated

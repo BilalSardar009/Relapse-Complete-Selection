@@ -1,0 +1,23 @@
+{
+ "model": "deepseek-ai/DeepSeek-V4-Flash-0731",
+ "snapshot": "/scratch/project_2022302/spd/hf/models--deepseek-ai--DeepSeek-V4-Flash-0731/snapshots/7872f01b1d1fe23eabc4c98b48bffcef5a386062",
+ "vllm": "0.33.0",
+ "max_model_len": 32768,
+ "temperature": 0.7,
+ "top_p": 0.95,
+ "seeds": [
+  0,
+  1,
+  2
+ ],
+ "longest_answer": {
+  "tests": 20000,
+  "edits": 16000
+ },
+ "engine": {
+  "kv_cache_dtype": "fp8",
+  "max_num_seqs": 64
+ },
+ "gpus": 4,
+ "thinking": "default of the model"
+}

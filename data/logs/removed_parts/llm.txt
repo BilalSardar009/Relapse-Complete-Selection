@@ -1,0 +1,6 @@
+skops_29d61ea8a9 CVE-2025-54886 ok 569 k 13 only interface failures adv 4 f2p 2 ways [[7]] | one 1.0 0 | cov 1.0 1.0 | RCS 1.0 1 | pool 1.0 
+zeep_83eb07bc6c CVE-2026-58501 ok 346 k 21 only interface failures adv 4 f2p 2 ways [[11]] | one 1.0 0 | cov 1.0 1.0 | RCS 1.0 1 | pool 1.0 
+joserfc_63932f169d CVE-2025-65015 ok 84 k 8 no changed test adv 16 f2p 8 ways [[1], [2], [3], [4], [6], [8]] | one 0.16 8 | cov 0.8 0.8 | RCS 0.8 6 | pool 0.8 
+urllib3_f05b132912 CVE-2025-50181 ok 162 k 3 only interface failures adv 8 f2p 4 ways [[3]] | one 1.0 0 | cov 1.0 1.0 | RCS 1.0 1 | pool 1.0 
+scrapy_8ce01b3b76 CVE-2022-0577 ok 104 k 6 ok adv 12 f2p 26 ways [[3], [5], [6]] | one 0.79 26 | cov 0.96 0.85 | RCS 1.0 2 | pool 1.0 
+urllib3_4e98d57809 CVE-2023-45803 ok 151 k 12 ok adv 16 f2p 29 ways [[5], [9], [12]] | one 0.59 29 | cov 0.58 0.55 | RCS 0.88 2 | pool 0.88 

@@ -1,0 +1,1430 @@
+{
+"fix": "aiohttp_33ccdfb0a1",
+"selection_inputs": 150,
+"held_out_inputs": 8,
+"one_pool_split": false,
+"inputs": [
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b'POST / HTTP/1.1', b'Host: 127.0.0.1:34459', b'Accept: */*', b'Accept-Encoding: gzip, deflate, br', b'Use/nt: Python/3.13 aiohttp/4.0.0a2.dev0', b'Content-Type: multipart/form-data; boundary=b5a80e8f4e9d4fba9fbe89fc85d018ca', b'tRANSFER-eNCODING: CHUNKED', b'Expect: 100-continue', b''])",
+"length": 334,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b'POST / HTTP/1.1', b'Host: 127.0.0.1:42691', b'aCCEPT: */*', b'Accept-Encoding: gzip, deflate, br', b'User-Agent?: Python/3.13 aiohttp/4.0.0a2.dev0', b'Content-Length: 249', b'Content-Type: multipart/form-data; boundary=89ef488ad9854a3fb50dba62294247a4', b''])",
+"length": 307,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b'POST / HTTP/1.1', b'Host: 127.0.0.1:45401', b'//aAccept: */*', b'Accept-Encoding: gzip, deflate, br', b'User-Agent: Python/3.13 tp/4.0.0a2.dev0', b'cONTENT-tYPE: MULTIPART/FORM-DATA; BOUNDARY=CD8887BC2DB24EBF9BC1E15028903229', b'Transfer-Encoding: chunked', b'Expect: 100-continue', b''])",
+"length": 336,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b'GET /path/to HTTP/1.1', b'Host: 127.0.0.1:34641', b'A/: */*', b''])",
+"length": 115,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b'GET / HTTP/1.0', b'Host: 127.LF0.0.1:44333', b'Connection: closeeeeeeeeeeeeeeeeeeee', b'Accept: */*', b'Accep/-Encoding: gzip, deflate, br', b'uSER-aGENT: pYTHON/3.13 AIOHTTP/4.0.0A2.DEV0', b''])",
+"length": 243,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b'POST / HTTP/1.1', b'head?er: val', b'\\t \\t \\t \\t \\t \\t \\t \\t \\t \\t \\t \\t \\t \\t \\t \\t \\t \\t \\t \\t '])",
+"length": 148,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b'POST / HTTP/1.1', b'head/er: val', b'', '', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1'])",
+"length": 492,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b'HTTP/1.1 200 OK', b'Content-Encoding: gzip', b'Content-Length: 26', b'Content-Type: application/octet-stream', b'Date: Fri, 25 Dec 2026 09:1 :50 GMT', b'Se/: Python/3.13 aiohttp/4.0.0a2.dev0', b''])",
+"length": 246,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b'POST / HTTP/1.1', b'Host: 127.0.0.1:37297', b'Accept: */*', b'Accept-Encoding: gzip, deflate, br', b'User-Agent: Python/3.13 aiohttp/4.0.0a2.dev0', b'Content-Length: 1048591', b'?Content-Type: application/x-www-form-urlencoded', b''])",
+"length": 282,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b'HTTP/1.1 200 OK', b'Content-Encoding: gzip', b'Content-Length: 26', b'Content-Type: application/octet-stream', b'Date: Fri, 25 Dec 2026 09:19:50 GMT', b'Se/: Python/3.13 aiohttp/4.0.0a2.dev0', b'', 'nonascii_digit'])",
+"length": 264,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b'POSTTP/1.1', b'Host: 127.0.0.1:34459', b'Accept: */*', b'Accept-Encoding: gzip, deflate, br', b'Use/nt: Python/3.13 aiohttp/4.0.0a2.dev0', b'Content-Type: multipart/form-data; boundary=b5a80e8f4e9d4fba9fbe89fc85d018ca', b'Transfer-Encoding: chunked', b'Expect: 100-continue', b''])",
+"length": 329,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b'POST / HTTP/1.1', b'Host: 127.0.0.1:37297', b'Accept: */*', b'Accept-Encoding: gzip, deflate, br', b'User-Agent: Python/3.13 aiohttp/4.0.0a2.dev0', b'Content-Length: 1048591', b'?Content-Type: application/x-www-form-urlencoded', b''])",
+"length": 282,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b'GET / HTTP/1.0', b'Host: 127.&HTTP/(\\\\d).(\\\\d)F0.0.1:44333', b'Connection: close', b'Accept: */*', b'Accep/-Encoding: gzip, /P%C3%BCnktchen???deflate, br', b'uSER-aGENT: pYTHON/3.13 AIOHTTP/4.0.0A2.DEV0', b''])",
+"length": 258,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b'get /PATH/TO http/1.1', b'Host: 127.0.0.1:34641', b'A/: */*', b'User-Agent: Python/3.13 aiohttp/4.0.0a2.dev0', b''])",
+"length": 164,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b'POST / HTTP/1.1', b'head/er: val', b'', 'HTTP/1.1 20', \"!#$%&'*+-.^_`|~\"])",
+"length": 122,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b'POST / HTTP/1.1', b'Host: 127.0.0.1:45401', b'//aAccept: */*', b'Accept-Encoding: gzip, deflate, br', b'User-Agent: Python/3.13 aioht:../.0.0a2.dev0', b'cONTENT-tYPE: MULTIPART/FORM-DATA; BOUNDARY=CD8887DB24EBF9BC1E15028903229', b'Transfer-Encoding: chunked', b'Expect: 100-continue', b''])",
+"length": 338,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b'LF', b'Host: 127.0.0.1:3/641', b'A/: */*', b'User-Agent: Python/3.13 aiohttp/4.0.0a2.dev0', b''])",
+"length": 145,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b'POST / HTTP/1.1', b'head?er: val', b'', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'",
+"length": 8588,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b'POST / HTTP/1.1', b'Host: 127.0.0.1:45401', b'//aAccept: */*', b'Accept-Encoding: gzip, deflate, br', b'with-nameUser-Agent: Python/3.13 aiohttp/4.0.0a2.dev0', b'cONTENT-tYPE: MULTIPART/FORM-DATA; BOUNDARY=CD8887BC2DB24EBF9BC1E15028903229', b'', b'Expect: 100-continue', b''])",
+"length": 324,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b'GET /path/to HTTP/1.1', b'Host: 127.0.0.1:34641', b'A/: */*', b'uSER-aGENT: pYTHON/3.13 AIOHTTP/4.0.0A2.DEV0', b'', 'name-empty'])",
+"length": 178,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b'POST / HTTP/1.1', b'head?er: val', b'', 'with-name'])",
+"length": 101,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b'POST / HTTP/1.1', b'hed/er: val', b''])",
+"length": 87,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b'POST / HTTP/1.1', b'hOST: 127.0.0.1:42691', b'Accept: */*', b'Accept-Encoding: gzip, deflate, br', b'User-Agent?: Python/3.13 aiohttp/4.0.0a2.dev0', b'Content-Length: 249', b'Content-Type: multipart/form-data; boundary=89ef488ad9854a3fb50dba62294247a4', b''])",
+"length": 307,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b'POST / HTTP/1.1', b'head/e: val', b''])",
+"length": 87,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b'POST / HTTP/1.1', b'Host: 127.0.0.1:42691', b'Accept: */*', b'Accept-Encoding: gzip, deflate, br', b'User-Agent?: Python/3.13 aiohttp/4.0.0a2.dev0', b'Content-Length: 249', b'Content-Type: multipart/form-data; boundary=89ef488ad9854a3fb50dba62294247a4', b'', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP",
+"length": 10307,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b'POST / HTTP/1.1', b'head/er: val', b'', 'HTTP/1.1 20'])",
+"length": 103,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b'POST / HTTP/1.1', b'head/er: val', b'', 'HTTP/1.1 20', 'HTTP/1.1 20', 'HTTP/1.1 20', 'HTTP/1.1 20', 'HTTP/1.1 20', 'HTTP/1.1 20', 'HTTP/1.1 20', 'HTTP/1.1 20', 'HTTP/1.1 20', 'HTTP/1.1 20', 'HTTP/1.1 20', 'HTTP/1.1 20', 'HTTP/1.1 20', 'HTTP/1.1 20', 'HTTP/1.1 20', 'HTTP/1.1 20', 'HTTP/1.1 20', 'HTTP/1.1 20', 'HTTP/1.1 20', 'HTTP/1.1 20', 'HTTP/1.1 20'])",
+"length": 403,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b'POST / HTTP/1.1', b'hOST: 127.0.0.1:45401', b'//aAccept: */*', b'Accept-Encoding: gzip, deflate, br', b'User-Agent: Python/3.13 aiohttp/4.0.0a2.dev0', b'cONTENT-tYPE: MULTIPART/FORM-DATA; BOUNDARY=CD8887BC2DB24EBF9BC1E15028903229', b'Transfer-Encoding: chunked', b'Expect: 100-continue', b''])",
+"length": 341,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b'?', b'head/er: val', b'', 'HTTP/1.1 20', b'head/er: val'])",
+"length": 106,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b'POST / HTTP/1.1', b'Host: 127.0.0.1:34459', b'Accept: */*', b'Accept-Encoding: gzip, deflate, br', b'Use/nt: Python/3.13 aiohttp/4.0.0a2.dev0', b'Content-Type: multipart/form-data; boundary=b5a80e8f4e9d4fba9fbe89fc85d018ca', b'', b'Expect: 100-continue', b''])",
+"length": 308,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b'POST / HTTP/1.1', b'head?er: val', b''])",
+"length": 88,
+"origin": "carved",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b'GET / HTTP/1.0', b'Host: 127.LF0.0.1:44333', b'Connection: close', b'Accept: */*', b'Accep/-Encoding: gzip, deflate, br', b'uSER-aGENT: pYTHON/3.13 AIOHTTP/4.0.0A2.DEV0', b''])",
+"length": 224,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b'POST / HTTP/1.1', b'head/er: val', b'', 'HTTP\\n20'])",
+"length": 100,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b'POST / HTTP/1.1', b'head/er: val', b'', 'rfc9110_5_6_2_token_delimpre-'])",
+"length": 121,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b'GET /path/to HTTP/1.1', b'Host: 127.0.0.1:34641', b'A/: */*', b'', b''])",
+"length": 120,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b'POST / HTTP/1.1#smol //a HTTP/1.3\\r\\n\\r\\n', b'Host: 127.0.0.1:37297', b'Accept: */*', b'Accept-Encoding: gzip, deflate, br', b'User-Agent: Python/3.13 aiohttp/4.0.0a2.dev0', b'Content-Length: 1048591', b'?Content-Type: application/x-www-form-urlencoded', b''])",
+"length": 308,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b'POST / HTT.1', b'head/er: val', b'', 'HTTP/1.1 20]+'])",
+"length": 102,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b'sTeP:  \\xdfnek\\t\\xa0  \\r\\n\\r\\nPOST / HTTP/1.1', b'Host: 127.0.0.1:45401', b'//aAccept: */*', b'', b'User-Agent: Python/3.13 aiohttp/4.0.0a2.dev0', b'cONTENT-tYPE: MULTIPART/FORM-DATA; BOUNDARY=CD8887BC2DB24EBF9BC1E15028903229', b'Transfer-Encoding: chunked', b'Expect: 100-continue', b''])",
+"length": 337,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b'POST / HTTP/1.1', b'Host: 127.0.0.1:45401', b'//aAccept: */*', b'Accept-Encoding: gzip, deflate, br', b'User-Agent: Python/3.13 aiohttp/4.0.0a2.dev0', b'cONTENT-tYPE: MULTIPART/FORM-DATA; BOUNDARY=CD8887BC2DB24EBF9BC1E15028903229', b'Transfer-Encoding: chunked', b'Expect: 100-continue', b''])",
+"length": 341,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b'POST / HTTP/1.1', b'Host: 127.0.0.1:42691', b'Accept: */*', b'Accept-Encoding: gzip, deflate, br', b'User-Agent?: Python/3.13 aiohttp/4.0.0a2.dev0', b'Content-Length: 249', b'Content-Type: multipart/form-data; boundary=89ef488ad9854a3fb50dba62294247a4', b''])",
+"length": 307,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b'GET / HTTP/1.0', b'Host: 127.LF0.0.1:44333', b'Content-Length: ?', b'Accept: */*', b'Accep/-Encoding: gzip, deflate, br', b'uSER-aGENT: pYTHON/3.13 AIOHTTP/4.0.0A2.DEV0[\\\\x00-\\\\x1F\\\\x7F-\\\\xFF()<>@,;:\\\\[\\\\]={} \\\\t\\\\\"\\\\\\\\]', b''])",
+"length": 276,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b'POST / HTTP/1.1name-empty', b'Host: 127.0.0.1:42691', b'Accept: */*', b'Accept-Encoding: gzip, deflate, br', b'User-Agent?: Python/3.13 aiohttp/4.0.0a2.dev0', b'Content-Length: 249', b'Content-Type: multipart/form-data; boundary=89ef488ad9854a3fb50dba62294247a4', b'', 'HTTP/1.1 20'])",
+"length": 332,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b'GET / HTTP/1.0', b'Host: 127.LF0.0.1:44333', b'Connection: close', b'Accept: */*', b'Ac$$p/-Encoding: gzip, deflate, br', b'uSER-aGENT: pYTHON/3.13 AIOHTTP/4.0.0A2.DEV0', b''])",
+"length": 224,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b'GET / HTTP/1.0', b'Host: 127.LF0.0.1:44333', b'Connection: close', b'Accept: */*', b'Accep/-Encoding: gzip, deflate, br', b'http://evil.com', b'                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                ",
+"length": 4195,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b'POST / HTTP/1.1', b'Host: 127.0.0.1:34459', b'Accept: */*', b'Accept-Encoding: gzip, deflate, br', b'Use/nt: Python/3.13 aiohttp/4.0.0a2.dev0', b'Content-Type: multipart/form-data; boundary=b5a80e8f4e9d4fba9fbe89fc85d018ca', b'Transfer-Encoding: chunked', b'Expect: 100-continue', b''])",
+"length": 334,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b'POST / HTTP/1.1', b'head/er: val', b'', 'HTTP/1.1 20'])",
+"length": 103,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b\"'\", b'Host: 127.0.0.1:42691', b'Accept: */*', b'Accept-Encoding: gzip, deflate, br', b'User-Agent?: Python/3.13 aiohttp/4.0.0a2.dev0', b'Content-Length: 249', b'Content-Type: multipart/form-data; boundary=89ef488ad9854a3fb50dba62294247a4', b''])",
+"length": 293,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b'get / http/1.0', b'Host: 127.LF0.0.1:44[333', b'Connection: close', b'aCCEPT: */*', b'Accep/-Encoding: gzip, deflate, br', b'uSER-aGENT: pYTHON/3.13 AIOHTTP/4.0.0A2.DEV0', b''])",
+"length": 225,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b'GET /path/to HTTP/1.1', b'Host: 127.0.0.1:34641', b'A/: */*', b'User-Agent: Python/3.13 aiohttp/4.0.0a2.dev0', b''])",
+"length": 164,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b'POST / HTTP/1.1', b'SPHost: 127.0.0.1:42691', b'Accept: */*', b'Accept-Encoding: gzip, deflate, br', b'User-Agent?: Python/3.13 aiohttp/4.0.0a2.dev0', b'Content-Length: 249', b'Content-Type: multipart/form-data; boundary=89ef488ad9854a3fb50dba62294247a4', b''])",
+"length": 309,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b'STEPSTEP', b'head?er: val', b''])",
+"length": 81,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b'POST / HTTP/1.1', b'head/er: val', b''])",
+"length": 88,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b'POST / HTTP/1.1', b'head/er: va{l', b'', 'HTTP/1.1 20'])",
+"length": 104,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b'Host: 127.0.0.1:37297', b'Accept: */*', b'Accept-Encoding: gzip, deflate, br', b'User-Agent: Python/3.13 aiohttp/4.0.0a2.dev0', b'Content-Length: 1048591', b'?Content-Type: application/x-www-form-urlencoded', b''])",
+"length": 262,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b'GET / HTTP/1.0', b'Host: 127.LF0.0.1:44333', b'Connection: close', b'Accept: */*', b'Accep/-Encoding: gziiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiip, deflate, br', b'uSER-aGENT: pYTHON/3.13 AIOHTTP/4.0.0A2.DEV0', b''])",
+"length": 523,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b'POST / HTTP/1.1', b'head/er: val', b'', b'POST / HTTP/1.1'])",
+"length": 108,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b'POST / HTTP/1.1', b'Host: 127.0.0.1:37297', b'Accept: */*', b'Accept-Encoding: gzip, deflate, br', b'User-Agent: Python/3.13 aiohttp/4.0.0a2.dev0', b'Content-Length: 1048591', b'?Content-Type: application/x-www-form-urlencoded', b''])",
+"length": 282,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b'file:///etc/passwdGET /path/to HTTP/1.1', b'Host: 127.0.0.1:34641', b'A/: */*', b'User-Agent: Python/3.13 aiohttp/4.0.0a2.dev0', b''])",
+"length": 182,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b'POSPOST / HTTP/1.1\\r\\nheadT / HTTP/1.1', b'head/er: val', b'', '{'])",
+"length": 116,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b'GET /path/to HTTP/1.1', b'Host: 127.0.0.1:34641', b'A/: */*', b'User-Agent: Python/3.13 aiohttp/4.0.0a2.dev0', b''])",
+"length": 164,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b'POST / HTTP/1.1', b'head/er: val', b'', 'GET /P\u00c3\u00bcnktchen\\xa0\u00ef\u00b7 HTTP/1.1\\r\\n'])",
+"length": 126,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b'GET /path/to HTTP/1.1', b'Host: 127.0.0.1:34641', b'A/: */*', b'User-Agent: Python/3.13 aiohttp/4.0.0a2.dev0', b'', b'Host: 127.0.0.1:34641', b'Host: 127.0.0.1:34641', b'Host: 127.0.0.1:34641', b'Host: 127.0.0.1:34641', b'Host: 127.0.0.1:34641', b'Host: 127.0.0.1:34641', b'Host: 127.0.0.1:34641', b'Host: 127.0.0.1:34641', b'Host: 127.0.0.1:34641', b'Host: 127.0.0.1:34641', b'Host: 127.0.0.1:34641', b'Host: 127.0.0.1:34641', b'Host: 127.0.0.1:34641', b'Host: 127.0.0.1:34641', b'Host: 127.0.0.1:34641', b'Host: 127.0.0.1:34641', b'Host: 127.0.0.1:34641', b'Host: 127.0.0.1:34641', b'Host: 127.0.0.1:34641', b'Host: 127.0.0.1:34641', b'Host: 127.0.0.1:34641'])",
+"length": 710,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b'GET / HTTP/1.0', b'Host: 127.LF0.0.1:44333', b'&Connection: close', b'Accept: */*', b'Accep/-Encoding: gzip, deflate, br', b'uSER-aGENT: pYTHON/3.13 AIOHTTP/4.0.0A2.DEV0', b''])",
+"length": 225,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b'POST / HTTP/1.1', b'Host: 127.0.0.1:42691', b'Accept: */*', b'Accept-Encoding: gzip, deflate, br', b'User-Agent?: Python/3.13 aiohttp/4.0.0a2.dev0pad2', b'Content-Length: 249', b'Content-Type: multipart/form-data; boundary=89ef488ad9854a3fb50dba62294247a4', b''])",
+"length": 311,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b'GET / HTTP/1.0\\xdfnek\\t\\xa0', b'Host: 127.LF0.0.1:44333', b'Connection: close', b'Accept: */*', b'Accep/-Encoding: gzip, deflate, br', b'uSER-aGENT: pYTHON/3.13 AIOHTTP/4.0.0A2.DEV0', b''])",
+"length": 237,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b'POST / HTTP/1.1', b'head?er: val', b''])",
+"length": 88,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b'POST / HTTP/1.1', b'Host: 127.0.0.1:45401', b'//aAccept: */*', b'Accept-Encoding: gzip, deflate, br', b'cONTENT-tYPE: MULTIPART/FORM-DATA; BOUNDARY=CD8887BC2DB24EBF9BC1E15028903229', b'Transfer-Encoding: chunked', b'Expect: 100-continue', b''])",
+"length": 292,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b'POST / HTTP/1.1GET /test HTTP/1.1\\r\\n:test\\r\\n\\r\\n', b'head?er: val', b'', b'POST / HTTP/1.1GET /test HTTP/1.1\\r\\n:test\\r\\n\\r\\n', b'POST / HTTP/1.1GET /test HTTP/1.1\\r\\n:test\\r\\n\\r\\n', b'POST / HTTP/1.1GET /test HTTP/1.1\\r\\n:test\\r\\n\\r\\n', b'POST / HTTP/1.1GET /test HTTP/1.1\\r\\n:test\\r\\n\\r\\n', b'POST / HTTP/1.1GET /test HTTP/1.1\\r\\n:test\\r\\n\\r\\n', b'POST / HTTP/1.1GET /test HTTP/1.1\\r\\n:test\\r\\n\\r\\n', b'POST / HTTP/1.1GET /test HTTP/1.1\\r\\n:test\\r\\n\\r\\n', b'POST / HTTP/1.1GET /test HTTP/1.1\\r\\n:test\\r\\n\\r\\n', b'POST / HTTP/1.1GET /test HTTP/1.1\\r\\n:test\\r\\n\\r\\n', b'POST / HTTP/1.1GET /test HTTP/1.1\\r\\n:test\\r\\n\\r\\n', b'POST / HTTP/1.1GET /test HTTP/1.1\\r\\n:test\\r\\n\\r\\n', b'POST / HTTP/1.1GET /test HTTP/1.1\\r\\n:test\\r\\n\\r\\n', b'POST / HTTP/1.1GET /test HTTP/1.1\\r\\n:test\\r\\n\\r\\n', b'POST / HTTP/1.1GET /test HTTP/1.1\\r\\n:test\\r\\n\\r\\n', b'POST / HTTP/1.1GET /test HTTP/1.1\\r\\n:test\\r\\n\\r\\n', b'POST / HTTP/1.1GET /test HTTP/1.1\\r\\n:test\\r\\n\\r\\n', b'POST / HTTP/1.1GET /test HTTP/1.1\\r\\n:test\\r\\n\\r\\n', b'POST / HTTP/1.1GET /test HTTP/1.1\\r\\n:test\\r\\n\\r\\n', b'POST / HTTP/1.1GET /test HTTP/1.1\\r\\n:test\\r\\n\\r\\n', b'POST / HTTP/1.1GET /test HTTP/1.1\\r\\n:test\\r\\n\\r\\n'])",
+"length": 1223,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b'POST / HTTP/1.1', b'Host: 127.0.0.1:34459', b'Accept: */*', b'Accept-Encoding: gzip, deflate, pad1]r', b'Use/nt: Python/3.13 aiohttp/4.0.0a2.dev0', b'Content-Type: multipart/form-data; boundary=b5a80e8f4e9d4fba9fbe89fc85d018ca', b'', b'Expect: 100-continue', b''])",
+"length": 312,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b'POST / HTTP/1.1', b'Host: 127.0.0.1:45401', b'//aAccept: */*', b'Accept-Encoding: gzip, deflate, br', b'User-Agent: Python/3.13 aiohttp/4.0.0a2.dev0', b'cONTENT-tYPE: MULTIPART/FORM-DATA; BOUNDARY=CD8887BC2DB24EBF9BC1E15028903229', b'Transfer-Encoding: chunked', b'Expect: 100-continue', b''])",
+"length": 341,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b'GET /test HTTP/1.1\\r\\n%s%s%s: value\\r\\n\\r\\n', b'Host: 127.0.0.1:42691LF', b'Accept: */*', b'Accept-Encoding: gzip, deflate, br', b'User-Agent?: Python/3.13 aiohttp/4.0.0a2.dev0', b'Content-Length: 249', b'Content-Type: multipart/form-data; boundary=89ef488ad9854a3fb50dba62294247a4', b''])",
+"length": 337,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b'POST / HTTP/1.1', b'Host: 127.0.0.1:45401', b'//aAccept: */*', b'Accept-Encoding: gzip, deflate, br', b'User-Agent: Python/3.13 aiohttp/4.0.0a2.dev0', b'cONTENT-tYPE: MULTIPART/FORM-DATA; BOUNDARY=CD8887BC2DB24EBF9BC1E1903229', b'Transfer-Encoding: chunked', b'Expect: 100-continue', b''])",
+"length": 337,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b'POST / HTTP/1.1', b'Host: 127.0.0.1:34459', b'Accept: */*', b'Accept-Encoding: gzizip, deflate, br', b'Use/nt: Python/3.13 aiohttp/4.0.0a2.dev0', b'Content-Type: multipart/form-data; boundary=b5a80e8f4e9d4fba9fbe89fc85d018ca', b'Transfer-Encoding: chunked', b'Expect: 100-continue', b''])",
+"length": 336,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b'GET / HTTP/1.0', b'Host: 12 0.0.1:44333', b'Connection: close', b'Accept: */*', b'Accep/-Encoding: gzip, deflate, br', b'uSER-aGENT: pYTHON/3.13 AIOHTTP/4.0.0A2.DEV0', b''])",
+"length": 221,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b'GET /path/to HTTP/1.1', b'Host: 127.0.0.1:34641', b'A/: */*', b'User-Agent: Python/3.13 aiohttp/4.0.0a2.dev0', b''])",
+"length": 164,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b'GET /path/to HTTP/1.1', b'Host: 127.0.0.1:34641', b'A/: */*', b'User-Agent: Python/3.13 aiohttp/4.0.0a2.dev0', b''])",
+"length": 164,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b'POST / HTTP/1.1', b'Host: 127.0.0.1:42691', b'Accept-Encoding: gzip, deflate, br', b'User-Agent?: Python/3.13 aiohttp/4.0.0a2.dev0', b'Content-Length: 249', b'Content-Type: multipart/form-data; boundary=89ef488ad9854a3fb50dba62294247a4', b''])",
+"length": 291,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b'GET / HTTP/1.0', b'Host: 127.LF0.0.1:44333', b'Connection: clo', b'Accept: */*', b'Accep/-Encoding: gzip, deflate, br', b'uSER-aGENT: pYTHON/3.13 AIOHTTP/4.0.0A2.DEV0', b''])",
+"length": 222,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b'SPSP#smol //a HTTP/1.3\\r\\n\\r\\nPOST / HTTP/1.1', b'head/er: val', b'', 'HTTP/1.1 20'])",
+"length": 133,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b'POST / HTTP/1.1', b'Accept: */*', b'Accept-Encoding: gzip, deflate, br', b'User-Agent?: Python/3.13 aiohttp/4.0.0a2.dev0', b'Content-Length: 249', b'Content-Type: multipart/form-data; boundary=89ef488ad9854a3fb50dba62294247a4', b''])",
+"length": 281,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b'PHTTP/1.1 20OST / HTTP/1.1', b'head/er: val', b'', 'HTTP/1.1 20'])",
+"length": 114,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b'POST / HTTP/1.1', b'Host: 127.0.0.1:3729/', b'Accept: */*', b'Accept-Encoding: gzip, deflate, br', b'User-Agent: Python/3.13 aiohttp/4.0.0a2.dev0', b'Content-Length: 1048591', b'?Content-Type: application/x-www-form-urlencoded', b''])",
+"length": 282,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b'POST / HTTP/1.1', b'head?eead?er: val', b''])",
+"length": 93,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b'GET / HTTP/1.0', b'Host: 127.LF0.0.1:44333', b'Connection: close', b'Accept: */*', b'Accep/-Encoding: gzip, deflate, br\\t', b'uSER-aGENT: pYTHON/3.13 AIOHTTP/4.0.0A2.DEV0', b''])",
+"length": 226,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b'GET / HTTP/1.0', b'Host: 127.LF0.0.1:44333javascript:', b'Connection: javascript:[\\\\x00-\\\\x1F\\\\x7F-\\\\xFF()<>@,;:\\\\[\\\\]={} \\\\t\\\\\"\\\\\\\\]se', b'Accept: */*', b'Accep/-Encoding: gzip, deflate, br', b'uSER-aGENT: pYTHON/3.13 AIOHTTP/4.0.0A2.DEV0', b''])",
+"length": 295,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b'POST / HTTP/1.1', b'head/er: val', b''])",
+"length": 88,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b'GET /path/to HTTP/ ', b'Host: 127.0.0.1:34641', b'A/: */*', b'User-Agent: Python/3.13 aiohttp/4.0.0a2.dev0', b''])",
+"length": 162,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b'\\xdfnek\\t\\xa0POST / HTTP/1.1', b'head/er: val', b''])",
+"length": 101,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b'HTTP/1.1 200 OK', b'Content-Encoding: gzip', b'Content-Length: 26', b'Content-Type: application/octet-stream', b'Date: Fri, 25 Dec 2026 09:19:50 GMT', b'Se/: Python/3.13 aiohttp/4.0.0a2.dev0', b''])",
+"length": 246,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b'POST / HTTP/1.1', b'Host: 127.0.0.1:37297', b'Accept: */*', b'Accept-Encoding: gzip, deflate, br', b'User-Agent: Python/3.13 aiohttp/4.0.0a2.dev0', b'Content-Length: 1048591', b'?Content-Type: application/x-www-form-urlencoded#smol', b''])",
+"length": 287,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b'HTTP/1.1 200 OK', b'Content-Encoding: gzip', b'Content-Length: 26', b'Content-Type: application/octet-stream', b'Date: Fri, 25 Dec 2026 09:19:50 G__class__?', b'Se/: Python/3.13 aiohttp/4.0.0a2.dev0', b''])",
+"length": 254,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b'POST / HTTP/1.1', b'head?er: val', b''])",
+"length": 88,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b'', b'head/er: val', b'', 'HTTP/1.1 20'])",
+"length": 88,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b'POST / HTTP/1.1', b'head?er: val', b''])",
+"length": 88,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b'POST / HTTP/1.1', b'Host: 127.0.0.1:34459', b'Accept: */*', b'Accept-Encoding: gzip, deflate, br', b'Use/nt: Python/3.13 aiohttp/4.0.0a2.dev0', b'Content-Type: multipart/form-data; boundary=b5a80e8f4e9d4fba9fbe89fc85d018ca', b'Transfer-Encoding: chunked', b'Expect: 100-continue', b''])",
+"length": 334,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b'POST / HTTP/1.1', b'Host: 127.0.0.1:37297', b'Accept: */*', b'Accept-Encoding: gzip, deflate, br', b'User-Agent: Python/3.13 aiohttp/4.0.0a2.dev0', b'Content-Length: 1048591', b'?cONTENT-tYPE: APPLICATION/X-WWW-FORM-URLENCODED', b''])",
+"length": 282,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b'/P\\xfcnktchen???POST / HTTP/1.1', b'head/er: val', b'', 'HTTP/1.1 20'])",
+"length": 119,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b'POST / HTTP/1.1', b'head/er: val', b'', 'HTTP/1.1 20', '\\r\\nutf8numberktchen\\udca0\\udcef\\udcb7'])",
+"length": 145,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b'POST / HTTP/1.1', b'head?er: /P%C3%BCnktchen???val', b''])",
+"length": 106,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b'POST / HTTP/1.1', b'Host: 127.0.0.1:45401', b'//aAccept: */*', b'Accept-Encoding: gzip, deflate, br', b'User-Agent: Python/3.13 aiohttp/4.0.0a2.dev0', b'cONTENT-tYPE: MULTIPART/FORM-DATA; BOUNDARY=CD8887BC2DB24EBF9BC1E15028903229', b'Transfer-Encoding: chunked', b'Expect: 100-continue', b''])",
+"length": 341,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b'POST / HTTP/1.1', b'Host: 127.0.0.1:34459', b'Accept: */*', b'Accept-Encoding: gzip, deflate, br', b'Use/nt: Python/3.13 aiohttp/4.0.0a2.dev0', b'Content-Type: multipart/form-data; boundary=b5a80e8f4e9d4fba9fbe89fc85d018ca', b'Transfer-Encoding: chunked', b'Expect: 100-continue', b''])",
+"length": 334,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b'SPSPPOST / HTTP/1.1', b'Host: 127.0.0.1:42691', b'Accept: */*', b'Accept-Encoding: gzip, deflate, br', b'User-Agent?: Python/3.13 aiohttp/4.0.0a2.dev0', b'Content-Length: 249', b'Content-Type: multipart/form-data; boundary=89ef488ad9854a3fb50dba62294247a4', b''])",
+"length": 311,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b'NBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSPNBSP', b'head/er: val', b''])",
+"length": 1273,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b'POST / HTTP/1.1', b'HEAD/ER: VAL', b'', 'HTTP/1.1 20'])",
+"length": 103,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b'POST / HTTP/1.1', b'Host: 127.0.0.1:34459', b'Accept: */*', b'Accept-Encoding: gzip, deflate, br', b'Use/nt: Python/3.13 aio __globals__tp/4.0.0a2.dev0', b'Content-Type: multipart/form-data; boundary=b5a80e8f4e9d4fba9fbe89fc85d018ca', b'Transfer-Encoding: chunked', b'Expect: 100-continue', b''])",
+"length": 344,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b'POST / HTTP/1.1', b'Host: 127.0.0.1:34459', b'Accept: */*', b'Accept-Encoding: gzip, deflate, br', b'Use/nt: Python/3.13 aiohttp/4.0.0a2.dev0', b\"Content-Type: multipa!#$%&'*+-.^_`|~rt/form-data; boundary=b5a80e8f4e9d4fba9fbe89fc85d018ca\", b'Transfer-Encoding: chunked', b'Expect: 100-continue', b''])",
+"length": 349,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b'ET\" /get HTTP/1.1\\r\\n\\r\\n', b'Host: 127.0.0.1:45401', b'//aAccept: */*', b'Accept-Encoding: gzip, deflate, br', b'User-Agent: Python/3.13 aiohttp/4.0.0a2.dev0', b'cONTENT-tYPE: MULTIPART/FORM-DATA; BOUNDARY=CD8887BC2DB24EBF9BC1E15028903229', b'Transfer-Encoding: chunked', b'Expect: 100-continue', b''])",
+"length": 351,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b'POST / HTTP/1.1', b'Host: 127.0.0.1:42691', b'aCCEPT: */*', b'Accept-Encoding: gzip, deflate, br', b'User-Agent?: Python/3.13 aiohttp/4.0.0a2.dev0', b'Content-Length: 249', b'Content-Type: multipart/form-data; boundary=89ef488ad9854a3fb50dba62294247a4', b'', b'Host: 127.0.0.1:42691', b'Host: 127.0.0.1:42691', b'Host: 127.0.0.1:42691', b'Host: 127.0.0.1:42691', b'Host: 127.0.0.1:42691', b'Host: 127.0.0.1:42691', b'Host: 127.0.0.1:42691', b'Host: 127.0.0.1:42691', b'Host: 127.0.0.1:42691', b'Host: 127.0.0.1:42691', b'Host: 127.0.0.1:42691', b'Host: 127.0.0.1:42691', b'Host: 127.0.0.1:42691', b'Host: 127.0.0.1:42691', b'Host: 127.0.0.1:42691', b'Host: 127.0.0.1:42691', b'Host: 127.0.0.1:42691', b'Host: 127.0.0.1:42691', b'Host: 127.0.0.1:42691', b'Host: 127.0.0.1:42691', b'Host: 127.0.0.1:42691', b'Host: 127.0.0.1:42691', b'Host: 127.0.0.1:42691', b'Host: 127.0.0.1:42691', b'Host: 127.0.0.1:42691', b'Host: 127.0.0.1:42691', b'Host: 127.0.0.1:42691', b'Host: 127.0.0.1:42691', b'Host: 127.0.0.1:42691', b'Host: 127.0.0.1:42691', b'Host: 127.0.0.1:42691', b'Host: 127.0.0.1:42691', b'Host: 127.0.0.1:42691', b'Host: 127.0.0.1:42691', b'Host: 127.0.0.1:42691', b'Host: 127.0.0.1:42691', b'Host: 127.0.0.1:42691', b'Host: 127.0.0.1:42691', b'Host: 127.0.0.1:42691', b'Host: 127.0.0.1:42691', b'Host: 127.0.0.1:42691', b'Host: 127.0.0.1:42691', b'Host: 127.0.0.1:42691', b'Host: 127.0.0.1:42691', b'Host: 127.0.0.1:42691', b'Host: 127.0.0.1:42691', b'Host: 127.0.0.1:42691', b'Host: 127.0.0.1:42691', b'Host: 127.0.0.1:42691', b'Host: 127.0.0.1:42691', b'Host: 127.0.0.1:42691', b'Host: 127.0.0.1:42691', b'Host: 127.0.0.1:42691', b'Host: 127.0.0.1:42691', b'Host: 127.0.0.1:42691', b'Host: 127.0.0.1:42691', b'Host: 127.0.0.1:42691', b'Host: 127.0.0.1:42691', b'Host: 127.0.0.1:42691', b'Host: 127.0.0.1:42691', b'Host: 127.0.0.1:42691', b'Host: 127.0.0.1:42691', b'Host: 127.0.0.1:42691', b'Host: 127.0.0.1:42691', b'Host: 127.0.0.1:42691', b'Host: 127.0.0.1:42691', b'Host: 127.0.0.1:42691', b'Host: 127.0.0.1:42691', b'Host: 127.0.0.1:42691', b'Host: 127.0.0.1:42691', b'Host: 127.0.0.1:42691', b'Host: 127.0.0.1:42691', b'Host: 127.0.0.1:42691', b'Host: 127.0.0.1:42691', b'Host: 127.0.0.1:42691', b'Host: 127.0.0.1:42691', b'Host: 127.0.0.1:42691', b'Host: 127.0.0.1:42691', b'Host: 127.0.0.1:42691', b'Host: 127.0.0.1:42691', b'Host: 127.0.0.1:42691', b'Host: 127.0.0.1:42691', b'Host: 127.0.0.1:42691', b'Host: 127.0.0.1:42691', b'Host: 127.0.0.1:42691', b'Host: 127.0.0.1:42691', b'Host: 127.0.0.1:42691', b'Host: 127.0.0.1:42691', b'Host: 127.0.0.1:42691', b'Host: 127.0.0.1:42691', b'Host: 127.0.0.1:42691', b'Host: 127.0.0.1:42691', b'Host: 127.0.0.1:42691', b'Host: 127.0.0.1:42691', b'Host: 127.0.0.1:42691', b'Host: 127.0.0.1:42691', b'Host: 127.0.0.1:42691', b'Host: 127.0.0.1:42691', b'Host: 127.0.0.1:42691', b'Host: 127.0.0.1:42691', b'Host: 127.0.0.1:42691', b'Host: 127.0.0.1:42691', b'Host: 127.0.0.1:42691', b'Host: 127.0.0.1:42691', b'Host: 127.0.0.1:42691', b'Host: 127.0.0.1:42691', b'Host: 127.0.0.1:42691', b'Host: 127.0.0.1:42691', b'Host: 127.0.0.1:42691', b'Host: 127.0.0.1:42691', b'Host: 127.0.0.1:42691', b'Host: 127.0.0.1:42691', b'Host: 127.0.0.1:42691', b'Host: 127.0.0.1:42691', b'Host: 127.0.0.1:42691', b'Host: 127.0.0.1:42691', b'Host: 127.0.0.1:42691', b'Host: 127.0.0.1:42691', b'Host: 127.0.0.1:42691', b'Host: 127.0.0.1:42691', b'Host: 127.0.0.1:42691', b'Host: 127.0.0.1:42691', b'Host: 127.0.0.1:42691', b'Host: 127.0.0.1:42691', b'Host: 127.0.0.1:42691', b'Host: 127.0.0.1:42691', b'Host: 127.0.0.1:42691', b'Host: 127.0.0.1:42691', b'Host: 127.0.0.1:42691', b'Host: 127.0.0.1:42691', b'Host: 127.0.0.1:42691', b'Host: 127.0.0.1:42691', b'Host: 127.0.0.1:42691', b'Host: 127.0.0.1:42691', b'Host: 127.0.0.1:42691', b'Host: 127.0.0.1:42691', b'Host: 127.0.0.1:42691', b'Host: 127.0.0.1:42691', b'Host: 127.0.0.1:42691', b'Host: 127.0.0.1:42691', b'Host: 127.0.0.1:42691', b'Host: 127.0.0.1:42691', b",
+"length": 13307,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b'POST / HTTP/1.1', b'head/er: val', b'', 'HTTP/1.1 20', '..\\\\'])",
+"length": 111,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b'POST / HTTP/1.1', b'head?er: val', b'', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'head?er: val', b'",
+"length": 8593,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b'HTTP/1.1 200 OK', b'Content-Encoding: gzip', b'Content-Length: 26', b'Content-Type: application/octet-stream', b'Date: Fri, 25 Dec 2026 09:19:50 GMT', b'Se/: Python/3.13 aiohttp/4.0.0a2.dev0', b'', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Content-Length: 26', b'Con",
+"length": 11746,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b'POST / HTTP/1.1LF', b'head?er: val', b''])",
+"length": 90,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b'GET / HTTP/1.0', b'Host: 127.LF0.0.1:44333', b'Connection: close', b'Accept: */*', b'Accep/-Encoding: gzip, deflate, br', b'uSER-aGENT: pYTHON/3.13 AIOHTTP/4.0.0A2.DEV0', b''])",
+"length": 224,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b'POST / HTTP/1.1', b'head/er: val', b'', 'HTTP/1.1 20javascript:'])",
+"length": 114,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b'{{POST / HTTP/1.1', b'head?er: val', b''])",
+"length": 90,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b'GET / HTTP/1.0', b'Host: 127.LF0.0.1:44333', b'Connection: close', b'Accept: */*', b'Accep/-Encoding: gzip, deflate, br', b'uSER-aGENT: pYTHON/3.13 AIOHTTP/4.0.0A2.DEV0', b''])",
+"length": 224,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b'GET /path/to HTTP/1.1', b'Host: 127.0.0.1:34641', b'A/: */*../rfc9110_5_6_2_token_delim', b'User-Agent: Python/3.13 aiohttp/4.0.0a2.dev0', b''])",
+"length": 192,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b'GET / HTTP/1.0', b'Host: 127.LF0.0.1:44333', b'Connection: close', b'Accep/-Encoding: gzip, deflate, br', b'uSER-aGENT: pYTHON/3.13 AIOHTTP/4.0.0A2.DEV0', b''])",
+"length": 208,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b'HTTP/1.1 200 OK', b'Content-Encoding: gzip', b'Content-Length: 26', b'Content-Type: application/octet-stream', b'Date: Fri, 25 Dec 20262026 09:19:50 GMT', b'Se/: Python/3.13 aiohttp/4.0.0a2.dev0', b''])",
+"length": 250,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b'POST / HTTP/1.1', b'Host: 127.0.0.1:34459', b'Accept: */*', b'Accept-Encoding: gzip, deflate, br', b'Use/nt: Python/3.13 aiohttp/4.0.0a2.dev0', b'Content-Type: multipart/form-data; boundary=b5a80e8f4e9d4fba9fbe89fc85d018ca', b'Transfer-Encoding: chunked', b'Expect: 100-continue', b''])",
+"length": 334,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b'GET /path/to HTTP/1.1', b'hOST: 127.0.0.1:34641', b'A/: */*', b'User-Agent: Python/3.13 aiohttp/4.0.0a2.dev0', b''])",
+"length": 164,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b'POST / HTTP/1.1', b'Host: 127.0.0.1:45401', b'//aAccept: */*', b'Accept-Encodingngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngngng: gzip, deflate, br', b'User-Agent: Python/3.13 aiohttp/4.0.0a2.dev0', b'cONTENT-tYPE: MULTIPART/FORM-DATA; BOUNDARY=CD8887BC2DB24EBF9BC1E15028903229', b'Transfer-Encoding: chunked', b'Expect: 100-continue', b''])",
+"length": 939,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b'POST / HTTP/1.1', b'Host: 127.0.0.1:45401', b'//aAccept: */*', b'Accept-Encoding: gzip, deflate, br', b'User-Agent: Python/3.13 aiohttp/4.0.0a2.dev0', b'cONTENT-tYPE: MULTIPART/FORM-DATA; BOUNDARY=CD8887BC2DB24EBF9BC1E15028903229', b'Transfer-Encoding: chunked', b'Expect: 1000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+"length": 4340,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b'GET / HTTP/1.0', b'Host: 127.LF0.0.1:44333', b'Connection: close', b'Accept: */*', b'Accep/-Encoding: gzip, deflate, br', b'uSER-aGENT: pYTHON/3.13 AIOHTTP/4.0A2.DEV0', b''])",
+"length": 222,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b'HTTP/1.1 200 OK', b'Content-Encoding: gzip', b'Content-Length: 26', b'Content-Type: application/octet-stream', b'Date: Fri, 25 Dec 2026 09:19utf8number\\t  GMT', b'Se/: Python/3.13 aiohttp/4.0.0a2.dev0', b''])",
+"length": 256,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b'sTePPOST / HTTP/1.1', b'head?er: val', b''])",
+"length": 92,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b'POST / HTTP/1.1', b'head/er: val', b'', \"[!#$%&'*+\\\\-.^_`|~0-9A-Za-z]+\"])",
+"length": 121,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b'GET /path/to HTTP/1.1', b'Host: 127.0.0.1:34641', b'A/: */*', b'User-Agent: Python/3.13 aiohttp/4.0.0a2.dev0', b'', b'Host: 127.0.0.1:34641'])",
+"length": 190,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b'POST / HTTP/1.1', b'Host: 127.0.0.1:34459', b'Accept: */*', b'Accept-Encoding: gzip, deflate, br', b'Use/nt: Python/3.13 aiohttp/4.0.0a2.dev0', b'Content-Type: multipart/form-data; boundary=b5a/8f4e9d4fba9fbe89fc85d018ca', b'Transfer-Encoding: chunked', b'Expect: 100-continue', b''])",
+"length": 332,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b'POST / HTTP/1.1', b'Host: 127.0.0.1:37297', b'Accept: */*', b'Accept-Encoding: gzip, deflate, br', b'User-Agent: Python/3.13 aiohttp/4.0.0a2.dev0', b'Content-Length: 1048591', b'?Content-Type: application/x-www-form-urlencoded', b''])",
+"length": 282,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b'POST / HTTP/1.1', b'Host: 127.0.//a__globals__:42691', b'Accept: */*', b'Accept-Encoding: gzip, deflate, br', b'User-Agent?: Python/3.13 aiohttp/4.0.0a2.dev0', b'Content-Length: 249', b'Content-Type: multipart/form-data; boundary=89ef488ad9854a3fb50dba62294247a4', b''])",
+"length": 318,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b'POST / HTTP/1.1', b'head/er: val&', b'', 'HTTP/1.1 20'])",
+"length": 104,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b'POST / HTTP/1.1', b'Host: 127.0.0.1:42691', b'Accept: */*', b'Accept-Encoding: gzip, deflate, br', b'User-Agent?: Python/3.13 aiohttp/4.0.0a2.dev0', b'Content-Length: 249', b'Content-Type: multipart/form-data; boundary=89ef488ad9854a3fb50dba62294247a4', b''])",
+"length": 307,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b'POST / HTTP/1.1', b'head?er: val', b'', 'rfc9110_5_6_2_token_deli1\\r\\n\\r\\nm'])",
+"length": 126,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b'POST / HTTP/1.1', b'Host: 127.0.0.1:45401', b'//aAccept: */*', b'Accept-Encoding: gzip, deflate, br', b'User-Agent: Python/3.13 aiohttp/4.0.0a2.dev0', b'cONTENT-tYPE: MULTIPART/FORM-DATA; BOUNDARY=CD8887BC2DB24EBF9BC1E15028903229', b'Transfer-Encoding: chunked', b'Expect: 100-continue', b''])",
+"length": 341,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b'GET /path/to HTTP/1.1', b'Host: 127.0.0.1:34641', b'A/: */*', b'User-Agent: Pythonutf8digit} aiohttp/4.0.0a2.dev0', b''])",
+"length": 169,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b'POST / HTTP/1.1', b'head/er: val', b'', b''])",
+"length": 93,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b'GET /path/to HTTP/1.1', b'Host: 127.0.0.1:34641', b'A/: */*', b'\\t ', b''])",
+"length": 123,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b'GET / HTTP/1.0', b'Host: 127.LF0.0.1:44333', b'Connection: close', b'Accept: */*', b'Accep/-Encoding: gzip, deflate, br', b'upost-SER-aGENT: pYTHON/3.13 AIOHTTP/4.0.0A2.DEV0', b''])",
+"length": 229,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b'GET /test HTTP/1.1\\r\\n%s%s%s: value\\r\\n\\r\\n', b'Host: 127.0.0.1:45401', b'//aAccept: */*', b'Accept-Encoding: gzip, deflate, br', b'User-Agent: Python/3.13 aiohttp/4.0.0a2.dev0', b'cONTENT-tYPE: MULTIPART/FORM-DATA; BOUNDARY=CD8887BC2DB24EBF9BC1E15028903229', b'Transfer-Encoding: chunked', b'Expect: 100-continue', b''])",
+"length": 369,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b' / HTTP/1.1', b'Host: 127.0.0.1:34459', b'Accept: */*', b'Accept-Encoding: gzip, deflate, br', b'Use/nt: Python/3.13 aiohttp/4.0.0a2.dev0', b'Content-Type: multipart/form-data; boundary=b5a80e8f4e9d4fba9fbe89fc85d018ca', b'Transfer-Encoding: chunked', b'Expect: 100-continue', b''])",
+"length": 330,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b'POST / HTTP/1.1', b'head/er: val', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b''])",
+"length": 2588,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b'POST / HTTP/1.1', b'head/er: val', b''])",
+"length": 88,
+"origin": "carved",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b'POST / HTTP/1.1', b'Host: 127.0.0.1:45401', b'//aAccept: */*', b'Accept-Encoding: gzip, deflate, br', b'User-Agent: Python/3.13 aiohttp/4.0.0a2.dev0;', b'cONTENT-tYPE: MULTIPART/FORM-DATA; BOUNDARY=CD8887BC2DB24EBF9BC1E15028903229', b'Transfer-Encoding: chunked', b'Expect: 100-continue', b''])",
+"length": 342,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b'POST / HTTP/1.1', b'head/er: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: r: val', b'', 'HTTP/1.1 20'])",
+"length": 1000,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b'POST / HTTP/1.1', b'head/er: vallllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllll', b''])",
+"length": 387,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b'POST / HTTP/1.1', b'Content-Length: \\xb9', b'Accept: */*', b'Accept-Encoding: gzip, deflate, br', b'Use/nt: Python/3.13 aiohttp/4.0.0a2.dev0', b'Content-Type: multipart/form-data; boundary=b5a80e8f4e9d4fba9fbe89fc85d018ca', b'Transfer-Encoding: chunked', b'Expect: 100-continue', b''])",
+"length": 333,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b'POST TP/1.1', b'Host: 127.0.0.1:37297', b'Accept: */*', b'Accept-Encoding: gzip, deflate, br', b'uSER-aGENT: pYTHON/3.13 AIOHTTP/4.0.0A2.DEV0', b'Content-Length: 1048591', b'?Content-Type: application/x-www-form-urlencoded', b''])",
+"length": 278,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b'POST / file:///etc/passwd{', b'head/er: val', b''])",
+"length": 99,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b'GET /path/to HTTP/1.1', b'Host: 127.0.0.1:34641', b'A/: */*', b'User-Agent: Python/3.13 aiohttp/4.0.0a2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.da2.dev0', b''])",
+"length": 1360,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b'POST / HTTP/1.1', b'head/er: val', b''])",
+"length": 88,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b'', b'Content-Type: application/octet-stream', b'Content-Disposition: form-data; name=\"data.unknown_mime_type\"; filename=\"data.unknown_mime_type\"', b'Co//ntent-Length: 13', b''])",
+"length": 225,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b'POST / HTTP/1.1', b'head/er: val', b'', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1', b'POST / HTTP/1.1'])",
+"length": 488,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b'POST / HTTP/1.1', b'Host: 127.0.0.1:42691', b'Accept-Encoding: gzi.deflate, br', b'User-//aAgent: Python/3.13 aiohttp/4.0.0a2.dev0', b'Content-Length: 249', b'Content-Type: multipart/form-data; boundary=89ef488ad9854a3fb50dba62294247a4', b''])",
+"length": 291,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b'HTTP .1 200 OK', b'Conten?t-Type: application/json', b'', b'Date: Fri, 25 Dec 2026 09:19:49 GMT', b'Server: Python/3.13 aiohttp/4.0.0a2.dev0', b''])",
+"length": 196,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b'GET / HTTP/1.1', b'Host: 127.0.0.1:34917', b'//aAccept: */*', b'Accept-Encoding: gzip, deflate, br', b'User-Agent: Python/3.13 aiohttp/4.0.0a2.dev0', b''])",
+"length": 203,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b'GET / HTTP/1.1', b'?Host: a', b'Transfer-Encoding: chunked', b''])",
+"length": 114,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "aiohttp.http_parser.HeadersParser.parse_headers",
+"arguments": "(<aiohttp.http_parser.HeadersParser object>, [b'GET / HTTP/1.1', b'../Host:st:st:st:st:st:st:st:st:st:st:st:st:st:st:st:st:st:st:st: 127.0.0.1:41797', b'Accept: */*', b'Accept-Encoding: gzip, deflate, br', b'User-Agent: Python/3.13 aiohttp/4.0.0a2.dev0', b'', '\\x00'])",
+"length": 268,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+}
+]
+}

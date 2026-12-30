@@ -1,0 +1,1430 @@
+{
+"fix": "pyjwt_33022c2552",
+"selection_inputs": 129,
+"held_out_inputs": 29,
+"one_pool_split": false,
+"inputs": [
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'iss': 'urn:', '127.0.0.1': ']'}, 'urn:expected')",
+"length": 79,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'iss': 'urn:'}, '\\nurn:expected')",
+"length": 63,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'iss': 'urn:'}, 'urn:xpected')",
+"length": 60,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'iss': 'urn:', '&': '.'}, 'urn:e\\tted')",
+"length": 69,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'iss': 'urn:'}, 'urn:expect>urn:expecteded')",
+"length": 74,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'iss': 'urn:', '@': '\"'}, 'urn:epected')",
+"length": 70,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'some': '', 'iss': 'urn:foo', '}': ' '}, 'urn:foourn:expected')",
+"length": 93,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'iss': 'URN:'}, 'URN:EXPECTED')",
+"length": 61,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'iss': 'urn:', '_': ''}, 'urn:expected')",
+"length": 70,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'iss': 'urn:', '127.0.0.1': ''}, 'urn:expected')",
+"length": 78,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'iss': '', '__class__': ''}, 'urn:expected?')",
+"length": 75,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'iss': 'URN:', ')': '`'}, 'URN:EXPECTED')",
+"length": 71,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'iss': 'urn:', '&': '.'}, 'urn:e/=pected')",
+"length": 72,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'iss': 'urn:', '__class__': 'urn:expected\\x00'}, 'urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:",
+"length": 16082,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'iss': 'urn:', '_': '___globals____class__'}, \"ururn:wrongn:expected'\")",
+"length": 101,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'iss': 'urn:'}, 'urn:expected')",
+"length": 61,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'iss': 'urn:', '127.0.0.1': '\\n'}, 'urn:expected')",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'iss': '', '_': '_'}, 'urn:expected')",
+"length": 67,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'some': 'payload', 'iss': 'urn:foo'}, 'urn:foo\\u202e\\x00')",
+"length": 88,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'iss': ''}, 'urn::expected\\t')",
+"length": 60,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'iss': 'urn:', '__class__': ''}, 'urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:",
+"length": 16066,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'iss': 'urn:', ';': 'urn:expected'}, '>urn:expected')",
+"length": 83,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'iss': 'urn:'}, 'urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:')",
+"length": 1249,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'iss': 'urn:'}, 'urn:expected')",
+"length": 61,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'iss': 'urn:', '_': '\\u202e'}, 'urn:expected')",
+"length": 76,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'iss': 'urn:'}, 'urn:expected#')",
+"length": 62,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'iss': 'urn:', '__class__': '', '../': '>'}, 'urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:",
+"length": 16086,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'some': 'payload', 'iss': 'urn:foo', '`': '\\u202e'}, 'urn:foo\\u202eurn:')",
+"length": 103,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'iss': 'urn:', '&': '}'}, 'urn:expectedurn:')",
+"length": 75,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'iss': 'urn:'}, 'urn:expected&')",
+"length": 62,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'iss': 'urn:', '&': '.'}, 'urn:expected\\u202e')",
+"length": 77,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'iss': 'urn:', '__class__': 'urn:expected'}, 'urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:",
+"length": 16078,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'iss': 'urn:', '.': ')'}, 'urn:expected')",
+"length": 71,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'iss': 'urn:'}, 'ururn:wrongn:expectedddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd')",
+"length": 369,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'iss': 'urn:'}, 'urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:')",
+"length": 1249,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'iss': 'urn:'}, 'urn:expurn:expecurn:expectedtedected')",
+"length": 85,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'iss': 'urn:', '__class__': ''}, 'urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:",
+"length": 16066,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'iss': 'urn:', '127.0.0.1': '>'}, 'urn:expecurn:expectedted')",
+"length": 91,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'iss': 'urn:', '.': '/'}, 'urn:expected')",
+"length": 71,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'iss': 'urn:', '_': '_'}, 'urn:expected')",
+"length": 71,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'iss': 'urn:', '@': '\"..\\\\?__class__'}, 'urn:expected')",
+"length": 85,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'some': 'payload', 'iss': 'urn:foo'}, '\\turn:foo\\u202eurn:')",
+"length": 90,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'iss': 'urn:'}, 'urn:URN:EXPECTEDexpected')",
+"length": 73,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'iss': 'urn:', '.': 'urn:foo\\u202eurn:'}, 'urn:expected')",
+"length": 87,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'iss': 'urn:', '__class__': ''}, 'urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:",
+"length": 16066,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'iss': 'urn:', ' ': '/'}, 'urn:expected')",
+"length": 71,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'iss': 'urn:', '&': '.'}, 'urn:expected')",
+"length": 71,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'iss': 'file:///etc/passwd'}, 'urn:expecurn:expectedtedfile:///etc/passwd')",
+"length": 105,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'iss': 'urn:'}, 'urn:eurn:wrongxpected')",
+"length": 70,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'some': '', 'iss': 'urn:foo'}, 'urn:foourn:expected')",
+"length": 83,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'iss': '', '/': '-'}, 'urn:expectedurn:expected')",
+"length": 79,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'iss': 'urn:expected'}, '>urn:expected')",
+"length": 70,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'iss': 'urn:', '_': '_'}, 'urn:expected')",
+"length": 71,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'iss': 'urn:'}, 'urn:expected')",
+"length": 61,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'iss': 'urn:'}, 'urn:expected')",
+"length": 61,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'iss': 'urn:'}, 'urn:urn:expectedexpected')",
+"length": 73,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'iss': 'urn:'}, 'urn:expectedurn:expected')",
+"length": 73,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'iss': 'urn:'}, 'urn:expected')",
+"length": 61,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'some': '', 'iss': 'urn:foo'}, 'urn:foourn:expected')",
+"length": 83,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'iss': 'urn:'}, 'urn::expected\\t')",
+"length": 64,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'iss': 'urn:'}, 'urn:xpected}')",
+"length": 61,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'iss': ''}, 'urn:expectedurn:expected')",
+"length": 69,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'iss': 'urn:', '@': 'urn:foourn:expected\"'}, 'urn:expected')",
+"length": 90,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'iss': 'urn:', '>': 'urn:expected'}, 'ururn:wrongn:expected')",
+"length": 91,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'iss': 'urn:', '_': '('}, 'urn:expected')",
+"length": 71,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'iss': 'urn:'}, 'urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:ur}n:urn:urn:urn:urn:urn:expected')",
+"length": 1262,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'some': 'payload', 'iss': 'urn:foo'}, 'urn:foo\\u202eurn:')",
+"length": 88,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'iss': 'urn:'}, 'urn:expected')",
+"length": 61,
+"origin": "carved",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'iss': 'urn:'}, 'ururn:wrongn:expxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpxpected')",
+"length": 668,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'iss': 'urn:'}, 'urn:expected')",
+"length": 61,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'iss': ''}, 'urn:expectedurn:expectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedectedected')",
+"length": 1564,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'iss': 'urn:'}, 'urn:expected//')",
+"length": 63,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'iss': 'urn:'}, 'urn/urn:exp\\nd')",
+"length": 63,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'iss': 'urn:', '__class__': ''}, 'urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:",
+"length": 16065,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'iss': 'urn:', '__class__': '('}, 'urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn",
+"length": 16067,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'iss': 'urn:', '@': '\"'}, 'urn:expected')",
+"length": 71,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'iss': 'urn:'}, 'urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:')",
+"length": 1249,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'iss': 'urn:'}, 'urn:xpectedurn:')",
+"length": 64,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'iss': 'URN:'}, 'URN:EXPECTED')",
+"length": 61,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'iss': 'urn:'}, 'urn:expecte')",
+"length": 60,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'iss': 'urn:', '@': 'file:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile:///etc/passwdfile://",
+"length": 5470,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'iss': 'urn:'}, 'urn:expecurn:expectedted')",
+"length": 73,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'iss': 'urn:'}, 'ururn:wrongn:expected')",
+"length": 70,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'iss': 'urn:'}, 'urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urrn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:')",
+"length": 1246,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'iss': '', '&': '.'}, 'urn:expected')",
+"length": 67,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'some': '>', 'iss': 'urn:expected'}, 'urn:foourn:expected')",
+"length": 89,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'some': 'payload', 'iss': 'urn:foo'}, 'urn:foo\\u202eurn:')",
+"length": 88,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'iss': 'urn:', '_': '.', '&': '-'}, 'urn:expeurn:expectedcted')",
+"length": 93,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'iss': 'urn:'}, 'urn:eurn:urn::expected\\twrongxpected')",
+"length": 85,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'some': '>ppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppayload', 'iss': 'urn:foo'}, 'urn:foo\\u202eurn:')",
+"length": 388,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'iss': 'urn:'}, 'urn:xpe\\t')",
+"length": 58,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'iss': 'urn:', '.': ')'}, 'urn:expecteded')",
+"length": 73,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'iss': 'urn:', '-': '`'}, 'urn:expecurn:expectedted')",
+"length": 83,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'iss': 'urn:'}, '>urn:expected')",
+"length": 62,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'iss': 'urn:', '.': ')'}, '\"urn:foourn__globals__(pected')",
+"length": 88,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'iss': 'urn:'}, 'urn::expected\\t')",
+"length": 64,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'iss': 'urn:', '.': ')'}, 'urn:expect[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[t[\\n')",
+"length": 670,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'iss': 'urn:', '127.0.0.1': ']'}, 'urn:expected')",
+"length": 79,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'iss': 'urn:', '__class__': ''}, 'urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:",
+"length": 16067,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'iss': 'URN:'}, 'URN:EXPECTED')",
+"length": 61,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'iss': 'urn:'}, '>urn:expected<')",
+"length": 63,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'some': '', 'iss': 'urn:foo', '{{': 'file:///etc/passwd'}, 'urn:foourn:expected[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[",
+"length": 4111,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'iss': 'urn:', '&': '.', '\\u202e': '?'}, 'urn:expected')",
+"length": 86,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'iss': 'urn:', '127.0.0.1': ']'}, 'urn:eed')",
+"length": 74,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'iss': 'urn:'}, 'urn:eurn:wrongxpected\\u202e')",
+"length": 76,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'iss': 'urn:'}, '>urn:expected')",
+"length": 62,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'iss': 'urn:', '@': '\"'}, 'urn:foo\\u202eururn:expectedn:')",
+"length": 88,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'some': '', 'iss': 'urn:foo'}, 'urn:foourn:expected&')",
+"length": 84,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'iss': ''}, 'urn:expectedurn:expected')",
+"length": 69,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'iss': 'urn:', '_': 'urn:expected'}, 'urn:expected')",
+"length": 82,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'iss': 'urn:', '.': ')'}, 'urn:expected')",
+"length": 71,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'some': '\\r\\n', 'iss': 'urn:foo'}, 'urn:foourn:expected')",
+"length": 87,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'iss': 'urn:', '__class__': ''}, 'urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:",
+"length": 16076,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'iss': 'urn:', ':': '}'}, '>urn:expected')",
+"length": 72,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'iss': 'urn:'}, 'urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:ur rn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:')",
+"length": 1247,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'iss': 'urn:', '.': ')'}, '{{urn:expected')",
+"length": 73,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'iss': 'urn:', '.': '{{'}, '%2e%2e/urn:expected')",
+"length": 79,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'iss': 'urn:', '@': '.'}, 'urn:expecurn:expectedted')",
+"length": 83,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'iss': 'urn:'}, 'urn::ex:expected\\t')",
+"length": 67,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'iss': 'urn:'}, 'ururn:wrongn:expected')",
+"length": 70,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'iss': 'urn:', '@': '}'}, 'urn:expected')",
+"length": 71,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'iss': 'urn:', '.': ')'}, 'urn:expected')",
+"length": 71,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'iss': 'urn:', '127.0.0.1': ']'}, 'urn:expected')",
+"length": 79,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'iss': 'urn:', '?': ' '}, 'urn:foourn:expected')",
+"length": 78,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'iss': 'urn:', '__class__': ''}, 'urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:urn:",
+"length": 16068,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'some': '', 'iss': 'urn:foo'}, 'urn:foourn:expected')",
+"length": 83,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'iss': 'urn:'}, 'urn:expecurn:expectedted')",
+"length": 73,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'iss': 'urn:', 'http://evil.com': '\\r\\n'}, 'urn:expected')",
+"length": 88,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'iss': 'urn:'}, 'urn:xpec d[')",
+"length": 60,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'iss': 'urn:'}, 'urn:expected/')",
+"length": 62,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'some': 'payload', 'iss': 'urn:foo'}, '$urn:foo')",
+"length": 79,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'iss': 'urn:'}, 'urn:expecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpecxpected')",
+"length": 1257,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'iss': 'urn:'}, 'urn:expected')",
+"length": 61,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'iss': 'urn:', '\\\\': '..\\\\'}, 'urn:wrong')",
+"length": 72,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'some': 'payload', 'iss': 'urn:foo'}, 'urn:foo{{')",
+"length": 80,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'iss': 'urn:'}, 'urn:wrong')",
+"length": 58,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'iss': 'ur'}, 'urn:expected')",
+"length": 59,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'iss': 'urn:'}, 'urn:exp[ected')",
+"length": 62,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'iss': 'http://evil.com', '\\u202e': '\\r\\n'}, 'http://evil.comurn:expected')",
+"length": 105,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'iss': 'urn:'}, 'urn:expected ')",
+"length": 62,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'iss': 'urn:'}, 'urn:\\x00xpected')",
+"length": 64,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'iss': 'urn:', 'javascript:': '&'}, 'urn:expected')",
+"length": 81,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'iss': 'urn:'}, 'urn:exp/ected')",
+"length": 62,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'iss': '', 'exp': 1798124652, 'claim': 'insanity', 'javascript:': 'urn:expected'}, '>')",
+"length": 117,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'iss': 'urn:'}, 'urn:expected')",
+"length": 61,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'iss': 'urn:', '\\u202e': '127.0.0.1'}, 'urn:expected')",
+"length": 84,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'iss': ''}, 'urn:expected')",
+"length": 57,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'iss': 'urn:'}, 'urn:expected')",
+"length": 61,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'some': 'paylo.', 'iss': 'urn:foo'}, 'urn:foo//')",
+"length": 79,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'some': 'payload', 'iss': 'urn:foo'}, 'urn:foo\\x00')",
+"length": 82,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'iss': 'urn:'}, 'urn:expected')",
+"length": 61,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'some': 'payload', 'iss': 'urn:foo'}, '}urn:foo')",
+"length": 79,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'iss': 'urn:'}, 'urn:expected__globals__')",
+"length": 72,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'some': '`[', 'iss': ''}, 'urn:wrong')",
+"length": 68,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'iss': 'urn:'}, 'urn:ex ed\\n')",
+"length": 60,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'iss': 'urn:', '\\n': '__globals__'}, 'urn:expected')",
+"length": 82,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'iss': 'urn:'}, 'urn:ex<__globals__ted')",
+"length": 70,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "jwt.api_jwt.PyJWT._validate_iss",
+"arguments": "(<jwt.api_jwt.PyJWT object>, {'iss': 'urn:'}, 'urn:expected')",
+"length": 61,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+}
+]
+}

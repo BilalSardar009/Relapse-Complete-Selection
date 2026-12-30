@@ -1,0 +1,2339 @@
+{
+"fix": "gitpython_d9ddb55bdc",
+"selection_inputs": 150,
+"held_out_inputs": 109,
+"one_pool_split": false,
+"inputs": [
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/tmp/tmpvky904rl/repo-0') {'template': '/tmp///tmpvky904rl/template%2e%2e/'}",
+"length": 108,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '') {'templa': '/tmseparate_git_digit-dir vky904rl/repo-0'}",
+"length": 90,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '__globals____globals__') {'separate_git_dir': '/t/-p/tmpvky904rl/git-dirA'}",
+"length": 107,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, \"'\") {'templa': '/tmp/tmpvky904rl/templa '}",
+"length": 74,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/ttmpvky904rl/repo-3') {'separate_git_di': ''}",
+"length": 78,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/tmp/tmpvky904rl/repo-2') {'separate_git_dir': '--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git",
+"length": 5482,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, 'file:///etc/passwd') {'separate_git_dir': '/tmp/tmpvky904rl/git-dir'}",
+"length": 101,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '\\np/tmpvky904rl/repo-2') {'separate_git_dir': '/tmp/tmpvky904rl/git-dir'}",
+"length": 105,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, 'aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+"length": 4074,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/tp/tmpvAky904rl/repo-3') {'separate_git_di': '/{Options to :manpage:`git-init(1)` that permit unsafe code execution or I/O.p/tmps3mqcpir/repo'}",
+"length": 176,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/tmp/tmpvky904rl.-0') {'template': '/tmp/tmpvky904rl/template@'}",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/TMP/MPVKY904RL/REPO-1') {'templa': '___________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________",
+"length": 4071,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '127.0.0.1/TMP/TMPVKY904RL/GIT-DIR') {'separate_git_di': \"'/tmp/tmpvky904rl/git-dir\"}",
+"length": 116,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '____________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________') {'template': ':/t-template/tmpvky904rl/template'}",
+"length": 384,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '&&&&&&&&&&&&&&&&&&&&') {'templa': \"'\"}",
+"length": 70,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, 'REPO-REPO-REPO-REPO-REPO-REPO-REPO-REPO-REPO-REPO-REPO-REPO-REPO-REPO-REPO-REPO-REPO-REPO-REPO-REPO-') {'separate_git_di': '/tmp/tmpvky904rl/git-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-d\\ni-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-dir'}",
+"length": 1078,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/tmp/tmpvky904rl/rrepo-0') {'template': '--separa\\\\e-git-dir'}",
+"length": 94,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/TMP}?VKY904RL/REPO-2') {'separate_git_dir': '/tmp/tmpvky904rl/git-dir'}",
+"length": 104,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                ",
+"length": 4072,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/tmp/tmpvky904rl/repo-1') {'templa': '/tmp/tmpvky904rl/template'}",
+"length": 97,
+"origin": "carved",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/tmp/tmpvky904rl//epo-0') {'template': '/tmp/tmpvky904rl/repo-3'}",
+"length": 97,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/tmp/tmpvky904rl/repo-3') {'separate_git_di': ':'}",
+"length": 82,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/TMP/TMPVKY904RL/REPO-3') {'separate_git_di': '/tmp/tmpvky904rl/git-dir__class__'}",
+"length": 114,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/tmp/test_init_repo_objecticb3d26a/bare-repo') {'template': '/tmp/tmps3mqcpir/repo'}",
+"length": 116,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/tmp/tmps3mqcpir/rep)o') {'template': 'separateeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee_git_di ', 'allow_unsafe_options': False}",
+"length": 419,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::') {'separate_git_di': ']/.TMPVKY904RL/GIT-DIR'}",
+"length": 380,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/tmp/tmpvky904rl/repo-0') {'template': '/tmp///tmpvky904rl/template'}",
+"length": 101,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/tmp/tmpvky904rl/repo-2templa__class__') {'separate_git_dir': 'Options to :manpage:`git-init(1)` that permit unsafe code execution or I/O./tmp/tmpvky904rl/git-dir'}",
+"length": 196,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, 'Options to :manpage:`git-init(1)` that permit unsafe code execution or I/O.git-dirgit-dir') {'separate_git_di': '/tmp/tmpvky904rl/gr'}",
+"length": 166,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, 'templa') {'template': '__globa/tmp/tmpvky904rl/girls__'}",
+"length": 88,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, 'template') {'template': ''}",
+"length": 59,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/tmp/tmpvky904rl/git-dir') {'separate_git_di': '/tmp/tmpvky904rl/git-dirseparate_git_dir'}",
+"length": 122,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/tmp/tmpvky904rl/rep/0') {'template': '/tmp/tmpvky904rl/template@'}",
+"length": 99,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/tmp/separate_gtmpvky904r\\to-3') {'separate_git_di': '/tmp/tmpvky904rl/git-dirrepos/foo/bar.git'}",
+"length": 129,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, 'templatrepo-?') {'template': '/t\\rtmpvky904r\\tplate'}",
+"length": 85,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/tmp/tmps3mqcpir/rep)o') {'template': 'separate_git_di', 'allow_unsafe_options': False}",
+"length": 119,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/tOptions to :manpage:`git-init(1)` that permit unsafe code execution or I/O.http://evil.comst_update_clone_multi_options_argument88ks5miv/parent') {'templa': \"'repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-\"}",
+"length": 1695,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/tmp/tmpvky904rl/r//repopo-1') {'templa': '/tmp/tmpvky904rl/template'}",
+"length": 102,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, 'separate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate",
+"length": 60082,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '\\u202e') {'separate_git_di': '/tmp/tmpvky904rl/git-dir'}",
+"length": 88,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/tmp/tmpvk/tmp/test_renamee5b95peb/parenty904rl/repo-1') {'templa': '/tmp/tmpvky904rl/te):e'}",
+"length": 125,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '%2e%2e/') {'templa': '\"/tmp/tmpvky904rl/template'}",
+"length": 82,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, 'file:///etc/passwd/tmp/tmpvky904rl/repo-0') {'template': '/template__class__MP/TMPVKY904RL/TE\\\\PLATE'}",
+"length": 134,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/tmp/tmpvky904rl/repo-3') {'separate_git_di': '/tmp/test_update_afterinit_refuses_non_empty_checkoutp89skejf/parent'}",
+"length": 149,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/TMP/TMPVKY904RL/REPO-/TMP/TEST_UPDATE_TO_LATEST_REVISION_AFTER_DEINIT_FETCHES_REMOTEGT4H8YDP/PARENT3') {'separate_git_di': ';'}",
+"length": 160,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '..\\\\__globals__') {'separate_git_di': '/tmp/tmpvky904rl/git-dir'}",
+"length": 97,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '>') {'templa': '/tmp/tmpvky9\\r\\nseparate_git_dirrl/repo-0'}",
+"length": 91,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '?/tmp/test_init_repo_objecticb3d26a/bare-repo') {'template': '127.0.0.1separate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git",
+"length": 4605,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/tmp/tmpvky904rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrl/repo-1') {'templa': '/tmp/tmpvky904rl/mplate\\x00'}",
+"length": 398,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/tmp/tmpvky904rl$Options to :manpage:`git-init(1)` that permit unsafe code execution or I/O.repo-3') {'separate_git_di': '/tmp/tmpvky904rl/git-dir'}",
+"length": 180,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/tmp/tmpvky904rl/repo-1\\r\\n') {'templa': '/tmp/tmpvky904rl/template '}",
+"length": 102,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '//') {'templa': '/tmp/tmpvky904rl/template'}",
+"length": 76,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, 'separate_git_dir/tOptions to :manpage:`git-init(1)` that permit unsafe code execution or I/O.__class__pvky904rl/repo-0') {'template': '/tmp/tmtempla{{904rl/template'}",
+"length": 198,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '.tmpvky904rl/repo-3') {'separate_git_di': '/tmp/tmpvky904rl/repo-0'}",
+"length": 100,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/tmp/tmpvkrl/repo-3$') {'separate_git_di': ''}",
+"length": 78,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/tmp}?vky904rl/repo-2') {'separate_git_dir': '/tmp/tmpvky904../;it-dir'}",
+"length": 104,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/tmp/tmpvky9repo-1\\t') {'templa': '(/tmp/tmpvky904rl/template'}",
+"length": 95,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/tmp/tmpvky904rl/repo-2') {'separate_git_dir': '/TMP/TMPVKY904RL/GIT-DIRa'}",
+"length": 107,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '=') {'template': '/TMP/TMPS3MQCPIR/TEMPLATE', 'allow_unsafe_options': False}",
+"length": 108,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/tmp/tmpvky904rl/repo-2') {'separate_git_dir': '/tmp/tmpvky904rl/git-dir'}",
+"length": 106,
+"origin": "carved",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/tmp/tmpvky904rl/repo-1') {'templa': '}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}'}",
+"length": 370,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/tmp/tmpvky90(>em&plate') {'template': 'repo-/tmp/tmpvky904rl/template'}",
+"length": 104,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/tmp/tmpvky904rl/repo-3template') {'separate_git_di': '/tmp/tmpvky904rl-dir'}",
+"length": 109,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/tmp/tmpvky904rl/repo-2templa__class__') {'separate_git_dir': '\\t'}",
+"length": 99,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, 'separate_git_dirfile:///etc/passwd') {'separate_git_dir': '/tm/tmp/tmpv\\n04rl/repo-/tmp/test_update_after_deinit_fetches_new_gitlink_commit4q268x55/source0p/tmpvky904rl/git-dir'}",
+"length": 210,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/tmp/tmpvky904rl/rep/tmp/test_hook_uses_shell_not_from_cwdzwcllzvco-1') {'templa': '/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp",
+"length": 16139,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/tmp/tmpvky904r..\\\\separate_git_direpo-0') {'template': '/tmp/tmpvky#904rl/template'}",
+"length": 117,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/TVKY904RL/REPO-1') {'templa': '/tmp/tmpvky904rl/template'}",
+"length": 91,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/tmp/tmpvky904rl/repo-2') {'separate_git_dir': \"http://evil.com'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''/''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''\"}",
+"length": 393,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/tmp/tmpvAky904rl/repo-3') {'separate_git_di': '/tmp/tmps3mqcpir/re/tmp/tmpvky904rl/repo-2po'}",
+"length": 126,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/tmp/tmpvky904rl/repo-0Options to :manpage:`git-init(1)` that permit unsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsnsns",
+"length": 8172,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/tm/tmp/tmpvky904rl/git-dirtemplap/tmpvky904rl/repo-0') {'template': '/t-template/tmpvky904rl/template'}",
+"length": 136,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '') {'template': 'separate_git_di', 'allow_unsafe_options': False}",
+"length": 97,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/tmp/tmpvktemplatefile:///etc/passwd04rl/repo-0') {'template': 'tmpvky904rl/template'}",
+"length": 118,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '\\np/tmpvky904rl/repo-2') {'separate_git_dir': '127.0.0.1'}",
+"length": 90,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/tmp/tmpvky904rl/repo-3repo-') {'separate_git_di': 'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+"length": 4086,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/tmp/tmpvktemplatefile:///etc/passwd04rl/repo-0') {'template': \"\\n/tmpvky904rl/template'\"}",
+"length": 122,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '') {'separate_git_di': '/tmp/test_update_after_deinit_refuses_non_empty_checkoutp89skejf/parent'}",
+"length": 129,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/TMP/TMPVKY904RL/REP/TMP/TEST_HOOK_USES_SHELL_NOT_FROM_CWDZWCLLZVCO-1') {'templa': '/tmp/tmpvky904rl/templatefile:///etc/passwd'}",
+"length": 161,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/tmp/tmpvktemplatefi.//etc/passwd04rl/repo-0') {'template': '\\n/tmpvky904rl/template'}",
+"length": 118,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/tmp/tmpvky904rl/repo-\\x00separate_git_di') {'separate_git_dir': '/tmp/tmpvky904rl/dir'}",
+"length": 120,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/tOptions to :manpage:`git-init(1)` that permit unsafe code execution or I/O.__class__pvky904rl/repo-0') {'template': '/tmp/tmtempla{{904rl/temp/tmp/tmpvky904rl/repo-2late'}",
+"length": 205,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/tmp}?vky904rl/repo-2') {'separate_git_dir': '/tmp/pvky904rl/git-dir'}",
+"length": 102,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/tmp/tmpvky\\tl/repo-2') {'separate_git_dir': '/tmp/tmpvky904rl/git-dir'}",
+"length": 104,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/tmp/tmpvky904rl/repo-\\x00separate_git_di') {'separate_git_dir': '/tmp/tmpvky904rl__globals__/dir'}",
+"length": 131,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/tmp}?vky904rl/repo-2') {'separate_git_dir': '/tmp/tmpvky904rl/git-dir'}",
+"length": 104,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, 'TEMPLA') {'template': 'repo-'}",
+"length": 62,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '') {'templa': 'templatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatemplatempla'}",
+"length": 1849,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/tmp/tmpvky904rl/repo-0') {'template': '/tmp/test_update_after_deinitxv0fcpab/parent'}",
+"length": 118,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::-') {'separate_git_di': '/.tmpvky904rl/gTEMPLATEit-dir'}",
+"length": 388,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/tmseparate_git_digit-dir vky904rl/repo-0') {'template': '/tmp/tmpvk/tmp/test_renamee5b95peb/parenty904rl/repo-1'}",
+"length": 146,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/tmp/tmpvky904rl/repoooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo-2') {'separate_git_dir': '/tmp/tmpvky904rl/git-dir('}",
+"length": 406,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '>') {'templa': '/tmp/tmp_A4rl/template'}",
+"length": 72,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '') {'templa': \"'\"}",
+"length": 50,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, 'file:///etc/passwd/tmp/tmpvky904rl/repo-0') {'template': '/tmp/tmpvky904rl/te\\\\plate'}",
+"length": 118,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '///tmp/tmpvky904rl/repo-3') {'separate_git_di': '/TMP/TMPVKY904RL/GIT-DIR'}",
+"length": 107,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/tmp/tmpvky904rl/repo-3') {'separate_git_di': '/tmp/tmpvky904rl/repo-0'}",
+"length": 104,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/tmp/tmpvky904rl/rrepo-0') {'template': '/tmp/tmpvk04rl/tempfile:///etc/passwdlate'}",
+"length": 116,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/TMP/TMPVKY904RL/REPO-/TMP/TEST_UPDATE_TO_LATEST_REVISION_AFTER_DEINIT_FETCHES_REMOTEGT4H8YDP/PARENT3') {'separate_git_di': ''}",
+"length": 159,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '') {'separate_git_dir': '\\r\\x00'}",
+"length": 65,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/tmp/tmpvky904rl/re__class__po-2templa__class__') {'separate_git_dir': '/TMP/TMPVKY904RL/GIT-DIR'}",
+"length": 130,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '') {'template': '/tmp/tmps3mqcpir/template', 'allow_unsafe_options': False}",
+"length": 107,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/t/tmp/test_clone_from_keeps_env1516yus1/repomp/tmmmmmmmmmmmmmmmmmmmmpvky904rl/repo-0') {'template': '/tmp/tmpvky904rl/template'}",
+"length": 161,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '\\t/ttmpvky904rl/repo-3') {'separate_git_di': '/tmp/tmpvky904rl/git-dir'}",
+"length": 104,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/tmp/tmpvky904rl/repo-0') {'template': '\"/tmp/tmpvky9/04rl/template'}",
+"length": 101,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/tmp/tmpvky904rl/repo-3') {'separate_git_di': ''}",
+"length": 81,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\n\\r\\n\\r\\n') {'separate_git_dir': '/tmp/tmpvky904rl/git-dir'}",
+"length": 161,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '') {'separate_git_di': '/tmp/tmpvky904rl/git-\\t__class__ir'}",
+"length": 92,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/tmp/tmps3mqcpir/repo') {'template': '/tmp/tmps3mqcpir/template', 'allow_unsafe_options': False}",
+"length": 128,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/tmp/tmpvky90A<l/repo-3') {'separate_git_di': '/tmp/tmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpvtmpv",
+"length": 16101,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, 'separate_git_dirseparate_git_dir') {'template': '/tmp/test_update_after_deinitxv0fcpab/parent'}",
+"length": 127,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/tmp/tmpvky904rl/ro-2') {'separate_git_dir': \"'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''\"}",
+"length": 377,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '$/tmp/tmpvky\\tl/repo-2') {'separate_git_dir': '/tmp/tmpvky904rl/git-dir'}",
+"length": 105,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '') {'templa': '--separate-git-dir'}",
+"length": 67,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n') {'separate_git_dir': '/tmp/tmpvky904rl/g\\n)-dir'}",
+"length": 164,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/tmseparate_git_digit-dir vky904rl/repo-0') {'template': '/tmp/tmpvky904rl/git-dir-'}",
+"length": 117,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, 'repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-repo-') {'separate_git_di': '/tmp/tmpvky904rl/]separate_git_dirit-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-di-dir'}",
+"length": 1095,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, 'templa/tmp/tmpvky904rl/repo-3') {'separate_git_di': '/tmp/tmpv/tmp/tmpvky904rl/templateky904rl/git-dir-'}",
+"length": 137,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/tmp/tmpvky904rl/git-dir') {'separate_git_dir': '/tmp/tmpvky904rl/git-dir'}",
+"length": 107,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/tmp/p/tmpvky904rl/repo-3') {'separate_git_dir': '/tmp/tmpvky904rl/git-d/tmp/tmpvky904rl/repo-3ir'}",
+"length": 131,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '--separate-git-dir/tmp/tmpvky904rl/repo-0') {'template': '/tmp/tmpvky904rl/template@'}",
+"length": 118,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, 'file:///etc/passwd') {'template': 'repo-'}",
+"length": 74,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '') {'separate_git_di': '/TMP/TMPVKY904RL/GIT-DI'}",
+"length": 81,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '') {'template': '\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\nseparate_git_dir'}",
+"length": 107,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/tOptions to :manpage:`git-init(1)` that permit unsafe code execution or I/O.__class__pvky904rl/repo-0') {'template': 'A/tmp/tmtempla{{904rl/template'}",
+"length": 183,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, 'tem\\\\') {'template': 'Options to :manpage:`git-init(1)` that permit unsafe code execution or I/O./tmp/tmpvky904rl/template'}",
+"length": 156,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '#/tmp/tmpvky904rl/git-dir') {'templa': '/tmp/tmpvky904rl/template'}",
+"length": 99,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, 'git-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dirgit-dir') {'template': '/tmp/tmpvky904rl/te%2e%2e/Options to :manpage:`git-init(1)` that permit unsafe code execution or I/O.plate'}",
+"length": 2257,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '') {'templa': ''}",
+"length": 49,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/tmpvky904rl/repo-2') {'separate_git_dir': \"''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''\"}",
+"length": 378,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/tmp/tmpOptions to :manpage:`git-init(1)` that permit unsafe code execution or I/O.=04rl/repo-/tmp/tmpvky904rl/repo-13') {'separate_git_di': '/TMP/TMPVKY9.RL/GIT-DIR'}",
+"length": 199,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/tmpgit-dirOptions to :manpage:`git-init(1)` that permit unsafe code execution or I/O.tmpvky904rl/repo-1') {'templa': ''}",
+"length": 153,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/tmp/tmpvky904rl/repo-0') {'template': '/tmp/tmpvky904rl/template'}",
+"length": 99,
+"origin": "carved",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/tmp}?vky904rl/repo-2') {'separate_git_dir': '/tmp/ky904rl/git-dir'}",
+"length": 100,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, ' separate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparate_git_diseparat",
+"length": 60096,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>') {'template': '/tmp/tmpvky904rl]_late'}",
+"length": 373,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, 'file:///etc/passwd') {'template': '/tmp/tmpvky904rl/repo-0'}",
+"length": 92,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, 'repo-/tmp/test_update_clone_multi_options_argument88ks5miv/parent') {'templa': '127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1127.0.0.1'}",
+"length": 2814,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '') {'separate_git_di': ''}",
+"length": 58,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/tmp/tmpvky904rl/repo-1') {'templa': '/tOptions to :manpage:`git-init(1)` that permit unsafe code execution or I/O.__class__pvky904rl/repo-0'}",
+"length": 174,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/TMP/MPVKY904RL/REPO-1') {'template': '/tmp/tmps3mqcpir/template', 'allow_unsafe_options': False}",
+"length": 129,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '%00&p}?vky904rl/repo-2') {'separate_git_dir': '/tmp/tmpvky904rl/git-dir'}",
+"length": 105,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, 'git-dirgit-dir') {'template': '?/tmp/test_update_after_deinit_refuses_non_empty_checkoutp89skejf/parent'}",
+"length": 137,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/tmp/tmpvky904rl/repo-2%2e%2e/separate_git_di') {'separate_git_dir': ''}",
+"length": 104,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/TMPgit-dir/TMPVKY90404RL/-3') {'separate_git_di': '/tmp/tmpvtemplateOptions to :manpage:`git-init(1)` that permit unsafe code execution or I/O.y904rl/git-dir'}",
+"length": 192,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/tmp/tmpv\\n04rl/repo-/tmp/test_update_after_deinit_fetc/tmp/tmpvky904rl-di/tmp/tmpOptions to :manpage:`git-init(1)` that permit unsafe code execution or I/O.=04rl/repo-/tmp/tmpvky904rl/repo-13rhes_new_gitlink_commit4q268x55/source0') {'template': '/tmp/tmpvky904rl/template'}",
+"length": 307,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/tmp}?vky904rl/repo-2') {'separate_git_dir': '}'}",
+"length": 81,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/tmp/tmpvky904rl/repo-3') {'separate_git_di': '</tmp/tmpvky904rl/git-dir__globals__'}",
+"length": 117,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/TMP/\\x00PVK/tmp/tmpvky904rl/ plateY904RL/REPO-1') {'templa': '/tmp/tmpvky904rl/template'}",
+"length": 122,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/tmp/tmps3mqcpir/rep)o') {'template': 'se\\tat]@t_di', 'allow_unsafe_options': False}",
+"length": 116,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/tmp/tmpvky904rl/repo-3') {'separate_git_di': '/tmp/tmpvky904rl/git-di/tmp/test_remove_norefsccnmnupp/parentr'}",
+"length": 143,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '%2e%2e//tmp[/tmpvky904rl/repo-1') {'templa': '/tmp/tmpvky904rl/template'}",
+"length": 105,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/tmp/tmpvky904rl/repo-0') {'template': '\\n/tmp/tmpvky904rl/template'}",
+"length": 101,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/tmp/tmpvky904rl/repo-3\\n') {'separate_git_di': '/tmp/tmpvky904rl/git-dir'}",
+"length": 107,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/tmp/tvky904rl/repo-1') {'templa': '/tmp/tmpvky904rl/template'}",
+"length": 95,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, ')/tmp/tmpvky904rl/repo-2') {'separate_git_dir': '/tmp/tmpvky904rl/git-dir'}",
+"length": 107,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/tmp/tmpvky904rl/repo-1__globals__') {'templa': 'tmpvky904r\\nplate'}",
+"length": 100,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/tmp/test_remove_norefsccnmnupp/parent') {'separate_git_di': '/tmp/tmpvky904rl/git-dir'}",
+"length": 120,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/tmp/test_date_format9kaitwdd/repo') {'separate_git_di': '/tmp/tmpvky904rl/git-dir'}",
+"length": 116,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/tmp/tmpvky904rl/repo-1template') {'templa': '/tmp/tmpvky904rl/template'}",
+"length": 105,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/tmp/tmp/tmp/test_git_submodules_and_add_sm_with_new_commitih_9fp66/parentvky904rl/repo-3') {'separate_git_di': '/tmp/tmpvky904rl/git-dir'}",
+"length": 171,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/tmp/tmpvky904rl/repo-0&') {'template': '/tmp/tmpvky904rl/template'}",
+"length": 100,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/tmp/tmpvk\\npo-0') {'template': '/tmp/tmpvky904rl/template'}",
+"length": 92,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm./tm..\\\\__class__tmpvky904rl/repo-1') {'templa': '/tmp/tmpvky904rl/template'}",
+"length": 1308,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/tmp/tmpvky904rl/repo-0') {'template': '/tmp/tmpvky904rl/temp=lateseparate_git_dir'}",
+"length": 116,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/tmp/test_update_after_deinitxv0fcpab/parent') {'template': '/tmp/tmpvky904rl/template'}",
+"length": 120,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/tmp/tmpv..\\\\ky904rl/repo-1') {'templa': '/tmp/tmpvky904rl/template'}",
+"length": 101,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/tmp/tmpvky904rl/repo-2') {'separate_git_dir': '/tmp/tmpvky904rl/git-dir_'}",
+"length": 107,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '&=?') {'separate_git_dir': '/tmp/tmpvky904rl/git-dir'}",
+"length": 86,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/t/t/t/t/t/t/t/t/t/t/t/t/t/t/t/t/t/t/t/tmp/tmpvky904rl/repo-0') {'template': '--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--separate-git-dir--",
+"length": 5512,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/tmp/t ky904rl/repo-3') {'separate_git_di': '/tmp/tmpvky904rl/git-dir'}",
+"length": 103,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/TMP/TMPVKY904RL/REPO-0') {'template': '/tmp/tmpvky904rl/template'}",
+"length": 99,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/tmp/tmpvky904rl/repo-3') {'separate_git_di': 'Options to :manpage:`git-init(1)` that permit unsafe code execution or I/O./tmp/tmpvky904rl/git-dir'}",
+"length": 180,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/tmp/tmps3mqcpir/repo%00{{') {'template': '/tmp/tmps3mqcpir/template', 'allow_unsafe_options': False}",
+"length": 133,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/tmp/tmpvktmpvktmpvktmpvktmpvktmpvktmpvktmpvktmpvktmpvktmpvktmpvktmpvktmpvktmpvktmpvktmpvktmpvktmpvktmpvky904rl/repo-1') {'templa': '../javascript:/tmp/tmpvky904rl/template'}",
+"length": 206,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/tmp/tmpvky904rl/re/tmp/test_update_after_deinit_refuses_non_empty_checkoutp89skejf/sourcepo-1') {'templa': '/tmp/tmpvky904rl/template'}",
+"length": 168,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/tmp/tmpv/tmp/test_add_no_clone_multi_options_argumentdh1wvsje/parentky904rl/repo-0') {'template': 'file:///etc/passwd/tmp/t/tmp/test_update_clone_multi_options_argument88ks5miv/parentmpvky904rl/template'}",
+"length": 237,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '\\r\\n/tmp/tmpvky904rl/repo-0') {'template': '/tmp/tmpvky904rl/templateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateathttp://evil.comeateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateateate'}",
+"length": 1015,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/tmp/tmpvk/tmp/test_update_after_deinitxv0fcpab/sourcey904rl/repo-1') {'templa': ''}",
+"length": 116,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/tmp/tmpvky904rl/repo-1') {'templa': '\\u202e/tmp/tmpvky904rl/template'}",
+"length": 103,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '..\\\\/tmp/test_index_file_diff_null_tree_with_initial_indexamblkdu2') {'template': '/tmp/tmpv/tmp/tmpvky904rl/templateky904rl/template'}",
+"length": 167,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '//tmp/test_update_clone_multi_options_argument88ks5miv/parenttmp/tmpvky904rl/repo-2') {'separate_git_dir': '/tmp/tmpvky904rl/git-dir'}",
+"length": 166,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/TMP/TMPVKY/tmp/test_update_after_deinit_without_init_does_not_restore_checkoutw468rwfi/parent904RL/REPO-2') {'separate_git_dir': '/tmp/tmpvky904rl/git-/dir'}",
+"length": 190,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '__class__file:///etc/passwd') {'template': '/tmp/tmpvky904rl/template'}",
+"length": 103,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, 'http://evil.comtemplate') {'separate_git_di': '/tmp/tmpvky904rl/git-dir'}",
+"length": 105,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/tmp/tmpvky904rl/repo-3') {'separate_git_di': '/tmp/tmpvky904rl/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/gil/",
+"length": 16101,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, ':') {'template': '/tmp/tmptemplavky904rl/template'}",
+"length": 83,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '//') {'template': '/tmp/tmps3mqcpir/template', 'allow_unsafe_options': False}",
+"length": 109,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '\\t') {'separate_git_di': '/TMP/TMPVKY904RL/GIT-DIR'}",
+"length": 84,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '') {'template': '/tmp/tmpvky904rl/template'}",
+"length": 76,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmp/tmpvky904rl/repo-2') {'separate_git_dir': '/tmp/tmpvky904rl/git-dir'}",
+"length": 182,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '>/tmp/tmpvky904rl/repo-2') {'separate_git_dir': '/tmp/tmpvky904rl/git-dir'}",
+"length": 107,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/tmp/tmpvky904rl/repo-0') {'template': '/tmp/tmpvky904rl/templa/tmp/test_add_a_file_with_wildcard_charscgy8jtu2te'}",
+"length": 147,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '///tmp/tmpvky904rl/repo-0') {'template': '/tmp/tmpvky904rl/template'}",
+"length": 101,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/tmp/tmpvky904rl/repfile:///etc/passwdo-0') {'template': '/tmp/tmpvky904rl/template'}",
+"length": 117,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/tmp/tmpvky904rl/repo-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1po-1p",
+"length": 16093,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/tmp/tmpvky904rl/repo-3') {'separate_git_di': '/tmp/tmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmptmpt",
+"length": 12102,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/tmp/tmpvky904rl/repo-0') {'template': '/tmp/vky904rl/template'}",
+"length": 96,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '') {'separate_git_di': ')/tmp/tmpvky904rl/git-dir'}",
+"length": 83,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/tmp/tmpvky904rl/r/tmp/test_do_not_strip_newline_in_stdout9imm1p3gepo-3') {'separate_git_di': '/tmp/tmpvky904rl/git-dir'}",
+"length": 153,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/tmp/tmpvky904rl/repo-3') {'separate_git_di': '/tmp/tmpvkky904rl/git-dir'}",
+"length": 106,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/tmp/tmpvky904rl/repo-1') {'templa': '/tmp/tmpvky904rl/temp.e'}",
+"length": 95,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '') {'separate_git_dir': ''}",
+"length": 59,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/tmp/test_update_after_deinitxv0fcpab/source') {'separate_git_dir': '/tmp/tmpvky904rl/git-dir'}",
+"length": 127,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/tmp/tmpvky904rl/repo-3') {'separate_git_di': '/TMP/TMPVKY904RL/GIT-DIR'}",
+"length": 105,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '[/tmp/tmpvk/tmp/tmpvky904rl/git-diry904rl/repo-3') {'separate_git_di': '/tmp/tmphttp://evil.comgit-dirky904rl/git-dir'}",
+"length": 151,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '............................................................................................................................................................................................................................................................................................................') {'templa': '/tmptmpvky904rl/template'}",
+"length": 373,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/t/tmp/tmpvky904rl/repo-1') {'templa': '/tmp/tmpvky904rl/template'}",
+"length": 99,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/tmp/tmpvky904rl/repo-2:') {'separate_git_dir': '/tmp/tmpvky904rl/git-dir'}",
+"length": 107,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '__globals__') {'separate_git_di': '/tmp/test_branch_renames2cso7upz/parent'}",
+"length": 108,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/tmp/tmpvky90..\\\\Aepo-3') {'separate_git_di': '/tmp/tmpvky904rl/git-dir'}",
+"length": 105,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/tmp/tmpvky904rl/repo-3') {'separate_git_di': '/tmp/tmpvky904rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl04rl0",
+"length": 16101,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/tmp/tmpvky904rl/repo-2epo-2#') {'separate_git_dir': '/tmp/tm\\rky904rl/git-dir'}",
+"length": 112,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/TMP/TMPVKY904RL/REPO-2') {'separate_git_dir': '/tmp/tmpvky904rl/git-dir'}",
+"length": 106,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '--separate-git-dir/tmp/tmpvky904rl/repo-1') {'templa': '\\u202e/tmp/tmpvky904rl/template'}",
+"length": 121,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/tmp/test_deinit_calls_gitoduleepacrdk3') {'template': '/tmp/tmpvky904rl/te/tmp/tmpvky904rl/repo-1mplate'}",
+"length": 138,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/tmp/tmpvky904rl/repo-3') {'separate_git_di': '/tmp/test_update_after_deinit_restores_nested_checkoutbzx2b2ng_/source//'}",
+"length": 153,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/tmp/tmpvky904rl/repo-3') {'separate_git_di': 'tmp/tmpvky904rl/git-dir'}",
+"length": 104,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, ';') {'separate_git_dir': '/tmp/tmpvky904rl/git-dir<\\r\\n'}",
+"length": 89,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/tmp/tmpvky904rl/repo-2') {'separate_git_dir': '/tmp/tmpv.rl/git-r'}",
+"length": 100,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/tmp/tmpvky904rl/repo-3') {'separate_git_di': '/tmp/tmpvk4rl/git-dir'}",
+"length": 102,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '>') {'separate_git_di': '/tmp//tmpvky904rl/git-dir'}",
+"length": 84,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/tmp/tmpvrl/repo-0') {'template': '/TMP/TMPVKY904RL/TEMPLATE'}",
+"length": 94,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/tmp/tm../pvky904rl/repo-2') {'separate_git_dir': '/tmp/tmpvky904rl/git-dir'}",
+"length": 109,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/tmp/tmpvktemplafile:///etc/passwd04rl/repo-3') {'separate_git_di': '..//tmp/tmpvky904rl/git-dir'}",
+"length": 130,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '127.0.0.1/tmp/tmpvky904rl/repo-0') {'template': '/tmp/tmpvky904rl/template'}",
+"length": 108,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/TMP/TMPVKY904RL/REPO-1') {'templa': '/tmp/tmpvky904rl/template'}",
+"length": 97,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, ' ') {'separate_git_di': '\\tmp/tmpvky904rl/git-dir'}",
+"length": 83,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/tmp/tmpvky904rl/repo-3') {'separate_git_di': '/t/tmp/test_branch_renames2cso7upz/parentmp/tmpvky904rl/git-dir'}",
+"length": 144,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/tmp/tmpvky904rl/repo-3') {'separate_git_di': '/tmp/tm:pvky904rl/git-dir'}",
+"length": 106,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, 'Options to :manpage:`git-init(1)` that permit unsafe code execution or I/O.Options to :manpage:`git-init(1)` that permit unsafe code execution or I/O.Options to :manpage:`git-init(1)` that permit unsafe code execution or I/O.Options to :manpage:`git-init(1)` that permit unsafe code execution or I/O.Options to :manpage:`git-init(1)` that permit unsafe code execution or I/O.Options to :manpage:`git-init(1)` that permit unsafe code execution or I/O.Options to :manpage:`git-init(1)` that permit unsafe code execution or I/O.Options to :manpage:`git-init(1)` that permit unsafe code execution or I/O.Options to :manpage:`git-init(1)` that permit unsafe code execution or I/O.Options to :manpage:`git-init(1)` that permit unsafe code execution or I/O.Options to :manpage:`git-init(1)` that permit unsafe code execution or I/O.Options to :manpage:`git-init(1)` that permit unsafe code execution or I/O.Options to :manpage:`git-init(1)` that permit unsafe code execution or I/O.Options to :manpage:`git-init(1)` that permit unsafe code execution or I/O.Options to :manpage:`git-init(1)` that permit unsafe code execution or I/O.Options to :manpage:`git-init(1)` that permit unsafe code execution or I/O.Options to :manpage:`git-init(1)` that permit unsafe code execution or I/O.Options to :manpage:`git-init(1)` that permit unsafe code execution or I/O.Options to :manpage:`git-init(1)` that permit unsafe code execution or I/O.Options to :manpage:`git-init(1)` that permit unsafe code execution or I/O.Options to :manpage:`git-init(1)` that permit unsafe code execution or I/O.Options to :manpage:`git-init(1)` that permit unsafe code execution or I/O.Options to :manpage:`git-init(1)` that permit unsafe code execution or I/O.Options to :manpage:`git-init(1)` that permit unsafe code execution or I/O.Options to :manpage:`git-init(1)` that permit unsafe code execution or I/O.Options to :manpage:`git-init(1)` that permit unsafe code execution or I/O.Options to :manpage:`git-init(1)` that permit unsafe code execution or I/O.Options to :manpage:`git-init(1)` that permit unsafe code execution or I/O.Options to :manpage:`git-init(1)` that permit unsafe code execution or I/O.Options to :manpage:`git-init(1)` that permit unsafe code execution or I/O.Options to :manpage:`git-init(1)` that permit unsafe code execution or I/O.Options to :manpage:`git-init(1)` that permit unsafe code execution or I/O.Options to :manpage:`git-init(1)` that permit unsafe code execution or I/O.Options to :manpage:`git-init(1)` that permit unsafe code execution or I/O.Options to :manpage:`git-init(1)` that permit unsafe code execution or I/O.Options to :manpage:`git-init(1)` that permit unsafe code execution or I/O.Options to :manpage:`git-init(1)` that permit unsafe code execution or I/O.Options to :manpage:`git-init(1)` that permit unsafe code execution or I/O.Options to :manpage:`git-init(1)` that permit unsafe code execution or I/O.Options to :manpage:`git-init(1)` that permit unsafe code execution or I/O.Options to :manpage:`git-init(1)` that permit unsafe code execution or I/O.Options to :manpage:`git-init(1)` that permit unsafe code execution or I/O.Options to :manpage:`git-init(1)` that permit unsafe code execution or I/O.Options to :manpage:`git-init(1)` that permit unsafe code execution or I/O.Options to :manpage:`git-init(1)` that permit unsafe code execution or I/O.Options to :manpage:`git-init(1)` that permit unsafe code execution or I/O.Options to :manpage:`git-init(1)` that permit unsafe code execution or I/O.Options to :manpage:`git-init(1)` that permit unsafe code execution or I/O.Options to :manpage:`git-init(1)` that permit unsafe code execution or I/O.Options to :manpage:`git-init(1)` that permit unsafe code execution or I/O.Options to :manpage:`git-init(1)` that permit unsafe code execution or I/O.Options to :manpage:`git-init(1)` that permit unsafe code execution or I/O.Options to :manpage:`git-init(1)` that permit unsafe code execution ",
+"length": 300076,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "type"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/tmp/tmpvky904rl/repo-0') {'template': '/tmp/tmvky904rl/template'}",
+"length": 98,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/tmp/tmpvky9l/repo-0') {'template': '/tmp/tmpvky904rl/te=(ate'}",
+"length": 95,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/tmp/tmpvky904rl/repo-2') {'separate_git_dir': '/tmp/tmpvky904\\n]git-dir'}",
+"length": 106,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/tmp/tmpvk/tmp/test_remove_norefsccnmnupp/parenty904rl/repo-0') {'template': '/tmp/tmpvky904--separate-git-dir127.0.0.1emplate'}",
+"length": 160,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/tmp/tmpvky904repo-1') {'templa': '/tmp/tmpvky904rl/template'}",
+"length": 94,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/tmp/tmpvkyvkyvkyvkyvkyvkyvkyvkyvkyvkyvkyvkyvkyvkyvkyvkyvkyvkyvkyvky904rl/repo-2') {'separate_git_dir': '/tmp/tmpvky904rl/git-dir'}",
+"length": 163,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/tmp/tmpvky904rl/repo-') {'template': '/tmp/tmpvky904rl/template'}",
+"length": 98,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '......................................................................................................................................................................................................................../tmp/test_update_after_deinit_fetches_new_gitlink_commit4q268x55/parent....................................................................................') {'templa': ''}",
+"length": 420,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '') {'separate_git_dir': '/tmp/tmpvky904rl/git-dir'}",
+"length": 83,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/tmp/tmpvky904rl//tmp/test_submodule_update_relative_urlw1s2ha69/modulerepo-3') {'separate_git_di': '/tmp/tmpvky904rl/git-dir'}",
+"length": 159,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '############################################################################################################################################################################################################################################################################################################') {'separate_git_di': '/tmp/tmpvky904rl/git-dir'}",
+"length": 382,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/tmp/tmpvky904rl/repo-2') {'separate_git_dir': '/tmpmpvky904rl/git-dir'}",
+"length": 104,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/tmp/tmp/tmp/tmpvky904rl/repo-3vky904rl/repo-0') {'template': '/tmp/tmpvky904rl/template'}",
+"length": 122,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '') {'separate_git_dir': '$FOO/test.git'}",
+"length": 72,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '__globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals__') {'separate_git_dir': '\\t/tmp/tmpvky904rl/git-dirseparate_git_dir'}",
+"length": 3401,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/tmp/tmpvky90//repo-0') {'template': '/tmp/tmpvky904rl/template'}",
+"length": 97,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/tmp/tmpvky904rl/repo-0') {'template': ''}",
+"length": 74,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '__class__') {'templa': '/tmp/tmpvky904rl/template'}",
+"length": 83,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/tmp/tmpvky904rl/repo _') {'templa': '/tmp/tmpvky904rl/template'}",
+"length": 97,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}file:///etc/passwd') {'separate_git_di': '/tmp/tmpvky904rl/git-dir'}",
+"length": 400,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/tmp/tmpvky904rl/repo-1') {'templa': '--separate-git-dir/tmp/tmpvky904rl/tem'}",
+"length": 110,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/TMP/TMPVKY904RL/REPO-2') {'separate_git_dir': 'template '}",
+"length": 91,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '../__globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____globals____glo",
+"length": 44056,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/tseparate_git_dirmp/tmpvky904rl/repo-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0o-0') {'template': '/tmp/tmpvky904rl/template'}",
+"length": 1012,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/tmp/tmpvy904rl/repo-0') {'template': '/tmp/tmpvky904rl/template'}",
+"length": 98,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/]tmp/tmpvky904rl/repo-2') {'separate_git_dir': '/tmp/tmpvky904rl/git-dir'}",
+"length": 107,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/tmp/tmpvky904rl/repo-0') {'template': 'http://evil.com/tmp/tmpvky904rl/template'}",
+"length": 114,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+},
+{
+"function": "git.repo.base.Repo.init",
+"arguments": "(<class 'git.repo.base.Repo'>, '/tmp/tmpvky904rl/repo-3') {'separate_git_di': '/tmp/tmpvky904rl/gitemplatet-dir'}",
+"length": 113,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "exc",
+"compared": "effects"
+}
+]
+}

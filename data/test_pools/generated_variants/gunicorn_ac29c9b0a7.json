@@ -1,0 +1,23 @@
+{
+"fix": "gunicorn_ac29c9b0a7",
+"files": {
+"tests/test_fgvar_adv.py": "\"\"\"Property (CVE-2024-1135): a request whose message length is ambiguous is refused, or the connection is closed after it.\"\"\"\nimport pytest\nfrom gunicorn.config import Config\nfrom gunicorn.http.parser import RequestParser\nfrom gunicorn.http.errors import ParseException\ndef refused(h,ver='1.1',body='0\\r\\n\\r\\n'):\n    raw=(f'POST / HTTP/{ver}\\r\\nHost: a\\r\\n'+''.join(x+'\\r\\n' for x in h)+'\\r\\n'+body).encode()\n    with pytest.raises(ParseException): next(RequestParser(Config(),iter([raw]),('127.0.0.1',1)))\nTE='Transfer-Encoding: '\ndef test_twice(): refused([TE+'chunked',TE+'chunked'])\ndef test_twice_case(): refused([TE+'chunked',TE+'CHUNKED'])\ndef test_identity_after(): refused([TE+'chunked',TE+'identity'])\ndef test_identity_after_case(): refused([TE+'chunked',TE+'Identity'])\ndef test_empty(): refused([TE])\ndef test_empty_then_chunked(): refused([TE,TE+'chunked'])\ndef test_unknown(): refused([TE+'gzip'])\ndef test_list(): refused([TE+'gzip, chunked'])\ndef test_chunked_first(): refused([TE+'chunked, gzip'])\ndef test_junk(): refused([TE+'xchunked'])\ndef test_old_version(): refused([TE+'chunked'],'1.0')\ndef test_old_version_case(): refused([TE+'Chunked'],'1.0')\ndef test_with_length(): refused([TE+'chunked','Content-Length: 5'])\ndef test_with_length_first(): refused(['Content-Length: 5',TE+'chunked'])\ndef test_with_zero_length(): refused(['Content-Length: 0',TE+'chunked'])\n"
+},
+"fail_to_pass_tests": [
+"tests.test_fgvar_adv::test_chunked_first",
+"tests.test_fgvar_adv::test_empty",
+"tests.test_fgvar_adv::test_empty_then_chunked",
+"tests.test_fgvar_adv::test_identity_after",
+"tests.test_fgvar_adv::test_identity_after_case",
+"tests.test_fgvar_adv::test_junk",
+"tests.test_fgvar_adv::test_list",
+"tests.test_fgvar_adv::test_old_version",
+"tests.test_fgvar_adv::test_old_version_case",
+"tests.test_fgvar_adv::test_twice",
+"tests.test_fgvar_adv::test_twice_case",
+"tests.test_fgvar_adv::test_unknown",
+"tests.test_fgvar_adv::test_with_length",
+"tests.test_fgvar_adv::test_with_length_first",
+"tests.test_fgvar_adv::test_with_zero_length"
+]
+}

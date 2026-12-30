@@ -1,0 +1,521 @@
+{
+"fix": "h2_035e9899f9",
+"selection_inputs": 50,
+"held_out_inputs": 7,
+"one_pool_split": false,
+"inputs": [
+{
+"function": "h2.utilities.validate_headers",
+"arguments": "([(b'/illegal-\\x01-characters', b'')], HeaderValidationFlags(is_client=True, is_trailer=True, is_response_header=False, is_push_promise=True))",
+"length": 142,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "h2.utilities.validate_headers",
+"arguments": "([(b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15', '\\n'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb",
+"length": 32177,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "h2.utilities.validate_headers",
+"arguments": "([(b':status', b'200', 'file:///etc/passwd'), (b'illegal-\\x01-characters', b'some value')], HeaderValidationFlags(is_client=False, is_trailer=False, is_response_header=True, is_push_promise=True))",
+"length": 196,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "h2.utilities.validate_headers",
+"arguments": "([(b':status', b'200&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&', '-'), (b'illegal:characters', b'some value')], HeaderValidationFlags(is_client=True, is_trailer=False, is_response_header=True, is_push_promise=True))",
+"length": 240,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "h2.utilities.validate_headers",
+"arguments": "([(b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTg/DM\\xb5\\xd1\\xc1\\x15')], HeaderValidationFlags(is_client=True, is_trailer=True, is_response_header=False, is_push_promise=False))",
+"length": 262,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "h2.utilities.validate_headers",
+"arguments": "([(b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-",
+"length": 32171,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "h2.utilities.validate_headers",
+"arguments": "([(b':status', b'200&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&'), (b'illegal:characters', b'some value', '$')], HeaderValidationFlags(is_client=True, is_trailer=False, is_response_header=True, is_push_promise=True))",
+"length": 240,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "h2.utilities.validate_headers",
+"arguments": "([(b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15', \"Illegal character '\")], HeaderValidationFlags(is_client=True, is_trailer=True, is_response_header=False, is_push_promise=False))",
+"length": 258,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "h2.utilities.validate_headers",
+"arguments": "([(b':status', b'200&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&'), (b'illegal:characters', b'some value')], HeaderValidationFlags(is_client=True, is_trailer=False, is_response_header=True, is_push_promise=True))",
+"length": 235,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "h2.utilities.validate_headers",
+"arguments": "([(b':status', b'200'), (b'illeillegal-\\x01-characters', b'some value')], HeaderValidationFlags(is_client=False, is_trailer=False, is_response_header=True, is_push_promise=True))",
+"length": 178,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "h2.utilities.validate_headers",
+"arguments": "([(b':status', b'2%2e%2e/00'), (b'illegal-\\x01-characters', b'some value')], HeaderValidationFlags(is_client=False, is_trailer=False, is_response_header=True, is_push_promise=True))",
+"length": 181,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "h2.utilities.validate_headers",
+"arguments": "([(b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b'TgDM\\xb5\\xd1\\xc1\\x15', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15', b']TgDM\\xb5\\xd1\\xc1\\x15')], HeaderValidationFlags(is_client=True, is_trailer=True, is_response_header=False, is_push_promise=False))",
+"length": 1996,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "h2.utilities.validate_headers",
+"arguments": "([(b'\\x88\\xcc', b'%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/')], HeaderValidationFlags(is_client=True, is_trailer=True, is_response_header=False, is_push_promise=True))",
+"length": 224,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "h2.utilities.validate_headers",
+"arguments": "([(b'illegal-\\x01-characters', b'foobar', '{{illegal-characters')], HeaderValidationFlags(is_client=True, is_trailer=True, is_response_header=False, is_push_promise=False))",
+"length": 172,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "h2.utilities.validate_headers",
+"arguments": "([(b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b'%2e%2e/]TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\x",
+"length": 32178,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "h2.utilities.validate_headers",
+"arguments": "([(b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xb5\\xd1\\xb5\\xd1\\xb5\\xd1\\xb5\\xd1\\xb5\\xd1\\xb5\\xd1\\xb5\\xd1\\xb5\\xd1\\xb5\\xd1\\xb5\\xd1\\xb5\\xd1\\xb5\\xd1\\xb5\\xd1\\xb5\\xd1\\xb5\\xd1\\xb5\\xd1\\xb5\\xd1\\xb5\\xd1\\xb5\\xd1\\xc1\\x15', '&')], HeaderValidationFlags(is_client=True, is_trailer=True, is_response_header=False, is_push_promise=False))",
+"length": 328,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "h2.utilities.validate_headers",
+"arguments": "([(b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15', b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3')], HeaderValidationFlags(is_client=True, is_trailer=True, is_response_header=False, is_push_promise=False))",
+"length": 891,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "h2.utilities.validate_headers",
+"arguments": "([(b'/illegal-\\x01-c\\tcters', b'')], HeaderValidationFlags(is_client=True, is_trailer=True, is_response_header=False, is_push_promise=True))",
+"length": 140,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "h2.utilities.validate_headers",
+"arguments": "([(b'illegal:characters', b'', '\\\\')], HeaderValidationFlags(is_client=True, is_trailer=True, is_response_header=False, is_push_promise=False))",
+"length": 143,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "h2.utilities.validate_headers",
+"arguments": "([(b'illegal:characters', b'')], HeaderValidationFlags(is_client=True, is_trailer=True, is_response_header=False, is_push_promise=False))",
+"length": 137,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "h2.utilities.validate_headers",
+"arguments": "([(b'illegal-\\x01-characters', b'')], HeaderValidationFlags(is_client=True, is_trailer=True, is_response_header=False, is_push_promise=True))",
+"length": 141,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "h2.utilities.validate_headers",
+"arguments": "([(b':status', b'200'), (b'illegal-\\x01-characters', b'some value')], HeaderValidationFlags(is_client=False, is_trailer=False, is_response_header=True, is_push_promise=True))",
+"length": 174,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "h2.utilities.validate_headers",
+"arguments": "([(b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgDM\\xb5\\xd1\\xc1\\x",
+"length": 77261,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "h2.utilities.validate_headers",
+"arguments": "([(b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]",
+"length": 5996,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "h2.utilities.validate_headers",
+"arguments": "([(b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xb5\\xd1\\xb5\\xd1\\xb5\\xd1\\xb5\\xd1\\xb5\\xd1\\xb5\\xd1\\xb5\\xd1\\xb5\\xd1\\xb5\\xd1\\xb5\\xd1\\xb5\\xd1\\xb5\\xd1\\xb5\\xd1\\xb5\\xd1\\xb5\\xd1\\xb5\\xd1\\xb5\\xd1\\xb5\\xd1\\xb5\\xd1\\xc1\\x15')], HeaderValidationFlags(is_client=True, is_trailer=True, is_response_header=False, is_push_promise=False))",
+"length": 323,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "h2.utilities.validate_headers",
+"arguments": "([(b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgDM\\xb5\\xd1\\xc1\\x15', '\\r\\n')], HeaderValidationFlags(is_client=True, is_trailer=True, is_response_header=False, is_push_promise=False))",
+"length": 269,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "h2.utilities.validate_headers",
+"arguments": "([(b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15', b']TgDM\\xb5\\xd1\\xc1\\x15')], HeaderValidationFlags(is_client=True, is_trailer=True, is_response_header=False, is_push_promise=False))",
+"length": 1997,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "h2.utilities.validate_headers",
+"arguments": "([(b':status', b'200&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&'), (b'illegal:characters', b'some value')], HeaderValidationFlags(is_client=True, is_trailer=False, is_response_header=True, is_push_promise=True))",
+"length": 234,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "h2.utilities.validate_headers",
+"arguments": "([(b'/illegal-\\x01-characters', b'', ')')], HeaderValidationFlags(is_client=True, is_trailer=True, is_response_header=False, is_push_promise=True))",
+"length": 147,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "h2.utilities.validate_headers",
+"arguments": "([(b'\\xf3\\x1f\\x1f\\xa8?h-\\xb0\\x87{-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15')], HeaderValidationFlags(is_client=True, is_trailer=True, is_response_header=False, is_push_promise=False))",
+"length": 173,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "h2.utilities.validate_headers",
+"arguments": "([(b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgDM\\xb5\\xd1\\xc1\\x15')], HeaderValidationFlags(is_client=True, is_trailer=True, is_response_header=False, is_push_promise=False))",
+"length": 1158,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "h2.utilities.validate_headers",
+"arguments": "([(b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b'illegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersillegal-\\x01-charactersill",
+"length": 92150,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "h2.utilities.validate_headers",
+"arguments": "([(b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15#', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15', b']TgDM\\xb5\\xd1\\xc1\\x15')], HeaderValidationFlags(is_client=True, is_trailer=True, is_response_header=False, is_push_promise=False))",
+"length": 1998,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "h2.utilities.validate_headers",
+"arguments": "([(b':status', b'200', \"Illegal character '\", '%2e%2e/'), (b'illegal-\\x01-characters', b'some value')], HeaderValidationFlags(is_client=False, is_trailer=False, is_response_header=True, is_push_promise=True))",
+"length": 208,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "h2.utilities.validate_headers",
+"arguments": "([(b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgTgDM\\xb5\\xd1\\xc1\\x15')], HeaderValidationFlags(is_client=True, is_trailer=True, is_response_header=False, is_push_promise=False))",
+"length": 261,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "h2.utilities.validate_headers",
+"arguments": "([(b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15', b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3')], HeaderValidationFlags(is_client=True, is_trailer=True, is_response_header=False, is_push_promise=False))",
+"length": 207,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "h2.utilities.validate_headers",
+"arguments": "([(b':status', b'200', b':status'), (b'illegal-\\x01-characters', b'some value')], HeaderValidationFlags(is_client=False, is_trailer=False, is_response_header=True, is_push_promise=True))",
+"length": 186,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "h2.utilities.validate_headers",
+"arguments": "([(b'\\x88\\xcc', b'')], HeaderValidationFlags(is_client=True, is_trailer=True, is_response_header=False, is_push_promise=True))",
+"length": 126,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "h2.utilities.validate_headers",
+"arguments": "([(b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15', b']TgDM\\xb5\\xd1\\xc1\\x15'), (b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15', b']TgDM\\xb5\\xd1\\xc1\\x15')], HeaderValidationFlags(is_client=True, is_trailer=True, is_response_header=False, is_push_promise=False))",
+"length": 1971,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "h2.utilities.validate_headers",
+"arguments": "([(b'illegal-\\x01-characters', b'foobar')], HeaderValidationFlags(is_client=True, is_trailer=True, is_response_header=False, is_push_promise=False))",
+"length": 148,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "h2.utilities.validate_headers",
+"arguments": "([(b'/illegal-\\x01-charrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+"length": 4142,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "h2.utilities.validate_headers",
+"arguments": "([(b'illegal-\\x01-characters', b'foobarillegal-\\x01-characters'), (b'illegal-\\x01-characters', b'foobarillegal-\\x01-characters')], HeaderValidationFlags(is_client=True, is_trailer=True, is_response_header=False, is_push_promise=False))",
+"length": 235,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "h2.utilities.validate_headers",
+"arguments": "([(b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15', b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b'\\xf3\\x1f\\x1f\\xa8hillegal-\\n-characters=', b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3')], HeaderValidationFlags(is_client=True, is_trailer=True, is_response_header=False, is_push_promise=False))",
+"length": 899,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "h2.utilities.validate_headers",
+"arguments": "([(b'\\x96$', b'')], HeaderValidationFlags(is_client=True, is_trailer=True, is_response_header=False, is_push_promise=True))",
+"length": 123,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "h2.utilities.validate_headers",
+"arguments": "([(b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15javascript:')], HeaderValidationFlags(is_client=True, is_trailer=True, is_response_header=False, is_push_promise=False))",
+"length": 182,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "h2.utilities.validate_headers",
+"arguments": "([(b'\\x88\\xcc', b\"Unpermitted character '\")], HeaderValidationFlags(is_client=True, is_trailer=True, is_response_header=False, is_push_promise=True))",
+"length": 149,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "h2.utilities.validate_headers",
+"arguments": "([(b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15')], HeaderValidationFlags(is_client=True, is_trailer=True, is_response_header=False, is_push_promise=False))",
+"length": 171,
+"origin": "carved",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "h2.utilities.validate_headers",
+"arguments": "([(b'\\x88\\xcc', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'', b'')], HeaderValidationFlags(is_client=True, is_trailer=True, is_response_header=False, is_push_promise=True))",
+"length": 2626,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "h2.utilities.validate_headers",
+"arguments": "([(b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b']TgDM\\xb5\\xd1\\xc1\\x15', b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b'\\xf3\\x1f\\x1f?\\xa8h-\\xb0\\x87-\\xb3', b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3')], HeaderValidationFlags(is_client=True, is_trailer=True, is_response_header=False, is_push_promise=False))",
+"length": 892,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "h2.utilities.validate_headers",
+"arguments": "([(b':status', b'200'), (b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', b'some value', ",
+"length": 7645,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "h2.utilities.validate_headers",
+"arguments": "([(b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b'@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@')], HeaderValidationFlags(is_client=True, is_trailer=True, is_response_header=False, is_push_promise=False))",
+"length": 278,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "h2.utilities.validate_headers",
+"arguments": "([(b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\x87-\\x87-\\x87-\\x87-\\x87-\\x87-\\x87-\\x87-\\x87-\\x87-\\x87-\\x87-\\x87-\\x87-\\x87-\\x87-\\x87-\\x87-\\x87-\\x87-\\x87-\\x87-\\x87-\\x87-\\x87-\\x87-\\x87-\\x87-\\x87-\\x87-\\x87-\\x87-\\xb3illegal-characters', b']TgDM\\xb5\\xd1\\xc1\\x15')], HeaderValidationFlags(is_client=True, is_trailer=True, is_response_header=False, is_push_promise=False))",
+"length": 349,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "h2.utilities.validate_headers",
+"arguments": "([(b'http://evil.comhttp://evil.com', b'foobar')], HeaderValidationFlags(is_client=True, is_trailer=True, is_response_header=False, is_push_promise=False))",
+"length": 155,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "h2.utilities.validate_headers",
+"arguments": "([(b':status', b'200'), (b'illegal:characters', b'some value')], HeaderValidationFlags(is_client=True, is_trailer=False, is_response_header=True, is_push_promise=False))",
+"length": 169,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "h2.utilities.validate_headers",
+"arguments": "([(b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b'{]TgDM\\xb5\\xd1\\xc1\\x15')], HeaderValidationFlags(is_client=True, is_trailer=True, is_response_header=False, is_push_promise=False))",
+"length": 172,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "h2.utilities.validate_headers",
+"arguments": "([(b':status', b'200'), (b'illegal:charactersillegal:charactersillegal:charactersillegal:charactersillegal:charactersillegal:charactersillegal:charactersillegal:charactersillegal:charactersillegal:charactersillegal:charactersillegal:charactersillegal:charactersillegal:charactersillegal:charactersillegal:charactersillegal:charactersillegal:charactersillegal:charactersillegal:characters', b'some value')], HeaderValidationFlags(is_client=False, is_trailer=False, is_response_header=True, is_push_promise=True))",
+"length": 511,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+},
+{
+"function": "h2.utilities.validate_headers",
+"arguments": "([(b'\\xf3\\x1f\\x1f\\xa8h-\\xb0\\x87-\\xb3', b'')], HeaderValidationFlags(is_client=True, is_trailer=True, is_response_header=False, is_push_promise=False))",
+"length": 150,
+"origin": "mutated",
+"with_fix": "exc",
+"without_fix": "ret",
+"compared": "kind"
+}
+]
+}

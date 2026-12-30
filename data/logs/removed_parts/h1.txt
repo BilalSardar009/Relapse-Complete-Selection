@@ -1,0 +1,23 @@
+## virtualenv fixes 15 {'no_python_source_change': 4, 'too_large_or_tangled': 3}
+virtualenv CVE-2026-113716 record_no_witness k None None f2p None min None | one None None None | cov None None size None | RCS None size None | random None | pool None
+virtualenv CVE-2026-113719 record_no_witness k None None f2p None min None | one None None None | cov None None size None | RCS None size None | random None | pool None
+virtualenv CVE-2026-113713 record_test_suite_unusable k None None f2p None min None | one None None None | cov None None size None | RCS None size None | random None | pool None
+## virtualenv timeout
+## hydra-core fixes 0 {'not_on_default_branch': 1, 'too_large_or_tangled': 3}
+## cbor2 fixes 2 {'not_on_default_branch': 1}
+cbor2 CVE-2024-26134 record_no_witness k None None f2p None min None | one None None None | cov None None size None | RCS None size None | random None | pool None
+cbor2 CVE-2026-26209 record_no_witness k None None f2p None min None | one None None None | cov None None size None | RCS None size None | random None | pool None
+## vyper fixes 13 {'same_commit_as_other_cve': 2, 'before_2022-01-01': 1, 'too_large_or_tangled': 1}
+vyper CVE-2023-32058 record_test_suite_unusable k None None f2p None min None | one None None None | cov None None size None | RCS None size None | random None | pool None
+vyper CVE-2023-37902 record_test_suite_unusable k None None f2p None min None | one None None None | cov None None size None | RCS None size None | random None | pool None
+vyper CVE-2023-32059 record_test_suite_unusable k None None f2p None min None | one None None None | cov None None size None | RCS None size None | random None | pool None
+vyper CVE-2023-32675 record_test_suite_unusable k None None f2p None min None | one None None None | cov None None size None | RCS None size None | random None | pool None
+vyper CVE-2023-30629 record_test_suite_unusable k None None f2p None min None | one None None None | cov None None size None | RCS None size None | random None | pool None
+vyper CVE-2024-22419 record_test_suite_unusable k None None f2p None min None | one None None None | cov None None size None | RCS None size None | random None | pool None
+vyper CVE-2023-31146 record_test_suite_unusable k None None f2p None min None | one None None None | cov None None size None | RCS None size None | random None | pool None
+vyper CVE-2022-24787 record_test_suite_unusable k None None f2p None min None | one None None None | cov None None size None | RCS None size None | random None | pool None
+vyper CVE-2022-24788+C record_test_suite_unusable k None None f2p None min None | one None None None | cov None None size None | RCS None size None | random None | pool None
+vyper CVE-2022-29255 record_test_suite_unusable k None None f2p None min None | one None None None | cov None None size None | RCS None size None | random None | pool None
+vyper CVE-2024-24564 record_test_suite_unusable k None None f2p None min None | one None None None | cov None None size None | RCS None size None | random None | pool None
+vyper CVE-2023-46247+C record_test_suite_unusable k None None f2p None min None | one None None None | cov None None size None | RCS None size None | random None | pool None
+vyper CVE-2023-42441 record_test_suite_unusable k None None f2p None min None | one None None None | cov None None size None | RCS None size None | random None | pool None

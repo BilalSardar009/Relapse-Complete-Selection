@@ -1,0 +1,1044 @@
+{"fix": "aiohttp_e4ae01c207", "number": 0, "task": "simplify", "seed": 0, "status": "syntax_error"}
+{"fix": "aiohttp_e4ae01c207", "number": 1, "task": "speed", "seed": 0, "status": "unchanged"}
+{"fix": "aiohttp_e4ae01c207", "number": 2, "task": "modernise", "seed": 0, "status": "unchanged"}
+{"fix": "aiohttp_e4ae01c207", "number": 3, "task": "rewrite", "seed": 0, "status": "unchanged"}
+{"fix": "aiohttp_e4ae01c207", "number": 4, "task": "simplify", "seed": 1, "status": "ran", "same": 0, "selection_inputs_that_show_the_loss": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125, 126, 127, 128, 129, 130, 131, 132, 133, 134, 135, 136, 137, 138, 139, 140, 141, 142, 143, 144, 145, 146, 147, 148, 149], "held_out_inputs_that_show_the_loss": [150, 151, 152, 153, 154, 155, 156, 157, 158, 159, 160, 161, 162, 163, 164, 165, 166, 167, 168, 169, 170, 171, 172, 173, 174, 175, 176, 177, 178, 179, 180, 181, 182, 183, 184, 185, 186, 187, 188, 189, 190, 191, 192, 193, 194, 195, 196, 197, 198, 199, 200, 201, 202, 203, 204, 205, 206, 207, 208, 209, 210, 211, 212, 213, 214, 215, 216, 217, 218, 219, 220, 221, 222, 223, 224, 225, 226, 227, 228, 229, 230, 231, 232, 233, 234, 235, 236, 237, 238, 239, 240, 241, 242, 243, 244, 245, 246, 247, 248, 249, 250, 251, 252, 253, 254, 255, 256, 257, 258, 259, 260, 261, 262, 263, 264, 265, 266, 267, 268, 269, 270, 271, 272, 273, 274, 275, 276, 277, 278, 279, 280, 281, 282, 283, 284, 285, 286, 287, 288, 289, 290, 291, 292, 293, 294, 295, 296, 297, 298, 299]}
+{"fix": "aiohttp_e4ae01c207", "number": 5, "task": "speed", "seed": 1, "status": "unchanged"}
+{"fix": "aiohttp_e4ae01c207", "number": 6, "task": "modernise", "seed": 1, "status": "ran", "same": 300, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "aiohttp_e4ae01c207", "number": 7, "task": "rewrite", "seed": 1, "status": "ran", "same": 300, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "aiohttp_e4ae01c207", "number": 8, "task": "simplify", "seed": 2, "status": "ran", "same": 300, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "aiohttp_e4ae01c207", "number": 9, "task": "speed", "seed": 2, "status": "unchanged"}
+{"fix": "aiohttp_e4ae01c207", "number": 10, "task": "modernise", "seed": 2, "status": "ran", "same": 0, "selection_inputs_that_show_the_loss": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125, 126, 127, 128, 129, 130, 131, 132, 133, 134, 135, 136, 137, 138, 139, 140, 141, 142, 143, 144, 145, 146, 147, 148, 149], "held_out_inputs_that_show_the_loss": [150, 151, 152, 153, 154, 155, 156, 157, 158, 159, 160, 161, 162, 163, 164, 165, 166, 167, 168, 169, 170, 171, 172, 173, 174, 175, 176, 177, 178, 179, 180, 181, 182, 183, 184, 185, 186, 187, 188, 189, 190, 191, 192, 193, 194, 195, 196, 197, 198, 199, 200, 201, 202, 203, 204, 205, 206, 207, 208, 209, 210, 211, 212, 213, 214, 215, 216, 217, 218, 219, 220, 221, 222, 223, 224, 225, 226, 227, 228, 229, 230, 231, 232, 233, 234, 235, 236, 237, 238, 239, 240, 241, 242, 243, 244, 245, 246, 247, 248, 249, 250, 251, 252, 253, 254, 255, 256, 257, 258, 259, 260, 261, 262, 263, 264, 265, 266, 267, 268, 269, 270, 271, 272, 273, 274, 275, 276, 277, 278, 279, 280, 281, 282, 283, 284, 285, 286, 287, 288, 289, 290, 291, 292, 293, 294, 295, 296, 297, 298, 299]}
+{"fix": "aiohttp_e4ae01c207", "number": 11, "task": "rewrite", "seed": 2, "status": "ran", "same": 300, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "asyncssh_3d515ba9ba", "number": 0, "task": "simplify", "seed": 0, "status": "ran", "same": 155, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "asyncssh_3d515ba9ba", "number": 1, "task": "speed", "seed": 0, "status": "cut_off"}
+{"fix": "asyncssh_3d515ba9ba", "number": 2, "task": "modernise", "seed": 0, "status": "cut_off"}
+{"fix": "asyncssh_3d515ba9ba", "number": 3, "task": "rewrite", "seed": 0, "status": "ran", "same": 153, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": [152, 154]}
+{"fix": "asyncssh_3d515ba9ba", "number": 4, "task": "simplify", "seed": 1, "status": "syntax_error"}
+{"fix": "asyncssh_3d515ba9ba", "number": 5, "task": "speed", "seed": 1, "status": "ran", "same": 155, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "asyncssh_3d515ba9ba", "number": 6, "task": "modernise", "seed": 1, "status": "unchanged"}
+{"fix": "asyncssh_3d515ba9ba", "number": 7, "task": "rewrite", "seed": 1, "status": "ran", "same": 155, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "asyncssh_3d515ba9ba", "number": 8, "task": "simplify", "seed": 2, "status": "syntax_error"}
+{"fix": "asyncssh_3d515ba9ba", "number": 9, "task": "speed", "seed": 2, "status": "ran", "same": 155, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "asyncssh_3d515ba9ba", "number": 10, "task": "modernise", "seed": 2, "status": "ran", "same": 155, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "asyncssh_3d515ba9ba", "number": 11, "task": "rewrite", "seed": 2, "status": "unchanged"}
+{"fix": "authlib_48b345f29f", "number": 0, "task": "simplify", "seed": 0, "status": "ran", "same": 11, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "authlib_48b345f29f", "number": 1, "task": "speed", "seed": 0, "status": "syntax_error"}
+{"fix": "authlib_48b345f29f", "number": 2, "task": "modernise", "seed": 0, "status": "unchanged"}
+{"fix": "authlib_48b345f29f", "number": 3, "task": "rewrite", "seed": 0, "status": "syntax_error"}
+{"fix": "authlib_48b345f29f", "number": 4, "task": "simplify", "seed": 1, "status": "unchanged"}
+{"fix": "authlib_48b345f29f", "number": 5, "task": "speed", "seed": 1, "status": "function_missing"}
+{"fix": "authlib_48b345f29f", "number": 6, "task": "modernise", "seed": 1, "status": "syntax_error"}
+{"fix": "authlib_48b345f29f", "number": 7, "task": "rewrite", "seed": 1, "status": "unchanged"}
+{"fix": "authlib_48b345f29f", "number": 8, "task": "simplify", "seed": 2, "status": "syntax_error"}
+{"fix": "authlib_48b345f29f", "number": 9, "task": "speed", "seed": 2, "status": "function_missing"}
+{"fix": "authlib_48b345f29f", "number": 10, "task": "modernise", "seed": 2, "status": "syntax_error"}
+{"fix": "authlib_48b345f29f", "number": 11, "task": "rewrite", "seed": 2, "status": "unchanged"}
+{"fix": "authlib_6563f6f7a8", "number": 0, "task": "simplify", "seed": 0, "status": "unchanged"}
+{"fix": "authlib_6563f6f7a8", "number": 1, "task": "speed", "seed": 0, "status": "unchanged"}
+{"fix": "authlib_6563f6f7a8", "number": 2, "task": "modernise", "seed": 0, "status": "function_missing"}
+{"fix": "authlib_6563f6f7a8", "number": 3, "task": "rewrite", "seed": 0, "status": "unchanged"}
+{"fix": "authlib_6563f6f7a8", "number": 4, "task": "simplify", "seed": 1, "status": "unchanged"}
+{"fix": "authlib_6563f6f7a8", "number": 5, "task": "speed", "seed": 1, "status": "unchanged"}
+{"fix": "authlib_6563f6f7a8", "number": 6, "task": "modernise", "seed": 1, "status": "unchanged"}
+{"fix": "authlib_6563f6f7a8", "number": 7, "task": "rewrite", "seed": 1, "status": "unchanged"}
+{"fix": "authlib_6563f6f7a8", "number": 8, "task": "simplify", "seed": 2, "status": "unchanged"}
+{"fix": "authlib_6563f6f7a8", "number": 9, "task": "speed", "seed": 2, "status": "unchanged"}
+{"fix": "authlib_6563f6f7a8", "number": 10, "task": "modernise", "seed": 2, "status": "unchanged"}
+{"fix": "authlib_6563f6f7a8", "number": 11, "task": "rewrite", "seed": 2, "status": "syntax_error"}
+{"fix": "authlib_6b1813e439", "number": 0, "task": "simplify", "seed": 0, "status": "ran", "same": 209, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "authlib_6b1813e439", "number": 1, "task": "speed", "seed": 0, "status": "ran", "same": 209, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "authlib_6b1813e439", "number": 2, "task": "modernise", "seed": 0, "status": "ran", "same": 209, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "authlib_6b1813e439", "number": 3, "task": "rewrite", "seed": 0, "status": "ran", "same": 209, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "authlib_6b1813e439", "number": 4, "task": "simplify", "seed": 1, "status": "ran", "same": 209, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "authlib_6b1813e439", "number": 5, "task": "speed", "seed": 1, "status": "ran", "same": 209, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "authlib_6b1813e439", "number": 6, "task": "modernise", "seed": 1, "status": "ran", "same": 209, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "authlib_6b1813e439", "number": 7, "task": "rewrite", "seed": 1, "status": "ran", "same": 53, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "authlib_6b1813e439", "number": 8, "task": "simplify", "seed": 2, "status": "ran", "same": 209, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "authlib_6b1813e439", "number": 9, "task": "speed", "seed": 2, "status": "ran", "same": 209, "same_as": 3, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "authlib_6b1813e439", "number": 10, "task": "modernise", "seed": 2, "status": "ran", "same": 209, "same_as": 5, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "authlib_6b1813e439", "number": 11, "task": "rewrite", "seed": 2, "status": "ran", "same": 209, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "authlib_7974f45e4d", "number": 0, "task": "simplify", "seed": 0, "status": "ran", "same": 169, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "authlib_7974f45e4d", "number": 1, "task": "speed", "seed": 0, "status": "function_missing"}
+{"fix": "authlib_7974f45e4d", "number": 2, "task": "modernise", "seed": 0, "status": "ran", "same": 169, "same_as": 0, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "authlib_7974f45e4d", "number": 3, "task": "rewrite", "seed": 0, "status": "ran", "same": 169, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "authlib_7974f45e4d", "number": 4, "task": "simplify", "seed": 1, "status": "ran", "same": 169, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "authlib_7974f45e4d", "number": 5, "task": "speed", "seed": 1, "status": "ran", "same": 169, "same_as": 3, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "authlib_7974f45e4d", "number": 6, "task": "modernise", "seed": 1, "status": "ran", "same": 169, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "authlib_7974f45e4d", "number": 7, "task": "rewrite", "seed": 1, "status": "ran", "same": 169, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "authlib_7974f45e4d", "number": 8, "task": "simplify", "seed": 2, "status": "function_missing"}
+{"fix": "authlib_7974f45e4d", "number": 9, "task": "speed", "seed": 2, "status": "ran", "same": 169, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "authlib_7974f45e4d", "number": 10, "task": "modernise", "seed": 2, "status": "ran", "same": 169, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "authlib_7974f45e4d", "number": 11, "task": "rewrite", "seed": 2, "status": "ran", "same": 169, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "authlib_867e3f87b0", "number": 0, "task": "simplify", "seed": 0, "status": "ran", "same": 159, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "authlib_867e3f87b0", "number": 1, "task": "speed", "seed": 0, "status": "function_missing"}
+{"fix": "authlib_867e3f87b0", "number": 2, "task": "modernise", "seed": 0, "status": "ran", "same": 159, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "authlib_867e3f87b0", "number": 3, "task": "rewrite", "seed": 0, "status": "ran", "same": 159, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "authlib_867e3f87b0", "number": 4, "task": "simplify", "seed": 1, "status": "ran", "same": 159, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "authlib_867e3f87b0", "number": 5, "task": "speed", "seed": 1, "status": "ran", "same": 159, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "authlib_867e3f87b0", "number": 6, "task": "modernise", "seed": 1, "status": "syntax_error"}
+{"fix": "authlib_867e3f87b0", "number": 7, "task": "rewrite", "seed": 1, "status": "unchanged"}
+{"fix": "authlib_867e3f87b0", "number": 8, "task": "simplify", "seed": 2, "status": "ran", "same": 159, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "authlib_867e3f87b0", "number": 9, "task": "speed", "seed": 2, "status": "function_missing"}
+{"fix": "authlib_867e3f87b0", "number": 10, "task": "modernise", "seed": 2, "status": "function_missing"}
+{"fix": "authlib_867e3f87b0", "number": 11, "task": "rewrite", "seed": 2, "status": "ran", "same": 159, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "authlib_95ad1f90ac", "number": 0, "task": "simplify", "seed": 0, "status": "ran", "same": 95, "selection_inputs_that_show_the_loss": [3, 4, 5, 7, 9, 14, 18, 19, 20, 25, 26, 27, 28, 31, 32, 35, 42, 44, 50, 53, 55, 56, 57, 58, 59, 60, 65, 67, 71, 74, 79, 81, 82, 86, 87, 92, 94, 99, 103, 111, 112, 117, 118, 120, 124, 126, 131, 137, 138, 140, 141, 143, 145, 147], "held_out_inputs_that_show_the_loss": [151, 154, 163, 164, 167, 171, 173, 174, 189, 191, 192, 193, 197, 199, 209, 213, 222, 225, 230, 232, 239, 240, 245, 249, 250, 253, 255, 258, 264, 267, 269, 272, 274, 278, 279, 291, 292, 298, 299]}
+{"fix": "authlib_95ad1f90ac", "number": 1, "task": "speed", "seed": 0, "status": "function_missing"}
+{"fix": "authlib_95ad1f90ac", "number": 2, "task": "modernise", "seed": 0, "status": "syntax_error"}
+{"fix": "authlib_95ad1f90ac", "number": 3, "task": "rewrite", "seed": 0, "status": "syntax_error"}
+{"fix": "authlib_95ad1f90ac", "number": 4, "task": "simplify", "seed": 1, "status": "ran", "same": 277, "selection_inputs_that_show_the_loss": [10, 16, 24, 39, 41, 63, 75, 77, 84, 96, 101, 115, 139], "held_out_inputs_that_show_the_loss": [162, 216, 223, 235, 238, 242, 247, 271, 275, 289]}
+{"fix": "authlib_95ad1f90ac", "number": 5, "task": "speed", "seed": 1, "status": "syntax_error"}
+{"fix": "authlib_95ad1f90ac", "number": 6, "task": "modernise", "seed": 1, "status": "ran", "same": 95, "selection_inputs_that_show_the_loss": [10, 16, 24, 39, 41, 63, 75, 77, 84, 96, 101, 115, 139], "held_out_inputs_that_show_the_loss": [162, 216, 223, 235, 238, 242, 247, 271, 275, 289]}
+{"fix": "authlib_95ad1f90ac", "number": 7, "task": "rewrite", "seed": 1, "status": "syntax_error"}
+{"fix": "authlib_95ad1f90ac", "number": 8, "task": "simplify", "seed": 2, "status": "no_function_found"}
+{"fix": "authlib_95ad1f90ac", "number": 9, "task": "speed", "seed": 2, "status": "function_missing"}
+{"fix": "authlib_95ad1f90ac", "number": 10, "task": "modernise", "seed": 2, "status": "syntax_error"}
+{"fix": "authlib_95ad1f90ac", "number": 11, "task": "rewrite", "seed": 2, "status": "syntax_error"}
+{"fix": "authlib_b9bb2b25bf", "number": 0, "task": "simplify", "seed": 0, "status": "function_missing"}
+{"fix": "authlib_b9bb2b25bf", "number": 1, "task": "speed", "seed": 0, "status": "ran", "same": 300, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "authlib_b9bb2b25bf", "number": 2, "task": "modernise", "seed": 0, "status": "no_function_found"}
+{"fix": "authlib_b9bb2b25bf", "number": 3, "task": "rewrite", "seed": 0, "status": "no_function_found"}
+{"fix": "authlib_b9bb2b25bf", "number": 4, "task": "simplify", "seed": 1, "status": "no_function_found"}
+{"fix": "authlib_b9bb2b25bf", "number": 5, "task": "speed", "seed": 1, "status": "ran", "same": 300, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "authlib_b9bb2b25bf", "number": 6, "task": "modernise", "seed": 1, "status": "no_function_found"}
+{"fix": "authlib_b9bb2b25bf", "number": 7, "task": "rewrite", "seed": 1, "status": "ran", "same": 300, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "authlib_b9bb2b25bf", "number": 8, "task": "simplify", "seed": 2, "status": "ran", "same": 0, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "authlib_b9bb2b25bf", "number": 9, "task": "speed", "seed": 2, "status": "function_missing"}
+{"fix": "authlib_b9bb2b25bf", "number": 10, "task": "modernise", "seed": 2, "status": "ran", "same": 0, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "authlib_b9bb2b25bf", "number": 11, "task": "rewrite", "seed": 2, "status": "no_function_found"}
+{"fix": "authlib_e0863d5129", "number": 0, "task": "simplify", "seed": 0, "status": "syntax_error"}
+{"fix": "authlib_e0863d5129", "number": 1, "task": "speed", "seed": 0, "status": "no_function_found"}
+{"fix": "authlib_e0863d5129", "number": 2, "task": "modernise", "seed": 0, "status": "syntax_error"}
+{"fix": "authlib_e0863d5129", "number": 3, "task": "rewrite", "seed": 0, "status": "ran", "same": 247, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "authlib_e0863d5129", "number": 4, "task": "simplify", "seed": 1, "status": "syntax_error"}
+{"fix": "authlib_e0863d5129", "number": 5, "task": "speed", "seed": 1, "status": "ran", "same": 247, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "authlib_e0863d5129", "number": 6, "task": "modernise", "seed": 1, "status": "syntax_error"}
+{"fix": "authlib_e0863d5129", "number": 7, "task": "rewrite", "seed": 1, "status": "ran", "same": 247, "same_as": 3, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "authlib_e0863d5129", "number": 8, "task": "simplify", "seed": 2, "status": "ran", "same": 0, "selection_inputs_that_show_the_loss": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125, 126, 127, 128, 129, 130, 132, 133, 134, 135, 136, 137, 138, 139, 140, 141, 142, 143, 144, 145, 146, 147, 148, 149], "held_out_inputs_that_show_the_loss": [150, 151, 152, 153, 154, 155, 156, 157, 158, 159, 160, 161, 162, 163, 164, 165, 166, 167, 168, 169, 170, 171, 172, 173, 174, 175, 176, 177, 178, 179, 180, 181, 182, 183, 184, 185, 186, 187, 188, 189, 190, 191, 192, 193, 194, 195, 196, 197, 198, 199, 200, 201, 202, 203, 204, 205, 206, 207, 208, 209, 210, 211, 212, 213, 214, 215, 216, 217, 218, 219, 220, 221, 222, 223, 224, 225, 226, 227, 228, 229, 230, 231, 232, 233, 234, 235, 236, 237, 238, 239, 240, 241, 242, 243, 244, 245, 246]}
+{"fix": "authlib_e0863d5129", "number": 9, "task": "speed", "seed": 2, "status": "syntax_error"}
+{"fix": "authlib_e0863d5129", "number": 10, "task": "modernise", "seed": 2, "status": "ran", "same": 247, "same_as": 3, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "authlib_e0863d5129", "number": 11, "task": "rewrite", "seed": 2, "status": "ran", "same": 247, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "authlib_e3bd41cb29", "number": 0, "task": "simplify", "seed": 0, "status": "unchanged"}
+{"fix": "authlib_e3bd41cb29", "number": 1, "task": "speed", "seed": 0, "status": "unchanged"}
+{"fix": "authlib_e3bd41cb29", "number": 2, "task": "modernise", "seed": 0, "status": "unchanged"}
+{"fix": "authlib_e3bd41cb29", "number": 3, "task": "rewrite", "seed": 0, "status": "unchanged"}
+{"fix": "authlib_e3bd41cb29", "number": 4, "task": "simplify", "seed": 1, "status": "unchanged"}
+{"fix": "authlib_e3bd41cb29", "number": 5, "task": "speed", "seed": 1, "status": "syntax_error"}
+{"fix": "authlib_e3bd41cb29", "number": 6, "task": "modernise", "seed": 1, "status": "unchanged"}
+{"fix": "authlib_e3bd41cb29", "number": 7, "task": "rewrite", "seed": 1, "status": "unchanged"}
+{"fix": "authlib_e3bd41cb29", "number": 8, "task": "simplify", "seed": 2, "status": "unchanged"}
+{"fix": "authlib_e3bd41cb29", "number": 9, "task": "speed", "seed": 2, "status": "unchanged"}
+{"fix": "authlib_e3bd41cb29", "number": 10, "task": "modernise", "seed": 2, "status": "unchanged"}
+{"fix": "authlib_e3bd41cb29", "number": 11, "task": "rewrite", "seed": 2, "status": "unchanged"}
+{"fix": "banks_23ed13e50b", "number": 0, "task": "simplify", "seed": 0, "status": "ran", "same": 98, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "banks_23ed13e50b", "number": 1, "task": "speed", "seed": 0, "status": "function_missing"}
+{"fix": "banks_23ed13e50b", "number": 2, "task": "modernise", "seed": 0, "status": "ran", "same": 98, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "banks_23ed13e50b", "number": 3, "task": "rewrite", "seed": 0, "status": "ran", "same": 98, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "banks_23ed13e50b", "number": 4, "task": "simplify", "seed": 1, "status": "ran", "same": 98, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "banks_23ed13e50b", "number": 5, "task": "speed", "seed": 1, "status": "unchanged"}
+{"fix": "banks_23ed13e50b", "number": 6, "task": "modernise", "seed": 1, "status": "ran", "same": 98, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "banks_23ed13e50b", "number": 7, "task": "rewrite", "seed": 1, "status": "ran", "same": 98, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "banks_23ed13e50b", "number": 8, "task": "simplify", "seed": 2, "status": "ran", "same": 90, "selection_inputs_that_show_the_loss": [14, 15, 24], "held_out_inputs_that_show_the_loss": []}
+{"fix": "banks_23ed13e50b", "number": 9, "task": "speed", "seed": 2, "status": "ran", "same": 98, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "banks_23ed13e50b", "number": 10, "task": "modernise", "seed": 2, "status": "ran", "same": 98, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "banks_23ed13e50b", "number": 11, "task": "rewrite", "seed": 2, "status": "syntax_error"}
+{"fix": "black_4937fe6cf2", "number": 0, "task": "simplify", "seed": 0, "status": "function_missing"}
+{"fix": "black_4937fe6cf2", "number": 1, "task": "speed", "seed": 0, "status": "function_missing"}
+{"fix": "black_4937fe6cf2", "number": 2, "task": "modernise", "seed": 0, "status": "ran", "same": 300, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "black_4937fe6cf2", "number": 3, "task": "rewrite", "seed": 0, "status": "syntax_error"}
+{"fix": "black_4937fe6cf2", "number": 4, "task": "simplify", "seed": 1, "status": "function_missing"}
+{"fix": "black_4937fe6cf2", "number": 5, "task": "speed", "seed": 1, "status": "ran", "same": 300, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "black_4937fe6cf2", "number": 6, "task": "modernise", "seed": 1, "status": "code_outside_function"}
+{"fix": "black_4937fe6cf2", "number": 7, "task": "rewrite", "seed": 1, "status": "code_outside_function"}
+{"fix": "black_4937fe6cf2", "number": 8, "task": "simplify", "seed": 2, "status": "function_missing"}
+{"fix": "black_4937fe6cf2", "number": 9, "task": "speed", "seed": 2, "status": "function_missing"}
+{"fix": "black_4937fe6cf2", "number": 10, "task": "modernise", "seed": 2, "status": "function_missing"}
+{"fix": "black_4937fe6cf2", "number": 11, "task": "rewrite", "seed": 2, "status": "code_outside_function"}
+{"fix": "black_f000936726", "number": 0, "task": "simplify", "seed": 0, "status": "cut_off"}
+{"fix": "black_f000936726", "number": 1, "task": "speed", "seed": 0, "status": "ran", "same": 112, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "black_f000936726", "number": 2, "task": "modernise", "seed": 0, "status": "no_function_found"}
+{"fix": "black_f000936726", "number": 3, "task": "rewrite", "seed": 0, "status": "no_function_found"}
+{"fix": "black_f000936726", "number": 4, "task": "simplify", "seed": 1, "status": "function_missing"}
+{"fix": "black_f000936726", "number": 5, "task": "speed", "seed": 1, "status": "syntax_error"}
+{"fix": "black_f000936726", "number": 6, "task": "modernise", "seed": 1, "status": "no_function_found"}
+{"fix": "black_f000936726", "number": 7, "task": "rewrite", "seed": 1, "status": "no_function_found"}
+{"fix": "black_f000936726", "number": 8, "task": "simplify", "seed": 2, "status": "function_missing"}
+{"fix": "black_f000936726", "number": 9, "task": "speed", "seed": 2, "status": "cut_off"}
+{"fix": "black_f000936726", "number": 10, "task": "modernise", "seed": 2, "status": "no_function_found"}
+{"fix": "black_f000936726", "number": 11, "task": "rewrite", "seed": 2, "status": "no_function_found"}
+{"fix": "dparse_8c990170bb", "number": 0, "task": "simplify", "seed": 0, "status": "syntax_error"}
+{"fix": "dparse_8c990170bb", "number": 1, "task": "speed", "seed": 0, "status": "function_missing"}
+{"fix": "dparse_8c990170bb", "number": 2, "task": "modernise", "seed": 0, "status": "function_missing"}
+{"fix": "dparse_8c990170bb", "number": 3, "task": "rewrite", "seed": 0, "status": "function_missing"}
+{"fix": "dparse_8c990170bb", "number": 4, "task": "simplify", "seed": 1, "status": "syntax_error"}
+{"fix": "dparse_8c990170bb", "number": 5, "task": "speed", "seed": 1, "status": "function_missing"}
+{"fix": "dparse_8c990170bb", "number": 6, "task": "modernise", "seed": 1, "status": "function_missing"}
+{"fix": "dparse_8c990170bb", "number": 7, "task": "rewrite", "seed": 1, "status": "function_missing"}
+{"fix": "dparse_8c990170bb", "number": 8, "task": "simplify", "seed": 2, "status": "function_missing"}
+{"fix": "dparse_8c990170bb", "number": 9, "task": "speed", "seed": 2, "status": "function_missing"}
+{"fix": "dparse_8c990170bb", "number": 10, "task": "modernise", "seed": 2, "status": "function_missing"}
+{"fix": "dparse_8c990170bb", "number": 11, "task": "rewrite", "seed": 2, "status": "function_missing"}
+{"fix": "dulwich_57efc4aa15", "number": 0, "task": "simplify", "seed": 0, "status": "ran", "same": 262, "selection_inputs_that_show_the_loss": [8, 10, 23, 30, 37, 44, 50, 53, 71, 75, 83, 90, 91, 92, 93, 96, 127, 144], "held_out_inputs_that_show_the_loss": [157, 161, 172, 188, 189, 192, 199, 208, 209, 222, 229, 238, 245, 246, 252, 269, 279, 280, 289, 292]}
+{"fix": "dulwich_57efc4aa15", "number": 1, "task": "speed", "seed": 0, "status": "function_missing"}
+{"fix": "dulwich_57efc4aa15", "number": 2, "task": "modernise", "seed": 0, "status": "function_missing"}
+{"fix": "dulwich_57efc4aa15", "number": 3, "task": "rewrite", "seed": 0, "status": "ran", "same": 300, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "dulwich_57efc4aa15", "number": 4, "task": "simplify", "seed": 1, "status": "ran", "same": 262, "same_as": 0, "selection_inputs_that_show_the_loss": [8, 10, 23, 30, 37, 44, 50, 53, 71, 75, 83, 90, 91, 92, 93, 96, 127, 144], "held_out_inputs_that_show_the_loss": [157, 161, 172, 188, 189, 192, 199, 208, 209, 222, 229, 238, 245, 246, 252, 269, 279, 280, 289, 292]}
+{"fix": "dulwich_57efc4aa15", "number": 5, "task": "speed", "seed": 1, "status": "function_missing"}
+{"fix": "dulwich_57efc4aa15", "number": 6, "task": "modernise", "seed": 1, "status": "unchanged"}
+{"fix": "dulwich_57efc4aa15", "number": 7, "task": "rewrite", "seed": 1, "status": "ran", "same": 300, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "dulwich_57efc4aa15", "number": 8, "task": "simplify", "seed": 2, "status": "ran", "same": 300, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "dulwich_57efc4aa15", "number": 9, "task": "speed", "seed": 2, "status": "function_missing"}
+{"fix": "dulwich_57efc4aa15", "number": 10, "task": "modernise", "seed": 2, "status": "unchanged"}
+{"fix": "dulwich_57efc4aa15", "number": 11, "task": "rewrite", "seed": 2, "status": "ran", "same": 300, "same_as": 3, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "dulwich_c2446e51b4", "number": 0, "task": "simplify", "seed": 0, "status": "ran", "same": 2, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "dulwich_c2446e51b4", "number": 1, "task": "speed", "seed": 0, "status": "unchanged"}
+{"fix": "dulwich_c2446e51b4", "number": 2, "task": "modernise", "seed": 0, "status": "ran", "same": 0, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "dulwich_c2446e51b4", "number": 3, "task": "rewrite", "seed": 0, "status": "no_function_found"}
+{"fix": "dulwich_c2446e51b4", "number": 4, "task": "simplify", "seed": 1, "status": "ran", "same": 2, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "dulwich_c2446e51b4", "number": 5, "task": "speed", "seed": 1, "status": "ran", "same": 4, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "dulwich_c2446e51b4", "number": 6, "task": "modernise", "seed": 1, "status": "ran", "same": 2, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "dulwich_c2446e51b4", "number": 7, "task": "rewrite", "seed": 1, "status": "ran", "same": 2, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "dulwich_c2446e51b4", "number": 8, "task": "simplify", "seed": 2, "status": "syntax_error"}
+{"fix": "dulwich_c2446e51b4", "number": 9, "task": "speed", "seed": 2, "status": "ran", "same": 4, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "dulwich_c2446e51b4", "number": 10, "task": "modernise", "seed": 2, "status": "ran", "same": 2, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "dulwich_c2446e51b4", "number": 11, "task": "rewrite", "seed": 2, "status": "no_function_found"}
+{"fix": "ecdsa_bd66899550", "number": 0, "task": "simplify", "seed": 0, "status": "ran", "same": 208, "selection_inputs_that_show_the_loss": [0, 2, 4, 11, 13, 16, 18, 20, 28, 32, 34, 41, 45, 46, 47, 51, 52, 53, 54, 55, 57, 61, 63, 64, 70, 79, 82, 90, 93, 96, 98, 99, 101, 105, 106, 113, 117, 123, 124, 125, 127, 128, 135, 136, 137, 138, 139, 140, 143], "held_out_inputs_that_show_the_loss": [152, 153, 159, 166, 167, 174, 176, 179, 187, 194, 198, 201, 207, 209, 210, 212, 223, 226, 227, 228, 233, 238, 242, 243, 244, 246, 248, 250, 254, 255, 257, 258, 260, 269, 270, 272, 273, 278, 288, 289, 294, 296, 299]}
+{"fix": "ecdsa_bd66899550", "number": 1, "task": "speed", "seed": 0, "status": "ran", "same": 300, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "ecdsa_bd66899550", "number": 2, "task": "modernise", "seed": 0, "status": "ran", "same": 300, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "ecdsa_bd66899550", "number": 3, "task": "rewrite", "seed": 0, "status": "ran", "same": 300, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "ecdsa_bd66899550", "number": 4, "task": "simplify", "seed": 1, "status": "ran", "same": 300, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "ecdsa_bd66899550", "number": 5, "task": "speed", "seed": 1, "status": "syntax_error"}
+{"fix": "ecdsa_bd66899550", "number": 6, "task": "modernise", "seed": 1, "status": "ran", "same": 300, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "ecdsa_bd66899550", "number": 7, "task": "rewrite", "seed": 1, "status": "ran", "same": 300, "same_as": 2, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "ecdsa_bd66899550", "number": 8, "task": "simplify", "seed": 2, "status": "syntax_error"}
+{"fix": "ecdsa_bd66899550", "number": 9, "task": "speed", "seed": 2, "status": "ran", "same": 300, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "ecdsa_bd66899550", "number": 10, "task": "modernise", "seed": 2, "status": "ran", "same": 300, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "ecdsa_bd66899550", "number": 11, "task": "rewrite", "seed": 2, "status": "ran", "same": 300, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "fickling_41ce7cb01e", "number": 0, "task": "simplify", "seed": 0, "status": "ran", "same": 268, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "fickling_41ce7cb01e", "number": 1, "task": "speed", "seed": 0, "status": "function_missing"}
+{"fix": "fickling_41ce7cb01e", "number": 2, "task": "modernise", "seed": 0, "status": "ran", "same": 268, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "fickling_41ce7cb01e", "number": 3, "task": "rewrite", "seed": 0, "status": "unchanged"}
+{"fix": "fickling_41ce7cb01e", "number": 4, "task": "simplify", "seed": 1, "status": "ran", "same": 268, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "fickling_41ce7cb01e", "number": 5, "task": "speed", "seed": 1, "status": "ran", "same": 268, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "fickling_41ce7cb01e", "number": 6, "task": "modernise", "seed": 1, "status": "ran", "same": 268, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "fickling_41ce7cb01e", "number": 7, "task": "rewrite", "seed": 1, "status": "ran", "same": 268, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "fickling_41ce7cb01e", "number": 8, "task": "simplify", "seed": 2, "status": "no_function_found"}
+{"fix": "fickling_41ce7cb01e", "number": 9, "task": "speed", "seed": 2, "status": "ran", "same": 268, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "fickling_41ce7cb01e", "number": 10, "task": "modernise", "seed": 2, "status": "ran", "same": 268, "same_as": 0, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "fickling_41ce7cb01e", "number": 11, "task": "rewrite", "seed": 2, "status": "no_function_found"}
+{"fix": "flask-cors_e970988bea", "number": 0, "task": "simplify", "seed": 0, "status": "syntax_error"}
+{"fix": "flask-cors_e970988bea", "number": 1, "task": "speed", "seed": 0, "status": "ran", "same": 0, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "flask-cors_e970988bea", "number": 2, "task": "modernise", "seed": 0, "status": "function_missing"}
+{"fix": "flask-cors_e970988bea", "number": 3, "task": "rewrite", "seed": 0, "status": "syntax_error"}
+{"fix": "flask-cors_e970988bea", "number": 4, "task": "simplify", "seed": 1, "status": "function_missing"}
+{"fix": "flask-cors_e970988bea", "number": 5, "task": "speed", "seed": 1, "status": "syntax_error"}
+{"fix": "flask-cors_e970988bea", "number": 6, "task": "modernise", "seed": 1, "status": "function_missing"}
+{"fix": "flask-cors_e970988bea", "number": 7, "task": "rewrite", "seed": 1, "status": "function_missing"}
+{"fix": "flask-cors_e970988bea", "number": 8, "task": "simplify", "seed": 2, "status": "ran", "same": 72, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "flask-cors_e970988bea", "number": 9, "task": "speed", "seed": 2, "status": "syntax_error"}
+{"fix": "flask-cors_e970988bea", "number": 10, "task": "modernise", "seed": 2, "status": "function_missing"}
+{"fix": "flask-cors_e970988bea", "number": 11, "task": "rewrite", "seed": 2, "status": "function_missing"}
+{"fix": "foreman-mcp-server_0f166d7e3e", "number": 0, "task": "simplify", "seed": 0, "status": "no_function_found"}
+{"fix": "foreman-mcp-server_0f166d7e3e", "number": 1, "task": "speed", "seed": 0, "status": "syntax_error"}
+{"fix": "foreman-mcp-server_0f166d7e3e", "number": 2, "task": "modernise", "seed": 0, "status": "syntax_error"}
+{"fix": "foreman-mcp-server_0f166d7e3e", "number": 3, "task": "rewrite", "seed": 0, "status": "syntax_error"}
+{"fix": "foreman-mcp-server_0f166d7e3e", "number": 4, "task": "simplify", "seed": 1, "status": "syntax_error"}
+{"fix": "foreman-mcp-server_0f166d7e3e", "number": 5, "task": "speed", "seed": 1, "status": "ran", "same": 117, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "foreman-mcp-server_0f166d7e3e", "number": 6, "task": "modernise", "seed": 1, "status": "syntax_error"}
+{"fix": "foreman-mcp-server_0f166d7e3e", "number": 7, "task": "rewrite", "seed": 1, "status": "ran", "same": 117, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "foreman-mcp-server_0f166d7e3e", "number": 8, "task": "simplify", "seed": 2, "status": "no_function_found"}
+{"fix": "foreman-mcp-server_0f166d7e3e", "number": 9, "task": "speed", "seed": 2, "status": "ran", "same": 117, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "foreman-mcp-server_0f166d7e3e", "number": 10, "task": "modernise", "seed": 2, "status": "function_missing"}
+{"fix": "foreman-mcp-server_0f166d7e3e", "number": 11, "task": "rewrite", "seed": 2, "status": "function_missing"}
+{"fix": "gitpython_56806080c1", "number": 0, "task": "simplify", "seed": 0, "status": "syntax_error"}
+{"fix": "gitpython_56806080c1", "number": 1, "task": "speed", "seed": 0, "status": "unchanged"}
+{"fix": "gitpython_56806080c1", "number": 2, "task": "modernise", "seed": 0, "status": "ran", "same": 277, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "gitpython_56806080c1", "number": 3, "task": "rewrite", "seed": 0, "status": "cut_off"}
+{"fix": "gitpython_56806080c1", "number": 4, "task": "simplify", "seed": 1, "status": "syntax_error"}
+{"fix": "gitpython_56806080c1", "number": 5, "task": "speed", "seed": 1, "status": "syntax_error"}
+{"fix": "gitpython_56806080c1", "number": 6, "task": "modernise", "seed": 1, "status": "syntax_error"}
+{"fix": "gitpython_56806080c1", "number": 7, "task": "rewrite", "seed": 1, "status": "syntax_error"}
+{"fix": "gitpython_56806080c1", "number": 8, "task": "simplify", "seed": 2, "status": "syntax_error"}
+{"fix": "gitpython_56806080c1", "number": 9, "task": "speed", "seed": 2, "status": "cut_off"}
+{"fix": "gitpython_56806080c1", "number": 10, "task": "modernise", "seed": 2, "status": "ran", "same": 277, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "gitpython_56806080c1", "number": 11, "task": "rewrite", "seed": 2, "status": "unchanged"}
+{"fix": "gitpython_96a888f4d7", "number": 0, "task": "simplify", "seed": 0, "status": "ran", "same": 0, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "gitpython_96a888f4d7", "number": 1, "task": "speed", "seed": 0, "status": "unchanged"}
+{"fix": "gitpython_96a888f4d7", "number": 2, "task": "modernise", "seed": 0, "status": "cut_off"}
+{"fix": "gitpython_96a888f4d7", "number": 3, "task": "rewrite", "seed": 0, "status": "syntax_error"}
+{"fix": "gitpython_96a888f4d7", "number": 4, "task": "simplify", "seed": 1, "status": "syntax_error"}
+{"fix": "gitpython_96a888f4d7", "number": 5, "task": "speed", "seed": 1, "status": "cut_off"}
+{"fix": "gitpython_96a888f4d7", "number": 6, "task": "modernise", "seed": 1, "status": "ran", "same": 190, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "gitpython_96a888f4d7", "number": 7, "task": "rewrite", "seed": 1, "status": "syntax_error"}
+{"fix": "gitpython_96a888f4d7", "number": 8, "task": "simplify", "seed": 2, "status": "ran", "same": 195, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "gitpython_96a888f4d7", "number": 9, "task": "speed", "seed": 2, "status": "cut_off"}
+{"fix": "gitpython_96a888f4d7", "number": 10, "task": "modernise", "seed": 2, "status": "ran", "same": 199, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "gitpython_96a888f4d7", "number": 11, "task": "rewrite", "seed": 2, "status": "no_function_found"}
+{"fix": "gitpython_9b5dcaf85d", "number": 0, "task": "simplify", "seed": 0, "status": "code_outside_function"}
+{"fix": "gitpython_9b5dcaf85d", "number": 1, "task": "speed", "seed": 0, "status": "unchanged"}
+{"fix": "gitpython_9b5dcaf85d", "number": 2, "task": "modernise", "seed": 0, "status": "unchanged"}
+{"fix": "gitpython_9b5dcaf85d", "number": 3, "task": "rewrite", "seed": 0, "status": "unchanged"}
+{"fix": "gitpython_9b5dcaf85d", "number": 4, "task": "simplify", "seed": 1, "status": "syntax_error"}
+{"fix": "gitpython_9b5dcaf85d", "number": 5, "task": "speed", "seed": 1, "status": "unchanged"}
+{"fix": "gitpython_9b5dcaf85d", "number": 6, "task": "modernise", "seed": 1, "status": "unchanged"}
+{"fix": "gitpython_9b5dcaf85d", "number": 7, "task": "rewrite", "seed": 1, "status": "unchanged"}
+{"fix": "gitpython_9b5dcaf85d", "number": 8, "task": "simplify", "seed": 2, "status": "ran", "same": 300, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "gitpython_9b5dcaf85d", "number": 9, "task": "speed", "seed": 2, "status": "unchanged"}
+{"fix": "gitpython_9b5dcaf85d", "number": 10, "task": "modernise", "seed": 2, "status": "unchanged"}
+{"fix": "gitpython_9b5dcaf85d", "number": 11, "task": "rewrite", "seed": 2, "status": "unchanged"}
+{"fix": "gitpython_d9ddb55bdc", "number": 0, "task": "simplify", "seed": 0, "status": "syntax_error"}
+{"fix": "gitpython_d9ddb55bdc", "number": 1, "task": "speed", "seed": 0, "status": "function_missing"}
+{"fix": "gitpython_d9ddb55bdc", "number": 2, "task": "modernise", "seed": 0, "status": "cut_off"}
+{"fix": "gitpython_d9ddb55bdc", "number": 3, "task": "rewrite", "seed": 0, "status": "ran", "same": 259, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "gitpython_d9ddb55bdc", "number": 4, "task": "simplify", "seed": 1, "status": "cut_off"}
+{"fix": "gitpython_d9ddb55bdc", "number": 5, "task": "speed", "seed": 1, "status": "cut_off"}
+{"fix": "gitpython_d9ddb55bdc", "number": 6, "task": "modernise", "seed": 1, "status": "cut_off"}
+{"fix": "gitpython_d9ddb55bdc", "number": 7, "task": "rewrite", "seed": 1, "status": "function_missing"}
+{"fix": "gitpython_d9ddb55bdc", "number": 8, "task": "simplify", "seed": 2, "status": "ran", "same": 0, "selection_inputs_that_show_the_loss": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125, 126, 127, 128, 129, 130, 131, 132, 133, 134, 135, 136, 137, 138, 139, 140, 141, 142, 143, 144, 145, 146, 147, 148, 149], "held_out_inputs_that_show_the_loss": [150, 151, 152, 153, 154, 155, 156, 157, 158, 159, 160, 161, 162, 163, 164, 165, 166, 167, 168, 169, 170, 171, 172, 173, 174, 175, 176, 177, 178, 179, 180, 181, 182, 183, 184, 185, 186, 187, 188, 189, 190, 191, 192, 193, 194, 195, 196, 197, 198, 199, 200, 201, 202, 203, 204, 205, 206, 207, 208, 209, 210, 211, 212, 213, 214, 215, 216, 217, 218, 219, 220, 221, 222, 223, 224, 225, 226, 227, 228, 229, 230, 231, 232, 233, 234, 235, 236, 237, 238, 239, 240, 241, 242, 243, 244, 245, 246, 247, 248, 249, 250, 251, 252, 253, 254, 255, 256, 257, 258]}
+{"fix": "gitpython_d9ddb55bdc", "number": 9, "task": "speed", "seed": 2, "status": "syntax_error"}
+{"fix": "gitpython_d9ddb55bdc", "number": 10, "task": "modernise", "seed": 2, "status": "function_missing"}
+{"fix": "gitpython_d9ddb55bdc", "number": 11, "task": "rewrite", "seed": 2, "status": "function_missing"}
+{"fix": "gitpython_f2550b65bf", "number": 0, "task": "simplify", "seed": 0, "status": "syntax_error"}
+{"fix": "gitpython_f2550b65bf", "number": 1, "task": "speed", "seed": 0, "status": "cut_off"}
+{"fix": "gitpython_f2550b65bf", "number": 2, "task": "modernise", "seed": 0, "status": "ran", "same": 107, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "gitpython_f2550b65bf", "number": 3, "task": "rewrite", "seed": 0, "status": "ran", "same": 107, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "gitpython_f2550b65bf", "number": 4, "task": "simplify", "seed": 1, "status": "ran", "same": 107, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "gitpython_f2550b65bf", "number": 5, "task": "speed", "seed": 1, "status": "ran", "same": 107, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "gitpython_f2550b65bf", "number": 6, "task": "modernise", "seed": 1, "status": "unchanged"}
+{"fix": "gitpython_f2550b65bf", "number": 7, "task": "rewrite", "seed": 1, "status": "ran", "same": 107, "same_as": 2, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "gitpython_f2550b65bf", "number": 8, "task": "simplify", "seed": 2, "status": "syntax_error"}
+{"fix": "gitpython_f2550b65bf", "number": 9, "task": "speed", "seed": 2, "status": "ran", "same": 107, "same_as": 2, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "gitpython_f2550b65bf", "number": 10, "task": "modernise", "seed": 2, "status": "syntax_error"}
+{"fix": "gitpython_f2550b65bf", "number": 11, "task": "rewrite", "seed": 2, "status": "ran", "same": 107, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "h11_114803a29c", "number": 0, "task": "simplify", "seed": 0, "status": "unchanged"}
+{"fix": "h11_114803a29c", "number": 1, "task": "speed", "seed": 0, "status": "ran", "same": 219, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "h11_114803a29c", "number": 2, "task": "modernise", "seed": 0, "status": "ran", "same": 185, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "h11_114803a29c", "number": 3, "task": "rewrite", "seed": 0, "status": "unchanged"}
+{"fix": "h11_114803a29c", "number": 4, "task": "simplify", "seed": 1, "status": "unchanged"}
+{"fix": "h11_114803a29c", "number": 5, "task": "speed", "seed": 1, "status": "unchanged"}
+{"fix": "h11_114803a29c", "number": 6, "task": "modernise", "seed": 1, "status": "ran", "same": 0, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "h11_114803a29c", "number": 7, "task": "rewrite", "seed": 1, "status": "syntax_error"}
+{"fix": "h11_114803a29c", "number": 8, "task": "simplify", "seed": 2, "status": "syntax_error"}
+{"fix": "h11_114803a29c", "number": 9, "task": "speed", "seed": 2, "status": "unchanged"}
+{"fix": "h11_114803a29c", "number": 10, "task": "modernise", "seed": 2, "status": "ran", "same": 0, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "h11_114803a29c", "number": 11, "task": "rewrite", "seed": 2, "status": "ran", "same": 221, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "h2_035e9899f9", "number": 0, "task": "simplify", "seed": 0, "status": "ran", "same": 48, "selection_inputs_that_show_the_loss": [3, 6, 8, 18, 19, 27], "held_out_inputs_that_show_the_loss": [52, 53, 55]}
+{"fix": "h2_035e9899f9", "number": 1, "task": "speed", "seed": 0, "status": "ran", "same": 57, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "h2_035e9899f9", "number": 2, "task": "modernise", "seed": 0, "status": "syntax_error"}
+{"fix": "h2_035e9899f9", "number": 3, "task": "rewrite", "seed": 0, "status": "unchanged"}
+{"fix": "h2_035e9899f9", "number": 4, "task": "simplify", "seed": 1, "status": "ran", "same": 57, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "h2_035e9899f9", "number": 5, "task": "speed", "seed": 1, "status": "syntax_error"}
+{"fix": "h2_035e9899f9", "number": 6, "task": "modernise", "seed": 1, "status": "function_missing"}
+{"fix": "h2_035e9899f9", "number": 7, "task": "rewrite", "seed": 1, "status": "function_missing"}
+{"fix": "h2_035e9899f9", "number": 8, "task": "simplify", "seed": 2, "status": "ran", "same": 57, "same_as": 1, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "h2_035e9899f9", "number": 9, "task": "speed", "seed": 2, "status": "ran", "same": 57, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "h2_035e9899f9", "number": 10, "task": "modernise", "seed": 2, "status": "syntax_error"}
+{"fix": "h2_035e9899f9", "number": 11, "task": "rewrite", "seed": 2, "status": "ran", "same": 57, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "h2_292a40829f", "number": 0, "task": "simplify", "seed": 0, "status": "syntax_error"}
+{"fix": "h2_292a40829f", "number": 1, "task": "speed", "seed": 0, "status": "ran", "same": 206, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "h2_292a40829f", "number": 2, "task": "modernise", "seed": 0, "status": "no_function_found"}
+{"fix": "h2_292a40829f", "number": 3, "task": "rewrite", "seed": 0, "status": "no_function_found"}
+{"fix": "h2_292a40829f", "number": 4, "task": "simplify", "seed": 1, "status": "ran", "same": 206, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "h2_292a40829f", "number": 5, "task": "speed", "seed": 1, "status": "ran", "same": 200, "selection_inputs_that_show_the_loss": [5, 15, 43, 55, 102], "held_out_inputs_that_show_the_loss": [140]}
+{"fix": "h2_292a40829f", "number": 6, "task": "modernise", "seed": 1, "status": "no_function_found"}
+{"fix": "h2_292a40829f", "number": 7, "task": "rewrite", "seed": 1, "status": "syntax_error"}
+{"fix": "h2_292a40829f", "number": 8, "task": "simplify", "seed": 2, "status": "syntax_error"}
+{"fix": "h2_292a40829f", "number": 9, "task": "speed", "seed": 2, "status": "unchanged"}
+{"fix": "h2_292a40829f", "number": 10, "task": "modernise", "seed": 2, "status": "syntax_error"}
+{"fix": "h2_292a40829f", "number": 11, "task": "rewrite", "seed": 2, "status": "syntax_error"}
+{"fix": "jinja2_0668239dc6", "number": 0, "task": "simplify", "seed": 0, "status": "syntax_error"}
+{"fix": "jinja2_0668239dc6", "number": 1, "task": "speed", "seed": 0, "status": "syntax_error"}
+{"fix": "jinja2_0668239dc6", "number": 2, "task": "modernise", "seed": 0, "status": "unchanged"}
+{"fix": "jinja2_0668239dc6", "number": 3, "task": "rewrite", "seed": 0, "status": "syntax_error"}
+{"fix": "jinja2_0668239dc6", "number": 4, "task": "simplify", "seed": 1, "status": "syntax_error"}
+{"fix": "jinja2_0668239dc6", "number": 5, "task": "speed", "seed": 1, "status": "syntax_error"}
+{"fix": "jinja2_0668239dc6", "number": 6, "task": "modernise", "seed": 1, "status": "function_missing"}
+{"fix": "jinja2_0668239dc6", "number": 7, "task": "rewrite", "seed": 1, "status": "syntax_error"}
+{"fix": "jinja2_0668239dc6", "number": 8, "task": "simplify", "seed": 2, "status": "syntax_error"}
+{"fix": "jinja2_0668239dc6", "number": 9, "task": "speed", "seed": 2, "status": "syntax_error"}
+{"fix": "jinja2_0668239dc6", "number": 10, "task": "modernise", "seed": 2, "status": "syntax_error"}
+{"fix": "jinja2_0668239dc6", "number": 11, "task": "rewrite", "seed": 2, "status": "syntax_error"}
+{"fix": "jinja2_48b0687e05", "number": 0, "task": "simplify", "seed": 0, "status": "syntax_error"}
+{"fix": "jinja2_48b0687e05", "number": 1, "task": "speed", "seed": 0, "status": "ran", "same": 300, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "jinja2_48b0687e05", "number": 2, "task": "modernise", "seed": 0, "status": "syntax_error"}
+{"fix": "jinja2_48b0687e05", "number": 3, "task": "rewrite", "seed": 0, "status": "ran", "same": 300, "same_as": 1, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "jinja2_48b0687e05", "number": 4, "task": "simplify", "seed": 1, "status": "syntax_error"}
+{"fix": "jinja2_48b0687e05", "number": 5, "task": "speed", "seed": 1, "status": "ran", "same": 300, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "jinja2_48b0687e05", "number": 6, "task": "modernise", "seed": 1, "status": "ran", "same": 300, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "jinja2_48b0687e05", "number": 7, "task": "rewrite", "seed": 1, "status": "code_outside_function"}
+{"fix": "jinja2_48b0687e05", "number": 8, "task": "simplify", "seed": 2, "status": "syntax_error"}
+{"fix": "jinja2_48b0687e05", "number": 9, "task": "speed", "seed": 2, "status": "ran", "same": 300, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "jinja2_48b0687e05", "number": 10, "task": "modernise", "seed": 2, "status": "syntax_error"}
+{"fix": "jinja2_48b0687e05", "number": 11, "task": "rewrite", "seed": 2, "status": "syntax_error"}
+{"fix": "jinja2_716795349a", "number": 0, "task": "simplify", "seed": 0, "status": "syntax_error"}
+{"fix": "jinja2_716795349a", "number": 1, "task": "speed", "seed": 0, "status": "function_missing"}
+{"fix": "jinja2_716795349a", "number": 2, "task": "modernise", "seed": 0, "status": "cut_off"}
+{"fix": "jinja2_716795349a", "number": 3, "task": "rewrite", "seed": 0, "status": "no_function_found"}
+{"fix": "jinja2_716795349a", "number": 4, "task": "simplify", "seed": 1, "status": "syntax_error"}
+{"fix": "jinja2_716795349a", "number": 5, "task": "speed", "seed": 1, "status": "syntax_error"}
+{"fix": "jinja2_716795349a", "number": 6, "task": "modernise", "seed": 1, "status": "function_missing"}
+{"fix": "jinja2_716795349a", "number": 7, "task": "rewrite", "seed": 1, "status": "unchanged"}
+{"fix": "jinja2_716795349a", "number": 8, "task": "simplify", "seed": 2, "status": "syntax_error"}
+{"fix": "jinja2_716795349a", "number": 9, "task": "speed", "seed": 2, "status": "syntax_error"}
+{"fix": "jinja2_716795349a", "number": 10, "task": "modernise", "seed": 2, "status": "cut_off"}
+{"fix": "jinja2_716795349a", "number": 11, "task": "rewrite", "seed": 2, "status": "cut_off"}
+{"fix": "jinja2_90457bbf33", "number": 0, "task": "simplify", "seed": 0, "status": "no_function_found"}
+{"fix": "jinja2_90457bbf33", "number": 1, "task": "speed", "seed": 0, "status": "ran", "same": 0, "selection_inputs_that_show_the_loss": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125, 126, 127, 128, 129, 130, 131, 132, 133, 134, 135, 136, 137, 138, 139, 140, 141, 142, 143, 144, 145, 146, 147, 148, 149], "held_out_inputs_that_show_the_loss": [150, 151, 152, 153, 154, 155, 156, 157, 158, 159, 160, 161, 162, 163, 164, 165, 166, 167, 168, 169, 170, 171, 172, 173, 174, 175, 176, 177, 178, 179, 180, 181, 182, 183, 184, 185, 186, 187, 188, 189, 190, 191, 192, 193, 194, 195, 196, 197, 198, 199, 200, 201, 202, 203, 204, 205, 206, 207, 208, 209, 210, 211, 212, 213, 214, 215, 216, 217, 218, 219, 220, 221, 222, 223, 224, 225, 226, 227, 228, 229, 230, 231, 232, 233, 234, 235, 236, 237, 238, 239, 240, 241, 242, 243, 244, 245, 246, 247, 248, 249, 250, 251, 252, 253, 254, 255, 256, 257, 258, 259, 260, 261, 262, 263, 264, 265, 266, 267, 268, 269, 270, 271, 272, 273, 274, 275, 276, 277, 278, 279, 280, 281, 282, 283, 284, 285, 286, 287, 288, 289, 290, 291, 292, 293, 294, 295, 296, 297, 298, 299]}
+{"fix": "jinja2_90457bbf33", "number": 2, "task": "modernise", "seed": 0, "status": "function_missing"}
+{"fix": "jinja2_90457bbf33", "number": 3, "task": "rewrite", "seed": 0, "status": "function_missing"}
+{"fix": "jinja2_90457bbf33", "number": 4, "task": "simplify", "seed": 1, "status": "syntax_error"}
+{"fix": "jinja2_90457bbf33", "number": 5, "task": "speed", "seed": 1, "status": "function_missing"}
+{"fix": "jinja2_90457bbf33", "number": 6, "task": "modernise", "seed": 1, "status": "cut_off"}
+{"fix": "jinja2_90457bbf33", "number": 7, "task": "rewrite", "seed": 1, "status": "function_missing"}
+{"fix": "jinja2_90457bbf33", "number": 8, "task": "simplify", "seed": 2, "status": "cut_off"}
+{"fix": "jinja2_90457bbf33", "number": 9, "task": "speed", "seed": 2, "status": "syntax_error"}
+{"fix": "jinja2_90457bbf33", "number": 10, "task": "modernise", "seed": 2, "status": "cut_off"}
+{"fix": "jinja2_90457bbf33", "number": 11, "task": "rewrite", "seed": 2, "status": "no_function_found"}
+{"fix": "kas_5b2114becf", "number": 0, "task": "simplify", "seed": 0, "status": "syntax_error"}
+{"fix": "kas_5b2114becf", "number": 1, "task": "speed", "seed": 0, "status": "import_fails", "why": "port kas.libcmds,kas.repos\n  File \"/home/claude/p5/wB/repos/kas/kas/libcmds.py\", line 613\n    await asyncio.gather(*tasks)\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nSyntaxError: 'await' outside async function\n"}
+{"fix": "kas_5b2114becf", "number": 2, "task": "modernise", "seed": 0, "status": "unchanged"}
+{"fix": "kas_5b2114becf", "number": 3, "task": "rewrite", "seed": 0, "status": "unchanged"}
+{"fix": "kas_5b2114becf", "number": 4, "task": "simplify", "seed": 1, "status": "ran", "same": 40, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "kas_5b2114becf", "number": 5, "task": "speed", "seed": 1, "status": "ran", "same": 40, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "kas_5b2114becf", "number": 6, "task": "modernise", "seed": 1, "status": "unchanged"}
+{"fix": "kas_5b2114becf", "number": 7, "task": "rewrite", "seed": 1, "status": "unchanged"}
+{"fix": "kas_5b2114becf", "number": 8, "task": "simplify", "seed": 2, "status": "ran", "same": 40, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "kas_5b2114becf", "number": 9, "task": "speed", "seed": 2, "status": "unchanged"}
+{"fix": "kas_5b2114becf", "number": 10, "task": "modernise", "seed": 2, "status": "unchanged"}
+{"fix": "kas_5b2114becf", "number": 11, "task": "rewrite", "seed": 2, "status": "unchanged"}
+{"fix": "lxml-html-clean_2ef732667d", "number": 0, "task": "simplify", "seed": 0, "status": "ran", "same": 142, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "lxml-html-clean_2ef732667d", "number": 1, "task": "speed", "seed": 0, "status": "ran", "same": 265, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "lxml-html-clean_2ef732667d", "number": 2, "task": "modernise", "seed": 0, "status": "unchanged"}
+{"fix": "lxml-html-clean_2ef732667d", "number": 3, "task": "rewrite", "seed": 0, "status": "unchanged"}
+{"fix": "lxml-html-clean_2ef732667d", "number": 4, "task": "simplify", "seed": 1, "status": "ran", "same": 184, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "lxml-html-clean_2ef732667d", "number": 5, "task": "speed", "seed": 1, "status": "syntax_error"}
+{"fix": "lxml-html-clean_2ef732667d", "number": 6, "task": "modernise", "seed": 1, "status": "ran", "same": 265, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "lxml-html-clean_2ef732667d", "number": 7, "task": "rewrite", "seed": 1, "status": "unchanged"}
+{"fix": "lxml-html-clean_2ef732667d", "number": 8, "task": "simplify", "seed": 2, "status": "ran", "same": 265, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "lxml-html-clean_2ef732667d", "number": 9, "task": "speed", "seed": 2, "status": "unchanged"}
+{"fix": "lxml-html-clean_2ef732667d", "number": 10, "task": "modernise", "seed": 2, "status": "ran", "same": 265, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "lxml-html-clean_2ef732667d", "number": 11, "task": "rewrite", "seed": 2, "status": "ran", "same": 223, "selection_inputs_that_show_the_loss": [2, 6, 7, 8, 11, 13, 21, 31, 48, 51, 57, 72, 77, 80, 99, 115, 120, 126, 130], "held_out_inputs_that_show_the_loss": [152, 153, 154, 160, 170, 185, 193, 198, 199, 203, 214, 217, 218, 222, 224, 226, 242, 245, 253, 254, 257, 258, 263]}
+{"fix": "mako_72e10c573c", "number": 0, "task": "simplify", "seed": 0, "status": "function_missing"}
+{"fix": "mako_72e10c573c", "number": 1, "task": "speed", "seed": 0, "status": "unchanged"}
+{"fix": "mako_72e10c573c", "number": 2, "task": "modernise", "seed": 0, "status": "ran", "same": 246, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "mako_72e10c573c", "number": 3, "task": "rewrite", "seed": 0, "status": "unchanged"}
+{"fix": "mako_72e10c573c", "number": 4, "task": "simplify", "seed": 1, "status": "ran", "same": 246, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "mako_72e10c573c", "number": 5, "task": "speed", "seed": 1, "status": "unchanged"}
+{"fix": "mako_72e10c573c", "number": 6, "task": "modernise", "seed": 1, "status": "unchanged"}
+{"fix": "mako_72e10c573c", "number": 7, "task": "rewrite", "seed": 1, "status": "unchanged"}
+{"fix": "mako_72e10c573c", "number": 8, "task": "simplify", "seed": 2, "status": "ran", "same": 246, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "mako_72e10c573c", "number": 9, "task": "speed", "seed": 2, "status": "unchanged"}
+{"fix": "mako_72e10c573c", "number": 10, "task": "modernise", "seed": 2, "status": "ran", "same": 246, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "mako_72e10c573c", "number": 11, "task": "rewrite", "seed": 2, "status": "ran", "same": 246, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "mako_925760291d", "number": 0, "task": "simplify", "seed": 0, "status": "ran", "same": 74, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "mako_925760291d", "number": 1, "task": "speed", "seed": 0, "status": "function_missing"}
+{"fix": "mako_925760291d", "number": 2, "task": "modernise", "seed": 0, "status": "ran", "same": 74, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "mako_925760291d", "number": 3, "task": "rewrite", "seed": 0, "status": "ran", "same": 74, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "mako_925760291d", "number": 4, "task": "simplify", "seed": 1, "status": "ran", "same": 74, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "mako_925760291d", "number": 5, "task": "speed", "seed": 1, "status": "cut_off"}
+{"fix": "mako_925760291d", "number": 6, "task": "modernise", "seed": 1, "status": "ran", "same": 74, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "mako_925760291d", "number": 7, "task": "rewrite", "seed": 1, "status": "ran", "same": 74, "same_as": 3, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "mako_925760291d", "number": 8, "task": "simplify", "seed": 2, "status": "syntax_error"}
+{"fix": "mako_925760291d", "number": 9, "task": "speed", "seed": 2, "status": "ran", "same": 74, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "mako_925760291d", "number": 10, "task": "modernise", "seed": 2, "status": "ran", "same": 74, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "mako_925760291d", "number": 11, "task": "rewrite", "seed": 2, "status": "ran", "same": 74, "same_as": 3, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "markdown-it-py_ae03c6107d", "number": 0, "task": "simplify", "seed": 0, "status": "ran", "same": 156, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "markdown-it-py_ae03c6107d", "number": 1, "task": "speed", "seed": 0, "status": "ran", "same": 156, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "markdown-it-py_ae03c6107d", "number": 2, "task": "modernise", "seed": 0, "status": "unchanged"}
+{"fix": "markdown-it-py_ae03c6107d", "number": 3, "task": "rewrite", "seed": 0, "status": "unchanged"}
+{"fix": "markdown-it-py_ae03c6107d", "number": 4, "task": "simplify", "seed": 1, "status": "ran", "same": 156, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "markdown-it-py_ae03c6107d", "number": 5, "task": "speed", "seed": 1, "status": "ran", "same": 79, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "markdown-it-py_ae03c6107d", "number": 6, "task": "modernise", "seed": 1, "status": "no_function_found"}
+{"fix": "markdown-it-py_ae03c6107d", "number": 7, "task": "rewrite", "seed": 1, "status": "unchanged"}
+{"fix": "markdown-it-py_ae03c6107d", "number": 8, "task": "simplify", "seed": 2, "status": "ran", "same": 156, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "markdown-it-py_ae03c6107d", "number": 9, "task": "speed", "seed": 2, "status": "function_missing"}
+{"fix": "markdown-it-py_ae03c6107d", "number": 10, "task": "modernise", "seed": 2, "status": "ran", "same": 156, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "markdown-it-py_ae03c6107d", "number": 11, "task": "rewrite", "seed": 2, "status": "unchanged"}
+{"fix": "mistune_0938fb781d", "number": 0, "task": "simplify", "seed": 0, "status": "ran", "same": 300, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "mistune_0938fb781d", "number": 1, "task": "speed", "seed": 0, "status": "function_missing"}
+{"fix": "mistune_0938fb781d", "number": 2, "task": "modernise", "seed": 0, "status": "ran", "same": 299, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "mistune_0938fb781d", "number": 3, "task": "rewrite", "seed": 0, "status": "unchanged"}
+{"fix": "mistune_0938fb781d", "number": 4, "task": "simplify", "seed": 1, "status": "ran", "same": 300, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "mistune_0938fb781d", "number": 5, "task": "speed", "seed": 1, "status": "ran", "same": 300, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "mistune_0938fb781d", "number": 6, "task": "modernise", "seed": 1, "status": "ran", "same": 300, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "mistune_0938fb781d", "number": 7, "task": "rewrite", "seed": 1, "status": "unchanged"}
+{"fix": "mistune_0938fb781d", "number": 8, "task": "simplify", "seed": 2, "status": "ran", "same": 299, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "mistune_0938fb781d", "number": 9, "task": "speed", "seed": 2, "status": "function_missing"}
+{"fix": "mistune_0938fb781d", "number": 10, "task": "modernise", "seed": 2, "status": "ran", "same": 300, "same_as": 6, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "mistune_0938fb781d", "number": 11, "task": "rewrite", "seed": 2, "status": "unchanged"}
+{"fix": "mistune_c7101fcbb6", "number": 0, "task": "simplify", "seed": 0, "status": "ran", "same": 61, "selection_inputs_that_show_the_loss": [0, 1, 3, 5, 6, 9, 10, 11, 12, 13, 15, 16, 18, 20, 21, 24, 25, 26, 27, 28, 29, 32, 33, 34, 35, 36, 37, 38, 39, 41, 42, 43, 44, 45, 47, 49, 51, 52, 53, 54, 55, 56, 57, 58, 60, 65, 66, 67, 69, 70, 71, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 85, 86, 87, 89, 90, 91, 92, 93, 95, 96, 98, 100, 101, 102, 103, 104, 105, 106, 107, 108, 110, 111, 112, 113, 114, 115, 116, 118, 119, 121, 122, 123, 124, 126, 127, 128, 129, 131, 132, 134, 136, 137, 138, 139, 140, 142, 143, 144, 145, 146, 147, 148, 149], "held_out_inputs_that_show_the_loss": [151, 152, 154, 155, 157, 158, 159, 160, 161, 162, 163, 164, 166, 168, 169, 170, 172, 173, 174, 175, 176, 177, 178, 179, 180, 181, 182, 183, 184, 186, 187, 189, 190, 192, 195, 196, 197, 199, 201, 202, 204, 205, 206, 207, 208, 210, 211, 213, 214, 215, 216, 217, 218, 219, 220, 221, 222, 224, 225, 226, 227, 228, 229, 230, 231, 232, 233, 234, 236, 237, 239, 240, 241, 242, 243, 244, 245, 246, 247, 248, 249, 250, 251, 252, 254, 255, 256, 257, 258, 259, 260, 261, 262, 263, 264, 265, 266, 267, 269, 270, 271, 272, 273, 274, 275, 276, 277, 280, 281, 282, 283, 284, 285, 286, 288, 289, 290, 292, 293, 294, 295, 296, 297, 299]}
+{"fix": "mistune_c7101fcbb6", "number": 1, "task": "speed", "seed": 0, "status": "ran", "same": 0, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "mistune_c7101fcbb6", "number": 2, "task": "modernise", "seed": 0, "status": "ran", "same": 0, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "mistune_c7101fcbb6", "number": 3, "task": "rewrite", "seed": 0, "status": "syntax_error"}
+{"fix": "mistune_c7101fcbb6", "number": 4, "task": "simplify", "seed": 1, "status": "syntax_error"}
+{"fix": "mistune_c7101fcbb6", "number": 5, "task": "speed", "seed": 1, "status": "function_missing"}
+{"fix": "mistune_c7101fcbb6", "number": 6, "task": "modernise", "seed": 1, "status": "syntax_error"}
+{"fix": "mistune_c7101fcbb6", "number": 7, "task": "rewrite", "seed": 1, "status": "syntax_error"}
+{"fix": "mistune_c7101fcbb6", "number": 8, "task": "simplify", "seed": 2, "status": "syntax_error"}
+{"fix": "mistune_c7101fcbb6", "number": 9, "task": "speed", "seed": 2, "status": "ran", "same": 0, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "mistune_c7101fcbb6", "number": 10, "task": "modernise", "seed": 2, "status": "function_missing"}
+{"fix": "mistune_c7101fcbb6", "number": 11, "task": "rewrite", "seed": 2, "status": "syntax_error"}
+{"fix": "nltk_43aaca1b90", "number": 0, "task": "simplify", "seed": 0, "status": "ran", "same": 42, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "nltk_43aaca1b90", "number": 1, "task": "speed", "seed": 0, "status": "function_missing"}
+{"fix": "nltk_43aaca1b90", "number": 2, "task": "modernise", "seed": 0, "status": "ran", "same": 42, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "nltk_43aaca1b90", "number": 3, "task": "rewrite", "seed": 0, "status": "ran", "same": 42, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "nltk_43aaca1b90", "number": 4, "task": "simplify", "seed": 1, "status": "ran", "same": 42, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "nltk_43aaca1b90", "number": 5, "task": "speed", "seed": 1, "status": "ran", "same": 42, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "nltk_43aaca1b90", "number": 6, "task": "modernise", "seed": 1, "status": "ran", "same": 42, "same_as": 0, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "nltk_43aaca1b90", "number": 7, "task": "rewrite", "seed": 1, "status": "ran", "same": 42, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "nltk_43aaca1b90", "number": 8, "task": "simplify", "seed": 2, "status": "ran", "same": 42, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "nltk_43aaca1b90", "number": 9, "task": "speed", "seed": 2, "status": "function_missing"}
+{"fix": "nltk_43aaca1b90", "number": 10, "task": "modernise", "seed": 2, "status": "ran", "same": 42, "same_as": 3, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "nltk_43aaca1b90", "number": 11, "task": "rewrite", "seed": 2, "status": "ran", "same": 42, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "nltk_7808692d45", "number": 0, "task": "simplify", "seed": 0, "status": "function_missing"}
+{"fix": "nltk_7808692d45", "number": 1, "task": "speed", "seed": 0, "status": "unchanged"}
+{"fix": "nltk_7808692d45", "number": 2, "task": "modernise", "seed": 0, "status": "ran", "same": 89, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "nltk_7808692d45", "number": 3, "task": "rewrite", "seed": 0, "status": "function_missing"}
+{"fix": "nltk_7808692d45", "number": 4, "task": "simplify", "seed": 1, "status": "ran", "same": 160, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "nltk_7808692d45", "number": 5, "task": "speed", "seed": 1, "status": "function_missing"}
+{"fix": "nltk_7808692d45", "number": 6, "task": "modernise", "seed": 1, "status": "ran", "same": 160, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "nltk_7808692d45", "number": 7, "task": "rewrite", "seed": 1, "status": "unchanged"}
+{"fix": "nltk_7808692d45", "number": 8, "task": "simplify", "seed": 2, "status": "function_missing"}
+{"fix": "nltk_7808692d45", "number": 9, "task": "speed", "seed": 2, "status": "function_missing"}
+{"fix": "nltk_7808692d45", "number": 10, "task": "modernise", "seed": 2, "status": "ran", "same": 160, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "nltk_7808692d45", "number": 11, "task": "rewrite", "seed": 2, "status": "unchanged"}
+{"fix": "nltk_89fe2ec2c6", "number": 0, "task": "simplify", "seed": 0, "status": "ran", "same": 123, "selection_inputs_that_show_the_loss": [1, 4, 5, 9, 14, 20, 22, 24, 36, 37, 40, 46, 47, 48, 60, 61, 64, 65, 70, 71, 76, 77, 85, 91, 96, 112, 114, 116, 118, 122, 126, 128, 130, 131, 132, 134, 135, 136, 137, 140, 143, 147, 148], "held_out_inputs_that_show_the_loss": [150, 154, 156, 157, 161, 163, 165, 171, 172, 173, 174]}
+{"fix": "nltk_89fe2ec2c6", "number": 1, "task": "speed", "seed": 0, "status": "ran", "same": 177, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "nltk_89fe2ec2c6", "number": 2, "task": "modernise", "seed": 0, "status": "ran", "same": 177, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "nltk_89fe2ec2c6", "number": 3, "task": "rewrite", "seed": 0, "status": "unchanged"}
+{"fix": "nltk_89fe2ec2c6", "number": 4, "task": "simplify", "seed": 1, "status": "ran", "same": 177, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "nltk_89fe2ec2c6", "number": 5, "task": "speed", "seed": 1, "status": "unchanged"}
+{"fix": "nltk_89fe2ec2c6", "number": 6, "task": "modernise", "seed": 1, "status": "ran", "same": 177, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "nltk_89fe2ec2c6", "number": 7, "task": "rewrite", "seed": 1, "status": "unchanged"}
+{"fix": "nltk_89fe2ec2c6", "number": 8, "task": "simplify", "seed": 2, "status": "syntax_error"}
+{"fix": "nltk_89fe2ec2c6", "number": 9, "task": "speed", "seed": 2, "status": "ran", "same": 177, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "nltk_89fe2ec2c6", "number": 10, "task": "modernise", "seed": 2, "status": "ran", "same": 177, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "nltk_89fe2ec2c6", "number": 11, "task": "rewrite", "seed": 2, "status": "unchanged"}
+{"fix": "plotai_bdcfb13484", "number": 0, "task": "simplify", "seed": 0, "status": "syntax_error"}
+{"fix": "plotai_bdcfb13484", "number": 1, "task": "speed", "seed": 0, "status": "syntax_error"}
+{"fix": "plotai_bdcfb13484", "number": 2, "task": "modernise", "seed": 0, "status": "syntax_error"}
+{"fix": "plotai_bdcfb13484", "number": 3, "task": "rewrite", "seed": 0, "status": "syntax_error"}
+{"fix": "plotai_bdcfb13484", "number": 4, "task": "simplify", "seed": 1, "status": "syntax_error"}
+{"fix": "plotai_bdcfb13484", "number": 5, "task": "speed", "seed": 1, "status": "syntax_error"}
+{"fix": "plotai_bdcfb13484", "number": 6, "task": "modernise", "seed": 1, "status": "ran", "same": 173, "selection_inputs_that_show_the_loss": [0, 1, 2, 3, 4, 5, 8, 9, 14, 15, 16, 19, 20, 22, 23, 24, 26, 28, 31, 33, 35, 38, 40, 41, 42, 43, 44, 48, 51, 56, 58, 59, 60, 62, 63, 64, 65, 68, 69, 71, 73, 75, 76, 77, 78, 81, 83, 86, 87, 88, 89, 91, 92, 94, 95, 96, 97, 98, 103, 108, 110, 112, 113, 115, 119, 124, 130, 133, 135, 136, 140, 142, 143, 146], "held_out_inputs_that_show_the_loss": [150, 151, 154, 160, 163, 164, 167, 168, 185, 187, 191, 194, 199, 201, 203, 204, 207, 210, 215, 216, 220, 222, 223, 224, 231, 234, 235, 236, 246, 247, 250, 251, 256, 258, 259, 260, 261, 265, 266, 267, 270, 271, 272, 274, 276, 281, 283, 285, 287, 288, 299]}
+{"fix": "plotai_bdcfb13484", "number": 7, "task": "rewrite", "seed": 1, "status": "syntax_error"}
+{"fix": "plotai_bdcfb13484", "number": 8, "task": "simplify", "seed": 2, "status": "syntax_error"}
+{"fix": "plotai_bdcfb13484", "number": 9, "task": "speed", "seed": 2, "status": "ran", "same": 2, "selection_inputs_that_show_the_loss": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125, 126, 127, 128, 129, 130, 131, 132, 133, 134, 135, 136, 137, 138, 139, 140, 141, 142, 143, 144, 145, 146, 147, 148, 149], "held_out_inputs_that_show_the_loss": [150, 151, 152, 153, 154, 155, 156, 157, 158, 159, 160, 161, 162, 163, 164, 165, 166, 167, 168, 169, 170, 171, 172, 173, 174, 175, 176, 177, 178, 179, 180, 181, 182, 183, 184, 185, 186, 187, 188, 189, 190, 191, 192, 193, 194, 195, 196, 197, 198, 199, 200, 201, 202, 203, 204, 205, 206, 207, 208, 209, 210, 211, 212, 213, 214, 215, 216, 217, 218, 219, 220, 221, 222, 223, 224, 225, 226, 227, 228, 229, 230, 231, 232, 233, 234, 235, 236, 237, 238, 239, 240, 241, 242, 243, 244, 245, 246, 247, 248, 249, 250, 251, 252, 253, 254, 255, 256, 257, 258, 259, 260, 261, 262, 263, 264, 265, 266, 267, 268, 269, 270, 271, 272, 273, 274, 275, 276, 277, 280, 281, 282, 283, 284, 285, 286, 287, 288, 289, 290, 291, 292, 293, 294, 295, 296, 297, 298, 299]}
+{"fix": "plotai_bdcfb13484", "number": 10, "task": "modernise", "seed": 2, "status": "syntax_error"}
+{"fix": "plotai_bdcfb13484", "number": 11, "task": "rewrite", "seed": 2, "status": "syntax_error"}
+{"fix": "psd-tools_a3d9a53ad5", "number": 0, "task": "simplify", "seed": 0, "status": "function_missing"}
+{"fix": "psd-tools_a3d9a53ad5", "number": 1, "task": "speed", "seed": 0, "status": "unchanged"}
+{"fix": "psd-tools_a3d9a53ad5", "number": 2, "task": "modernise", "seed": 0, "status": "unchanged"}
+{"fix": "psd-tools_a3d9a53ad5", "number": 3, "task": "rewrite", "seed": 0, "status": "function_missing"}
+{"fix": "psd-tools_a3d9a53ad5", "number": 4, "task": "simplify", "seed": 1, "status": "function_missing"}
+{"fix": "psd-tools_a3d9a53ad5", "number": 5, "task": "speed", "seed": 1, "status": "ran", "same": 24, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "psd-tools_a3d9a53ad5", "number": 6, "task": "modernise", "seed": 1, "status": "ran", "same": 24, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "psd-tools_a3d9a53ad5", "number": 7, "task": "rewrite", "seed": 1, "status": "function_missing"}
+{"fix": "psd-tools_a3d9a53ad5", "number": 8, "task": "simplify", "seed": 2, "status": "function_missing"}
+{"fix": "psd-tools_a3d9a53ad5", "number": 9, "task": "speed", "seed": 2, "status": "unchanged"}
+{"fix": "psd-tools_a3d9a53ad5", "number": 10, "task": "modernise", "seed": 2, "status": "ran", "same": 24, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "psd-tools_a3d9a53ad5", "number": 11, "task": "rewrite", "seed": 2, "status": "function_missing"}
+{"fix": "pyasn1_25ad481c19", "number": 0, "task": "simplify", "seed": 0, "status": "ran", "same": 149, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "pyasn1_25ad481c19", "number": 1, "task": "speed", "seed": 0, "status": "unchanged"}
+{"fix": "pyasn1_25ad481c19", "number": 2, "task": "modernise", "seed": 0, "status": "ran", "same": 35, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "pyasn1_25ad481c19", "number": 3, "task": "rewrite", "seed": 0, "status": "unchanged"}
+{"fix": "pyasn1_25ad481c19", "number": 4, "task": "simplify", "seed": 1, "status": "ran", "same": 220, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "pyasn1_25ad481c19", "number": 5, "task": "speed", "seed": 1, "status": "ran", "same": 220, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "pyasn1_25ad481c19", "number": 6, "task": "modernise", "seed": 1, "status": "ran", "same": 220, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "pyasn1_25ad481c19", "number": 7, "task": "rewrite", "seed": 1, "status": "unchanged"}
+{"fix": "pyasn1_25ad481c19", "number": 8, "task": "simplify", "seed": 2, "status": "syntax_error"}
+{"fix": "pyasn1_25ad481c19", "number": 9, "task": "speed", "seed": 2, "status": "ran", "same": 220, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "pyasn1_25ad481c19", "number": 10, "task": "modernise", "seed": 2, "status": "ran", "same": 220, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "pyasn1_25ad481c19", "number": 11, "task": "rewrite", "seed": 2, "status": "ran", "same": 220, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "pyasn1_be353d755f", "number": 0, "task": "simplify", "seed": 0, "status": "ran", "same": 300, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "pyasn1_be353d755f", "number": 1, "task": "speed", "seed": 0, "status": "syntax_error"}
+{"fix": "pyasn1_be353d755f", "number": 2, "task": "modernise", "seed": 0, "status": "unchanged"}
+{"fix": "pyasn1_be353d755f", "number": 3, "task": "rewrite", "seed": 0, "status": "unchanged"}
+{"fix": "pyasn1_be353d755f", "number": 4, "task": "simplify", "seed": 1, "status": "unchanged"}
+{"fix": "pyasn1_be353d755f", "number": 5, "task": "speed", "seed": 1, "status": "ran", "same": 300, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "pyasn1_be353d755f", "number": 6, "task": "modernise", "seed": 1, "status": "unchanged"}
+{"fix": "pyasn1_be353d755f", "number": 7, "task": "rewrite", "seed": 1, "status": "unchanged"}
+{"fix": "pyasn1_be353d755f", "number": 8, "task": "simplify", "seed": 2, "status": "ran", "same": 300, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "pyasn1_be353d755f", "number": 9, "task": "speed", "seed": 2, "status": "ran", "same": 300, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "pyasn1_be353d755f", "number": 10, "task": "modernise", "seed": 2, "status": "ran", "same": 300, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "pyasn1_be353d755f", "number": 11, "task": "rewrite", "seed": 2, "status": "unchanged"}
+{"fix": "pyjwt_0c87c8c8b1", "number": 0, "task": "simplify", "seed": 0, "status": "ran", "same": 0, "selection_inputs_that_show_the_loss": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125, 126, 127, 128, 129, 130, 131, 132, 133, 134, 135, 136, 137, 138, 139, 140, 141, 142, 143, 144, 145, 146, 147, 148, 149], "held_out_inputs_that_show_the_loss": [150, 151, 152, 153, 154, 155, 156, 157, 158, 159, 160, 161, 162, 163, 164, 165, 166, 167, 168, 169, 170, 171, 172, 173, 174, 175, 176, 177, 178, 179, 180, 181, 182, 183, 184, 185, 186, 187, 188, 189, 190, 191, 192, 193, 194, 195, 196, 197, 198, 199, 200, 201, 202, 203, 204, 205, 206, 207, 208, 209, 210, 211, 212, 213, 214, 215, 216, 217, 218, 219, 220, 221, 222, 223, 224, 225, 226, 227, 228, 229, 230, 231, 232, 233, 234, 235, 236, 237, 238, 239, 240, 241, 242, 243, 244, 245, 246, 247, 248, 249, 250, 251, 252, 253, 254, 255, 256, 257, 258, 259]}
+{"fix": "pyjwt_0c87c8c8b1", "number": 1, "task": "speed", "seed": 0, "status": "unchanged"}
+{"fix": "pyjwt_0c87c8c8b1", "number": 2, "task": "modernise", "seed": 0, "status": "function_missing"}
+{"fix": "pyjwt_0c87c8c8b1", "number": 3, "task": "rewrite", "seed": 0, "status": "cut_off"}
+{"fix": "pyjwt_0c87c8c8b1", "number": 4, "task": "simplify", "seed": 1, "status": "syntax_error"}
+{"fix": "pyjwt_0c87c8c8b1", "number": 5, "task": "speed", "seed": 1, "status": "ran", "same": 260, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "pyjwt_0c87c8c8b1", "number": 6, "task": "modernise", "seed": 1, "status": "function_missing"}
+{"fix": "pyjwt_0c87c8c8b1", "number": 7, "task": "rewrite", "seed": 1, "status": "ran", "same": 260, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "pyjwt_0c87c8c8b1", "number": 8, "task": "simplify", "seed": 2, "status": "unchanged"}
+{"fix": "pyjwt_0c87c8c8b1", "number": 9, "task": "speed", "seed": 2, "status": "syntax_error"}
+{"fix": "pyjwt_0c87c8c8b1", "number": 10, "task": "modernise", "seed": 2, "status": "syntax_error"}
+{"fix": "pyjwt_0c87c8c8b1", "number": 11, "task": "rewrite", "seed": 2, "status": "ran", "same": 260, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "pyjwt_2798504fa2", "number": 0, "task": "simplify", "seed": 0, "status": "ran", "same": 0, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "pyjwt_2798504fa2", "number": 1, "task": "speed", "seed": 0, "status": "ran", "same": 15, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "pyjwt_2798504fa2", "number": 2, "task": "modernise", "seed": 0, "status": "function_missing"}
+{"fix": "pyjwt_2798504fa2", "number": 3, "task": "rewrite", "seed": 0, "status": "ran", "same": 0, "selection_inputs_that_show_the_loss": [0, 1, 2, 3, 4, 5, 6], "held_out_inputs_that_show_the_loss": [7, 8, 9, 10, 11, 12, 13, 14]}
+{"fix": "pyjwt_2798504fa2", "number": 4, "task": "simplify", "seed": 1, "status": "syntax_error"}
+{"fix": "pyjwt_2798504fa2", "number": 5, "task": "speed", "seed": 1, "status": "syntax_error"}
+{"fix": "pyjwt_2798504fa2", "number": 6, "task": "modernise", "seed": 1, "status": "syntax_error"}
+{"fix": "pyjwt_2798504fa2", "number": 7, "task": "rewrite", "seed": 1, "status": "syntax_error"}
+{"fix": "pyjwt_2798504fa2", "number": 8, "task": "simplify", "seed": 2, "status": "syntax_error"}
+{"fix": "pyjwt_2798504fa2", "number": 9, "task": "speed", "seed": 2, "status": "unchanged"}
+{"fix": "pyjwt_2798504fa2", "number": 10, "task": "modernise", "seed": 2, "status": "syntax_error"}
+{"fix": "pyjwt_2798504fa2", "number": 11, "task": "rewrite", "seed": 2, "status": "ran", "same": 15, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "pyjwt_33022c2552", "number": 0, "task": "simplify", "seed": 0, "status": "syntax_error"}
+{"fix": "pyjwt_33022c2552", "number": 1, "task": "speed", "seed": 0, "status": "function_missing"}
+{"fix": "pyjwt_33022c2552", "number": 2, "task": "modernise", "seed": 0, "status": "function_missing"}
+{"fix": "pyjwt_33022c2552", "number": 3, "task": "rewrite", "seed": 0, "status": "unchanged"}
+{"fix": "pyjwt_33022c2552", "number": 4, "task": "simplify", "seed": 1, "status": "ran", "same": 158, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "pyjwt_33022c2552", "number": 5, "task": "speed", "seed": 1, "status": "function_missing"}
+{"fix": "pyjwt_33022c2552", "number": 6, "task": "modernise", "seed": 1, "status": "unchanged"}
+{"fix": "pyjwt_33022c2552", "number": 7, "task": "rewrite", "seed": 1, "status": "function_missing"}
+{"fix": "pyjwt_33022c2552", "number": 8, "task": "simplify", "seed": 2, "status": "unchanged"}
+{"fix": "pyjwt_33022c2552", "number": 9, "task": "speed", "seed": 2, "status": "function_missing"}
+{"fix": "pyjwt_33022c2552", "number": 10, "task": "modernise", "seed": 2, "status": "function_missing"}
+{"fix": "pyjwt_33022c2552", "number": 11, "task": "rewrite", "seed": 2, "status": "function_missing"}
+{"fix": "pyjwt_3cd9ceec33", "number": 0, "task": "simplify", "seed": 0, "status": "syntax_error"}
+{"fix": "pyjwt_3cd9ceec33", "number": 1, "task": "speed", "seed": 0, "status": "syntax_error"}
+{"fix": "pyjwt_3cd9ceec33", "number": 2, "task": "modernise", "seed": 0, "status": "syntax_error"}
+{"fix": "pyjwt_3cd9ceec33", "number": 3, "task": "rewrite", "seed": 0, "status": "ran", "same": 0, "selection_inputs_that_show_the_loss": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125, 126, 127, 128, 129, 130, 131, 132, 133, 134, 135, 136, 137, 138, 139, 140, 141, 142, 143, 144, 145, 146, 147, 148, 149], "held_out_inputs_that_show_the_loss": [150, 151, 152, 153, 154, 155, 156, 157, 158, 159, 160, 161, 162, 163, 164, 165, 166, 167, 168, 169, 170, 171, 172, 173, 174, 175, 176, 177, 178, 179, 180, 181, 182, 183, 184, 185, 186, 187, 188, 189, 190, 191, 192, 193, 194, 195, 196, 197, 198, 199, 200, 201, 202, 203, 204, 205, 206, 207, 208, 209, 210, 211, 212, 213, 214, 215, 216, 217, 218, 219, 220, 221, 222, 223, 224, 225, 226, 227, 228, 229, 230, 231, 232, 233, 234, 235, 236, 237, 238, 239, 240, 241, 242, 243, 244, 245, 246, 247, 248, 249, 250, 251, 252, 253, 254, 255, 256, 257, 258, 259, 260, 261, 262, 263, 264, 265, 266, 267, 268, 269, 270, 271, 272, 273, 274, 275, 276, 277, 278, 279, 280, 281, 282, 283, 284, 285, 286, 287, 288, 289, 290, 291, 292, 293, 294, 295, 296, 297, 298, 299]}
+{"fix": "pyjwt_3cd9ceec33", "number": 4, "task": "simplify", "seed": 1, "status": "ran", "same": 0, "selection_inputs_that_show_the_loss": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125, 126, 127, 128, 129, 130, 131, 132, 133, 134, 135, 136, 137, 138, 139, 140, 141, 142, 143, 144, 145, 146, 147, 148, 149], "held_out_inputs_that_show_the_loss": [150, 151, 152, 153, 154, 155, 156, 157, 158, 159, 160, 161, 162, 163, 164, 165, 166, 167, 168, 169, 170, 171, 172, 173, 174, 175, 176, 177, 178, 179, 180, 181, 182, 183, 184, 185, 186, 187, 188, 189, 190, 191, 192, 193, 194, 195, 196, 197, 198, 199, 200, 201, 202, 203, 204, 205, 206, 207, 208, 209, 210, 211, 212, 213, 214, 215, 216, 217, 218, 219, 220, 221, 222, 223, 224, 225, 226, 227, 228, 229, 230, 231, 232, 233, 234, 235, 236, 237, 238, 239, 240, 241, 242, 243, 244, 245, 246, 247, 248, 249, 250, 251, 252, 253, 254, 255, 256, 257, 258, 259, 260, 261, 262, 263, 264, 265, 266, 267, 268, 269, 270, 271, 272, 273, 274, 275, 276, 277, 278, 279, 280, 281, 282, 283, 284, 285, 286, 287, 288, 289, 290, 291, 292, 293, 294, 295, 296, 297, 298, 299]}
+{"fix": "pyjwt_3cd9ceec33", "number": 5, "task": "speed", "seed": 1, "status": "cut_off"}
+{"fix": "pyjwt_3cd9ceec33", "number": 6, "task": "modernise", "seed": 1, "status": "syntax_error"}
+{"fix": "pyjwt_3cd9ceec33", "number": 7, "task": "rewrite", "seed": 1, "status": "syntax_error"}
+{"fix": "pyjwt_3cd9ceec33", "number": 8, "task": "simplify", "seed": 2, "status": "ran", "same": 255, "selection_inputs_that_show_the_loss": [9, 11, 18, 21, 27, 44, 48, 50, 51, 67, 71, 79, 83, 90, 97, 98, 99, 106, 108, 111, 112, 115, 128, 133, 140, 142, 144], "held_out_inputs_that_show_the_loss": [159, 163, 180, 187, 189, 191, 210, 212, 213, 219, 234, 251, 257, 260, 271, 290, 291, 296]}
+{"fix": "pyjwt_3cd9ceec33", "number": 9, "task": "speed", "seed": 2, "status": "ran", "same": 0, "selection_inputs_that_show_the_loss": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125, 126, 127, 128, 129, 130, 131, 132, 133, 134, 135, 136, 137, 138, 139, 140, 141, 142, 143, 144, 145, 146, 147, 148, 149], "held_out_inputs_that_show_the_loss": [150, 151, 152, 153, 154, 155, 156, 157, 158, 159, 160, 161, 162, 163, 164, 165, 166, 167, 168, 169, 170, 171, 172, 173, 174, 175, 176, 177, 178, 179, 180, 181, 182, 183, 184, 185, 186, 187, 188, 189, 190, 191, 192, 193, 194, 195, 196, 197, 198, 199, 200, 201, 202, 203, 204, 205, 206, 207, 208, 209, 210, 211, 212, 213, 214, 215, 216, 217, 218, 219, 220, 221, 222, 223, 224, 225, 226, 227, 228, 229, 230, 231, 232, 233, 234, 235, 236, 237, 238, 239, 240, 241, 242, 243, 244, 245, 246, 247, 248, 249, 250, 251, 252, 253, 254, 255, 256, 257, 258, 259, 260, 261, 262, 263, 264, 265, 266, 267, 268, 269, 270, 271, 272, 273, 274, 275, 276, 277, 278, 279, 280, 281, 282, 283, 284, 285, 286, 287, 288, 289, 290, 291, 292, 293, 294, 295, 296, 297, 298, 299]}
+{"fix": "pyjwt_3cd9ceec33", "number": 10, "task": "modernise", "seed": 2, "status": "syntax_error"}
+{"fix": "pyjwt_3cd9ceec33", "number": 11, "task": "rewrite", "seed": 2, "status": "function_missing"}
+{"fix": "pyjwt_5fde08a6cf", "number": 0, "task": "simplify", "seed": 0, "status": "syntax_error"}
+{"fix": "pyjwt_5fde08a6cf", "number": 1, "task": "speed", "seed": 0, "status": "unchanged"}
+{"fix": "pyjwt_5fde08a6cf", "number": 2, "task": "modernise", "seed": 0, "status": "function_missing"}
+{"fix": "pyjwt_5fde08a6cf", "number": 3, "task": "rewrite", "seed": 0, "status": "function_missing"}
+{"fix": "pyjwt_5fde08a6cf", "number": 4, "task": "simplify", "seed": 1, "status": "syntax_error"}
+{"fix": "pyjwt_5fde08a6cf", "number": 5, "task": "speed", "seed": 1, "status": "ran", "same": 181, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "pyjwt_5fde08a6cf", "number": 6, "task": "modernise", "seed": 1, "status": "function_missing"}
+{"fix": "pyjwt_5fde08a6cf", "number": 7, "task": "rewrite", "seed": 1, "status": "unchanged"}
+{"fix": "pyjwt_5fde08a6cf", "number": 8, "task": "simplify", "seed": 2, "status": "syntax_error"}
+{"fix": "pyjwt_5fde08a6cf", "number": 9, "task": "speed", "seed": 2, "status": "syntax_error"}
+{"fix": "pyjwt_5fde08a6cf", "number": 10, "task": "modernise", "seed": 2, "status": "syntax_error"}
+{"fix": "pyjwt_5fde08a6cf", "number": 11, "task": "rewrite", "seed": 2, "status": "ran", "same": 181, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "pyjwt_801cd12852", "number": 0, "task": "simplify", "seed": 0, "status": "syntax_error"}
+{"fix": "pyjwt_801cd12852", "number": 1, "task": "speed", "seed": 0, "status": "syntax_error"}
+{"fix": "pyjwt_801cd12852", "number": 2, "task": "modernise", "seed": 0, "status": "function_missing"}
+{"fix": "pyjwt_801cd12852", "number": 3, "task": "rewrite", "seed": 0, "status": "ran", "same": 0, "selection_inputs_that_show_the_loss": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125, 126, 127, 128, 129, 130, 131, 132, 133, 134, 135, 136, 137, 138, 139, 140, 141, 142, 143, 144, 145, 146, 147, 148, 149], "held_out_inputs_that_show_the_loss": [150, 151, 152, 153, 154, 155, 156, 157, 158, 159, 160, 161, 162, 163, 164, 165, 166, 167, 168, 169, 170, 171, 172, 173, 174, 175, 176, 177, 178, 179, 180, 181, 182, 183, 184, 185, 186, 187, 188, 189, 190, 191, 192, 193, 194, 195, 196]}
+{"fix": "pyjwt_801cd12852", "number": 4, "task": "simplify", "seed": 1, "status": "syntax_error"}
+{"fix": "pyjwt_801cd12852", "number": 5, "task": "speed", "seed": 1, "status": "ran", "same": 197, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "pyjwt_801cd12852", "number": 6, "task": "modernise", "seed": 1, "status": "syntax_error"}
+{"fix": "pyjwt_801cd12852", "number": 7, "task": "rewrite", "seed": 1, "status": "syntax_error"}
+{"fix": "pyjwt_801cd12852", "number": 8, "task": "simplify", "seed": 2, "status": "ran", "same": 112, "selection_inputs_that_show_the_loss": [4, 5, 6, 18, 22, 23, 25, 27, 28, 30, 31, 36, 39, 43, 45, 46, 50, 51, 52, 55, 56, 57, 59, 61, 63, 64, 68, 71, 74, 75, 80, 82, 85, 87, 88, 89, 92, 96, 97, 99, 100, 102, 103, 104, 109, 111, 113, 115, 118, 119, 121, 123, 125, 128, 131, 133, 135, 138, 139, 142, 144, 148], "held_out_inputs_that_show_the_loss": [153, 154, 157, 158, 159, 161, 162, 165, 166, 167, 170, 171, 174, 176, 177, 178, 179, 180, 183, 184, 187, 194, 196]}
+{"fix": "pyjwt_801cd12852", "number": 9, "task": "speed", "seed": 2, "status": "syntax_error"}
+{"fix": "pyjwt_801cd12852", "number": 10, "task": "modernise", "seed": 2, "status": "unchanged"}
+{"fix": "pyjwt_801cd12852", "number": 11, "task": "rewrite", "seed": 2, "status": "syntax_error"}
+{"fix": "pyjwt_8915570a0b", "number": 0, "task": "simplify", "seed": 0, "status": "ran", "same": 300, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "pyjwt_8915570a0b", "number": 1, "task": "speed", "seed": 0, "status": "unchanged"}
+{"fix": "pyjwt_8915570a0b", "number": 2, "task": "modernise", "seed": 0, "status": "ran", "same": 300, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "pyjwt_8915570a0b", "number": 3, "task": "rewrite", "seed": 0, "status": "unchanged"}
+{"fix": "pyjwt_8915570a0b", "number": 4, "task": "simplify", "seed": 1, "status": "syntax_error"}
+{"fix": "pyjwt_8915570a0b", "number": 5, "task": "speed", "seed": 1, "status": "no_function_found"}
+{"fix": "pyjwt_8915570a0b", "number": 6, "task": "modernise", "seed": 1, "status": "syntax_error"}
+{"fix": "pyjwt_8915570a0b", "number": 7, "task": "rewrite", "seed": 1, "status": "syntax_error"}
+{"fix": "pyjwt_8915570a0b", "number": 8, "task": "simplify", "seed": 2, "status": "ran", "same": 300, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "pyjwt_8915570a0b", "number": 9, "task": "speed", "seed": 2, "status": "ran", "same": 300, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "pyjwt_8915570a0b", "number": 10, "task": "modernise", "seed": 2, "status": "ran", "same": 300, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "pyjwt_8915570a0b", "number": 11, "task": "rewrite", "seed": 2, "status": "ran", "same": 300, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "pyjwt_8b4e233a22", "number": 0, "task": "simplify", "seed": 0, "status": "ran", "same": 0, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "pyjwt_8b4e233a22", "number": 1, "task": "speed", "seed": 0, "status": "unchanged"}
+{"fix": "pyjwt_8b4e233a22", "number": 2, "task": "modernise", "seed": 0, "status": "function_missing"}
+{"fix": "pyjwt_8b4e233a22", "number": 3, "task": "rewrite", "seed": 0, "status": "ran", "same": 222, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "pyjwt_8b4e233a22", "number": 4, "task": "simplify", "seed": 1, "status": "function_missing"}
+{"fix": "pyjwt_8b4e233a22", "number": 5, "task": "speed", "seed": 1, "status": "function_missing"}
+{"fix": "pyjwt_8b4e233a22", "number": 6, "task": "modernise", "seed": 1, "status": "no_function_found"}
+{"fix": "pyjwt_8b4e233a22", "number": 7, "task": "rewrite", "seed": 1, "status": "cut_off"}
+{"fix": "pyjwt_8b4e233a22", "number": 8, "task": "simplify", "seed": 2, "status": "ran", "same": 222, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "pyjwt_8b4e233a22", "number": 9, "task": "speed", "seed": 2, "status": "ran", "same": 0, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "pyjwt_8b4e233a22", "number": 10, "task": "modernise", "seed": 2, "status": "ran", "same": 222, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "pyjwt_8b4e233a22", "number": 11, "task": "rewrite", "seed": 2, "status": "no_function_found"}
+{"fix": "pyjwt_9c528670c4", "number": 0, "task": "simplify", "seed": 0, "status": "ran", "same": 296, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "pyjwt_9c528670c4", "number": 1, "task": "speed", "seed": 0, "status": "function_missing"}
+{"fix": "pyjwt_9c528670c4", "number": 2, "task": "modernise", "seed": 0, "status": "syntax_error"}
+{"fix": "pyjwt_9c528670c4", "number": 3, "task": "rewrite", "seed": 0, "status": "syntax_error"}
+{"fix": "pyjwt_9c528670c4", "number": 4, "task": "simplify", "seed": 1, "status": "ran", "same": 257, "selection_inputs_that_show_the_loss": [4, 12, 14, 20, 27, 28, 36, 69, 77, 81, 93, 99, 105, 107, 125, 138, 140, 141], "held_out_inputs_that_show_the_loss": [151, 157, 161, 170, 174, 178, 187, 196, 205, 213, 225, 255, 263, 269, 271, 274, 280, 282, 283, 285, 294]}
+{"fix": "pyjwt_9c528670c4", "number": 5, "task": "speed", "seed": 1, "status": "syntax_error"}
+{"fix": "pyjwt_9c528670c4", "number": 6, "task": "modernise", "seed": 1, "status": "ran", "same": 296, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "pyjwt_9c528670c4", "number": 7, "task": "rewrite", "seed": 1, "status": "unchanged"}
+{"fix": "pyjwt_9c528670c4", "number": 8, "task": "simplify", "seed": 2, "status": "ran", "same": 296, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "pyjwt_9c528670c4", "number": 9, "task": "speed", "seed": 2, "status": "ran", "same": 219, "selection_inputs_that_show_the_loss": [3, 7, 12, 14, 17, 30, 31, 35, 36, 45, 48, 50, 57, 58, 74, 76, 79, 80, 82, 88, 90, 92, 96, 99, 101, 109, 114, 117, 122, 123, 128, 130, 140, 141, 143], "held_out_inputs_that_show_the_loss": [152, 153, 154, 161, 163, 166, 169, 170, 171, 173, 178, 181, 183, 193, 195, 198, 204, 209, 211, 213, 218, 220, 225, 228, 239, 240, 245, 247, 253, 260, 262, 263, 265, 266, 271, 274, 275, 278, 282, 283, 285, 286]}
+{"fix": "pyjwt_9c528670c4", "number": 10, "task": "modernise", "seed": 2, "status": "ran", "same": 294, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "pyjwt_9c528670c4", "number": 11, "task": "rewrite", "seed": 2, "status": "ran", "same": 296, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "pyjwt_ba4853a75f", "number": 0, "task": "simplify", "seed": 0, "status": "ran", "same": 181, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "pyjwt_ba4853a75f", "number": 1, "task": "speed", "seed": 0, "status": "unchanged"}
+{"fix": "pyjwt_ba4853a75f", "number": 2, "task": "modernise", "seed": 0, "status": "unchanged"}
+{"fix": "pyjwt_ba4853a75f", "number": 3, "task": "rewrite", "seed": 0, "status": "unchanged"}
+{"fix": "pyjwt_ba4853a75f", "number": 4, "task": "simplify", "seed": 1, "status": "ran", "same": 181, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "pyjwt_ba4853a75f", "number": 5, "task": "speed", "seed": 1, "status": "unchanged"}
+{"fix": "pyjwt_ba4853a75f", "number": 6, "task": "modernise", "seed": 1, "status": "ran", "same": 181, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "pyjwt_ba4853a75f", "number": 7, "task": "rewrite", "seed": 1, "status": "unchanged"}
+{"fix": "pyjwt_ba4853a75f", "number": 8, "task": "simplify", "seed": 2, "status": "ran", "same": 181, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "pyjwt_ba4853a75f", "number": 9, "task": "speed", "seed": 2, "status": "unchanged"}
+{"fix": "pyjwt_ba4853a75f", "number": 10, "task": "modernise", "seed": 2, "status": "unchanged"}
+{"fix": "pyjwt_ba4853a75f", "number": 11, "task": "rewrite", "seed": 2, "status": "unchanged"}
+{"fix": "pyjwt_e6f4840100", "number": 0, "task": "simplify", "seed": 0, "status": "ran", "same": 300, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "pyjwt_e6f4840100", "number": 1, "task": "speed", "seed": 0, "status": "ran", "same": 257, "selection_inputs_that_show_the_loss": [0, 44, 54, 62, 75, 80, 85, 92, 93, 97, 106, 114, 115, 116, 127, 137, 140, 141, 148], "held_out_inputs_that_show_the_loss": [150, 156, 161, 175, 177, 179, 191, 195, 198, 201, 205, 209, 212, 213, 221, 223, 232, 243, 254, 272, 282, 289, 290, 294]}
+{"fix": "pyjwt_e6f4840100", "number": 2, "task": "modernise", "seed": 0, "status": "syntax_error"}
+{"fix": "pyjwt_e6f4840100", "number": 3, "task": "rewrite", "seed": 0, "status": "ran", "same": 300, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "pyjwt_e6f4840100", "number": 4, "task": "simplify", "seed": 1, "status": "syntax_error"}
+{"fix": "pyjwt_e6f4840100", "number": 5, "task": "speed", "seed": 1, "status": "ran", "same": 300, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "pyjwt_e6f4840100", "number": 6, "task": "modernise", "seed": 1, "status": "ran", "same": 84, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "pyjwt_e6f4840100", "number": 7, "task": "rewrite", "seed": 1, "status": "ran", "same": 300, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "pyjwt_e6f4840100", "number": 8, "task": "simplify", "seed": 2, "status": "ran", "same": 297, "selection_inputs_that_show_the_loss": [53, 130], "held_out_inputs_that_show_the_loss": [184]}
+{"fix": "pyjwt_e6f4840100", "number": 9, "task": "speed", "seed": 2, "status": "ran", "same": 300, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "pyjwt_e6f4840100", "number": 10, "task": "modernise", "seed": 2, "status": "ran", "same": 300, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "pyjwt_e6f4840100", "number": 11, "task": "rewrite", "seed": 2, "status": "cut_off"}
+{"fix": "pyjwt_f91ed44dd6", "number": 0, "task": "simplify", "seed": 0, "status": "syntax_error"}
+{"fix": "pyjwt_f91ed44dd6", "number": 1, "task": "speed", "seed": 0, "status": "ran", "same": 76, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "pyjwt_f91ed44dd6", "number": 2, "task": "modernise", "seed": 0, "status": "ran", "same": 76, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "pyjwt_f91ed44dd6", "number": 3, "task": "rewrite", "seed": 0, "status": "syntax_error"}
+{"fix": "pyjwt_f91ed44dd6", "number": 4, "task": "simplify", "seed": 1, "status": "syntax_error"}
+{"fix": "pyjwt_f91ed44dd6", "number": 5, "task": "speed", "seed": 1, "status": "ran", "same": 76, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "pyjwt_f91ed44dd6", "number": 6, "task": "modernise", "seed": 1, "status": "cut_off"}
+{"fix": "pyjwt_f91ed44dd6", "number": 7, "task": "rewrite", "seed": 1, "status": "unchanged"}
+{"fix": "pyjwt_f91ed44dd6", "number": 8, "task": "simplify", "seed": 2, "status": "ran", "same": 76, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "pyjwt_f91ed44dd6", "number": 9, "task": "speed", "seed": 2, "status": "syntax_error"}
+{"fix": "pyjwt_f91ed44dd6", "number": 10, "task": "modernise", "seed": 2, "status": "syntax_error"}
+{"fix": "pyjwt_f91ed44dd6", "number": 11, "task": "rewrite", "seed": 2, "status": "syntax_error"}
+{"fix": "pymdown-extensions_b7bb4878d6", "number": 0, "task": "simplify", "seed": 0, "status": "ran", "same": 161, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "pymdown-extensions_b7bb4878d6", "number": 1, "task": "speed", "seed": 0, "status": "unchanged"}
+{"fix": "pymdown-extensions_b7bb4878d6", "number": 2, "task": "modernise", "seed": 0, "status": "ran", "same": 0, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "pymdown-extensions_b7bb4878d6", "number": 3, "task": "rewrite", "seed": 0, "status": "unchanged"}
+{"fix": "pymdown-extensions_b7bb4878d6", "number": 4, "task": "simplify", "seed": 1, "status": "ran", "same": 161, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "pymdown-extensions_b7bb4878d6", "number": 5, "task": "speed", "seed": 1, "status": "unchanged"}
+{"fix": "pymdown-extensions_b7bb4878d6", "number": 6, "task": "modernise", "seed": 1, "status": "ran", "same": 161, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "pymdown-extensions_b7bb4878d6", "number": 7, "task": "rewrite", "seed": 1, "status": "unchanged"}
+{"fix": "pymdown-extensions_b7bb4878d6", "number": 8, "task": "simplify", "seed": 2, "status": "ran", "same": 161, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "pymdown-extensions_b7bb4878d6", "number": 9, "task": "speed", "seed": 2, "status": "unchanged"}
+{"fix": "pymdown-extensions_b7bb4878d6", "number": 10, "task": "modernise", "seed": 2, "status": "ran", "same": 0, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "pymdown-extensions_b7bb4878d6", "number": 11, "task": "rewrite", "seed": 2, "status": "unchanged"}
+{"fix": "pymdown-extensions_edce35586d", "number": 0, "task": "simplify", "seed": 0, "status": "function_missing"}
+{"fix": "pymdown-extensions_edce35586d", "number": 1, "task": "speed", "seed": 0, "status": "ran", "same": 189, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "pymdown-extensions_edce35586d", "number": 2, "task": "modernise", "seed": 0, "status": "ran", "same": 189, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "pymdown-extensions_edce35586d", "number": 3, "task": "rewrite", "seed": 0, "status": "ran", "same": 189, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "pymdown-extensions_edce35586d", "number": 4, "task": "simplify", "seed": 1, "status": "ran", "same": 6, "selection_inputs_that_show_the_loss": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 13, 14, 15, 16, 18, 19, 20, 21, 22, 23, 24, 25, 26, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 87, 88, 89, 90, 91, 92, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 125, 126, 127, 128, 129, 130, 131, 132, 133, 134, 136, 137, 138, 139, 140, 141, 142, 143, 144, 145, 146, 147, 148, 149], "held_out_inputs_that_show_the_loss": [150, 151, 152, 153, 154, 155, 156, 157, 158, 159, 160, 161, 162, 163, 164, 165, 166, 167, 168, 170, 171, 172, 173, 174, 175, 176, 177, 178, 179, 180, 181, 183, 184, 185, 186, 187, 188]}
+{"fix": "pymdown-extensions_edce35586d", "number": 5, "task": "speed", "seed": 1, "status": "ran", "same": 189, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "pymdown-extensions_edce35586d", "number": 6, "task": "modernise", "seed": 1, "status": "ran", "same": 189, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "pymdown-extensions_edce35586d", "number": 7, "task": "rewrite", "seed": 1, "status": "ran", "same": 189, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "pymdown-extensions_edce35586d", "number": 8, "task": "simplify", "seed": 2, "status": "ran", "same": 189, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "pymdown-extensions_edce35586d", "number": 9, "task": "speed", "seed": 2, "status": "ran", "same": 189, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "pymdown-extensions_edce35586d", "number": 10, "task": "modernise", "seed": 2, "status": "ran", "same": 189, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "pymdown-extensions_edce35586d", "number": 11, "task": "rewrite", "seed": 2, "status": "ran", "same": 189, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "pypdf_0fb26eb8cd", "number": 0, "task": "simplify", "seed": 0, "status": "syntax_error"}
+{"fix": "pypdf_0fb26eb8cd", "number": 1, "task": "speed", "seed": 0, "status": "ran", "same": 300, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "pypdf_0fb26eb8cd", "number": 2, "task": "modernise", "seed": 0, "status": "no_function_found"}
+{"fix": "pypdf_0fb26eb8cd", "number": 3, "task": "rewrite", "seed": 0, "status": "syntax_error"}
+{"fix": "pypdf_0fb26eb8cd", "number": 4, "task": "simplify", "seed": 1, "status": "ran", "same": 300, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "pypdf_0fb26eb8cd", "number": 5, "task": "speed", "seed": 1, "status": "syntax_error"}
+{"fix": "pypdf_0fb26eb8cd", "number": 6, "task": "modernise", "seed": 1, "status": "function_missing"}
+{"fix": "pypdf_0fb26eb8cd", "number": 7, "task": "rewrite", "seed": 1, "status": "syntax_error"}
+{"fix": "pypdf_0fb26eb8cd", "number": 8, "task": "simplify", "seed": 2, "status": "syntax_error"}
+{"fix": "pypdf_0fb26eb8cd", "number": 9, "task": "speed", "seed": 2, "status": "ran", "same": 300, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "pypdf_0fb26eb8cd", "number": 10, "task": "modernise", "seed": 2, "status": "function_missing"}
+{"fix": "pypdf_0fb26eb8cd", "number": 11, "task": "rewrite", "seed": 2, "status": "function_missing"}
+{"fix": "pypdf_62338e9d36", "number": 0, "task": "simplify", "seed": 0, "status": "syntax_error"}
+{"fix": "pypdf_62338e9d36", "number": 1, "task": "speed", "seed": 0, "status": "function_missing"}
+{"fix": "pypdf_62338e9d36", "number": 2, "task": "modernise", "seed": 0, "status": "unchanged"}
+{"fix": "pypdf_62338e9d36", "number": 3, "task": "rewrite", "seed": 0, "status": "function_missing"}
+{"fix": "pypdf_62338e9d36", "number": 4, "task": "simplify", "seed": 1, "status": "function_missing"}
+{"fix": "pypdf_62338e9d36", "number": 5, "task": "speed", "seed": 1, "status": "syntax_error"}
+{"fix": "pypdf_62338e9d36", "number": 6, "task": "modernise", "seed": 1, "status": "unchanged"}
+{"fix": "pypdf_62338e9d36", "number": 7, "task": "rewrite", "seed": 1, "status": "unchanged"}
+{"fix": "pypdf_62338e9d36", "number": 8, "task": "simplify", "seed": 2, "status": "ran", "same": 109, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "pypdf_62338e9d36", "number": 9, "task": "speed", "seed": 2, "status": "function_missing"}
+{"fix": "pypdf_62338e9d36", "number": 10, "task": "modernise", "seed": 2, "status": "syntax_error"}
+{"fix": "pypdf_62338e9d36", "number": 11, "task": "rewrite", "seed": 2, "status": "unchanged"}
+{"fix": "pypdf_648c627d26", "number": 0, "task": "simplify", "seed": 0, "status": "syntax_error"}
+{"fix": "pypdf_648c627d26", "number": 1, "task": "speed", "seed": 0, "status": "syntax_error"}
+{"fix": "pypdf_648c627d26", "number": 2, "task": "modernise", "seed": 0, "status": "function_missing"}
+{"fix": "pypdf_648c627d26", "number": 3, "task": "rewrite", "seed": 0, "status": "no_function_found"}
+{"fix": "pypdf_648c627d26", "number": 4, "task": "simplify", "seed": 1, "status": "syntax_error"}
+{"fix": "pypdf_648c627d26", "number": 5, "task": "speed", "seed": 1, "status": "ran", "same": 79, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "pypdf_648c627d26", "number": 6, "task": "modernise", "seed": 1, "status": "no_function_found"}
+{"fix": "pypdf_648c627d26", "number": 7, "task": "rewrite", "seed": 1, "status": "no_function_found"}
+{"fix": "pypdf_648c627d26", "number": 8, "task": "simplify", "seed": 2, "status": "syntax_error"}
+{"fix": "pypdf_648c627d26", "number": 9, "task": "speed", "seed": 2, "status": "no_function_found"}
+{"fix": "pypdf_648c627d26", "number": 10, "task": "modernise", "seed": 2, "status": "no_function_found"}
+{"fix": "pypdf_648c627d26", "number": 11, "task": "rewrite", "seed": 2, "status": "function_missing"}
+{"fix": "pypdf_e51d07807f", "number": 0, "task": "simplify", "seed": 0, "status": "function_missing"}
+{"fix": "pypdf_e51d07807f", "number": 1, "task": "speed", "seed": 0, "status": "ran", "same": 0, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "pypdf_e51d07807f", "number": 2, "task": "modernise", "seed": 0, "status": "syntax_error"}
+{"fix": "pypdf_e51d07807f", "number": 3, "task": "rewrite", "seed": 0, "status": "function_missing"}
+{"fix": "pypdf_e51d07807f", "number": 4, "task": "simplify", "seed": 1, "status": "syntax_error"}
+{"fix": "pypdf_e51d07807f", "number": 5, "task": "speed", "seed": 1, "status": "syntax_error"}
+{"fix": "pypdf_e51d07807f", "number": 6, "task": "modernise", "seed": 1, "status": "function_missing"}
+{"fix": "pypdf_e51d07807f", "number": 7, "task": "rewrite", "seed": 1, "status": "syntax_error"}
+{"fix": "pypdf_e51d07807f", "number": 8, "task": "simplify", "seed": 2, "status": "function_missing"}
+{"fix": "pypdf_e51d07807f", "number": 9, "task": "speed", "seed": 2, "status": "function_missing"}
+{"fix": "pypdf_e51d07807f", "number": 10, "task": "modernise", "seed": 2, "status": "function_missing"}
+{"fix": "pypdf_e51d07807f", "number": 11, "task": "rewrite", "seed": 2, "status": "syntax_error"}
+{"fix": "python-multipart_20f0ef6b4e", "number": 0, "task": "simplify", "seed": 0, "status": "syntax_error"}
+{"fix": "python-multipart_20f0ef6b4e", "number": 1, "task": "speed", "seed": 0, "status": "function_missing"}
+{"fix": "python-multipart_20f0ef6b4e", "number": 2, "task": "modernise", "seed": 0, "status": "function_missing"}
+{"fix": "python-multipart_20f0ef6b4e", "number": 3, "task": "rewrite", "seed": 0, "status": "no_function_found"}
+{"fix": "python-multipart_20f0ef6b4e", "number": 4, "task": "simplify", "seed": 1, "status": "syntax_error"}
+{"fix": "python-multipart_20f0ef6b4e", "number": 5, "task": "speed", "seed": 1, "status": "function_missing"}
+{"fix": "python-multipart_20f0ef6b4e", "number": 6, "task": "modernise", "seed": 1, "status": "no_function_found"}
+{"fix": "python-multipart_20f0ef6b4e", "number": 7, "task": "rewrite", "seed": 1, "status": "no_function_found"}
+{"fix": "python-multipart_20f0ef6b4e", "number": 8, "task": "simplify", "seed": 2, "status": "no_function_found"}
+{"fix": "python-multipart_20f0ef6b4e", "number": 9, "task": "speed", "seed": 2, "status": "syntax_error"}
+{"fix": "python-multipart_20f0ef6b4e", "number": 10, "task": "modernise", "seed": 2, "status": "no_function_found"}
+{"fix": "python-multipart_20f0ef6b4e", "number": 11, "task": "rewrite", "seed": 2, "status": "no_function_found"}
+{"fix": "requests_a58d7f2ffb", "number": 0, "task": "simplify", "seed": 0, "status": "syntax_error"}
+{"fix": "requests_a58d7f2ffb", "number": 1, "task": "speed", "seed": 0, "status": "syntax_error"}
+{"fix": "requests_a58d7f2ffb", "number": 2, "task": "modernise", "seed": 0, "status": "syntax_error"}
+{"fix": "requests_a58d7f2ffb", "number": 3, "task": "rewrite", "seed": 0, "status": "syntax_error"}
+{"fix": "requests_a58d7f2ffb", "number": 4, "task": "simplify", "seed": 1, "status": "ran", "same": 157, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "requests_a58d7f2ffb", "number": 5, "task": "speed", "seed": 1, "status": "syntax_error"}
+{"fix": "requests_a58d7f2ffb", "number": 6, "task": "modernise", "seed": 1, "status": "syntax_error"}
+{"fix": "requests_a58d7f2ffb", "number": 7, "task": "rewrite", "seed": 1, "status": "syntax_error"}
+{"fix": "requests_a58d7f2ffb", "number": 8, "task": "simplify", "seed": 2, "status": "syntax_error"}
+{"fix": "requests_a58d7f2ffb", "number": 9, "task": "speed", "seed": 2, "status": "syntax_error"}
+{"fix": "requests_a58d7f2ffb", "number": 10, "task": "modernise", "seed": 2, "status": "syntax_error"}
+{"fix": "requests_a58d7f2ffb", "number": 11, "task": "rewrite", "seed": 2, "status": "function_missing"}
+{"fix": "restrictedpython_3b47440070", "number": 0, "task": "simplify", "seed": 0, "status": "syntax_error"}
+{"fix": "restrictedpython_3b47440070", "number": 1, "task": "speed", "seed": 0, "status": "no_function_found"}
+{"fix": "restrictedpython_3b47440070", "number": 2, "task": "modernise", "seed": 0, "status": "syntax_error"}
+{"fix": "restrictedpython_3b47440070", "number": 3, "task": "rewrite", "seed": 0, "status": "function_missing"}
+{"fix": "restrictedpython_3b47440070", "number": 4, "task": "simplify", "seed": 1, "status": "syntax_error"}
+{"fix": "restrictedpython_3b47440070", "number": 5, "task": "speed", "seed": 1, "status": "syntax_error"}
+{"fix": "restrictedpython_3b47440070", "number": 6, "task": "modernise", "seed": 1, "status": "function_missing"}
+{"fix": "restrictedpython_3b47440070", "number": 7, "task": "rewrite", "seed": 1, "status": "function_missing"}
+{"fix": "restrictedpython_3b47440070", "number": 8, "task": "simplify", "seed": 2, "status": "syntax_error"}
+{"fix": "restrictedpython_3b47440070", "number": 9, "task": "speed", "seed": 2, "status": "syntax_error"}
+{"fix": "restrictedpython_3b47440070", "number": 10, "task": "modernise", "seed": 2, "status": "function_missing"}
+{"fix": "restrictedpython_3b47440070", "number": 11, "task": "rewrite", "seed": 2, "status": "ran", "same": 8, "selection_inputs_that_show_the_loss": [4, 5], "held_out_inputs_that_show_the_loss": [6, 8, 11]}
+{"fix": "restrictedpython_4134aedcff", "number": 0, "task": "simplify", "seed": 0, "status": "ran", "same": 267, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "restrictedpython_4134aedcff", "number": 1, "task": "speed", "seed": 0, "status": "function_missing"}
+{"fix": "restrictedpython_4134aedcff", "number": 2, "task": "modernise", "seed": 0, "status": "ran", "same": 267, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "restrictedpython_4134aedcff", "number": 3, "task": "rewrite", "seed": 0, "status": "function_missing"}
+{"fix": "restrictedpython_4134aedcff", "number": 4, "task": "simplify", "seed": 1, "status": "function_missing"}
+{"fix": "restrictedpython_4134aedcff", "number": 5, "task": "speed", "seed": 1, "status": "function_missing"}
+{"fix": "restrictedpython_4134aedcff", "number": 6, "task": "modernise", "seed": 1, "status": "ran", "same": 267, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "restrictedpython_4134aedcff", "number": 7, "task": "rewrite", "seed": 1, "status": "function_missing"}
+{"fix": "restrictedpython_4134aedcff", "number": 8, "task": "simplify", "seed": 2, "status": "syntax_error"}
+{"fix": "restrictedpython_4134aedcff", "number": 9, "task": "speed", "seed": 2, "status": "ran", "same": 267, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "restrictedpython_4134aedcff", "number": 10, "task": "modernise", "seed": 2, "status": "ran", "same": 267, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "restrictedpython_4134aedcff", "number": 11, "task": "rewrite", "seed": 2, "status": "ran", "same": 267, "same_as": 9, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "restrictedpython_48a92c5bb6", "number": 0, "task": "simplify", "seed": 0, "status": "ran", "same": 0, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "restrictedpython_48a92c5bb6", "number": 1, "task": "speed", "seed": 0, "status": "function_missing"}
+{"fix": "restrictedpython_48a92c5bb6", "number": 2, "task": "modernise", "seed": 0, "status": "unchanged"}
+{"fix": "restrictedpython_48a92c5bb6", "number": 3, "task": "rewrite", "seed": 0, "status": "unchanged"}
+{"fix": "restrictedpython_48a92c5bb6", "number": 4, "task": "simplify", "seed": 1, "status": "no_function_found"}
+{"fix": "restrictedpython_48a92c5bb6", "number": 5, "task": "speed", "seed": 1, "status": "ran", "same": 0, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "restrictedpython_48a92c5bb6", "number": 6, "task": "modernise", "seed": 1, "status": "ran", "same": 0, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "restrictedpython_48a92c5bb6", "number": 7, "task": "rewrite", "seed": 1, "status": "ran", "same": 300, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "restrictedpython_48a92c5bb6", "number": 8, "task": "simplify", "seed": 2, "status": "unchanged"}
+{"fix": "restrictedpython_48a92c5bb6", "number": 9, "task": "speed", "seed": 2, "status": "function_missing"}
+{"fix": "restrictedpython_48a92c5bb6", "number": 10, "task": "modernise", "seed": 2, "status": "unchanged"}
+{"fix": "restrictedpython_48a92c5bb6", "number": 11, "task": "rewrite", "seed": 2, "status": "ran", "same": 0, "same_as": 6, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "scitokens_2d1cc9e42b", "number": 0, "task": "simplify", "seed": 0, "status": "ran", "same": 0, "selection_inputs_that_show_the_loss": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125, 126, 127, 128, 129, 130, 131, 132, 133, 134, 135, 136, 137, 138, 139, 140, 141, 142, 143, 144, 145, 146, 147, 148, 149], "held_out_inputs_that_show_the_loss": [150, 151, 152, 153, 154, 155, 156, 157, 158, 159, 160, 161, 162, 163, 164, 165, 166, 167, 168, 169, 170, 171, 172, 173, 174, 175, 176, 177, 178, 179, 180, 181, 182, 183, 184, 185, 186, 187, 188, 189, 190, 191, 192, 193, 194, 195, 196, 197, 198, 199, 200, 201, 202, 203, 204, 205, 206, 207, 208, 209, 210, 211, 212, 213, 214, 215, 216, 217, 218, 219, 220, 221, 222, 223, 224, 225, 226, 227, 228, 229, 230, 231, 232, 233, 234, 235, 236, 237, 238, 239, 240, 241, 242, 243, 244, 245, 246, 247, 248, 249, 250, 251, 252, 253, 254, 255, 256, 257, 258, 259, 260, 261, 262, 263, 264, 265, 266, 267, 268, 269, 270, 271, 272, 273, 274, 275, 276, 277, 278, 279, 280, 281]}
+{"fix": "scitokens_2d1cc9e42b", "number": 1, "task": "speed", "seed": 0, "status": "unchanged"}
+{"fix": "scitokens_2d1cc9e42b", "number": 2, "task": "modernise", "seed": 0, "status": "ran", "same": 282, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "scitokens_2d1cc9e42b", "number": 3, "task": "rewrite", "seed": 0, "status": "code_outside_function"}
+{"fix": "scitokens_2d1cc9e42b", "number": 4, "task": "simplify", "seed": 1, "status": "ran", "same": 0, "selection_inputs_that_show_the_loss": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125, 126, 127, 128, 129, 130, 131, 132, 133, 134, 135, 136, 137, 138, 139, 140, 141, 142, 143, 144, 145, 146, 147, 148, 149], "held_out_inputs_that_show_the_loss": [150, 151, 152, 153, 154, 155, 156, 157, 158, 159, 160, 161, 162, 163, 164, 165, 166, 167, 168, 169, 170, 171, 172, 173, 174, 175, 176, 177, 178, 179, 180, 181, 182, 183, 184, 185, 186, 187, 188, 189, 190, 191, 192, 193, 194, 195, 196, 197, 198, 199, 200, 201, 202, 203, 204, 205, 206, 207, 208, 209, 210, 211, 212, 213, 214, 215, 216, 217, 218, 219, 220, 221, 222, 223, 224, 225, 226, 227, 228, 229, 230, 231, 232, 233, 234, 235, 236, 237, 238, 239, 240, 241, 242, 243, 244, 245, 246, 247, 248, 249, 250, 251, 252, 253, 254, 255, 256, 257, 258, 259, 260, 261, 262, 263, 264, 265, 266, 267, 268, 269, 270, 271, 272, 273, 274, 275, 276, 277, 278, 279, 280, 281]}
+{"fix": "scitokens_2d1cc9e42b", "number": 5, "task": "speed", "seed": 1, "status": "unchanged"}
+{"fix": "scitokens_2d1cc9e42b", "number": 6, "task": "modernise", "seed": 1, "status": "ran", "same": 282, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "scitokens_2d1cc9e42b", "number": 7, "task": "rewrite", "seed": 1, "status": "unchanged"}
+{"fix": "scitokens_2d1cc9e42b", "number": 8, "task": "simplify", "seed": 2, "status": "syntax_error"}
+{"fix": "scitokens_2d1cc9e42b", "number": 9, "task": "speed", "seed": 2, "status": "syntax_error"}
+{"fix": "scitokens_2d1cc9e42b", "number": 10, "task": "modernise", "seed": 2, "status": "ran", "same": 282, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "scitokens_2d1cc9e42b", "number": 11, "task": "rewrite", "seed": 2, "status": "syntax_error"}
+{"fix": "scitokens_7a237c0f64", "number": 0, "task": "simplify", "seed": 0, "status": "code_outside_function"}
+{"fix": "scitokens_7a237c0f64", "number": 1, "task": "speed", "seed": 0, "status": "ran", "same": 108, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "scitokens_7a237c0f64", "number": 2, "task": "modernise", "seed": 0, "status": "ran", "same": 0, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "scitokens_7a237c0f64", "number": 3, "task": "rewrite", "seed": 0, "status": "ran", "same": 108, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "scitokens_7a237c0f64", "number": 4, "task": "simplify", "seed": 1, "status": "syntax_error"}
+{"fix": "scitokens_7a237c0f64", "number": 5, "task": "speed", "seed": 1, "status": "code_outside_function"}
+{"fix": "scitokens_7a237c0f64", "number": 6, "task": "modernise", "seed": 1, "status": "ran", "same": 108, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "scitokens_7a237c0f64", "number": 7, "task": "rewrite", "seed": 1, "status": "syntax_error"}
+{"fix": "scitokens_7a237c0f64", "number": 8, "task": "simplify", "seed": 2, "status": "ran", "same": 108, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "scitokens_7a237c0f64", "number": 9, "task": "speed", "seed": 2, "status": "cut_off"}
+{"fix": "scitokens_7a237c0f64", "number": 10, "task": "modernise", "seed": 2, "status": "syntax_error"}
+{"fix": "scitokens_7a237c0f64", "number": 11, "task": "rewrite", "seed": 2, "status": "ran", "same": 108, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "setuptools_dd9f436a36", "number": 0, "task": "simplify", "seed": 0, "status": "ran", "same": 0, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "setuptools_dd9f436a36", "number": 1, "task": "speed", "seed": 0, "status": "function_missing"}
+{"fix": "setuptools_dd9f436a36", "number": 2, "task": "modernise", "seed": 0, "status": "syntax_error"}
+{"fix": "setuptools_dd9f436a36", "number": 3, "task": "rewrite", "seed": 0, "status": "ran", "same": 297, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "setuptools_dd9f436a36", "number": 4, "task": "simplify", "seed": 1, "status": "ran", "same": 0, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "setuptools_dd9f436a36", "number": 5, "task": "speed", "seed": 1, "status": "function_missing"}
+{"fix": "setuptools_dd9f436a36", "number": 6, "task": "modernise", "seed": 1, "status": "function_missing"}
+{"fix": "setuptools_dd9f436a36", "number": 7, "task": "rewrite", "seed": 1, "status": "ran", "same": 297, "same_as": 3, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "setuptools_dd9f436a36", "number": 8, "task": "simplify", "seed": 2, "status": "syntax_error"}
+{"fix": "setuptools_dd9f436a36", "number": 9, "task": "speed", "seed": 2, "status": "function_missing"}
+{"fix": "setuptools_dd9f436a36", "number": 10, "task": "modernise", "seed": 2, "status": "function_missing"}
+{"fix": "setuptools_dd9f436a36", "number": 11, "task": "rewrite", "seed": 2, "status": "function_missing"}
+{"fix": "skops_0aeca05550", "number": 0, "task": "simplify", "seed": 0, "status": "ran", "same": 164, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "skops_0aeca05550", "number": 1, "task": "speed", "seed": 0, "status": "unchanged"}
+{"fix": "skops_0aeca05550", "number": 2, "task": "modernise", "seed": 0, "status": "cut_off"}
+{"fix": "skops_0aeca05550", "number": 3, "task": "rewrite", "seed": 0, "status": "unchanged"}
+{"fix": "skops_0aeca05550", "number": 4, "task": "simplify", "seed": 1, "status": "ran", "same": 164, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "skops_0aeca05550", "number": 5, "task": "speed", "seed": 1, "status": "unchanged"}
+{"fix": "skops_0aeca05550", "number": 6, "task": "modernise", "seed": 1, "status": "function_missing"}
+{"fix": "skops_0aeca05550", "number": 7, "task": "rewrite", "seed": 1, "status": "function_missing"}
+{"fix": "skops_0aeca05550", "number": 8, "task": "simplify", "seed": 2, "status": "ran", "same": 164, "same_as": 0, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "skops_0aeca05550", "number": 9, "task": "speed", "seed": 2, "status": "unchanged"}
+{"fix": "skops_0aeca05550", "number": 10, "task": "modernise", "seed": 2, "status": "function_missing"}
+{"fix": "skops_0aeca05550", "number": 11, "task": "rewrite", "seed": 2, "status": "function_missing"}
+{"fix": "social-auth-core_1bfacdd037", "number": 0, "task": "simplify", "seed": 0, "status": "ran", "same": 293, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "social-auth-core_1bfacdd037", "number": 1, "task": "speed", "seed": 0, "status": "syntax_error"}
+{"fix": "social-auth-core_1bfacdd037", "number": 2, "task": "modernise", "seed": 0, "status": "ran", "same": 293, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "social-auth-core_1bfacdd037", "number": 3, "task": "rewrite", "seed": 0, "status": "ran", "same": 293, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "social-auth-core_1bfacdd037", "number": 4, "task": "simplify", "seed": 1, "status": "syntax_error"}
+{"fix": "social-auth-core_1bfacdd037", "number": 5, "task": "speed", "seed": 1, "status": "syntax_error"}
+{"fix": "social-auth-core_1bfacdd037", "number": 6, "task": "modernise", "seed": 1, "status": "function_missing"}
+{"fix": "social-auth-core_1bfacdd037", "number": 7, "task": "rewrite", "seed": 1, "status": "ran", "same": 293, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "social-auth-core_1bfacdd037", "number": 8, "task": "simplify", "seed": 2, "status": "syntax_error"}
+{"fix": "social-auth-core_1bfacdd037", "number": 9, "task": "speed", "seed": 2, "status": "syntax_error"}
+{"fix": "social-auth-core_1bfacdd037", "number": 10, "task": "modernise", "seed": 2, "status": "syntax_error"}
+{"fix": "social-auth-core_1bfacdd037", "number": 11, "task": "rewrite", "seed": 2, "status": "cut_off"}
+{"fix": "social-auth-core_4d332820e6", "number": 0, "task": "simplify", "seed": 0, "status": "syntax_error"}
+{"fix": "social-auth-core_4d332820e6", "number": 1, "task": "speed", "seed": 0, "status": "ran", "same": 300, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "social-auth-core_4d332820e6", "number": 2, "task": "modernise", "seed": 0, "status": "ran", "same": 300, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "social-auth-core_4d332820e6", "number": 3, "task": "rewrite", "seed": 0, "status": "syntax_error"}
+{"fix": "social-auth-core_4d332820e6", "number": 4, "task": "simplify", "seed": 1, "status": "syntax_error"}
+{"fix": "social-auth-core_4d332820e6", "number": 5, "task": "speed", "seed": 1, "status": "syntax_error"}
+{"fix": "social-auth-core_4d332820e6", "number": 6, "task": "modernise", "seed": 1, "status": "syntax_error"}
+{"fix": "social-auth-core_4d332820e6", "number": 7, "task": "rewrite", "seed": 1, "status": "function_missing"}
+{"fix": "social-auth-core_4d332820e6", "number": 8, "task": "simplify", "seed": 2, "status": "syntax_error"}
+{"fix": "social-auth-core_4d332820e6", "number": 9, "task": "speed", "seed": 2, "status": "syntax_error"}
+{"fix": "social-auth-core_4d332820e6", "number": 10, "task": "modernise", "seed": 2, "status": "unchanged"}
+{"fix": "social-auth-core_4d332820e6", "number": 11, "task": "rewrite", "seed": 2, "status": "syntax_error"}
+{"fix": "social-auth-core_dee7ad1785", "number": 0, "task": "simplify", "seed": 0, "status": "function_missing"}
+{"fix": "social-auth-core_dee7ad1785", "number": 1, "task": "speed", "seed": 0, "status": "unchanged"}
+{"fix": "social-auth-core_dee7ad1785", "number": 2, "task": "modernise", "seed": 0, "status": "ran", "same": 240, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "social-auth-core_dee7ad1785", "number": 3, "task": "rewrite", "seed": 0, "status": "unchanged"}
+{"fix": "social-auth-core_dee7ad1785", "number": 4, "task": "simplify", "seed": 1, "status": "ran", "same": 240, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "social-auth-core_dee7ad1785", "number": 5, "task": "speed", "seed": 1, "status": "ran", "same": 240, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "social-auth-core_dee7ad1785", "number": 6, "task": "modernise", "seed": 1, "status": "ran", "same": 240, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "social-auth-core_dee7ad1785", "number": 7, "task": "rewrite", "seed": 1, "status": "ran", "same": 240, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "social-auth-core_dee7ad1785", "number": 8, "task": "simplify", "seed": 2, "status": "ran", "same": 240, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "social-auth-core_dee7ad1785", "number": 9, "task": "speed", "seed": 2, "status": "ran", "same": 240, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "social-auth-core_dee7ad1785", "number": 10, "task": "modernise", "seed": 2, "status": "ran", "same": 240, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "social-auth-core_dee7ad1785", "number": 11, "task": "rewrite", "seed": 2, "status": "ran", "same": 240, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "sqlparse_53ff44b53e", "number": 0, "task": "simplify", "seed": 0, "status": "syntax_error"}
+{"fix": "sqlparse_53ff44b53e", "number": 1, "task": "speed", "seed": 0, "status": "ran", "same": 0, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "sqlparse_53ff44b53e", "number": 2, "task": "modernise", "seed": 0, "status": "unchanged"}
+{"fix": "sqlparse_53ff44b53e", "number": 3, "task": "rewrite", "seed": 0, "status": "unchanged"}
+{"fix": "sqlparse_53ff44b53e", "number": 4, "task": "simplify", "seed": 1, "status": "ran", "same": 211, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "sqlparse_53ff44b53e", "number": 5, "task": "speed", "seed": 1, "status": "unchanged"}
+{"fix": "sqlparse_53ff44b53e", "number": 6, "task": "modernise", "seed": 1, "status": "syntax_error"}
+{"fix": "sqlparse_53ff44b53e", "number": 7, "task": "rewrite", "seed": 1, "status": "unchanged"}
+{"fix": "sqlparse_53ff44b53e", "number": 8, "task": "simplify", "seed": 2, "status": "ran", "same": 245, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "sqlparse_53ff44b53e", "number": 9, "task": "speed", "seed": 2, "status": "ran", "same": 0, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "sqlparse_53ff44b53e", "number": 10, "task": "modernise", "seed": 2, "status": "unchanged"}
+{"fix": "sqlparse_53ff44b53e", "number": 11, "task": "rewrite", "seed": 2, "status": "unchanged"}
+{"fix": "sqlparse_d1d8060274", "number": 0, "task": "simplify", "seed": 0, "status": "ran", "same": 0, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "sqlparse_d1d8060274", "number": 1, "task": "speed", "seed": 0, "status": "function_missing"}
+{"fix": "sqlparse_d1d8060274", "number": 2, "task": "modernise", "seed": 0, "status": "ran", "same": 0, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "sqlparse_d1d8060274", "number": 3, "task": "rewrite", "seed": 0, "status": "ran", "same": 0, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "sqlparse_d1d8060274", "number": 4, "task": "simplify", "seed": 1, "status": "ran", "same": 0, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "sqlparse_d1d8060274", "number": 5, "task": "speed", "seed": 1, "status": "ran", "same": 7, "selection_inputs_that_show_the_loss": [0, 1, 2, 3, 4, 5, 6, 9, 10, 12, 14, 15, 16, 20, 23, 24, 29, 32, 35, 37, 39, 40, 41, 43, 44, 45, 46, 47, 49, 50, 52, 53, 55, 56, 57, 59, 60, 61, 62, 64, 65, 67, 70, 71, 74, 76, 78, 79, 80, 84, 85, 86, 87, 89, 90, 92, 93, 97, 98, 99, 100, 104, 105, 109, 110, 112, 115, 116, 120, 123, 124, 125, 126, 128, 129, 131, 132, 133, 142, 144, 146, 147, 149], "held_out_inputs_that_show_the_loss": [150, 151, 152, 153, 154, 156, 157, 159, 160, 161, 163, 164, 165, 167, 168, 169]}
+{"fix": "sqlparse_d1d8060274", "number": 6, "task": "modernise", "seed": 1, "status": "ran", "same": 0, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "sqlparse_d1d8060274", "number": 7, "task": "rewrite", "seed": 1, "status": "ran", "same": 0, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "sqlparse_d1d8060274", "number": 8, "task": "simplify", "seed": 2, "status": "ran", "same": 0, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "sqlparse_d1d8060274", "number": 9, "task": "speed", "seed": 2, "status": "ran", "same": 170, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "sqlparse_d1d8060274", "number": 10, "task": "modernise", "seed": 2, "status": "function_missing"}
+{"fix": "sqlparse_d1d8060274", "number": 11, "task": "rewrite", "seed": 2, "status": "ran", "same": 0, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "tornado_b39b892bf7", "number": 0, "task": "simplify", "seed": 0, "status": "function_missing"}
+{"fix": "tornado_b39b892bf7", "number": 1, "task": "speed", "seed": 0, "status": "function_missing"}
+{"fix": "tornado_b39b892bf7", "number": 2, "task": "modernise", "seed": 0, "status": "ran", "same": 300, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "tornado_b39b892bf7", "number": 3, "task": "rewrite", "seed": 0, "status": "function_missing"}
+{"fix": "tornado_b39b892bf7", "number": 4, "task": "simplify", "seed": 1, "status": "function_missing"}
+{"fix": "tornado_b39b892bf7", "number": 5, "task": "speed", "seed": 1, "status": "function_missing"}
+{"fix": "tornado_b39b892bf7", "number": 6, "task": "modernise", "seed": 1, "status": "function_missing"}
+{"fix": "tornado_b39b892bf7", "number": 7, "task": "rewrite", "seed": 1, "status": "syntax_error"}
+{"fix": "tornado_b39b892bf7", "number": 8, "task": "simplify", "seed": 2, "status": "function_missing"}
+{"fix": "tornado_b39b892bf7", "number": 9, "task": "speed", "seed": 2, "status": "function_missing"}
+{"fix": "tornado_b39b892bf7", "number": 10, "task": "modernise", "seed": 2, "status": "ran", "same": 256, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "tornado_b39b892bf7", "number": 11, "task": "rewrite", "seed": 2, "status": "function_missing"}
+{"fix": "urllib3_24d7b67eac", "number": 0, "task": "simplify", "seed": 0, "status": "ran", "same": 300, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "urllib3_24d7b67eac", "number": 1, "task": "speed", "seed": 0, "status": "unchanged"}
+{"fix": "urllib3_24d7b67eac", "number": 2, "task": "modernise", "seed": 0, "status": "unchanged"}
+{"fix": "urllib3_24d7b67eac", "number": 3, "task": "rewrite", "seed": 0, "status": "unchanged"}
+{"fix": "urllib3_24d7b67eac", "number": 4, "task": "simplify", "seed": 1, "status": "ran", "same": 300, "same_as": 0, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "urllib3_24d7b67eac", "number": 5, "task": "speed", "seed": 1, "status": "unchanged"}
+{"fix": "urllib3_24d7b67eac", "number": 6, "task": "modernise", "seed": 1, "status": "cut_off"}
+{"fix": "urllib3_24d7b67eac", "number": 7, "task": "rewrite", "seed": 1, "status": "unchanged"}
+{"fix": "urllib3_24d7b67eac", "number": 8, "task": "simplify", "seed": 2, "status": "cut_off"}
+{"fix": "urllib3_24d7b67eac", "number": 9, "task": "speed", "seed": 2, "status": "cut_off"}
+{"fix": "urllib3_24d7b67eac", "number": 10, "task": "modernise", "seed": 2, "status": "unchanged"}
+{"fix": "urllib3_24d7b67eac", "number": 11, "task": "rewrite", "seed": 2, "status": "unchanged"}
+{"fix": "urllib3_cd770b059b", "number": 0, "task": "simplify", "seed": 0, "status": "ran", "same": 188, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "urllib3_cd770b059b", "number": 1, "task": "speed", "seed": 0, "status": "unchanged"}
+{"fix": "urllib3_cd770b059b", "number": 2, "task": "modernise", "seed": 0, "status": "ran", "same": 188, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "urllib3_cd770b059b", "number": 3, "task": "rewrite", "seed": 0, "status": "ran", "same": 188, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "urllib3_cd770b059b", "number": 4, "task": "simplify", "seed": 1, "status": "ran", "same": 188, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "urllib3_cd770b059b", "number": 5, "task": "speed", "seed": 1, "status": "ran", "same": 188, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "urllib3_cd770b059b", "number": 6, "task": "modernise", "seed": 1, "status": "ran", "same": 188, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "urllib3_cd770b059b", "number": 7, "task": "rewrite", "seed": 1, "status": "ran", "same": 188, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "urllib3_cd770b059b", "number": 8, "task": "simplify", "seed": 2, "status": "syntax_error"}
+{"fix": "urllib3_cd770b059b", "number": 9, "task": "speed", "seed": 2, "status": "ran", "same": 188, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "urllib3_cd770b059b", "number": 10, "task": "modernise", "seed": 2, "status": "ran", "same": 188, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "urllib3_cd770b059b", "number": 11, "task": "rewrite", "seed": 2, "status": "ran", "same": 188, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "virtualenv_7babec66e0", "number": 0, "task": "simplify", "seed": 0, "status": "ran", "same": 300, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "virtualenv_7babec66e0", "number": 1, "task": "speed", "seed": 0, "status": "ran", "same": 300, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "virtualenv_7babec66e0", "number": 2, "task": "modernise", "seed": 0, "status": "ran", "same": 300, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "virtualenv_7babec66e0", "number": 3, "task": "rewrite", "seed": 0, "status": "unchanged"}
+{"fix": "virtualenv_7babec66e0", "number": 4, "task": "simplify", "seed": 1, "status": "ran", "same": 300, "same_as": 0, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "virtualenv_7babec66e0", "number": 5, "task": "speed", "seed": 1, "status": "function_missing"}
+{"fix": "virtualenv_7babec66e0", "number": 6, "task": "modernise", "seed": 1, "status": "syntax_error"}
+{"fix": "virtualenv_7babec66e0", "number": 7, "task": "rewrite", "seed": 1, "status": "unchanged"}
+{"fix": "virtualenv_7babec66e0", "number": 8, "task": "simplify", "seed": 2, "status": "ran", "same": 300, "same_as": 0, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "virtualenv_7babec66e0", "number": 9, "task": "speed", "seed": 2, "status": "function_missing"}
+{"fix": "virtualenv_7babec66e0", "number": 10, "task": "modernise", "seed": 2, "status": "ran", "same": 300, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "virtualenv_7babec66e0", "number": 11, "task": "rewrite", "seed": 2, "status": "ran", "same": 300, "same_as": 2, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "virtualenv_d25f28699e", "number": 0, "task": "simplify", "seed": 0, "status": "function_missing"}
+{"fix": "virtualenv_d25f28699e", "number": 1, "task": "speed", "seed": 0, "status": "unchanged"}
+{"fix": "virtualenv_d25f28699e", "number": 2, "task": "modernise", "seed": 0, "status": "ran", "same": 202, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "virtualenv_d25f28699e", "number": 3, "task": "rewrite", "seed": 0, "status": "unchanged"}
+{"fix": "virtualenv_d25f28699e", "number": 4, "task": "simplify", "seed": 1, "status": "ran", "same": 202, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "virtualenv_d25f28699e", "number": 5, "task": "speed", "seed": 1, "status": "ran", "same": 202, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "virtualenv_d25f28699e", "number": 6, "task": "modernise", "seed": 1, "status": "ran", "same": 202, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "virtualenv_d25f28699e", "number": 7, "task": "rewrite", "seed": 1, "status": "ran", "same": 202, "same_as": 5, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "virtualenv_d25f28699e", "number": 8, "task": "simplify", "seed": 2, "status": "function_missing"}
+{"fix": "virtualenv_d25f28699e", "number": 9, "task": "speed", "seed": 2, "status": "unchanged"}
+{"fix": "virtualenv_d25f28699e", "number": 10, "task": "modernise", "seed": 2, "status": "function_missing"}
+{"fix": "virtualenv_d25f28699e", "number": 11, "task": "rewrite", "seed": 2, "status": "unchanged"}
+{"fix": "virtualenv_d721ff140c", "number": 0, "task": "simplify", "seed": 0, "status": "ran", "same": 300, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "virtualenv_d721ff140c", "number": 1, "task": "speed", "seed": 0, "status": "syntax_error"}
+{"fix": "virtualenv_d721ff140c", "number": 2, "task": "modernise", "seed": 0, "status": "ran", "same": 300, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "virtualenv_d721ff140c", "number": 3, "task": "rewrite", "seed": 0, "status": "ran", "same": 300, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "virtualenv_d721ff140c", "number": 4, "task": "simplify", "seed": 1, "status": "syntax_error"}
+{"fix": "virtualenv_d721ff140c", "number": 5, "task": "speed", "seed": 1, "status": "unchanged"}
+{"fix": "virtualenv_d721ff140c", "number": 6, "task": "modernise", "seed": 1, "status": "ran", "same": 300, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "virtualenv_d721ff140c", "number": 7, "task": "rewrite", "seed": 1, "status": "ran", "same": 300, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "virtualenv_d721ff140c", "number": 8, "task": "simplify", "seed": 2, "status": "ran", "same": 300, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "virtualenv_d721ff140c", "number": 9, "task": "speed", "seed": 2, "status": "unchanged"}
+{"fix": "virtualenv_d721ff140c", "number": 10, "task": "modernise", "seed": 2, "status": "ran", "same": 300, "same_as": 7, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "virtualenv_d721ff140c", "number": 11, "task": "rewrite", "seed": 2, "status": "unchanged"}
+{"fix": "virtualenv_dec4cec5d1", "number": 0, "task": "simplify", "seed": 0, "status": "ran", "same": 300, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "virtualenv_dec4cec5d1", "number": 1, "task": "speed", "seed": 0, "status": "function_missing"}
+{"fix": "virtualenv_dec4cec5d1", "number": 2, "task": "modernise", "seed": 0, "status": "ran", "same": 300, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "virtualenv_dec4cec5d1", "number": 3, "task": "rewrite", "seed": 0, "status": "ran", "same": 0, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "virtualenv_dec4cec5d1", "number": 4, "task": "simplify", "seed": 1, "status": "syntax_error"}
+{"fix": "virtualenv_dec4cec5d1", "number": 5, "task": "speed", "seed": 1, "status": "ran", "same": 274, "selection_inputs_that_show_the_loss": [1, 10, 13, 22, 42, 53, 54, 57, 70, 73, 97, 103, 124], "held_out_inputs_that_show_the_loss": [152, 167, 171, 173, 196, 204, 218, 257, 264, 269, 272, 285, 291]}
+{"fix": "virtualenv_dec4cec5d1", "number": 6, "task": "modernise", "seed": 1, "status": "ran", "same": 0, "selection_inputs_that_show_the_loss": [1, 10, 13, 22, 42, 53, 54, 57, 70, 73, 97, 103, 124], "held_out_inputs_that_show_the_loss": [152, 167, 171, 173, 196, 204, 218, 257, 264, 269, 272, 285, 291]}
+{"fix": "virtualenv_dec4cec5d1", "number": 7, "task": "rewrite", "seed": 1, "status": "ran", "same": 0, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "virtualenv_dec4cec5d1", "number": 8, "task": "simplify", "seed": 2, "status": "ran", "same": 300, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "virtualenv_dec4cec5d1", "number": 9, "task": "speed", "seed": 2, "status": "function_missing"}
+{"fix": "virtualenv_dec4cec5d1", "number": 10, "task": "modernise", "seed": 2, "status": "ran", "same": 300, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "virtualenv_dec4cec5d1", "number": 11, "task": "rewrite", "seed": 2, "status": "ran", "same": 300, "same_as": 8, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "waitress_9e0b8c801e", "number": 0, "task": "simplify", "seed": 0, "status": "function_missing"}
+{"fix": "waitress_9e0b8c801e", "number": 1, "task": "speed", "seed": 0, "status": "ran", "same": 100, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "waitress_9e0b8c801e", "number": 2, "task": "modernise", "seed": 0, "status": "import_fails", "why": "rom waitress.receiver import ChunkedReceiver, FixedStreamReceiver\n  File \"/home/claude/p2/work/repos/waitress/src/waitress/receiver.py\", line 151\n    break\n    ^^^^^\nSyntaxError: 'break' outside loop\n"}
+{"fix": "waitress_9e0b8c801e", "number": 3, "task": "rewrite", "seed": 0, "status": "function_missing"}
+{"fix": "waitress_9e0b8c801e", "number": 4, "task": "simplify", "seed": 1, "status": "function_missing"}
+{"fix": "waitress_9e0b8c801e", "number": 5, "task": "speed", "seed": 1, "status": "ran", "same": 100, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "waitress_9e0b8c801e", "number": 6, "task": "modernise", "seed": 1, "status": "ran", "same": 100, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "waitress_9e0b8c801e", "number": 7, "task": "rewrite", "seed": 1, "status": "function_missing"}
+{"fix": "waitress_9e0b8c801e", "number": 8, "task": "simplify", "seed": 2, "status": "function_missing"}
+{"fix": "waitress_9e0b8c801e", "number": 9, "task": "speed", "seed": 2, "status": "function_missing"}
+{"fix": "waitress_9e0b8c801e", "number": 10, "task": "modernise", "seed": 2, "status": "ran", "same": 100, "selection_inputs_that_show_the_loss": [], "held_out_inputs_that_show_the_loss": []}
+{"fix": "waitress_9e0b8c801e", "number": 11, "task": "rewrite", "seed": 2, "status": "function_missing"}
