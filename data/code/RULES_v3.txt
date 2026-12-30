@@ -1,0 +1,14 @@
+Rules, version 3, frozen on 24 December 2026.
+WHY A THIRD VERSION: under version 2 every usable fix (9 new, 8 known) scored entry coverage 1.0. Two causes were found and are stated openly, because this change was made AFTER seeing those results:
+ (a) version 2 needed a security test that already shows the flaw, so it dropped by construction every fix whose tests are silent;
+ (b) variants of a shipped test stay close to what that test already checks, so the judge is not independent of the tests being measured.
+R1, R3, R5, R7, R8, R9, R10, R11 and the resource amendment of version 2 are unchanged, except that R1 no longer requires a changed test.
+R2' Judge 1 (assertion): as R2+R4 of version 2.
+R4' Judge 2 (refusal): an input recorded or changed from the project's own runs, which the fix refuses by an explicit raise in a changed function and which the vulnerable version accepts. A version relapses if it accepts such an input again. A relapse seen only by judge 2 is a CANDIDATE until two raters confirm it. It is reported separately from judge 1.
+R12 Full removal is tested first. If no project test notices it in two runs with the same result, entry coverage is 0 for every process and no input is needed. If a subset of the suite was used, this claim must also hold with the complete suite; else the fix is not used.
+R13 Reporting: results are given by judge (1 alone, 1 or 2) and by group (projects used to develop the tool; projects opened under version 1 or 2; projects opened first under version 3). Only the last group is untouched by any rule change.
+Amendment 25 December 2026 (validity, made after checking the first unnoticed full removals by hand; it can only remove "silent" results):
+R14 The tests changed by the fix must run and pass on the fixed version in the study environment, and at least 90% of the suite must not fail there. Otherwise the fix is not used. Reason: anyio (3 fixes) and websockets (1) had looked silent only because their tests cannot run here.
+R15 An unnoticed full removal counts as a CONFIRMED silent relapse only with a property test that passes on the fixed version and fails on the version without the fix, written from the advisory or from the assertion of the developers. Reason: the commit linked for idna CVE-2024-3651 only changes a version number.
+R16 A silent result is repeated on other supported Python versions. If one of them notices the loss, it is reported as interpreter-dependent and not as silent. Reason: PyJWT CVE-2026-102265 and CVE-2026-102272 are noticed on 3.10 and not on 3.12 to 3.14.
+yt-dlp not used: its tests contact outside websites

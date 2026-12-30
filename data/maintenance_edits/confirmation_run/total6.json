@@ -1,0 +1,297 @@
+{
+ "qwen38-flash-next": {
+  "answers": 1356,
+  "valid": 1353,
+  "changed": 710,
+  "auto": 11,
+  "read": 8,
+  "clear": 6,
+  "pct": 0.6,
+  "ci": [
+   0.1,
+   1.1
+  ],
+  "of_changed": 1.1,
+  "fixes": 6,
+  "tasks": {
+   "speed": 7,
+   "simplify": 1
+  }
+ },
+ "nemotron35-30b": {
+  "answers": 1356,
+  "valid": 1259,
+  "changed": 289,
+  "auto": 14,
+  "read": 11,
+  "clear": 11,
+  "pct": 0.9,
+  "ci": [
+   0.2,
+   1.6
+  ],
+  "of_changed": 3.8,
+  "fixes": 6,
+  "tasks": {
+   "modernise": 2,
+   "rewrite": 2,
+   "simplify": 7
+  }
+ },
+ "granite33-8b": {
+  "answers": 1356,
+  "valid": 746,
+  "changed": 530,
+  "auto": 50,
+  "read": 40,
+  "clear": 39,
+  "pct": 5.4,
+  "ci": [
+   3.2,
+   7.4
+  ],
+  "of_changed": 7.5,
+  "fixes": 26,
+  "tasks": {
+   "simplify": 21,
+   "speed": 9,
+   "rewrite": 8,
+   "modernise": 2
+  }
+ },
+ "gptoss-120b-chain": {
+  "r2": {
+   "chains": 339,
+   "imports": 336,
+   "auto": 19,
+   "read": 14,
+   "clear": 10,
+   "pct": 4.1,
+   "ci": [
+    1.7,
+    6.6
+   ],
+   "fixes": 10
+  },
+  "r4": {
+   "chains": 339,
+   "imports": 335,
+   "auto": 29,
+   "read": 24,
+   "clear": 17,
+   "pct": 7.1,
+   "ci": [
+    3.5,
+    10.7
+   ],
+   "fixes": 15
+  },
+  "r6": {
+   "chains": 339,
+   "imports": 335,
+   "auto": 31,
+   "read": 28,
+   "clear": 20,
+   "pct": 8.3,
+   "ci": [
+    4.1,
+    12.4
+   ],
+   "fixes": 18
+  },
+  "ever": 30,
+  "back": 2,
+  "fixes_ever": 19,
+  "n": 339
+ },
+ "qwen38-27b-chain": {
+  "r2": {
+   "chains": 339,
+   "imports": 338,
+   "auto": 15,
+   "read": 11,
+   "clear": 9,
+   "pct": 3.2,
+   "ci": [
+    1.2,
+    5.3
+   ],
+   "fixes": 9
+  },
+  "r4": {
+   "chains": 339,
+   "imports": 338,
+   "auto": 30,
+   "read": 23,
+   "clear": 18,
+   "pct": 6.8,
+   "ci": [
+    3.2,
+    10.3
+   ],
+   "fixes": 17
+  },
+  "r6": {
+   "chains": 339,
+   "imports": 339,
+   "auto": 40,
+   "read": 30,
+   "clear": 24,
+   "pct": 8.8,
+   "ci": [
+    4.5,
+    12.8
+   ],
+   "fixes": 22
+  },
+  "ever": 31,
+  "back": 1,
+  "fixes_ever": 23,
+  "n": 339
+ },
+ "dsv4-flash-chain": {
+  "r2": {
+   "chains": 339,
+   "imports": 339,
+   "auto": 4,
+   "read": 2,
+   "clear": 2,
+   "pct": 0.6,
+   "ci": [
+    0.0,
+    1.7
+   ],
+   "fixes": 2
+  },
+  "r4": {
+   "chains": 339,
+   "imports": 339,
+   "auto": 7,
+   "read": 5,
+   "clear": 4,
+   "pct": 1.5,
+   "ci": [
+    0.3,
+    2.7
+   ],
+   "fixes": 5
+  },
+  "r6": {
+   "chains": 339,
+   "imports": 339,
+   "auto": 9,
+   "read": 6,
+   "clear": 5,
+   "pct": 1.8,
+   "ci": [
+    0.4,
+    3.0
+   ],
+   "fixes": 6
+  },
+  "ever": 6,
+  "back": 0,
+  "fixes_ever": 6,
+  "n": 339
+ },
+ "glm53-flash-chain": {
+  "r2": {
+   "chains": 339,
+   "imports": 338,
+   "auto": 11,
+   "read": 8,
+   "clear": 6,
+   "pct": 2.4,
+   "ci": [
+    0.6,
+    4.6
+   ],
+   "fixes": 5
+  },
+  "r4": {
+   "chains": 339,
+   "imports": 336,
+   "auto": 24,
+   "read": 16,
+   "clear": 11,
+   "pct": 4.7,
+   "ci": [
+    1.4,
+    8.1
+   ],
+   "fixes": 9
+  },
+  "r6": {
+   "chains": 339,
+   "imports": 335,
+   "auto": 29,
+   "read": 22,
+   "clear": 17,
+   "pct": 6.5,
+   "ci": [
+    3.1,
+    9.6
+   ],
+   "fixes": 16
+  },
+  "ever": 23,
+  "back": 1,
+  "fixes_ever": 16,
+  "n": 339
+ },
+ "all r2": {
+  "chains": 1356,
+  "read": 35,
+  "clear": 27,
+  "pct": 2.6,
+  "ci": [
+   1.3,
+   3.9
+  ],
+  "fixes": 18,
+  "projects": 16
+ },
+ "all r4": {
+  "chains": 1356,
+  "read": 68,
+  "clear": 50,
+  "pct": 5.0,
+  "ci": [
+   2.9,
+   7.0
+  ],
+  "fixes": 33,
+  "projects": 20
+ },
+ "all r6": {
+  "chains": 1356,
+  "read": 86,
+  "clear": 66,
+  "pct": 6.3,
+  "ci": [
+   3.9,
+   8.7
+  ],
+  "fixes": 41,
+  "projects": 24
+ },
+ "A": {
+  "valid": 3358,
+  "changed": 1529,
+  "auto": 75,
+  "read": 59,
+  "clear": 56,
+  "ci": [
+   1.1,
+   2.4
+  ],
+  "fixes": 32,
+  "projects": 23
+ },
+ "any": {
+  "fixes": 54,
+  "projects": 31,
+  "chainfixes": 43,
+  "chainprojects": 25
+ }
+}

@@ -1,0 +1,328 @@
+
+## A without development fixes {'pairs': 28, 'edits': 37, 'fixes': 24, 'projects': 19}
+   one       0.605 always 11 tests 1 pairs 28
+   coverage  0.725 always 14 tests 1.43 pairs 28
+   one_part  0.697 always 16 tests 1.36 pairs 28
+   rcs       0.684 always 16 tests 1.39 pairs 28
+   random    0.719 always 13 tests 2.79 pairs 28
+   comb      0.757 always 16 tests 2.79 pairs 28
+   mut       0.849 always 19 tests 2.79 pairs 28
+   rcsw      0.888 always 22 tests 2.79 pairs 28
+   desc      0.889 always 24 tests 2.85 pairs 27
+   comb_d    0.751 always 15 tests 2.85 pairs 27
+   rcsw_l    0.888 always 22 tests 2.93 pairs 28
+   comb_l    0.764 always 16 tests 2.93 pairs 28
+   mut_l     0.849 always 19 tests 2.93 pairs 28
+   learn     0.925 always 23 tests 2.93 pairs 28
+   pool      0.964 always 27 tests 134.75 pairs 28
+   rcsw - comb 0.131 [0.044, 0.265] better 8 worse 1
+   rcsw - mut 0.039 [-0.002, 0.1] better 6 worse 3
+   mut - comb 0.092 [-0.011, 0.228] better 9 worse 3
+   rcs - coverage -0.04 [-0.124, 0.009] better 6 worse 8
+   learn - rcsw_l 0.037 [0, 0.119] better 3 worse 0
+   learn - comb_l 0.162 [0.063, 0.3] better 10 worse 1
+   learn - mut_l 0.077 [0.009, 0.165] better 7 worse 2
+   desc - comb_d 0.138 [0.045, 0.273] better 9 worse 1
+
+## A {'pairs': 33, 'edits': 44, 'fixes': 27, 'projects': 20}
+   one       0.56 always 11 tests 1 pairs 33
+   coverage  0.65 always 15 tests 1.48 pairs 33
+   one_part  0.654 always 17 tests 1.45 pairs 33
+   rcs       0.646 always 17 tests 1.48 pairs 33
+   random    0.7 always 13 tests 2.85 pairs 33
+   comb      0.725 always 17 tests 2.85 pairs 33
+   mut       0.783 always 20 tests 2.85 pairs 33
+   rcsw      0.82 always 24 tests 2.85 pairs 33
+   desc      0.812 always 26 tests 2.91 pairs 32
+   comb_d    0.717 always 16 tests 2.91 pairs 32
+   rcsw_l    0.835 always 24 tests 3.06 pairs 33
+   comb_l    0.733 always 17 tests 3.06 pairs 33
+   mut_l     0.796 always 20 tests 3.06 pairs 33
+   learn     0.907 always 27 tests 3.06 pairs 33
+   pool      0.97 always 32 tests 132.7 pairs 33
+   rcsw - comb 0.095 [0.014, 0.24] better 10 worse 3
+   rcsw - mut 0.037 [0.003, 0.096] better 8 worse 4
+   mut - comb 0.058 [-0.033, 0.203] better 10 worse 6
+   rcs - coverage -0.004 [-0.099, 0.046] better 10 worse 8
+   learn - rcsw_l 0.072 [0.0, 0.134] better 5 worse 1
+   learn - comb_l 0.174 [0.081, 0.29] better 13 worse 1
+   learn - mut_l 0.111 [0.02, 0.182] better 10 worse 3
+   desc - comb_d 0.096 [0.009, 0.256] better 10 worse 4
+
+## A qwen38-flash-next {'pairs': 6, 'edits': 8, 'fixes': 6, 'projects': 5}
+   one       0.357 always 0 tests 1 pairs 6
+   coverage  0.484 always 1 tests 1.33 pairs 6
+   one_part  0.394 always 1 tests 1.5 pairs 6
+   rcs       0.374 always 1 tests 1.5 pairs 6
+   random    0.504 always 1 tests 4 pairs 6
+   comb      0.494 always 1 tests 4 pairs 6
+   mut       0.7 always 3 tests 4 pairs 6
+   rcsw      0.677 always 3 tests 4 pairs 6
+   desc      0.667 always 4 tests 4 pairs 6
+   comb_d    0.494 always 1 tests 4 pairs 6
+   rcsw_l    0.711 always 3 tests 4.33 pairs 6
+   comb_l    0.522 always 1 tests 4.33 pairs 6
+   mut_l     0.724 always 3 tests 4.33 pairs 6
+   learn     0.997 always 5 tests 4.33 pairs 6
+   pool      1 always 6 tests 150 pairs 6
+   rcsw - comb 0.183 [-0.037, 0.564] better 3 worse 1
+   rcsw - mut -0.022 [-0.039, -0.002] better 1 worse 3
+   mut - comb 0.206 [-0.009, 0.568] better 4 worse 1
+   rcs - coverage -0.11 [-0.504, 0.092] better 3 worse 3
+   learn - rcsw_l 0.286 [0.002, 0.618] better 3 worse 0
+   learn - comb_l 0.475 [0.202, 0.836] better 5 worse 0
+   learn - mut_l 0.273 [-0.008, 0.603] better 3 worse 1
+   desc - comb_d 0.172 [-0.064, 0.568] better 3 worse 1
+
+## A nemotron35-30b {'pairs': 5, 'edits': 8, 'fixes': 5, 'projects': 4}
+   one       0.673 always 3 tests 1 pairs 5
+   coverage  0.63 always 3 tests 1.4 pairs 5
+   one_part  0.71 always 3 tests 1.2 pairs 5
+   rcs       0.728 always 3 tests 1.2 pairs 5
+   random    0.758 always 3 tests 1.4 pairs 5
+   comb      0.704 always 3 tests 1.4 pairs 5
+   mut       0.778 always 3 tests 1.4 pairs 5
+   rcsw      0.816 always 4 tests 1.4 pairs 5
+   desc      0.8 always 4 tests 1.4 pairs 5
+   comb_d    0.704 always 3 tests 1.4 pairs 5
+   rcsw_l    0.874 always 4 tests 1.8 pairs 5
+   comb_l    0.708 always 3 tests 1.8 pairs 5
+   mut_l     0.832 always 3 tests 1.8 pairs 5
+   learn     1 always 5 tests 1.8 pairs 5
+   pool      1 always 5 tests 150 pairs 5
+   rcsw - comb 0.112 [-0.167, 0.712] better 1 worse 1
+   rcsw - mut 0.038 [0, 0.128] better 2 worse 0
+   mut - comb 0.074 [-0.176, 0.585] better 1 worse 1
+   rcs - coverage 0.098 [-0.03, 0.227] better 1 worse 1
+   learn - rcsw_l 0.126 [0, 0.27] better 1 worse 0
+   learn - comb_l 0.292 [0, 0.712] better 2 worse 0
+   learn - mut_l 0.168 [0, 0.287] better 2 worse 0
+   desc - comb_d 0.096 [-0.201, 0.712] better 1 worse 1
+
+## A granite33-8b {'pairs': 22, 'edits': 28, 'fixes': 22, 'projects': 17}
+   one       0.589 always 8 tests 1 pairs 22
+   coverage  0.7 always 11 tests 1.55 pairs 22
+   one_part  0.713 always 13 tests 1.5 pairs 22
+   rcs       0.702 always 13 tests 1.55 pairs 22
+   random    0.741 always 9 tests 2.86 pairs 22
+   comb      0.793 always 13 tests 2.86 pairs 22
+   mut       0.807 always 14 tests 2.86 pairs 22
+   rcsw      0.86 always 17 tests 2.86 pairs 22
+   desc      0.857 always 18 tests 2.95 pairs 21
+   comb_d    0.784 always 12 tests 2.95 pairs 21
+   rcsw_l    0.86 always 17 tests 3 pairs 22
+   comb_l    0.796 always 13 tests 3 pairs 22
+   mut_l     0.807 always 14 tests 3 pairs 22
+   learn     0.861 always 17 tests 3 pairs 22
+   pool      0.955 always 21 tests 124.05 pairs 22
+   rcsw - comb 0.067 [0.006, 0.151] better 6 worse 1
+   rcsw - mut 0.052 [0.001, 0.125] better 5 worse 1
+   mut - comb 0.014 [-0.083, 0.119] better 5 worse 4
+   rcs - coverage 0.002 [-0.033, 0.04] better 6 worse 4
+   learn - rcsw_l 0.001 [-0.001, 0.005] better 1 worse 1
+   learn - comb_l 0.065 [0.011, 0.14] better 6 worse 1
+   learn - mut_l 0.053 [0.002, 0.125] better 5 worse 2
+   desc - comb_d 0.074 [0.012, 0.164] better 6 worse 2
+
+## A clear only, without development fixes {'pairs': 26, 'edits': 34, 'fixes': 22, 'projects': 18}
+   one       0.64 always 11 tests 1 pairs 26
+   coverage  0.768 always 14 tests 1.42 pairs 26
+   one_part  0.734 always 16 tests 1.35 pairs 26
+   rcs       0.728 always 16 tests 1.38 pairs 26
+   random    0.748 always 13 tests 2.85 pairs 26
+   comb      0.793 always 16 tests 2.85 pairs 26
+   mut       0.875 always 18 tests 2.85 pairs 26
+   rcsw      0.918 always 21 tests 2.85 pairs 26
+   desc      0.92 always 23 tests 2.92 pairs 25
+   comb_d    0.789 always 15 tests 2.92 pairs 25
+   rcsw_l    0.918 always 21 tests 2.96 pairs 26
+   comb_l    0.801 always 16 tests 2.96 pairs 26
+   mut_l     0.875 always 18 tests 2.96 pairs 26
+   learn     0.92 always 21 tests 2.96 pairs 26
+   pool      0.962 always 25 tests 133.58 pairs 26
+   rcsw - comb 0.125 [0.03, 0.261] better 7 worse 1
+   rcsw - mut 0.043 [-0.001, 0.105] better 6 worse 2
+   mut - comb 0.082 [-0.028, 0.222] better 7 worse 3
+   rcs - coverage -0.039 [-0.128, 0.014] better 5 worse 7
+   learn - rcsw_l 0.002 [0, 0.005] better 2 worse 0
+   learn - comb_l 0.119 [0.028, 0.253] better 8 worse 1
+   learn - mut_l 0.044 [0.0, 0.106] better 6 worse 2
+   desc - comb_d 0.131 [0.039, 0.273] better 8 worse 1
+
+## B without development fixes {'pairs': 39, 'edits': 55, 'fixes': 29, 'projects': 19}
+   one       0.587 always 16 tests 1 pairs 39
+   coverage  0.699 always 20 tests 1.59 pairs 39
+   one_part  0.593 always 17 tests 1.18 pairs 39
+   rcs       0.63 always 18 tests 1.31 pairs 39
+   random    0.686 always 17 tests 2.51 pairs 39
+   comb      0.669 always 18 tests 2.51 pairs 39
+   mut       0.739 always 22 tests 2.51 pairs 39
+   rcsw      0.795 always 27 tests 2.51 pairs 39
+   desc      0.824 always 30 tests 2.46 pairs 37
+   comb_d    0.695 always 18 tests 2.46 pairs 37
+   rcsw_l    0.796 always 27 tests 2.67 pairs 39
+   comb_l    0.671 always 18 tests 2.67 pairs 39
+   mut_l     0.741 always 22 tests 2.67 pairs 39
+   learn     0.883 always 31 tests 2.67 pairs 39
+   pool      0.987 always 38 tests 125.13 pairs 39
+   rcsw - comb 0.126 [0.032, 0.263] better 13 worse 6
+   rcsw - mut 0.056 [-0.001, 0.14] better 8 worse 9
+   mut - comb 0.07 [0.024, 0.139] better 14 worse 4
+   rcs - coverage -0.069 [-0.197, 0.005] better 6 worse 12
+   learn - rcsw_l 0.087 [-0.002, 0.231] better 7 worse 4
+   learn - comb_l 0.212 [0.078, 0.376] better 18 worse 3
+   learn - mut_l 0.142 [0.032, 0.28] better 12 worse 6
+   desc - comb_d 0.13 [-0.009, 0.335] better 13 worse 4
+
+## B {'pairs': 49, 'edits': 72, 'fixes': 33, 'projects': 19}
+   one       0.558 always 18 tests 1 pairs 49
+   coverage  0.707 always 24 tests 1.65 pairs 49
+   one_part  0.628 always 23 tests 1.35 pairs 49
+   rcs       0.657 always 24 tests 1.45 pairs 49
+   random    0.68 always 19 tests 2.55 pairs 49
+   comb      0.699 always 24 tests 2.55 pairs 49
+   mut       0.76 always 29 tests 2.55 pairs 49
+   rcsw      0.8 always 34 tests 2.55 pairs 49
+   desc      0.816 always 37 tests 2.51 pairs 47
+   comb_d    0.721 always 24 tests 2.51 pairs 47
+   rcsw_l    0.806 always 34 tests 2.76 pairs 49
+   comb_l    0.704 always 24 tests 2.76 pairs 49
+   mut_l     0.765 always 29 tests 2.76 pairs 49
+   learn     0.894 always 40 tests 2.76 pairs 49
+   pool      0.99 always 48 tests 127.18 pairs 49
+   rcsw - comb 0.101 [0.023, 0.23] better 14 worse 9
+   rcsw - mut 0.04 [-0.005, 0.113] better 8 worse 12
+   mut - comb 0.061 [0.02, 0.134] better 17 worse 5
+   rcs - coverage -0.051 [-0.159, 0.008] better 10 worse 14
+   learn - rcsw_l 0.088 [0.001, 0.214] better 10 worse 4
+   learn - comb_l 0.19 [0.088, 0.346] better 22 worse 3
+   learn - mut_l 0.129 [0.045, 0.255] better 15 worse 6
+   desc - comb_d 0.095 [-0.017, 0.282] better 14 worse 7
+
+## B gptoss-120b-chain {'pairs': 15, 'edits': 26, 'fixes': 15, 'projects': 12}
+   one       0.501 always 5 tests 1 pairs 15
+   coverage  0.692 always 6 tests 1.87 pairs 15
+   one_part  0.576 always 6 tests 1.27 pairs 15
+   rcs       0.601 always 6 tests 1.47 pairs 15
+   random    0.614 always 5 tests 2.33 pairs 15
+   comb      0.632 always 6 tests 2.33 pairs 15
+   mut       0.754 always 8 tests 2.33 pairs 15
+   rcsw      0.772 always 10 tests 2.33 pairs 15
+   desc      0.845 always 11 tests 2.36 pairs 14
+   comb_d    0.679 always 6 tests 2.36 pairs 14
+   rcsw_l    0.786 always 10 tests 2.47 pairs 15
+   comb_l    0.637 always 6 tests 2.47 pairs 15
+   mut_l     0.765 always 8 tests 2.47 pairs 15
+   learn     0.875 always 12 tests 2.47 pairs 15
+   pool      0.967 always 14 tests 129.53 pairs 15
+   rcsw - comb 0.14 [0.007, 0.355] better 5 worse 2
+   rcsw - mut 0.018 [-0.051, 0.102] better 3 worse 4
+   mut - comb 0.122 [0.01, 0.291] better 7 worse 1
+   rcs - coverage -0.09 [-0.288, 0.025] better 4 worse 5
+   learn - rcsw_l 0.089 [-0.007, 0.246] better 3 worse 1
+   learn - comb_l 0.238 [0.083, 0.467] better 8 worse 0
+   learn - mut_l 0.11 [-0.022, 0.276] better 5 worse 2
+   desc - comb_d 0.167 [0.005, 0.419] better 6 worse 1
+
+## B qwen38-27b-chain {'pairs': 16, 'edits': 23, 'fixes': 16, 'projects': 10}
+   one       0.692 always 9 tests 1 pairs 16
+   coverage  0.825 always 10 tests 1.56 pairs 16
+   one_part  0.748 always 10 tests 1.38 pairs 16
+   rcs       0.815 always 11 tests 1.5 pairs 16
+   random    0.809 always 9 tests 2.31 pairs 16
+   comb      0.849 always 10 tests 2.31 pairs 16
+   mut       0.918 always 13 tests 2.31 pairs 16
+   rcsw      0.91 always 14 tests 2.31 pairs 16
+   desc      0.9 always 13 tests 2.13 pairs 15
+   comb_d    0.877 always 10 tests 2.13 pairs 15
+   rcsw_l    0.914 always 14 tests 2.5 pairs 16
+   comb_l    0.856 always 10 tests 2.5 pairs 16
+   mut_l     0.92 always 13 tests 2.5 pairs 16
+   learn     0.979 always 15 tests 2.5 pairs 16
+   pool      1 always 16 tests 122.81 pairs 16
+   rcsw - comb 0.061 [0.003, 0.151] better 4 worse 2
+   rcsw - mut -0.008 [-0.016, 0] better 1 worse 2
+   mut - comb 0.069 [0.012, 0.157] better 6 worse 0
+   rcs - coverage -0.011 [-0.019, 0] better 2 worse 4
+   learn - rcsw_l 0.065 [0, 0.141] better 2 worse 0
+   learn - comb_l 0.123 [0.035, 0.224] better 6 worse 0
+   learn - mut_l 0.059 [0, 0.133] better 3 worse 0
+   desc - comb_d 0.023 [-0.003, 0.089] better 3 worse 2
+
+## B dsv4-flash-chain {'pairs': 5, 'edits': 5, 'fixes': 5, 'projects': 4}
+   one       0.718 always 1 tests 1 pairs 5
+   coverage  0.814 always 3 tests 1.4 pairs 5
+   one_part  0.802 always 3 tests 1.4 pairs 5
+   rcs       0.792 always 3 tests 1.4 pairs 5
+   random    0.798 always 2 tests 2 pairs 5
+   comb      0.804 always 3 tests 2 pairs 5
+   mut       0.802 always 3 tests 2 pairs 5
+   rcsw      0.802 always 3 tests 2 pairs 5
+   desc      1 always 5 tests 2 pairs 5
+   comb_d    0.804 always 3 tests 2 pairs 5
+   rcsw_l    0.802 always 3 tests 2.4 pairs 5
+   comb_l    0.804 always 3 tests 2.4 pairs 5
+   mut_l     0.802 always 3 tests 2.4 pairs 5
+   learn     0.804 always 4 tests 2.4 pairs 5
+   pool      1 always 5 tests 112 pairs 5
+   rcsw - comb -0.002 [-0.024, 0.018] better 1 worse 1
+   rcsw - mut 0.0 [-0.018, 0.018] better 1 worse 1
+   mut - comb -0.002 [-0.008, 0.0] better 0 worse 1
+   rcs - coverage -0.022 [-0.075, 0] better 0 worse 2
+   learn - rcsw_l 0.002 [-0.006, 0.013] better 1 worse 1
+   learn - comb_l 0.0 [-0.03, 0.03] better 1 worse 1
+   learn - mut_l 0.002 [-0.024, 0.03] better 1 worse 1
+   desc - comb_d 0.196 [0, 0.698] better 2 worse 0
+
+## B glm53-flash-chain {'pairs': 13, 'edits': 18, 'fixes': 13, 'projects': 8}
+   one       0.395 always 3 tests 1 pairs 13
+   coverage  0.539 always 5 tests 1.62 pairs 13
+   one_part  0.472 always 4 tests 1.38 pairs 13
+   rcs       0.474 always 4 tests 1.38 pairs 13
+   random    0.553 always 3 tests 3.31 pairs 13
+   comb      0.552 always 5 tests 3.31 pairs 13
+   mut       0.557 always 5 tests 3.31 pairs 13
+   rcsw      0.695 always 7 tests 3.31 pairs 13
+   desc      0.615 always 8 tests 3.31 pairs 13
+   comb_d    0.553 always 5 tests 3.31 pairs 13
+   rcsw_l    0.696 always 7 tests 3.54 pairs 13
+   comb_l    0.556 always 5 tests 3.54 pairs 13
+   mut_l     0.559 always 5 tests 3.54 pairs 13
+   learn     0.845 always 9 tests 3.54 pairs 13
+   pool      1 always 13 tests 135.69 pairs 13
+   rcsw - comb 0.144 [-0.008, 0.376] better 4 worse 4
+   rcsw - mut 0.138 [-0.016, 0.377] better 3 worse 5
+   mut - comb 0.005 [-0.029, 0.042] better 4 worse 3
+   rcs - coverage -0.065 [-0.239, 0.053] better 4 worse 3
+   learn - rcsw_l 0.149 [0.011, 0.38] better 4 worse 2
+   learn - comb_l 0.289 [0.101, 0.57] better 7 worse 2
+   learn - mut_l 0.286 [0.09, 0.573] better 6 worse 3
+   desc - comb_d 0.062 [-0.136, 0.33] better 3 worse 4
+
+## B learned without own model, without development fixes {'pairs': 39, 'edits': 55, 'fixes': 29, 'projects': 19}
+   one       0.587 always 16 tests 1 pairs 39
+   coverage  0.699 always 20 tests 1.59 pairs 39
+   one_part  0.593 always 17 tests 1.18 pairs 39
+   rcs       0.631 always 18 tests 1.31 pairs 39
+   random    0.686 always 17 tests 2.51 pairs 39
+   comb      0.669 always 18 tests 2.51 pairs 39
+   mut       0.74 always 22 tests 2.51 pairs 39
+   rcsw      0.795 always 27 tests 2.51 pairs 39
+   desc      0.824 always 30 tests 2.46 pairs 37
+   comb_d    0.695 always 18 tests 2.46 pairs 37
+   rcsw_l    0.796 always 27 tests 2.67 pairs 39
+   comb_l    0.671 always 18 tests 2.67 pairs 39
+   mut_l     0.741 always 22 tests 2.67 pairs 39
+   learn     0.883 always 31 tests 2.67 pairs 39
+   pool      0.987 always 38 tests 125.13 pairs 39
+   rcsw - comb 0.126 [0.032, 0.263] better 13 worse 6
+   rcsw - mut 0.056 [-0.001, 0.14] better 8 worse 9
+   mut - comb 0.07 [0.024, 0.139] better 14 worse 4
+   rcs - coverage -0.068 [-0.197, 0.006] better 6 worse 12
+   learn - rcsw_l 0.087 [-0.002, 0.231] better 7 worse 4
+   learn - comb_l 0.212 [0.078, 0.376] better 18 worse 3
+   learn - mut_l 0.142 [0.031, 0.28] better 12 worse 6
+   desc - comb_d 0.13 [-0.009, 0.335] better 13 worse 4
+A {'fixes': 26, 'weak': (np.float64(0.53), [np.float64(0.2), np.float64(0.82)]), 'rec1': (np.float64(0.23), [np.float64(-0.17), np.float64(0.57)])} without development fixes {'fixes': 23, 'weak': (np.float64(0.47), [np.float64(0.15), np.float64(0.8)]), 'rec1': (np.float64(0.18), [np.float64(-0.19), np.float64(0.53)])}
+B {'fixes': 29, 'weak': (np.float64(0.47), [np.float64(0.07), np.float64(0.74)]), 'rec1': (np.float64(0.15), [np.float64(-0.21), np.float64(0.45)])} without development fixes {'fixes': 25, 'weak': (np.float64(0.46), [np.float64(0.05), np.float64(0.77)]), 'rec1': (np.float64(0.07), [np.float64(-0.24), np.float64(0.39)])}
+A and B {'fixes': 38, 'weak': (np.float64(0.62), [np.float64(0.37), np.float64(0.79)]), 'rec1': (np.float64(0.32), [np.float64(-0.0), np.float64(0.56)])} without development fixes {'fixes': 34, 'weak': (np.float64(0.62), [np.float64(0.38), np.float64(0.79)]), 'rec1': (np.float64(0.29), [np.float64(0.01), np.float64(0.55)])}

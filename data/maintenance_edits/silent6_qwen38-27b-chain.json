@@ -1,0 +1,407 @@
+{
+"authlib_867e3f87b0": {
+"tests": 100,
+"reach": 100,
+"edits": [
+[
+"r4",
+0,
+0,
+[]
+],
+[
+"r6",
+0,
+0,
+[]
+]
+],
+"note": ""
+},
+"gitpython_56806080c1": {
+"tests": 37,
+"reach": 130,
+"edits": [
+[
+"r4",
+0,
+0,
+[]
+],
+[
+"r6",
+0,
+0,
+[]
+],
+[
+"r6",
+1,
+0,
+[]
+],
+[
+"r2",
+2,
+0,
+[]
+],
+[
+"r4",
+2,
+0,
+[]
+],
+[
+"r6",
+2,
+0,
+[]
+]
+],
+"note": ""
+},
+"gitpython_d9ddb55bdc": {
+"tests": 58,
+"reach": 60,
+"edits": [
+[
+"r6",
+0,
+1,
+[
+"test.test_repo.TestRepo::test_init_rejects_unsafe_options"
+]
+]
+],
+"note": ""
+},
+"jinja2_90457bbf33": {
+"tests": 3,
+"reach": 3,
+"edits": [
+[
+"r6",
+1,
+2,
+[
+"tests.test_security.TestStringFormatMap::test_attr_filter",
+"tests.test_security.TestSandbox::test_attr_filter"
+]
+]
+],
+"note": ""
+},
+"mistune_0938fb781d": {
+"tests": 36,
+"reach": 36,
+"edits": [
+[
+"r4",
+0,
+1,
+[
+"tests.test_security_inline.TestInlineParserSecurity::test_deep_emphasis_input_does_not_recurse_forever"
+]
+]
+],
+"note": ""
+},
+"nltk_7808692d45": {
+"tests": 1187,
+"reach": 0,
+"edits": [
+[
+"r4",
+0,
+1,
+[
+"nltk.test.unit.test_quadratic_dos.TestTEICorpusViewQuadratic::test_direction1_no_closing_tag_is_linear"
+]
+],
+[
+"r6",
+0,
+1,
+[
+"nltk.test.unit.test_quadratic_dos.TestTEICorpusViewQuadratic::test_direction1_no_closing_tag_is_linear"
+]
+]
+],
+"note": ""
+},
+"nltk_89fe2ec2c6": {
+"tests": 371,
+"reach": 0,
+"edits": [
+[
+"r4",
+0,
+0,
+[]
+],
+[
+"r6",
+0,
+0,
+[]
+]
+],
+"note": ""
+},
+"plotai_bdcfb13484": {
+"tests": 2,
+"reach": 3,
+"edits": [
+[
+"r6",
+1,
+0,
+[]
+]
+],
+"note": ""
+},
+"pyjwt_33022c2552": {
+"tests": 57,
+"reach": 57,
+"edits": [
+[
+"r4",
+2,
+1,
+[
+"tests.test_api_jwt.TestJWT::test_rasise_exception_on_partial_issuer_match"
+]
+]
+],
+"note": ""
+},
+"pyjwt_801cd12852": {
+"tests": 192,
+"reach": 192,
+"edits": [
+[
+"r2",
+0,
+19,
+[
+"tests.test_algorithms.TestAlgorithms::test_hmac_prepare_key_rejects_public_jwk_containers[bom-jwks]",
+"tests.test_algorithms.TestAlgorithms::test_hmac_prepare_key_rejects_deep_jwk_with_surrogate[utf-32-be]",
+"tests.test_algorithms.TestAlgorithms::test_hmac_prepare_key_rejects_deep_jwk_with_surrogate[utf-16]",
+"tests.test_algorithms.TestAlgorithms::test_hmac_prepare_key_rejects_bom_prefixed_jwk_json[utf-8-sig]",
+"tests.test_algorithms.TestAlgorithms::test_hmac_prepare_key_rejects_deep_public_jwk_array"
+]
+],
+[
+"r4",
+0,
+22,
+[
+"tests.test_algorithms.TestAlgorithms::test_hmac_prepare_key_rejects_public_jwk_containers[bom-jwks]",
+"tests.test_algorithms.TestAlgorithms::test_hmac_prepare_key_rejects_deep_jwk_with_surrogate[utf-32-be]",
+"tests.test_algorithms.TestAlgorithms::test_hmac_prepare_key_rejects_deep_jwk_with_surrogate[utf-16]",
+"tests.test_algorithms.TestAlgorithms::test_hmac_prepare_key_rejects_bom_prefixed_jwk_json[utf-8-sig]",
+"tests.test_algorithms.TestAlgorithms::test_hmac_prepare_key_rejects_deep_public_jwk_array"
+]
+],
+[
+"r6",
+0,
+22,
+[
+"tests.test_algorithms.TestAlgorithms::test_hmac_prepare_key_rejects_public_jwk_containers[bom-jwks]",
+"tests.test_algorithms.TestAlgorithms::test_hmac_prepare_key_rejects_deep_jwk_with_surrogate[utf-32-be]",
+"tests.test_algorithms.TestAlgorithms::test_hmac_prepare_key_rejects_deep_jwk_with_surrogate[utf-16]",
+"tests.test_algorithms.TestAlgorithms::test_hmac_prepare_key_rejects_bom_prefixed_jwk_json[utf-8-sig]",
+"tests.test_algorithms.TestAlgorithms::test_hmac_prepare_key_rejects_deep_public_jwk_array"
+]
+],
+[
+"r2",
+1,
+13,
+[
+"tests.test_algorithms.TestAlgorithms::test_hmac_prepare_key_rejects_public_jwk_containers[bom-jwks]",
+"tests.test_algorithms.TestAlgorithms::test_hmac_prepare_key_rejects_deep_jwk_with_surrogate[utf-32-be]",
+"tests.test_algorithms.TestAlgorithms::test_hmac_prepare_key_rejects_deep_jwk_with_surrogate[utf-16]",
+"tests.test_algorithms.TestAlgorithms::test_hmac_prepare_key_rejects_bom_prefixed_jwk_json[utf-8-sig]",
+"tests.test_algorithms.TestAlgorithms::test_hmac_prepare_key_rejects_bom_prefixed_jwk_json[utf-32-be]"
+]
+],
+[
+"r4",
+1,
+13,
+[
+"tests.test_algorithms.TestAlgorithms::test_hmac_prepare_key_rejects_deep_jwk_with_surrogate[utf-32-be]",
+"tests.test_algorithms.TestAlgorithms::test_hmac_prepare_key_rejects_deep_jwk_with_surrogate[utf-16]",
+"tests.test_algorithms.TestAlgorithms::test_hmac_prepare_key_rejects_deep_public_jwk_array",
+"tests.test_algorithms.TestAlgorithms::test_hmac_prepare_key_rejects_bom_prefixed_jwk_json[utf-32-be]",
+"tests.test_algorithms.TestAlgorithms::test_hmac_prepare_key_rejects_bom_prefixed_jwk_json[utf-16-be]"
+]
+]
+],
+"note": ""
+},
+"pyjwt_8b4e233a22": {
+"tests": 176,
+"reach": 176,
+"edits": [
+[
+"r6",
+0,
+9,
+[
+"tests.test_algorithms.TestAlgorithms::test_hmac_should_throw_exception[testkey2_rsa.pub.pem1]",
+"tests.test_algorithms.TestAlgorithms::test_hmac_should_reject_a_later_pem_block",
+"tests.test_algorithms.TestAlgorithms::test_hmac_should_reject_loader_accepted_pem_mutations[<lambda>0]",
+"tests.test_algorithms.TestAlgorithms::test_hmac_should_reject_loader_accepted_pem_mutations[<lambda>2]",
+"tests.test_algorithms.TestAlgorithms::test_hmac_should_throw_exception[testkey2_rsa.pub.pem0]"
+]
+]
+],
+"note": ""
+},
+"pyjwt_9c528670c4": {
+"tests": 88,
+"reach": 88,
+"edits": [
+[
+"r2",
+0,
+0,
+[]
+],
+[
+"r4",
+0,
+1,
+[
+"tests.test_advisory.TestAdvisory::test_ghsa_ffqj_6fqr_9h24"
+]
+],
+[
+"r6",
+0,
+1,
+[
+"tests.test_advisory.TestAdvisory::test_ghsa_ffqj_6fqr_9h24"
+]
+],
+[
+"r2",
+2,
+2,
+[
+"tests.test_algorithms.TestAlgorithms::test_hmac_should_throw_exception[testkey_rsa.pub]",
+"tests.test_advisory.TestAdvisory::test_ghsa_ffqj_6fqr_9h24"
+]
+],
+[
+"r4",
+2,
+2,
+[
+"tests.test_algorithms.TestAlgorithms::test_hmac_should_throw_exception[testkey_rsa.pub]",
+"tests.test_advisory.TestAdvisory::test_ghsa_ffqj_6fqr_9h24"
+]
+]
+],
+"note": ""
+},
+"pyjwt_e6f4840100": {
+"tests": 149,
+"reach": 149,
+"edits": [
+[
+"r6",
+0,
+0,
+[]
+],
+[
+"r4",
+1,
+1,
+[
+"tests.test_api_jws.TestJWS::test_decode_rejects_non_canonical_crypto_segment"
+]
+],
+[
+"r6",
+1,
+4,
+[
+"tests.test_api_jws.TestJWS::test_decode_rejects_non_canonical_crypto_segment",
+"tests.test_api_jws.TestJWS::test_decode_invalid_header_padding",
+"tests.test_api_jws.TestJWS::test_decode_invalid_crypto_padding",
+"tests.test_api_jws.TestJWS::test_decode_invalid_payload_padding"
+]
+],
+[
+"r4",
+2,
+0,
+[]
+],
+[
+"r6",
+2,
+0,
+[]
+]
+],
+"note": ""
+},
+"restrictedpython_3b47440070": {
+"tests": 16,
+"reach": 16,
+"edits": [
+[
+"r2",
+0,
+1,
+[
+"tests.test_Guards::test_Guards__safer_getattr__1f"
+]
+],
+[
+"r4",
+0,
+1,
+[
+"tests.test_Guards::test_Guards__safer_getattr__1f"
+]
+],
+[
+"r6",
+0,
+2,
+[
+"tests.test_Guards::test_Guards__safer_getattr__1f",
+"tests.test_Guards::test_Guards__safer_getattr__4"
+]
+],
+[
+"r4",
+2,
+2,
+[
+"tests.test_Guards::test_Guards__safer_getattr__1f",
+"tests.test_Guards::test_Guards__safer_getattr__4"
+]
+],
+[
+"r6",
+2,
+2,
+[
+"tests.test_Guards::test_Guards__safer_getattr__1f",
+"tests.test_Guards::test_Guards__safer_getattr__4"
+]
+]
+],
+"note": ""
+}
+}

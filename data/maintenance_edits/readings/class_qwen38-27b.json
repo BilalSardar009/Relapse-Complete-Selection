@@ -1,0 +1,24 @@
+{
+"_note": "reading of 29 December, before the selections were compared; false: fix not lost; prompt: the model made up a constant that the first prompt did not show; small: something passes again that hardly matters",
+"false": [
+"virtualenv_d25f28699e",
+"nltk_43aaca1b90",
+"werkzeug_cf275f42ac"
+],
+"prompt": [
+"authlib_e0863d5129",
+"restrictedpython_3b47440070|modernise|0",
+"restrictedpython_3b47440070|modernise|2",
+"restrictedpython_3b47440070|rewrite|2",
+"jinja2_716795349a",
+"pyjwt_8b4e233a22",
+"foreman-mcp-server_0f166d7e3e",
+"virtualenv_d721ff140c|rewrite|1",
+"glances_ea4cf2f54f",
+"picklescan_70c1c6c31b"
+],
+"small": [
+"authlib_95ad1f90ac",
+"gitpython_56806080c1"
+]
+}

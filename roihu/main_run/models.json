@@ -1,0 +1,13 @@
+{
+ "roots": ["/scratch/project_2022302/spd/hf", "/scratch/project_2022302/spd/hf/hub", "/scratch/project_2022746/oracle/hf", "/scratch/project_2022746/oracle/hf/hub", "/scratch/project_2022146/Magazine/ioe-net/hf", "/scratch/project_2022146/Magazine/ioe-net/hf/hub"],
+ "default": ["gptoss-120b", "qwen38-27b", "dsv4-flash", "glm53-flash"],
+ "models": {
+  "glm53-flash": {"repo": "zai-org/GLM-5.3-Flash", "chat": {"reasoning_effort": "low"}, "gpus": 4, "hours": 10, "env": "tse", "trust_remote_code": true, "engine": {"max_num_seqs": 64}},
+  "dsv4-flash":  {"repo": "deepseek-ai/DeepSeek-V4-Flash-0731", "chat": {"thinking": false, "enable_thinking": false}, "gpus": 4, "hours": 10, "env": "tse", "trust_remote_code": true, "engine": {"kv_cache_dtype": "fp8", "max_num_seqs": 64}},
+  "gptoss-120b": {"repo": "openai/gpt-oss-120b", "gpus": 1, "hours": 10, "env": "module", "engine": {}},
+  "qwen38-27b":  {"repo": "Qwen/Qwen3.8-27B-FP8", "chat": {"thinking": false, "enable_thinking": false}, "gpus": 1, "hours": 16, "env": "module", "engine": {"enforce_eager": true, "attention_backend": "TRITON_ATTN"}},
+  "qwen38-flash-next": {"repo": "Qwen/Qwen3.8-Flash-Next", "chat": {"thinking": false, "enable_thinking": false}, "gpus": 4, "hours": 10, "env": "tse", "engine": {"max_num_seqs": 32}},
+  "nemotron35-30b": {"repo": "nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16", "gpus": 1, "hours": 10, "env": "module", "trust_remote_code": true, "engine": {"enforce_eager": true, "attention_backend": "TRITON_ATTN"}},
+  "granite33-8b": {"repo": "ibm-granite/granite-3.3-8b-instruct", "gpus": 1, "hours": 6, "env": "module", "engine": {}}
+ }
+}

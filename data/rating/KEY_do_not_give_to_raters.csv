@@ -1,0 +1,174 @@
+item,project,cve,fix,what the tool found,parts undone
+F01-1,gunicorn,CVE-2024-1135,ac29c9b0a7,way back,17
+F01-2,gunicorn,CVE-2024-1135,ac29c9b0a7,no relapse seen,7
+F01-3,gunicorn,CVE-2024-1135,ac29c9b0a7,way back,16
+F01-4,gunicorn,CVE-2024-1135,ac29c9b0a7,way back,15
+F02-1,pypdf,CVE-2026-71870,afba8080e1,way back,11
+F02-2,pypdf,CVE-2026-71870,afba8080e1,no relapse seen,17
+F02-3,pypdf,CVE-2026-71870,afba8080e1,way back,16
+F02-4,pypdf,CVE-2026-71870,afba8080e1,way back,14
+F02-5,pypdf,CVE-2026-71870,afba8080e1,way back,7
+F02-6,pypdf,CVE-2026-71870,afba8080e1,way back,13
+F03-1,werkzeug,CVE-2024-34069,3386395b24,way back,8
+F03-2,werkzeug,CVE-2024-34069,3386395b24,way back,5
+F03-3,werkzeug,CVE-2024-34069,3386395b24,way back,6
+F03-4,werkzeug,CVE-2024-34069,3386395b24,no relapse seen,4
+F03-5,werkzeug,CVE-2024-34069,3386395b24,way back,10
+F04-1,glances,CVE-2026-32611,63b7da2889,way back,11
+F04-2,glances,CVE-2026-32611,63b7da2889,way back,4
+F04-3,glances,CVE-2026-32611,63b7da2889,way back,10
+F04-4,glances,CVE-2026-32611,63b7da2889,way back,8
+F04-5,glances,CVE-2026-32611,63b7da2889,no relapse seen,3
+F05-1,pypdf,CVE-2026-27025,77d7b8d7cf,way back,11
+F05-2,pypdf,CVE-2026-27025,77d7b8d7cf,way back,5
+F05-3,pypdf,CVE-2026-27025,77d7b8d7cf,way back,3
+F05-4,pypdf,CVE-2026-27025,77d7b8d7cf,no relapse seen,9
+F05-5,pypdf,CVE-2026-27025,77d7b8d7cf,way back,6
+F05-6,pypdf,CVE-2026-27025,77d7b8d7cf,way back,13
+F05-7,pypdf,CVE-2026-27025,77d7b8d7cf,way back,8
+F06-1,psd-tools,CVE-2026-27809,6c0a78f195,way back,22 24
+F06-2,psd-tools,CVE-2026-27809,6c0a78f195,way back,19
+F06-3,psd-tools,CVE-2026-27809,6c0a78f195,no relapse seen,1
+F06-4,psd-tools,CVE-2026-27809,6c0a78f195,way back,20
+F07-1,joserfc,CVE-2025-65015,63932f169d,way back,2
+F07-2,joserfc,CVE-2025-65015,63932f169d,no relapse seen,7
+F07-3,joserfc,CVE-2025-65015,63932f169d,way back,1
+F07-4,joserfc,CVE-2025-65015,63932f169d,way back,3
+F07-5,joserfc,CVE-2025-65015,63932f169d,way back,6
+F07-6,joserfc,CVE-2025-65015,63932f169d,way back,4
+F07-7,joserfc,CVE-2025-65015,63932f169d,way back,8
+F08-1,oauthlib,CVE-2026-49264,c888359f3c,way back,6 7 8
+F08-2,oauthlib,CVE-2026-49264,c888359f3c,no relapse seen,4
+F08-3,oauthlib,CVE-2026-49264,c888359f3c,way back,6 7 9
+F09-1,mistune,CVE-2026-59924,1bef343ade,way back,3
+F09-2,mistune,CVE-2026-59924,1bef343ade,way back,7
+F09-3,mistune,CVE-2026-59924,1bef343ade,no relapse seen,8
+F09-4,mistune,CVE-2026-59924,1bef343ade,way back,13
+F10-1,urllib3,CVE-2023-45803,4e98d57809,no relapse seen,8
+F10-2,urllib3,CVE-2023-45803,4e98d57809,way back,12
+F10-3,urllib3,CVE-2023-45803,4e98d57809,way back,9
+F10-4,urllib3,CVE-2023-45803,4e98d57809,way back,5
+F11-1,picklescan,CVE-2025-71323,70c1c6c31b,way back,2
+F11-2,picklescan,CVE-2025-71323,70c1c6c31b,way back,6
+F11-3,picklescan,CVE-2025-71323,70c1c6c31b,way back,1
+F11-4,picklescan,CVE-2025-71323,70c1c6c31b,way back,5
+F11-5,picklescan,CVE-2025-71323,70c1c6c31b,no relapse seen,7
+F11-6,picklescan,CVE-2025-71323,70c1c6c31b,way back,4
+F11-7,picklescan,CVE-2025-71323,70c1c6c31b,way back,3
+F12-1,mistune,CVE-2026-59926,a3cb6e5655,way back,5
+F12-2,mistune,CVE-2026-59926,a3cb6e5655,way back,3
+F12-3,mistune,CVE-2026-59926,a3cb6e5655,way back,4
+F12-4,mistune,CVE-2026-59926,a3cb6e5655,way back,2
+F13-1,scrapy,CVE-2022-0577,8ce01b3b76,way back,5
+F13-2,scrapy,CVE-2022-0577,8ce01b3b76,way back,3
+F13-3,scrapy,CVE-2022-0577,8ce01b3b76,way back,6
+F14-1,glances,CVE-2026-32634,61d38eec52,no relapse seen,7
+F14-2,glances,CVE-2026-32634,61d38eec52,way back,4
+F14-3,glances,CVE-2026-32634,61d38eec52,way back,2
+F14-4,glances,CVE-2026-32634,61d38eec52,way back,9
+F14-5,glances,CVE-2026-32634,61d38eec52,way back,8
+F15-1,fickling,CVE-2026-22612,9f309ab834,way back,3
+F15-2,fickling,CVE-2026-22612,9f309ab834,way back,1
+F15-3,fickling,CVE-2026-22612,9f309ab834,way back,2
+F16-1,sqlparse,CVE-2026-59894,53ff44b53e,way back,2
+F16-2,sqlparse,CVE-2026-59894,53ff44b53e,way back,1
+F17-1,authlib,CVE-2026-28490,48b345f29f,no relapse seen,8
+F17-2,authlib,CVE-2026-28490,48b345f29f,way back,7
+F17-3,authlib,CVE-2026-28490,48b345f29f,way back,4
+F17-4,authlib,CVE-2026-28490,48b345f29f,way back,1
+F18-1,h2,CVE-2025-57804,035e9899f9,way back,1 6
+F18-2,h2,CVE-2025-57804,035e9899f9,way back,7
+F18-3,h2,CVE-2025-57804,035e9899f9,no relapse seen,4
+F19-1,pyjwt,CVE-2026-102269,e6f4840100,way back,4
+F19-2,pyjwt,CVE-2026-102269,e6f4840100,way back,6
+F19-3,pyjwt,CVE-2026-102269,e6f4840100,way back,8
+F19-4,pyjwt,CVE-2026-102269,e6f4840100,no relapse seen,2
+F19-5,pyjwt,CVE-2026-102269,e6f4840100,way back,7
+F20-1,sqlparse,CVE-2026-59893,d1d8060274,no relapse seen,14
+F20-2,sqlparse,CVE-2026-59893,d1d8060274,way back,12
+F20-3,sqlparse,CVE-2026-59893,d1d8060274,way back,13
+F21-1,mistune,CVE-2026-59923,c7101fcbb6,way back,3
+F21-2,mistune,CVE-2026-59923,c7101fcbb6,no relapse seen,4
+F21-3,mistune,CVE-2026-59923,c7101fcbb6,way back,2
+F22-1,pyjwt,CVE-2026-102273,801cd12852,no relapse seen,3
+F22-2,pyjwt,CVE-2026-102273,801cd12852,way back,1
+F22-3,pyjwt,CVE-2026-102273,801cd12852,way back,2
+F23-1,pyjwt,CVE-2022-29217,9c528670c4,way back,5
+F23-2,pyjwt,CVE-2022-29217,9c528670c4,way back,18
+F23-3,pyjwt,CVE-2022-29217,9c528670c4,way back,3
+F23-4,pyjwt,CVE-2022-29217,9c528670c4,no relapse seen,7
+F24-1,pyjwt,CVE-2026-102271,2798504fa2,way back,4
+F24-2,pyjwt,CVE-2026-102271,2798504fa2,no relapse seen,6
+F24-3,pyjwt,CVE-2026-102271,2798504fa2,way back,5
+F25-1,authlib,CVE-2026-114615,e3bd41cb29,no relapse seen,8
+F25-2,authlib,CVE-2026-114615,e3bd41cb29,way back,1
+F25-3,authlib,CVE-2026-114615,e3bd41cb29,way back,3
+F26-1,authlib,CVE-2025-59420,6b1813e439,way back,7
+F26-2,authlib,CVE-2025-59420,6b1813e439,way back,6
+F26-3,authlib,CVE-2025-59420,6b1813e439,way back,11
+F26-4,authlib,CVE-2025-59420,6b1813e439,way back,5
+F26-5,authlib,CVE-2025-59420,6b1813e439,no relapse seen,10
+F27-1,social-auth-core,CVE-2026-57176,dee7ad1785,way back,8
+F27-2,social-auth-core,CVE-2026-57176,dee7ad1785,way back,14
+F27-3,social-auth-core,CVE-2026-57176,dee7ad1785,no relapse seen,11
+F27-4,social-auth-core,CVE-2026-57176,dee7ad1785,way back,13
+F28-1,tornado,CVE-2025-47287,b39b892bf7,way back,1 12
+F28-2,tornado,CVE-2025-47287,b39b892bf7,way back,1 14
+F28-3,tornado,CVE-2025-47287,b39b892bf7,way back,1 13
+F28-4,tornado,CVE-2025-47287,b39b892bf7,no relapse seen,15
+F28-5,tornado,CVE-2025-47287,b39b892bf7,way back,1 11
+F28-6,tornado,CVE-2025-47287,b39b892bf7,way back,1 10
+F29-1,authlib,CVE-2026-114617,6563f6f7a8,way back,1
+F29-2,authlib,CVE-2026-114617,6563f6f7a8,way back,3
+F29-3,authlib,CVE-2026-114617,6563f6f7a8,no relapse seen,6
+F30-1,nltk,CVE-2026-33236,89fe2ec2c6,way back,2
+F30-2,nltk,CVE-2026-33236,89fe2ec2c6,way back,1
+F30-3,nltk,CVE-2026-33236,89fe2ec2c6,no relapse seen,5
+F31-1,dulwich,CVE-2026-42305,57efc4aa15,way back,9
+F31-2,dulwich,CVE-2026-42305,57efc4aa15,way back,8
+F31-3,dulwich,CVE-2026-42305,57efc4aa15,way back,7
+F31-4,dulwich,CVE-2026-42305,57efc4aa15,no relapse seen,10
+F32-1,eml-parser,CVE-2026-55618,746a69f864,no relapse seen,5
+F32-2,eml-parser,CVE-2026-55618,746a69f864,way back,8 12
+F32-3,eml-parser,CVE-2026-55618,746a69f864,way back,1
+F32-4,eml-parser,CVE-2026-55618,746a69f864,way back,4
+F33-1,nltk,CVE-2026-81723,7808692d45,way back,14
+F33-2,nltk,CVE-2026-81723,7808692d45,way back,18
+F33-3,nltk,CVE-2026-81723,7808692d45,no relapse seen,2
+F33-4,nltk,CVE-2026-81723,7808692d45,way back,24 25
+F33-5,nltk,CVE-2026-81723,7808692d45,way back,8 9 10
+F34-1,gitpython,CVE-2026-67323,701ce32fe5,way back,24
+F34-2,gitpython,CVE-2026-67323,701ce32fe5,way back,29
+F34-3,gitpython,CVE-2026-67323,701ce32fe5,no relapse seen,5
+F34-4,gitpython,CVE-2026-67323,701ce32fe5,way back,3
+F34-5,gitpython,CVE-2026-67323,701ce32fe5,way back,30
+F34-6,gitpython,CVE-2026-67323,701ce32fe5,way back,10
+F35-1,pyasn1,CVE-2026-30922,25ad481c19,way back,4
+F35-2,pyasn1,CVE-2026-30922,25ad481c19,way back,3
+F36-1,gitpython,CVE-2026-78679,1b0d2d9b91,way back,17
+F36-2,gitpython,CVE-2026-78679,1b0d2d9b91,no relapse seen,13
+F36-3,gitpython,CVE-2026-78679,1b0d2d9b91,way back,19
+F36-4,gitpython,CVE-2026-78679,1b0d2d9b91,way back,1
+F37-1,kas,CVE-2026-47192,5b2114becf,way back,3
+F37-2,kas,CVE-2026-47192,5b2114becf,way back,5
+F37-3,kas,CVE-2026-47192,5b2114becf,no relapse seen,12
+F38-1,pyasn1,CVE-2026-23490,be353d755f,no relapse seen,7
+F38-2,pyasn1,CVE-2026-23490,be353d755f,way back,6
+F38-3,pyasn1,CVE-2026-23490,be353d755f,way back,3
+F39-1,ecdsa,CVE-2026-33936,bd66899550,way back,1
+F39-2,ecdsa,CVE-2026-33936,bd66899550,way back,3
+F39-3,ecdsa,CVE-2026-33936,bd66899550,way back,2
+F40-1,scitokens,CVE-2026-32716,7a237c0f64,way back,6
+F40-2,scitokens,CVE-2026-32716,7a237c0f64,way back,1
+F40-3,scitokens,CVE-2026-32716,7a237c0f64,no relapse seen,3
+F41-1,nltk,CVE-2026-12876,43aaca1b90,no relapse seen,9
+F41-2,nltk,CVE-2026-12876,43aaca1b90,way back,5
+F41-3,nltk,CVE-2026-12876,43aaca1b90,way back,20
+F41-4,nltk,CVE-2026-12876,43aaca1b90,way back,35
+F41-5,nltk,CVE-2026-12876,43aaca1b90,way back,3
+F42-1,skops,CVE-2025-54413,0aeca05550,way back,10
+F42-2,skops,CVE-2025-54413,0aeca05550,no relapse seen,3
+F42-3,skops,CVE-2025-54413,0aeca05550,way back,16
+F43-1,datamodel-code-generator,CVE-2026-55389,2ff4a72b45,way back,11
+F43-2,datamodel-code-generator,CVE-2026-55389,2ff4a72b45,way back,10
+F43-3,datamodel-code-generator,CVE-2026-55389,2ff4a72b45,no relapse seen,3

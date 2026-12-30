@@ -1,0 +1,14 @@
+Tests written by language models with a fixed prompt. Rules fixed on 26 December 2026, before any answer was generated.
+1 Fixes: the 21 fixes for which source D had been attempted (20 usable, 1 not). None is added or removed because of its result.
+2 Prompt: one template (mk_prompts.py), filled with the advisory and the complete changed functions. prompts.jsonl holds the exact text.
+3 Generation: one answer per fix, a fresh context for each fix, no execution, no feedback, no repair. An empty, refused or invalid answer counts as a failure and is not asked for again.
+   Closed model: Claude Opus 5.6, run as an agent whose only instruction is to read the prompt file and write the answer file. Its system prompt is that of the agent tool and is not under our control.
+   Open model: same prompts, three seeds, run later by the authors. Seed 0 is the main run.
+4 A test is used if it passes twice on the fixed version and fails twice on the version without the fix. All others are counted and dropped.
+5 Selection uses only the new tests. The judge uses only the older pool (shipped security tests, their variants and the earlier tests of source D). The two pools share no test. Both pools with model-written tests come from the same vendor, which must be stated for the closed model.
+6 Reported for all fixes with at least one usable test: mean REC_1 of one test, of the complete model answer, of line coverage, one-part removal and RCS, with the number of tests, separately for the fixes with several ways back. Intervals by resampling projects. RCS is unchanged.
+7 The result is reported whatever it is.
+Amendment, 26 December 2026, after the first runs: in glances CVE-2026-32611, all 19 new tests are fail-to-pass alone, but none is when the new file and the older files run in one process, because the files disturb each other. Fixes in which the joint run loses a fail-to-pass test are repeated with one process for each pool (cross_sep.py). Nothing else is changed.
+Coverage in cross_sep.py is measured with the new file alone, since only its tests are selected.
+Amendment, 28 December 2026, after the short test of two test prompts and two edit prompts for each model and before any answer was judged: DeepSeek, GLM and Qwen used up the length limit while thinking (9 of 10 answers cut off). They now run with thinking turned off. Their test answers are set aside and not used. gpt-oss-120b had no answer cut off and keeps its default reasoning setting.
+Amendment, 29 December 2026, before any answer of DeepSeek, GLM or Qwen was judged: thinking cannot be turned off in GLM-5.3-Flash. Its chat template only knows the reasoning efforts low, high and max, and uses max if none is given, so its second test (4 of 4 answers cut off) ran with max. It now runs with the effort low, the setting closest to the other two. Its test answers are set aside and not used.

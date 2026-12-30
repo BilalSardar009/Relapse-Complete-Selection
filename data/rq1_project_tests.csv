@@ -1,0 +1,105 @@
+group,project,cve,fix,status,parts,ships_test,suite,suite_tests,tests_noticing_full_loss,REC,low,high,orders,silent_distance,silent,silent_judges,judge1_inputs,judge2_inputs,runs_sigma,runs_tau,audit
+development,authlib,CVE-2026-41479,3be0846820,ok,3,True,complete,709,1,1.0,1.0,1.0,6,,[],[],22,0,5,4,"[0, 0, 0, 0]"
+development,authlib,CVE-2026-28490,48b345f29f,ok,8,False,complete,707,0,0.0,0.0,0.0,,,[],[],,,,,null
+development,authlib,CVE-2026-114616,4ff30db442,ok,1,True,complete,1087,15,1.0,1.0,1.0,1,,[],[],0,1,0,1,"[0, 0, 0, 0]"
+development,authlib,CVE-2026-114617,6563f6f7a8,ok,19,True,complete,1111,35,1.0,0.8146980318621475,1.0,18,,[],[],6,40,25,6,"[0, 0, 0, 0]"
+development,authlib,CVE-2025-59420,6b1813e439,ok,12,True,complete,701,4,1.0,0.981724659644863,1.0,200,,[],[],19,40,26,8,"[10, 0, 10, 0]"
+development,authlib,CVE-2025-68158,7974f45e4d,ok,16,True,complete,716,6,1.0,0.981724659644863,1.0,200,,[],[],14,0,30,11,"[10, 0, 10, 0]"
+development,authlib,CVE-2025-61920,867e3f87b0,ok,4,True,complete,751,1,0.16666666666666666,0.16666666666666666,0.16666666666666666,24,1,"[[2], [4]]","[[""assertion""], [""refusal""]]",40,40,5,5,"[5, 0, 4, 0]"
+development,authlib,CVE-2026-114620,891e3f10ae,no_relapse_input,15,True,test files that name a changed module,240,80,,,,,,[],[],0,0,,,null
+development,authlib,CVE-2026-114614,95ad1f90ac,no_relapse_input,3,True,test files that name a changed module,158,14,,,,,,[],[],0,0,,,null
+development,authlib,CVE-2026-27962,a5d4b2d4c9,ok,2,False,complete,707,0,0.0,0.0,0.0,,,[],[],,,,,null
+development,authlib,CVE-2026-28802,b87c32ed07,ok,7,True,complete,707,0,0.0,0.0,0.0,,,[],[],,,,,null
+development,authlib,CVE-2026-28498,b9bb2b25bf,ok,2,True,complete,707,2,1.0,1.0,1.0,2,,[],[],17,0,2,2,"[0, 0, 0, 0]"
+development,authlib,CVE-2025-62706,e0863d5129,ok,5,False,complete,701,0,0.0,0.0,0.0,,,[],[],,,,,null
+development,authlib,CVE-2026-114615+CVE-2026-114618+CVE-2026-114619,e3bd41cb29,ok,13,True,complete,1030,26,0.84,0.6391715455407274,0.9546205476282896,25,1,[[3]],"[[""refusal""]]",19,40,28,11,"[0, 0, 0, 0]"
+development,h2,CVE-2025-57804,035e9899f9,ok,7,False,complete,1589,8,1.0,0.981724659644863,1.0,200,,[],[],0,40,11,9,"[8, 0, 4, 0]"
+development,h2,CVE-2026-71554,292a40829f,ok,1,False,complete,1644,0,0.0,0.0,0.0,,,[],[],,,,,null
+development,jinja2,CVE-2024-34064,0668239dc6,ok,5,True,complete,850,7,1.0,1.0,1.0,120,,[],[],0,40,7,4,"[6, 0, 3, 0]"
+development,jinja2,CVE-2024-56326,48b0687e05,ok,17,True,complete,900,1,1.0,0.981724659644863,1.0,200,,[],[],9,0,9,4,"[2, 0, 0, 0]"
+development,jinja2,CVE-2024-22195,716795349a,ok,4,True,complete,842,1,1.0,1.0,1.0,24,,[],[],14,40,9,8,"[1, 0, 0, 0]"
+development,jinja2,CVE-2024-56201,767b236176,no_relapse_input,2,True,complete,901,1,,,,,,[],[],0,0,,,null
+development,jinja2,CVE-2025-27516,90457bbf33,ok,6,True,complete,909,1,1.0,0.981724659644863,1.0,200,,[],[],18,0,8,3,"[10, 0, 6, 0]"
+development,joserfc,CVE-2026-27932,696a9611ab,ok,7,True,complete,265,2,1.0,0.981724659644863,1.0,200,,[],[],16,0,8,4,"[10, 0, 10, 0]"
+development,mako,CVE-2026-102991,000ed85e4e,no_relapse_input,2,True,complete,562,10,,,,,,[],[],0,0,,,null
+development,mako,CVE-2026-44307,72e10c573c,ok,2,True,complete,461,1,1.0,1.0,1.0,2,,[],[],26,40,2,2,"[0, 0, 1, 0]"
+development,mako,CVE-2022-40023,925760291d,ok,3,True,complete,388,1,1.0,1.0,1.0,6,,[],[],23,40,2,2,"[0, 0, 0, 0]"
+development,pyjwt,CVE-2026-102265,06573692eb,ok,1,True,complete,373,0,0.0,0.0,0.0,,,[],[],,,,,null
+development,pyjwt,CVE-2026-102267,0a795b8e1f,no_relapse_input,2,True,complete,394,31,,,,,,[],[],0,0,,,null
+development,pyjwt,CVE-2026-103001,0c87c8c8b1,ok,10,True,complete,369,4,1.0,0.981724659644863,1.0,200,,[],[],18,0,15,9,"[10, 0, 10, 0]"
+development,pyjwt,CVE-2026-102272,180783930d,ok,3,True,complete,391,0,0.0,0.0,0.0,,,[],[],,,,,null
+development,pyjwt,CVE-2026-102271,2798504fa2,ok,6,True,complete,404,3,1.0,0.981724659644863,1.0,200,,[],[],0,14,8,5,"[10, 0, 10, 0]"
+development,pyjwt,CVE-2024-53861,33022c2552,ok,3,True,complete,286,1,1.0,1.0,1.0,6,,[],[],7,40,4,2,"[2, 0, 2, 0]"
+development,pyjwt,CVE-2026-102275,3cd9ceec33,ok,2,True,complete,432,12,1.0,1.0,1.0,2,,[],[],0,40,2,2,"[0, 0, 0, 0]"
+development,pyjwt,CVE-2026-101918,5fde08a6cf,ok,1,True,complete,459,2,1.0,1.0,1.0,1,,[],[],22,40,0,1,"[0, 0, 0, 0]"
+development,pyjwt,CVE-2026-102273,801cd12852,ok,3,True,complete,420,7,1.0,1.0,1.0,6,,[],[],0,40,3,3,"[3, 0, 4, 0]"
+development,pyjwt,CVE-2026-102274,8915570a0b,ok,1,True,complete,370,1,1.0,1.0,1.0,1,,[],[],8,0,0,1,"[0, 0, 0, 0]"
+development,pyjwt,CVE-2026-102268+CVE-2026-102270,8b4e233a22,no_relapse_input,2,True,complete,400,3,,,,,,[],[],0,0,,,null
+development,pyjwt,CVE-2022-29217,9c528670c4,ok,21,True,complete,217,2,1.0,0.981724659644863,1.0,200,,[],[],7,40,37,6,"[1, 0, 2, 0]"
+development,pyjwt,CVE-2026-101917,ba4853a75f,no_relapse_input,18,True,complete,411,8,,,,,,[],[],0,0,,,null
+development,pyjwt,CVE-2026-102269,e6f4840100,ok,8,True,complete,372,1,0.55,0.4782493109935375,0.6202464100211147,200,1,"[[4], [6], [7]]","[[""refusal""], [""refusal""], [""refusal""]]",21,40,7,8,"[7, 0, 7, 0]"
+development,pyjwt,CVE-2026-102266,f91ed44dd6,ok,1,True,complete,392,1,1.0,1.0,1.0,1,,[],[],22,40,0,1,"[0, 0, 0, 0]"
+development,pymdown-extensions,CVE-2025-68142,b50d15a568,ok,2,False,complete,689,0,0.0,0.0,0.0,,,[],[],,,,,null
+development,pymdown-extensions,CVE-2023-32309,b7bb4878d6,test_suite_mostly_broken_here,6,True,complete,408,,,,,,,[],[],,,,,null
+development,pymdown-extensions,CVE-2026-67422,c68498598d,ok,9,False,complete,729,0,0.0,0.0,0.0,,,[],[],,,,,null
+development,pymdown-extensions,CVE-2026-61632,edce35586d,ok,6,True,complete,729,3,1.0,0.981724659644863,1.0,200,,[],[],4,40,7,2,"[10, 2, 10, 0]"
+development,python-multipart,CVE-2024-24762,20f0ef6b4e,ok,9,False,complete,105,0,0.0,0.0,0.0,,,[],[],,,,,null
+development,python-multipart,CVE-2026-24486,9433f4bbc9,ok,1,True,complete,121,1,1.0,1.0,1.0,1,,[],[],9,0,0,1,"[0, 0, 0, 0]"
+development,python-multipart,CVE-2024-53981,c4fe4d3ceb,ok,2,True,complete,118,1,1.0,1.0,1.0,2,,[],[],4,0,2,2,"[0, 0, 0, 0]"
+development,restrictedpython,CVE-2026-55830,3737596ec9,ok,1,True,complete,285,3,1.0,1.0,1.0,1,,[],[],17,0,0,1,"[0, 0, 0, 0]"
+development,restrictedpython,CVE-2026-76825,3b47440070,ok,4,True,complete,294,7,1.0,1.0,1.0,24,,[],[],14,13,5,6,"[1, 0, 1, 0]"
+development,restrictedpython,CVE-2023-41039,4134aedcff,ok,3,True,complete,277,5,1.0,1.0,1.0,6,,[],[],18,40,3,3,"[3, 0, 4, 0]"
+development,restrictedpython,CVE-2025-22153,48a92c5bb6,ok,4,True,complete,281,1,1.0,1.0,1.0,24,,[],[],29,40,7,6,"[3, 0, 0, 0]"
+development,restrictedpython,CVE-2023-37271,c8eca66ae4,ok,2,True,complete,274,3,1.0,1.0,1.0,2,,[],[],8,0,1,2,"[0, 0, 0, 0]"
+development,restrictedpython,CVE-2024-47532,d701cc36cc,ok,1,True,complete,280,1,1.0,1.0,1.0,1,,[],[],1,0,0,1,"[0, 0, 0, 0]"
+development,starlette,CVE-2023-30798,8c74c2c8db,changed_tests_do_not_pass_here,19,True,complete,86,,,,,,,[],[],,,,,null
+development,starlette,CVE-2025-54121,9f7ec2eb51,ok,8,True,complete,481,1,1.0,0.981724659644863,1.0,200,,[],[],16,0,5,3,"[3, 0, 3, 0]"
+development,starlette,CVE-2024-47874,fd038f3070,no_relapse_input,4,True,complete,448,2,,,,,,[],[],0,0,,,null
+opened later,anyio,CVE-2026-63374,68f58915f8,changed_tests_do_not_pass_here,5,True,test files that name a changed module,95,,,,,,,[],[],,,,,null
+opened later,anyio,CVE-2026-63349,eb562e6462,changed_tests_do_not_pass_here,1,True,complete,193,,,,,,,[],[],,,,,null
+opened later,anyio,CVE-2026-64847,f1b7301c82,changed_tests_do_not_pass_here,1,True,complete,193,,,,,,,[],[],,,,,null
+opened later,banks,CVE-2026-107716,23ed13e50b,ok,20,True,test files that name a changed module,158,8,1.0,0.83890238478092,1.0,21,,[],[],52,0,20,11,"[0, 0, 0, 0]"
+opened later,banks,CVE-2026-71492,a215f6d779,no_relapse_input,10,True,test files that name a changed module,16,6,,,,,,[],[],0,0,,,null
+opened later,fava,CVE-2022-2514,ca9e3882c7,test_suite_unusable,13,False,test files that name a changed module,,,,,,,,[],[],,,,,null
+opened later,fickling,CVE-2026-22609,29d5545e74,test_suite_mostly_broken_here,1,True,complete,37,,,,,,,[],[],,,,,null
+opened later,fickling,CVE-2026-14535,41ce7cb01e,test_suite_mostly_broken_here,13,True,complete,95,,,,,,,[],[],,,,,null
+opened later,fickling,CVE-2025-67747,4e34561301,test_suite_mostly_broken_here,1,True,complete,28,,,,,,,[],[],,,,,null
+opened later,fickling,CVE-2026-22606,9a2b3f89bd,test_suite_mostly_broken_here,1,True,complete,31,,,,,,,[],[],,,,,null
+opened later,fickling,CVE-2026-22612,9f309ab834,test_suite_mostly_broken_here,3,True,complete,38,,,,,,,[],[],,,,,null
+opened later,fickling,CVE-2026-22608,b793563e60,test_suite_mostly_broken_here,1,True,complete,34,,,,,,,[],[],,,,,null
+opened later,fickling,CVE-2026-22607,dc8ae12966,test_suite_mostly_broken_here,1,True,complete,32,,,,,,,[],[],,,,,null
+opened later,fickling,CVE-2026-14534,e8408615b6,test_suite_mostly_broken_here,3,False,complete,93,,,,,,,[],[],,,,,null
+opened later,guarddog,CVE-2022-23530,37c7d0767b,test_suite_unusable,2,False,test files that name a changed module,,,,,,,,[],[],,,,,null
+opened later,guarddog,CVE-2026-22871,9aa6a725b2,test_suite_unusable,1,False,test files that name a changed module,,,,,,,,[],[],,,,,null
+opened later,guarddog,CVE-2026-22870,c3fb07b483,test_suite_unusable,15,False,test files that name a changed module,,,,,,,,[],[],,,,,null
+opened later,jupyter-core,CVE-2025-30167,5e8965600a,changed_tests_do_not_pass_here,19,True,complete,73,,,,,,,[],[],,,,,null
+opened later,kas,CVE-2026-54548,1c1e861c9f,test_suite_mostly_broken_here,1,False,test files that name a changed module,12,,,,,,,[],[],,,,,null
+opened later,kas,CVE-2026-47191,4cb4a3d011,test_suite_mostly_broken_here,1,False,test files that name a changed module,77,,,,,,,[],[],,,,,null
+opened later,kas,CVE-2026-47192,5b2114becf,test_suite_mostly_broken_here,17,False,test files that name a changed module,90,,,,,,,[],[],,,,,null
+opened later,langgraph-checkpoint-sqlite,CVE-2025-67644,297242913f,changed_tests_do_not_pass_here,36,True,changed test files,57,,,,,,,[],[],,,,,null
+opened later,langgraph-checkpoint-sqlite,CVE-2026-71433,66ebe1a0da,test_suite_unusable,25,True,changed test files,,,,,,,,[],[],,,,,null
+opened later,langgraph-checkpoint-sqlite,CVE-2025-8709+CVE-2025-64104,bc9d45b476,ok,5,True,changed test files,39,2,1.0,1.0,1.0,120,,[],[],54,0,0,1,"[0, 0, 0, 0]"
+opened later,markdown-it-py,CVE-2023-26302,53ca3e9c2b,ok,1,True,complete,860,1,1.0,1.0,1.0,1,,[],[],37,0,0,1,"[0, 0, 0, 0]"
+opened later,markdown-it-py,CVE-2023-26303,ae03c6107d,no_relapse_input,5,True,complete,859,1,,,,,,[],[],0,0,,,null
+opened later,mcp,CVE-2025-53366,29c69e6a47,changed_tests_do_not_pass_here,4,True,complete,105,,,,,,,[],[],,,,,null
+opened later,mcp,CVE-2025-53365,7b420656de,changed_tests_do_not_pass_here,2,True,complete,76,,,,,,,[],[],,,,,null
+opened later,mcp,CVE-2025-66416,d3a184119e,ok,1,True,changed test files,80,3,1.0,1.0,1.0,1,,[],[],6,0,0,1,"[0, 0, 0, 0]"
+opened later,piccolo,CVE-2023-47128,82679eb8cd,test_suite_unusable,11,True,changed test files,,,,,,,,[],[],,,,,null
+opened later,piccolo,CVE-2023-41885,edcfe35683,test_suite_unusable,1,False,test files that name a changed module,,,,,,,,[],[],,,,,null
+opened later,pip,CVE-2026-1703,8e227a9be4,test_suite_mostly_broken_here,1,True,test files that name a changed module,69,,,,,,,[],[],,,,,null
+opened later,pip,CVE-2026-6357,b369bfc96c,test_suite_mostly_broken_here,40,True,test files that name a changed module,21,,,,,,,[],[],,,,,null
+opened later,pip,CVE-2025-8869,f2b92314da,test_suite_mostly_broken_here,5,True,test files that name a changed module,71,,,,,,,[],[],,,,,null
+opened later,scitokens,CVE-2026-32727,2d1cc9e42b,ok,10,True,complete,62,4,1.0,0.981724659644863,1.0,200,,[],[],20,40,9,3,"[0, 0, 0, 0]"
+opened later,scitokens,CVE-2026-32714,3dba108853,ok,8,True,complete,56,5,1.0,0.981724659644863,1.0,200,,[],[],36,0,11,8,"[3, 0, 0, 0]"
+opened later,scitokens,CVE-2026-32716,7a237c0f64,ok,6,True,complete,52,2,1.0,0.981724659644863,1.0,200,,[],[],17,1,9,6,"[8, 0, 10, 0]"
+opened later,social-auth-core,CVE-2026-57178,1bfacdd037,ok,2,True,test files that name a changed module,19,2,1.0,1.0,1.0,2,,[],[],14,40,1,2,"[0, 0, 0, 0]"
+opened later,social-auth-core,CVE-2026-57177,4d332820e6,test_suite_unusable,3,True,changed test files,,,,,,,,[],[],,,,,null
+opened later,social-auth-core,CVE-2026-57175,5c72f71125,ok,32,True,test files that name a changed module,20,10,1.0,0.981724659644863,1.0,200,,[],[],7,0,44,9,"[1, 0, 0, 0]"
+opened later,social-auth-core,CVE-2026-57176,dee7ad1785,ok,17,True,test files that name a changed module,131,5,1.0,0.981724659644863,1.0,200,,[],[],42,40,29,6,"[4, 0, 3, 0]"
+opened later,tornado,CVE-2025-47287,b39b892bf7,ok,16,True,test files that name a changed module,123,5,0.9615384615384616,0.9044449246083275,0.9894227334689205,104,2,"[[1, 11]]","[[""assertion"", ""refusal""]]",32,40,60,20,"[0, 0, 0, 0]"
+opened later,web3,CVE-2026-40072,b1c57bb0a1,changed_tests_do_not_pass_here,35,True,changed test files,23,,,,,,,[],[],,,,,null
+opened later,websockets,CVE-2021-33880,547a26b685,changed_tests_do_not_pass_here,6,True,test files that name a changed module,7,,,,,,,[],[],,,,,null
+opened later,xml2rfc,CVE-2025-11059,73fb1c91fc,test_suite_unusable,4,False,test files that name a changed module,,,,,,,,[],[],,,,,null
+opened later,xml2rfc,CVE-2025-11058,f2b245bc0a,test_suite_unusable,15,False,test files that name a changed module,,,,,,,,[],[],,,,,null
+opened later,yt-dlp,CVE-2024-38519,5ce582448e,no_relapse_input,18,True,changed test files,111,111,,,,,,[],[],0,0,,,null
+opened later,zeep,CVE-2026-58501,83eb07bc6c,no_relapse_input,21,True,complete,475,6,,,,,,[],[],0,0,,,null

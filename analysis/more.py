@@ -1,0 +1,32 @@
+"""fills the numbers of the results section and writes supp-more.tex from p10/final.json"""
+import json,re,sys
+D=json.load(open('/home/claude/p10/final.json')); X=json.load(open('/home/claude/p10/desc_rec.json')); T='/home/claude/paper/tex/'
+f2=lambda x:f'{x:.2f}'; iv=lambda c:f'{c[0]:+.2f} [{c[1][0]:.2f}, {c[1][1]:.2f}]'.replace('+0','+0').replace('-','$-$') if False else re.sub(r'-(\d)',r'$-$\1',f'{c[0]:+.2f} [{c[1][0]:.2f}, {c[1][1]:.2f}]')
+G=[('test3','Three test models'),('test3 nodev','\\quad without development fixes'),('qwen38-27b-v2','\\quad Qwen'),('dsv4-flash-v2','\\quad DeepSeek'),('glm53-flash-v2','\\quad GLM'),('gptoss','gpt-oss'),('all4','All four models'),('all4 nodev','\\quad without development fixes'),('first3','First run, three models'),('first3 nodev','\\quad without development fixes')]
+M=('comb','weak only','mut','rcsw','desc','comb_d','rcsw_l','comb_l','learn')
+r=[]
+for k,t in G:
+    d=D[k]; r.append(f"{t} & {d['edits']} & {d['pairs']} & {d['fixes']} & "+' & '.join(f2(d[m][0]) if m in d else '--' for m in M[:4])+' & '+(f"{f2(d['desc'][0])} / {f2(d['comb_d'][0])} ({d['desc'][3]})" if 'desc' in d else '--')+' & '+(f"{f2(d['learn'][0])} / {f2(d['rcsw_l'][0])} / {f2(d['comb_l'][0])}" if 'learn' in d else '--')+'\\\\')
+q=[]
+for k,t in G:
+    d=D[k]; q.append(f"{t} & "+' & '.join(iv(d[p]) if p in d and d['projects']>1 else '--' for p in('rcsw-comb','rcsw-mut','desc-comb_d','learn-rcsw_l','learn-comb_l'))+'\\\\')
+s=r'''\section{Further Analyses of the Maintenance Edits}\label{s:more}
+This section contains the analyses that were added after the main comparison was known. The rules of standard mutation and of the run with the stopping rule were fixed before their first result was seen. The learned versions and the weak-version share were found while we analysed the data. In this section, they are therefore exploratory. Section~\ref{s:fresh} tests them on new edits.
+\paragraph{Methods.} Weak only is RCS-W without the ways back. Mutation uses the selection of RCS-W, but its family comes from classical operators for constants, comparisons and logic and from the deletion of statements, with the same limits of 200 and 60 versions. Stopping rule is RCS-W as described in the paper, that is, the weaker versions are covered from the start, and the search stops by the rule of Theorem~\ref{t:stop} with $\varepsilon=\delta=0.1$. It gives one selection for each fix. Learned is RCS-W with a family that also contains every edit of the other three models that lets an input of the first pool through, so the judged model never contributes. Each method is compared with others that were filled at random to the same number of tests. The repetitions are drawn again for this section, so a few values differ from those of Table~\ref{s:cmp} by 0.01. The four development fixes are marked in Table~\ref{s:fix}.
+{\scriptsize\setlength{\tabcolsep}{3pt}\begin{longtable}{@{}lrrrrrrrll@{}}\caption{Share of the Lost Edits That Are Noticed, Mean over Pairs of Model and Fix. Stopping Rule: Share of RCS-W, Share of the Combination with as Many Tests, and Number of Pairs. Learned: Share with Learned Versions, of RCS-W and of the Combination with as Many Tests}\label{s:more1}\\\toprule Group & Edits & Pairs & Fixes & Comb. & Weak only & Mutation & RCS-W & Stopping rule & Learned\\\midrule\endhead\bottomrule\endfoot
+'''+'\n'.join(r)+r'''
+\end{longtable}}
+{\scriptsize\setlength{\tabcolsep}{3pt}\begin{longtable}{@{}llllll@{}}\caption{Differences with 95\% Intervals from Resampling Projects}\label{s:more2}\\\toprule Group & RCS-W, comb. & RCS-W, mutation & Stopping rule, comb. & Learned, RCS-W & Learned, comb.\\\midrule\endhead\bottomrule\endfoot
+'''+'\n'.join(q)+r'''
+\end{longtable}}
+\paragraph{Stopping rule and lost parts.} With the stopping rule, RCS and RCS-W finished on '''+f"{X['n']} of the 85 fixes with recorded inputs of Table~\\ref{{s:rcswt}}. In six others, the pool of harmful inputs was no longer the same as before, and in two, the search met a state that contradicts Assumption~\\ref{{a:mono}}. On the {X['m']} of them with several ways back, the mean $\\REC_1$ is {X['rcs_m']:.3f} for RCS with {X['rcs_t']:.1f} tests and {X['rcsw_m']:.3f} for RCS-W with {X['rcsw_t']:.1f} tests. Over all {X['n']} fixes, the values are {X['rcs']:.3f} and {X['rcsw']:.3f}. The median number of orders was {X['orders']:.0f} and the largest {X['maxorders']}. Making and running the weaker versions took a median of 53 seconds for each fix and at most 15 minutes, which was the limit."+r'''
+\paragraph{Tests of the projects.} As a mean over the 29 pairs, the project tests notice 0.66 of the losses. With the tests of RCS-W in addition, the share is 0.86, and with the combination it is 0.83. The difference of 0.03 has an interval of [$-$0.01, 0.13]. For the three test models, the values are 0.76, 0.95 and 0.91, and for gpt-oss, they are 0.38, 0.63 and 0.63.
+\paragraph{Weak-version share.} For each fix with a lost edit, we computed the mean share of the generated weaker versions that one test of the pool notices, the mean share of the lost edits that it notices, and its mean $\REC_1$. The rank correlation between the first two is 0.68 [0.28, 0.88] on the 19 fixes of the main run and 0.60 [0.23, 0.83] on the 26 fixes of both runs. For gpt-oss alone, it is 0.40 on 8 fixes with a wide interval. The correlation between $\REC_1$ and the share of the lost edits is 0.28 [$-$0.16, 0.69] on the 19 fixes.
+'''
+open(T+'supp-more.tex','w').write(s)
+A,g,d,F=D['test3'],D['gptoss'],D['all4 nodev'],D['first3']; f=T+'sections/results.tex'; R=open(f).read()
+v={'A:mut':f2(A['mut'][0]),'A:mutalways':A['mut'][1],'A:weak':f2(A['weak only'][0]),'A:mutdiff':'%.3f'%A['rcsw-mut'][0]+' [%.3f, %.3f]'%tuple(A['rcsw-mut'][1]),'F:mutdiff':'%.3f'%F['rcsw-mut'][0]+' [%.3f, %.3f]'%tuple(F['rcsw-mut'][1]),'A:learn':f2(A['learn'][0]),'A:learnalways':A['learn'][1],'G:mut':f2(g['mut'][0]),'G:learn':f2(g['learn'][0]),'D:one':f2(d['one'][0]),'D:coverage':f2(d['coverage'][0]),'D:one_part':f2(d['one_part'][0]),'D:rcs_parts':f2(d['rcs'][0]),'D:random_filled':f2(d['random'][0]),'D:cov_onepart_filled':f2(d['comb'][0]),'D:mut':f2(d['mut'][0]),'D:rcs_weaker':f2(d['rcsw'][0]),'D:learn':f2(d['learn'][0]),'D:pool':f2(d['pool'][0])}
+if '--fill' in sys.argv:
+    for a,b in v.items(): R=R.replace('@'+a+'@',re.sub(r'-(\d)',r'$-$\1',str(b)))
+    print(re.findall('@[A-Za-z]:[^@]*@',R)); open(f,'w').write(R)
+else: print(v)

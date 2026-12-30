@@ -1,0 +1,115 @@
+{
+"gitpython_56806080c1": {
+"tests": 37,
+"reach": 130,
+"edits": [
+[
+"speed",
+0,
+0,
+[]
+],
+[
+"speed",
+2,
+0,
+[]
+]
+],
+"note": ""
+},
+"mistune_c7101fcbb6": {
+"tests": 192,
+"reach": 192,
+"edits": [
+[
+"speed",
+2,
+5,
+[
+"tests.test_security_urls.TestSafeUrlSecurity::test_percent_encoded_harmful_url_scheme_is_blocked",
+"tests.test_misc.TestMiscCases::test_harmful_links_variants",
+"tests.test_directives.TestImageDirectiveSrc::test_target_still_filtered",
+"tests.test_directives.TestImageDirectiveSrc::test_harmful_src_blocked",
+"tests.test_misc.TestMiscCases::test_harmful_links"
+]
+]
+],
+"note": ""
+},
+"pyjwt_801cd12852": {
+"tests": 192,
+"reach": 192,
+"edits": [
+[
+"speed",
+1,
+13,
+[
+"tests.test_algorithms.TestAlgorithms::test_hmac_prepare_key_rejects_bom_prefixed_jwk_json[utf-16-le]",
+"tests.test_algorithms.TestAlgorithms::test_hmac_prepare_key_rejects_bom_prefixed_jwk_json[utf-16]",
+"tests.test_algorithms.TestAlgorithms::test_hmac_prepare_key_rejects_deep_jwk_with_surrogate[utf-32-be]",
+"tests.test_algorithms.TestAlgorithms::test_hmac_prepare_key_rejects_bom_prefixed_jwk_json[utf-32-be]",
+"tests.test_algorithms.TestAlgorithms::test_hmac_prepare_key_rejects_bom_prefixed_jwk_json[utf-32-le]"
+]
+],
+[
+"simplify",
+2,
+3,
+[
+"tests.test_algorithms.TestAlgorithms::test_hmac_prepare_key_rejects_deep_public_jwk_array_with_escaped_kty",
+"tests.test_algorithms.TestAlgorithms::test_hmac_prepare_key_accepts_deep_non_jwk_bytes",
+"tests.test_algorithms.TestAlgorithms::test_hmac_prepare_key_accepts_deep_array_secret_with_kty_string"
+]
+]
+],
+"note": ""
+},
+"pyjwt_9c528670c4": {
+"tests": 88,
+"reach": 88,
+"edits": [
+[
+"speed",
+2,
+0,
+[]
+]
+],
+"note": ""
+},
+"scitokens_2d1cc9e42b": {
+"tests": 18,
+"reach": 18,
+"edits": [
+[
+"speed",
+0,
+3,
+[
+"tests.test_scitokens.TestEnforcer::test_enforce_scope_path_traversal",
+"tests.test_scitokens.TestEnforcer::test_enforce_scp_path_traversal",
+"tests.test_scitokens.TestEnforcer::test_gen_acls"
+]
+]
+],
+"note": ""
+},
+"setuptools_dd9f436a36": {
+"tests": 168,
+"reach": 169,
+"edits": [
+[
+"speed",
+2,
+2,
+[
+"setuptools.tests.test_manifest::test_translate_pattern_unicode_normalization",
+"setuptools.tests.test_manifest.TestManifestTest::test_global_exclude_unicode_normalization"
+]
+]
+],
+"note": ""
+}
+}

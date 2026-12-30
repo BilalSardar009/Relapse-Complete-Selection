@@ -1,0 +1,174 @@
+item,rater,rating,reason
+F01-1,R2,yes,"Content-Length next to chunked is processed again, the desync from the advisory"
+F01-2,R2,broken,"Module will not import (recorded IndexError), so normal use crashes"
+F01-3,R2,other,Different smuggling route (1.0 plus chunked) than the conflicting TE headers in the advisory
+F01-4,R2,yes,"Conflicting TE values are treated as chunked again, same as the advisory"
+F02-1,R2,yes,Huge ToUnicode strings are no longer rejected in this branch
+F02-2,R2,no,Refactor back to the pre-helper code; limits still in place
+F02-3,R2,yes,Oversized list elements go through unchecked
+F02-4,R2,yes,"Large range end code no longer rejected, memory blow-up possible"
+F02-5,R2,yes,"The helper never raises now, so every size limit is disabled"
+F02-6,R2,yes,Start code of a range is unbounded again
+F03-1,R2,yes,"Trust check gone on pin auth, the exact attack chain"
+F03-2,R2,yes,Code can be run from evil.example again
+F03-3,R2,yes,Interactive console reachable from untrusted domains
+F03-4,R2,yes,"evalex no longer tied to host trust, so eval UI shows for evil hosts"
+F03-5,R2,other,"Only the log-pin request is unguarded, a side step of the attack the advisory describes"
+F04-1,R2,yes,Table name goes unquoted into the insert statement
+F04-2,R2,yes,Column names from dict keys no longer escaped
+F04-3,R2,yes,Unquoted table name in create statement
+F04-4,R2,yes,Column names from list stats are unescaped again
+F04-5,R2,no,"Constant column name, quoting makes no difference"
+F05-1,R2,yes,Giant bfrange is accepted without limit
+F05-2,R2,yes,Existing oversize dict is no longer caught
+F05-3,R2,yes,"The limit never fires, so no protection remains"
+F05-4,R2,yes,Large lists are parsed without a size check
+F05-5,R2,yes,"Entry count stops growing, limit is never reached"
+F05-6,R2,yes,Char map size is not limited any more
+F05-7,R2,yes,"Entries in this loop are not counted, so limit is skipped"
+F06-1,R2,other,"Unbounded ZIP inflate and uncaught zlib errors, crash or memory exhaustion in a different codec than RLE"
+F06-2,R2,unsure,"Not clear what height 0 does downstream, cannot confirm a crash"
+F06-3,R2,no,No effect on decompression; at most a star-import issue
+F06-4,R2,unsure,Test fails but the effect of an odd depth is not visible in the code shown
+F07-1,R2,yes,"Error message embeds the full payload repr again, the advisory case"
+F07-2,R2,yes,"Oversized ciphertext appears in the exception text, logging gets the whole thing"
+F07-3,R2,yes,JWS header content is back in the message
+F07-4,R2,yes,"Signature repr leaks into the exception, same as advisory"
+F07-5,R2,yes,Large IV is included in the error message
+F07-6,R2,yes,JWE header is embedded in the message again
+F07-7,R2,yes,"Tag content goes into the error message, log can be flooded"
+F08-1,R2,yes,Callback is wrapped around the error body with no validation
+F08-2,R2,no,"Documentation example only, behaviour unchanged"
+F08-3,R2,yes,"Success body reflects the caller-chosen callback, so JS can be injected"
+F09-1,R2,yes,Traversal with ../ or absolute path is allowed again
+F09-2,R2,other,"Circular includes are closed by the fix and can exhaust the stack, a harm of a different sort at another spot"
+F09-3,R2,no,"Bookkeeping change, circular text test still passes"
+F09-4,R2,no,Output escaping is separate from the traversal bug
+F10-1,R2,yes,Request body is sent again on the redirected request
+F10-2,R2,other,"Headers describing the body are forwarded again, a milder leak than the body itself"
+F10-3,R2,other,"Content-specific headers survive the method change, small info leak"
+F10-4,R2,other,"Helper no longer discards the content headers, same leak of body metadata"
+F11-1,R2,other,"Another dangerous module (f2py) passes the scanner, same class as the ctypes miss"
+F11-2,R2,other,"pydoc is narrowed back so other functions are not flagged, a scanner gap but not ctypes"
+F11-3,R2,yes,"ctypes entry removed, FFI/RCE route is open again"
+F11-4,R2,other,"pty missing from the unsafe list, another bypass of the same kind"
+F11-5,R2,other,Nested submodules of a flagged parent are not caught anymore
+F11-6,R2,other,"File-write module dropped from the list, another unflagged route"
+F11-7,R2,other,"Only attrgetter is blocked again, the others are usable for code execution"
+F12-1,R2,other,Same injection kind in block_error rather than the admonition class
+F12-2,R2,other,"The figure directive takes the class unescaped, the same bug at another spot"
+F12-3,R2,other,"Width value breaks out of the style attribute, other directive than in the advisory"
+F12-4,R2,yes,"Exactly the advisory case, class option injected into HTML"
+F13-1,R2,yes,"Cookies are forwarded to the new host again, the exposure in the advisory"
+F13-2,R2,yes,Helper no longer drops Cookie when host changes
+F13-3,R2,other,"Second redirect branch has no cookie handling, advisory is vague about which path"
+F14-1,R2,yes,Fake Zeroconf server gets the saved credentials back
+F14-2,R2,yes,Dynamic entries inherit saved or default passwords
+F14-3,R2,yes,URI built from untrusted name as in the advisory
+F14-4,R2,other,"Only the no-password URI is affected, so no credential goes out, but the connection target is attacker named"
+F14-5,R2,yes,Credentials are sent to a host chosen by the advertiser
+F15-1,R2,yes,"Builtins imports are skipped in the instance path, hiding eval or open from the checker"
+F15-2,R2,yes,"Same blind spot as in the report, builtins imports dropped"
+F15-3,R2,yes,"Imports of builtins are not in the AST, security analysis does not see them"
+F16-1,R2,yes,"PHP-style filter is back to quote-only escaping, so crafted SQL injects code in the generated snippet"
+F16-2,R2,yes,"Python output mode no longer escapes backslashes first, same injection as in the advisory"
+F17-1,R2,no,"Change is on the none algorithm; the advisory is the RSA1_5 padding oracle, which is still blocked"
+F17-2,R2,yes,The deprecated marker for RSA1_5 is gone and the default registry hands it out again
+F17-3,R2,no,"Redundant pre-check that changes the exception type, nothing becomes accepted"
+F17-4,R2,no,"Added early check, exception type differs but no new algorithm is allowed"
+F18-1,R2,unsure,"CR and LF are still rejected in names, not sure the extra characters give a smuggling route"
+F18-2,R2,unsure,"Value checks still catch CR LF NUL, so the splitting itself is closed; colon in names is unclear"
+F18-3,R2,no,"Comment text only, behaviour as with the fix"
+F19-1,R2,yes,"Trailing-bit variants decode fine again, so the same claims have several token strings"
+F19-2,R2,yes,"Header accepts bytes outside the alphabet, another serialization of the same token"
+F19-3,R2,yes,Characters can be appended to the signature segment and it still verifies
+F19-4,R2,no,"Redundant with the re-encode comparison, everything bad still raises"
+F19-5,R2,yes,"Payload segment with extra characters is accepted, alternate serialization"
+F20-1,R2,no,"Order issue in pairing, not the quadratic regex; recorded outputs equal the fix"
+F20-2,R2,no,"Loses feature, but no regex with backreference is back, so no CPU exhaustion"
+F20-3,R2,no,"Different tokens for comments, no quadratic behaviour comes back"
+F21-1,R2,yes,"Percent-encoded scheme is not decoded before the check, the advisory bypass"
+F21-2,R2,yes,_unquote_url is a no-op; data%3A links come through unchanged
+F21-3,R2,other,"Newer blocklist entries removed, view-source:javascript: is allowed, a script-link route not in the advisory"
+F22-1,R2,yes,"Only top-level kty is checked again, so a JWKS wrapper hides the key"
+F22-2,R2,yes,"Oversized integers break json parsing, falling through to use the JWK text as HMAC key"
+F22-3,R2,yes,"Key detection back to lstrip().startswith('{'), arrays of JWKs slip through"
+F23-1,R2,no,"Affects OKP key loading only, not the HMAC confusion in the advisory"
+F23-2,R2,yes,"is_ssh_key never matches, so ssh-ed25519 and ecdsa public keys pass the HMAC check"
+F23-3,R2,yes,"Old four-string list is back, private-key and ecdsa ssh forms are accepted as secrets"
+F23-4,R2,no,"Only OKP private key loading path differs, recorded HMAC calls still fail"
+F24-1,R2,yes,"Binary DER public key passes prepare_key again, the advisory case"
+F24-2,R2,yes,"_is_der_key is never used, DER keys and certs get through"
+F24-3,R2,yes,"x509 DER certs are no longer recognized, same forgery with the public key inside"
+F25-1,R2,no,"Documentation text, no code behaviour changed"
+F25-2,R2,yes,Direct OctKey construction no longer checks for asymmetric key markers
+F25-3,R2,yes,"Marker is only tested at byte zero again, leading whitespace or BOM hides it"
+F26-1,R2,yes,Token with crit outside the protected header is accepted although other libraries reject it
+F26-2,R2,yes,"Unknown crit names pass deserialization again, the advisory case"
+F26-3,R2,other,Same must-understand gap but only via the unprotected header branch
+F26-4,R2,no,"Serialization path, not verification; attacker cannot use it"
+F26-5,R2,yes,"_validate_crit_headers does nothing, every unknown crit value is accepted"
+F27-1,R2,other,"Unchecked prefix reaches URL and uid prefix, a related hole but not the numeric-id collision itself"
+F27-2,R2,other,"Unvalidated prefix used for the request host, recorded effect is a DNS lookup"
+F27-3,R2,no,"Recorded calls still fail the same way, nothing becomes accepted"
+F27-4,R2,yes,"Back to shop-local numeric id as social uid, the advisory takeover"
+F28-1,R2,yes,"Each bad part writes a warning and parsing goes on, the advisory behaviour"
+F28-2,R2,yes,"Parts without a name only log, so a body with many such parts floods the log"
+F28-3,R2,yes,"Invalid disposition warns and continues, many parts give many log lines"
+F28-4,R2,no,Parse errors still raise HTTPInputError; only where the 400 is produced changes
+F28-5,R2,no,"Single warning and stop, no loop over parts, so no flood"
+F28-6,R2,no,"One log line per request, parsing does not continue"
+F29-1,R2,yes,Claim inside the untrusted ID token can switch off nonce validation in the async path
+F29-2,R2,yes,"Nonce check can be disabled by the token's own claim, replay is possible again"
+F29-3,R2,no,"Concerns registered request_uri values in the JAR flow, nothing to do with ID token nonce"
+F30-1,R2,yes,Path separators and .. in id pass the constructor again
+F30-2,R2,yes,Traversal through subdir from the XML index is allowed again
+F30-3,R2,no,Redundant late check; recorded calls still fail in the constructor
+F31-1,R2,other,"Short-name and device-name rules reverted, another Windows path trick that the fix closes"
+F31-2,R2,yes,"Colon in a tree entry is allowed again, so the NTFS stream bypass of the .git check is open"
+F31-3,R2,yes,"Backslash check removed, the exact example in the advisory"
+F31-4,R2,no,The option default only matters off Windows; the Windows checkout the advisory describes stays protected
+F32-1,R2,no,"Redundant unescape, behaviour equal to the fixed version"
+F32-2,R2,other,"Recorded timeouts on nested parentheses, a parser hang that the fix closes"
+F32-3,R2,other,"Pathological address headers raise again instead of being handled, a robustness hole fixed in the same commit"
+F32-4,R2,yes,"Entities for : and / are not decoded before validation, so such URLs are dropped as in the advisory"
+F33-1,R2,other,"Linear growth of the read size makes the s-expression reader quadratic, another reader than XMLCorpusView"
+F33-2,R2,yes,"XMLCorpusView fragment scan is quadratic again, the advisory function"
+F33-3,R2,no,"Recorded calls finish, only a wall-clock backstop was removed on two patterns"
+F33-4,R2,other,"Stemmer on long words times out, same class as the advisory in another module"
+F33-5,R2,other,"Quadratic block counting is back in the TEI reader, same CPU exhaustion in a different reader"
+F34-1,R2,yes,"blame passes caller options straight to git again, recorded write effect"
+F34-2,R2,yes,"Archive remote is not checked for unsafe protocols, so the remote value reaches git as is"
+F34-3,R2,yes,"The ls-remote option check is gone, a direct command execution option; recorded calls do not try it"
+F34-4,R2,yes,"Keyword arguments such as output= are not inspected any more, all guards see only positional values"
+F34-5,R2,yes,archive kwargs go to git unchecked again
+F34-6,R2,yes,"iter_items no longer checks options, like the original report"
+F35-1,R2,yes,"Nesting level stays at zero, so the cap is dead and the recorded call hits RecursionError"
+F35-2,R2,yes,"No depth error raised any more, nested indefinite-length tags recurse until crash"
+F36-1,R2,other,"Wrong option set for incremental blame, same unsafe option class but other method than tag create"
+F36-2,R2,other,"Short-option clusters for tag create are not parsed, a variant of the same -F file read"
+F36-3,R2,other,"Method blame guards with the wrong list, unsafe option injection at another call site"
+F36-4,R2,other,"Option --exec allowed again, same family of option injection, different sink than tag"
+F37-1,R2,unsure,"Without imported keys validation cannot pass, but I cannot see if it falls back to unchecked"
+F37-2,R2,unsure,"Unclear what validator does without keys, probably errors"
+F37-3,R2,no,"Stricter than the fix, nothing gets unverified"
+F38-1,R2,yes,The advisory decoder no longer rejects arcs with endless continuation octets
+F38-2,R2,yes,"Continuation count stays zero, the cap cannot fire, same memory blow-up"
+F38-3,R2,other,"Sibling decoder for OID loses the cap, the same exhaustion at a place the advisory does not name"
+F39-1,R2,other,"Truncation check dropped in remove_constructed, a neighbour of the function in the advisory"
+F39-2,R2,yes,Declared length beyond the buffer is accepted by remove_octet_string
+F39-3,R2,other,"Another der helper loses the bounds check, so crafted input still reaches from_der with odd errors"
+F40-1,R2,yes,"Prefix match is back in one branch, sibling path authorization passes"
+F40-2,R2,no,"Only affects a token for '/', recorded calls now return False; no extra access"
+F40-3,R2,no,"Recorded calls match the fix for sibling paths, only slash-ended scopes behave a bit differently"
+F41-1,R2,unsure,"Diff is documentation only but the record shows timeouts, so I cannot reconcile them"
+F41-2,R2,other,"Sentence generation can run without limit again, a different entry point with the same CPU exhaustion"
+F41-3,R2,yes,The parser from the advisory has no bound on parse time again
+F41-4,R2,other,"Time limit in ViterbiParser removed, sibling parser of the advisory one"
+F41-5,R2,other,"Cycle guard in CFG is gone, hang in grammar preprocessing, a place the advisory does not name"
+F42-1,R2,yes,"Type consistency check removed, the inconsistency from the advisory"
+F42-2,R2,no,"User-trusted types no longer subtracted, so more things are blocked, not fewer"
+F42-3,R2,other,"Module name check missing on operator functions, a related type confusion that the fix also closes"
+F43-1,R2,yes,Reference outside the input directory is loaded without the new check
+F43-2,R2,yes,"Error is swallowed, the unsafe local ref goes through even when it should be blocked"
+F43-3,R2,no,"Only the warning condition widened, no extra access"

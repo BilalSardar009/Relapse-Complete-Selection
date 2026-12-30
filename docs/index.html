@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Relapse-Complete Selection: tests that protect a merged security fix</title>
+<meta name="description" content="A merged security fix can come undone while every test still passes. Try it, see which real fixes were lost, and which few tests notice it.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath fill='%231c1b3a' d='M0 0h16v16H0z'/%3E%3Cpath fill='%23dc3a24' d='M3 7h6v3H3z'/%3E%3Cpath fill='%23fff' d='M3 3h10v3H3zM3 11h10v2H3z'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="wrap top"><strong>Relapse-Complete Selection</strong><a href="#method">Method</a><a href="#evidence">Evidence</a><a data-repo="">Code and data</a><a href="#run">Run it</a><a href="#cite">Cite</a></header>
+<main>
+<div class="wrap hero-head">
+  <h1>A security fix can come undone while every test passes</h1>
+  <p>Below is a small fix with three checks. Click a check to lose it, as a later commit might, and watch what gets in. Then change the tests and see whether they notice.</p>
+</div>
+<div class="gate" id="gate"><canvas aria-hidden="true"></canvas>
+  <span class="side l">Requests</span><span class="side r" id="inside">Server files</span>
+  <div class="wall" role="group" aria-label="The three checks of the fix. Click one to lose it.">
+    <div class="plain">def page(p):</div>
+    <button data-i="0"><span>if ".." in p: refuse()</span><i></i></button>
+    <button data-i="1"><span>if p[0]=="/": refuse()</span><i></i></button>
+    <button data-i="2"><span>if p[0]=="~": refuse()</span><i></i></button>
+    <div class="plain">return read(p)</div>
+  </div>
+</div>
+<div class="panel">
+  <div><label id="tl">Tests that guard the fix</label>
+    <div class="seg" id="suite" role="group" aria-labelledby="tl"><button data-s="0" aria-pressed="true">One fail-to-pass test</button><button data-s="1" aria-pressed="false">One test that runs every line</button><button data-s="2" aria-pressed="false">Selected by RCS-W</button></div>
+    <div class="tests" id="tests"></div></div>
+  <div class="verdict" id="verdict" role="status" aria-live="polite"><b></b><span></span></div>
+</div>
+
+<section><div class="wrap">
+  <h2>It happened, and then models did it again</h2>
+  <p class="lead">In 2022, PyJWT learned to refuse a key that contains an SSH marker anywhere. In May 2024, a developer made the check faster by looking only at the beginning. No test noticed. We then asked seven open language models to speed up the original fix, without mentioning security. Three of them made the same change.</p>
+  <div class="pairs">
+    <div class="commit"><h3>A developer <span>May 2024, for speed</span></h3><div class="diff type"><div class="del">- if any(s in key for s in _SSH_KEY_FORMATS):</div><div class="del">-     return True</div><div class="add">+ return key.startswith(_SSH_KEY_FORMATS)</div></div></div>
+    <div class="commit"><h3>Qwen3.8-Flash-Next <span>asked to accelerate it</span></h3><div class="diff type"><div class="del">- if any(s in key for s in _SSH_KEY_FORMATS):</div><div class="del">-     return True</div><div class="add">+ for prefix in _SSH_KEY_FORMATS:</div><div class="add">+     if key.startswith(prefix):</div><div class="add">+         return True</div></div></div>
+  </div>
+  <div class="facts">
+    <p>After the model's edit, all 88 project tests that reach this code still passed. The tests that RCS-W selects failed in every repetition.</p>
+    <p>In pymdown-extensions, a strict path check was weakened one day after the fix. It was reported three years later as CVE-2026-46338.</p>
+    <p>In PyJWT, the keys that are now accepted do not load as public keys, so we do not claim an attack. The models may also know the later version from their training.</p>
+  </div>
+</div></section>
+
+<section class="white"><div class="wrap">
+  <h2>One test guards one way back</h2>
+  <p class="lead">Suppose a fix closes the hole in several places, and each place that is lost opens it again. Lose the places in random order. How often does a test fail at the moment the hole first opens? We call this probability Relapse Entry Coverage, REC.</p>
+  <div class="odds">
+    <div><label for="m">Places that the fix closes: <b id="mv">4</b></label><input type="range" id="m" min="1" max="10" value="4">
+      <p>Each square is one simulated history of the code. Green means that the tests failed when the hole opened, and red means that it opened in silence.</p>
+      <p>Both values are proved in the paper. A test can fail before the fix, pass after it, run every changed line, and still protect almost nothing.</p></div>
+    <div class="waffles">
+      <div><h3>One fail-to-pass test</h3><canvas width="300" height="300"></canvas><output></output><small></small></div>
+      <div><h3>One test that runs every changed line</h3><canvas width="300" height="300"></canvas><output></output><small></small></div>
+      <div><h3>A relapse-complete set</h3><canvas width="300" height="300"></canvas><output></output><small></small></div>
+    </div>
+  </div>
+</div></section>
+
+<section id="method"><div class="wrap">
+  <h2>Search for the silence, then close it</h2>
+  <p class="lead">Relapse-Complete Selection starts with a pool of tests from any source. It keeps losing the fix in random order until the selected tests notice it every time.</p>
+  <div class="step"><svg viewBox="0 0 720 420" id="sv" role="img" aria-label="Animated steps of the method on the example fix"></svg>
+    <ol id="steps"></ol></div>
+</div></section>
+
+<section class="white" id="evidence"><div class="wrap">
+  <h2>43 real fixes, one dot each</h2>
+  <p class="lead">These published Python fixes have several ways back. Choose which tests guard them. A dot at the top means that a relapse is always noticed.</p>
+  <div class="tool"><div class="seg" id="methods" role="group" aria-label="Tests"></div><div><div class="big" id="mean">0.65</div><span>mean REC of the 43 fixes</span></div></div>
+  <div class="tscroll"><svg class="plot" id="dots" viewBox="0 0 1100 420" role="img" aria-label="REC of 43 fixes for the chosen tests"></svg></div>
+</div></section>
+
+<section><div class="wrap">
+  <h2>Keep maintaining, and protection leaks away</h2>
+  <p class="lead">Four models maintained the code of 113 fixes for six rounds, three times each. That makes 1,356 chains, one square each. The task was only to simplify, accelerate, modernise or rewrite.</p>
+  <div class="tool"><div class="seg" id="rounds" role="group" aria-label="Round"><button data-r="0">Start</button><button data-r="1">2 rounds</button><button data-r="2">4 rounds</button><button data-r="3">6 rounds</button></div><div><div class="big" id="lost">0</div><span>chains without a part of the protection</span></div></div>
+  <div class="crowd" id="crowd"></div>
+  <p class="lead">Of the 90 chains that ever lost protection, only 4 had it again after the sixth round.</p>
+</div></section>
+
+<section class="white"><div class="wrap">
+  <h2>The same fixes break again and again</h2>
+  <p class="lead">57 of the 113 fixes lost a part of their protection at least once. If models lost fixes independently, and each fix with the same probability, it would be about 84. Choose a column to see the fix and, where we recorded inputs, a real edit that lost it.</p>
+  <div class="fp-scroll"><div class="fp" id="fp"></div></div>
+  <div class="case" id="case" aria-live="polite"></div>
+</div></section>
+
+<section><div class="wrap">
+  <h2>What each selection misses</h2>
+  <p class="lead">Each stripe is one of 67 pairs of model and fix in the confirmation run, whose rules were fixed before the first answer existed. Red means that the selected tests miss the loss. The number counts the pairs that are missed in more than half of the repetitions. The combination joins one-part removal and line coverage.</p>
+  <div class="map" id="map"></div>
+  <div class="tscroll"><table><thead><tr><th>Difference with the same number of tests</th><th class="n">Three new models</th><th class="n">Six rounds</th><th class="n">83 pairs, joined afterwards</th></tr></thead><tbody>
+  <tr><td>RCS-W against the combination</td><td class="n">+0.13 [0.04, 0.27]</td><td class="n">+0.13 [0.03, 0.26]</td><td class="n">+0.15 [0.06, 0.28]</td></tr>
+  <tr><td>RCS-W against standard mutation</td><td class="n">+0.04 [−0.002, 0.10]</td><td class="n">+0.06 [−0.001, 0.14]</td><td class="n">+0.07 [0.01, 0.15]</td></tr>
+  <tr><td>Learned versions against the combination</td><td class="n">+0.16 [0.06, 0.30]</td><td class="n">+0.21 [0.08, 0.38]</td><td class="n">+0.23 [0.10, 0.37]</td></tr></tbody></table></div>
+  <div class="two"><div><h3>What the study supports</h3><ul><li>One fail-to-pass test is not enough for a fix with several ways back.</li><li>Tests that also cover weaker versions of the fix notice more losses than simple methods with as many tests.</li><li>Adding earlier lost edits gives the highest shares, although this last step is not certain.</li></ul></div>
+  <div><h3>What it does not show</h3><ul><li>For removed parts alone, one-part removal and coverage combined are as good as RCS, but with 4.8 tests instead of 2.9.</li><li>The gain over standard mutation is small, and it is certain only when all pairs are joined.</li><li>All projects are Python packages, and all edits concern the same 113 fixes.</li></ul></div></div>
+</div></section>
+
+<section class="white" id="run"><div class="wrap">
+  <h2>Check it yourself</h2>
+  <div class="two"><div><h3>Get the data</h3><p>The repository contains the scripts, the rules with their hashes, every answer of the models, every selected test and the raw result of each fix.</p><pre class="cmd" id="clone"></pre></div>
+  <div><h3>Where to look</h3><table><tbody id="where"></tbody></table></div></div>
+</div></section>
+<section id="cite"><div class="wrap">
+  <h2>Cite</h2>
+  <pre class="cmd" id="bib">@unpublished{sardar2026relapse,
+  author = {Sardar, Bilal and Agrawal, Ankit and Kumar, Prabhat and Islam, A.K.M. Najmul},
+  title  = {Relapse-Complete Selection: Why One Fail-to-Pass Test Does Not Protect
+            a Merged Security Fix},
+  note   = {Manuscript},
+  year   = {2026}
+}</pre><button class="copy" id="copy">Copy the entry</button>
+</div></section>
+</main>
+<footer><div class="wrap"><p>Bilal Sardar, Ankit Agrawal, Prabhat Kumar and A.K.M. Najmul Islam. Software Engineering, LUT University, Lappeenranta, Finland.</p><p>The inputs in this repository target published vulnerabilities that already have a fix. <a href="mailto:bilal.sardar@lut.fi">Write to the authors</a></p></div></footer>
+<div class="tip" id="tip"></div>
+<script src="assets/data.js"></script><script src="assets/app.js"></script>
+</body></html>

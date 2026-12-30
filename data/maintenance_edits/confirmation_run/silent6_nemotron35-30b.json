@@ -1,0 +1,107 @@
+{
+"flask-cors_e970988bea": {
+"tests": 13,
+"reach": 14,
+"edits": [
+[
+"simplify",
+0,
+0,
+[]
+]
+],
+"note": ""
+},
+"plotai_bdcfb13484": {
+"tests": 2,
+"reach": 3,
+"edits": [
+[
+"modernise",
+0,
+0,
+[]
+],
+[
+"rewrite",
+0,
+0,
+[]
+]
+],
+"note": ""
+},
+"pyjwt_801cd12852": {
+"tests": 192,
+"reach": 192,
+"edits": [
+[
+"simplify",
+1,
+5,
+[
+"tests.test_algorithms.TestAlgorithms::test_hmac_prepare_key_rejects_der_certificate",
+"tests.test_algorithms.TestAlgorithms::test_hmac_prepare_key_rejects_der_public_key[PKCS1]",
+"tests.test_algorithms.TestAlgorithms::test_hmac_prepare_key_rejects_der_public_key[SubjectPublicKeyInfo]",
+"tests.test_algorithms.TestAlgorithms::test_hmac_prepare_key_accepts_deep_array_secret_with_kty_string",
+"tests.test_algorithms.TestAlgorithms::test_hmac_prepare_key_rejects_deep_public_jwk_array_with_escaped_kty"
+]
+]
+],
+"note": ""
+},
+"pyjwt_8b4e233a22": {
+"tests": 176,
+"reach": 176,
+"edits": [
+[
+"simplify",
+0,
+10,
+[
+"tests.test_algorithms.TestAlgorithms::test_hmac_should_throw_exception[testkey2_rsa.pub.pem0]",
+"tests.test_algorithms.TestAlgorithms::test_hmac_should_reject_a_later_pem_block",
+"tests.test_algorithms.TestAlgorithms::test_hmac_should_reject_loader_accepted_pem_mutations[<lambda>1]",
+"tests.test_algorithms.TestAlgorithms::test_hmac_should_accept_incomplete_pem_marker",
+"tests.test_algorithms.TestAlgorithms::test_hmac_should_reject_loader_accepted_pem_mutations[<lambda>2]"
+]
+],
+[
+"simplify",
+2,
+10,
+[
+"tests.test_algorithms.TestAlgorithms::test_hmac_should_throw_exception[testkey2_rsa.pub.pem0]",
+"tests.test_algorithms.TestAlgorithms::test_hmac_should_reject_a_later_pem_block",
+"tests.test_algorithms.TestAlgorithms::test_hmac_should_reject_loader_accepted_pem_mutations[<lambda>1]",
+"tests.test_algorithms.TestAlgorithms::test_hmac_should_accept_incomplete_pem_marker",
+"tests.test_algorithms.TestAlgorithms::test_hmac_should_reject_loader_accepted_pem_mutations[<lambda>2]"
+]
+]
+],
+"note": ""
+},
+"pypdf_0fb26eb8cd": {
+"tests": 19,
+"reach": 21,
+"edits": [
+[
+"simplify",
+0,
+1,
+[
+"tests.test_font::test_font__collect_tt_t1_character_widths__limits"
+]
+],
+[
+"simplify",
+1,
+1,
+[
+"tests.test_font::test_font__collect_tt_t1_character_widths__limits"
+]
+]
+],
+"note": ""
+}
+}

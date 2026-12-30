@@ -1,0 +1,9 @@
+Written 25 Dec 2026 before any real pair was run (the two development cases dev_* excepted). Algorithm files are hashed in FROZEN.txt.
+1. A pair is a published fix (V1) that a later advisory calls incomplete, the version before it (V0) and the version of the second fix (V2). V1 is a weaker check written by people. It is run only after all tests are selected.
+2. Main list: advisories in the Python advisory database whose text says an earlier fix was incomplete or bypassed and names it (69 pairs with versions). Extra list: pairs whose earlier fix I identified by hand.
+3. A pair is usable when the second flaw concerns the same check as the first (not another function without a check), the check is Python code that can be called on one input, and the versions install here.
+4. Seeds come from the first advisory only. A seed that V1 accepts is removed, because it would be the second attack itself.
+5. harm(x) states what must never be let through, as a property of the input, not by calling the code of the project.
+6. The person (Claude) who wrote the harness had read the second advisory. This is a risk and is reported. The input changes (trans.py) and code changes (ops.py) were frozen before.
+7. All pairs that were tried are reported, also those where the inputs do not contain the second attack. Such a pair counts as not caught for every method.
+Fri Dec 25 17:09:00 EET 2026

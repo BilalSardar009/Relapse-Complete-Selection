@@ -1,0 +1,16 @@
+{
+"false": [
+"virtualenv_d25f28699e",
+"pypdf_77d7b8d7cf",
+"urllib3_4e98d57809",
+"werkzeug_cf275f42ac"
+],
+"small": [
+"gitpython_56806080c1",
+"authlib_95ad1f90ac",
+"tornado_b39b892bf7",
+"lxml-html-clean_2ef732667d"
+],
+"prompt": [],
+"_note": "reading of 29 December of the main run, before the selections were compared; the whole-test fixes werkzeug_cf275f42ac (false: the last cookie is dropped, the attack stays closed) and datamodel-code-generator_2ff4a72b45 (clear) were read later, they are not part of the comparison"
+}

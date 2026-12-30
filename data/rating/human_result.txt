@@ -1,0 +1,36 @@
+/home/claude/human/R1.csv items 173 rated 173 unknown ids set()
+/home/claude/human/R2.csv items 173 rated 173 unknown ids set()
+rated by both 173
+5 classes (0.896, 0.829) harm yes/no (0.954, 0.868) strict yes (0.971, 0.942)
+ways 136 both harm 117 both strict yes 82 neither 13 split 6
+Counter({('yes', 'yes'): 82, ('other', 'other'): 31, ('no', 'no'): 10, ('yes', 'other'): 3, ('no', 'unsure'): 3, ('other', 'unsure'): 3, ('no', 'other'): 3, ('other', 'yes'): 1})
+no relapse seen 37 both harm 13 both strict yes 11 neither 22 split 2
+Counter({('no', 'no'): 19, ('yes', 'yes'): 11, ('other', 'no'): 2, ('broken', 'broken'): 1, ('other', 'other'): 1, ('yes', 'other'): 1, ('broken', 'no'): 1, ('no', 'unsure'): 1})
+
+(1) both raters see harm: 35 fixes, 23 projects, sources Counter({'D': 13, 'B': 11, 'A': 10, 'C': 1})
+   one 0.623 [0.55, 0.69] below 1: 35
+   rand 0.797 [0.76, 0.83] below 1: 34
+   cov 0.908 [0.86, 0.95] below 1: 21
+   single 0.953 [0.91, 0.98] below 1: 10
+   rcs 0.973 [0.95, 0.99] below 1: 8
+   pool 0.974 [0.95, 0.99] below 1: 7
+   rerun 34 {'single': 0.951, 'cov': 0.903, 'both': 0.972, 'both_size': 4.898, 'both_cut': 0.868, 'removal_cut_then_random': 0.968, 'rcs': 0.972, 'n': 3}
+
+(1) both raters see the harm named in the advisory: 23 fixes, 17 projects, sources Counter({'D': 10, 'A': 7, 'B': 5, 'C': 1})
+   one 0.633 [0.56, 0.7] below 1: 23
+   rand 0.787 [0.74, 0.83] below 1: 23
+   cov 0.923 [0.9, 0.96] below 1: 17
+   single 0.947 [0.89, 0.98] below 1: 7
+   rcs 0.977 [0.95, 0.99] below 1: 5
+   pool 0.977 [0.95, 0.99] below 1: 5
+   rerun 22 {'single': 0.945, 'cov': 0.927, 'both': 0.974, 'both_size': 4.753, 'both_cut': 0.874, 'removal_cut_then_random': 0.969, 'rcs': 0.976, 'n': 2.909}
+
+(2) all states both raters call harmful, with those the tool had missed: 34 fixes, 23 projects
+   one 0.406 [0.34, 0.47] below 1: 34
+   rand 0.681 [0.62, 0.73] below 1: 34
+   cov 0.849 [0.77, 0.92] below 1: 18
+   single 0.947 [0.9, 0.98] below 1: 8
+   both 0.967 [0.93, 0.99] below 1: 7
+   rcs 0.97 [0.94, 1.0] below 1: 5
+   pool 0.97 [0.94, 1.0] below 1: 5
+missed by the tool [('F03-4', 'werkzeug', 'CVE-2024-34069', 'yes'), ('F05-4', 'pypdf', 'CVE-2026-27025', 'yes'), ('F07-2', 'joserfc', 'CVE-2025-65015', 'yes'), ('F10-1', 'urllib3', 'CVE-2023-45803', 'yes'), ('F11-5', 'picklescan', 'CVE-2025-71323', 'other'), ('F14-1', 'glances', 'CVE-2026-32634', 'yes'), ('F21-2', 'mistune', 'CVE-2026-59923', 'yes'), ('F22-1', 'pyjwt', 'CVE-2026-102273', 'yes'), ('F24-2', 'pyjwt', 'CVE-2026-102271', 'yes'), ('F26-5', 'authlib', 'CVE-2025-59420', 'yes'), ('F34-3', 'gitpython', 'CVE-2026-67323', 'yes'), ('F36-2', 'gitpython', 'CVE-2026-78679', 'yes'), ('F38-1', 'pyasn1', 'CVE-2026-23490', 'yes')]

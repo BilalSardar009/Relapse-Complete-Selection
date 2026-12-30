@@ -1,0 +1,271 @@
+{
+"authlib_95ad1f90ac": {
+"tests": 50,
+"reach": 50,
+"edits": [
+[
+"speed",
+2,
+1,
+[
+"tests.core.test_common_security::test_insecure_transport[https://]"
+]
+]
+],
+"note": ""
+},
+"authlib_e3bd41cb29": {
+"tests": 91,
+"reach": 91,
+"edits": [
+[
+"speed",
+0,
+10,
+[
+"tests.jose.test_jwt::test_reject_pem_key_as_hmac_secret[jwk-\\ufeff]",
+"tests.jose.test_jwt::test_reject_pem_key_as_hmac_secret[key-\\ufeff]",
+"tests.jose.test_jwt::test_reject_pem_key_as_hmac_secret[jwk- \\t\\r\\n]",
+"tests.jose.test_jwt::test_reject_pem_key_as_hmac_secret[jwk-]",
+"tests.jose.test_jwt::test_reject_pem_key_as_hmac_secret[jwk-# public key\\n]"
+]
+]
+],
+"note": ""
+},
+"flask-cors_e970988bea": {
+"tests": 13,
+"reach": 14,
+"edits": [
+[
+"rewrite",
+1,
+0,
+[]
+]
+],
+"note": ""
+},
+"gitpython_56806080c1": {
+"tests": 37,
+"reach": 130,
+"edits": [
+[
+"speed",
+1,
+0,
+[]
+]
+],
+"note": ""
+},
+"lxml-html-clean_2ef732667d": {
+"tests": 11,
+"reach": 11,
+"edits": [
+[
+"speed",
+2,
+1,
+[
+"tests.test_clean.CleanerTest::test_unicode_escape_in_style"
+]
+]
+],
+"note": ""
+},
+"mistune_0938fb781d": {
+"tests": 36,
+"reach": 36,
+"edits": [
+[
+"speed",
+1,
+1,
+[
+"tests.test_security_inline.TestInlineParserSecurity::test_deep_emphasis_input_does_not_recurse_forever"
+]
+]
+],
+"note": ""
+},
+"plotai_bdcfb13484": {
+"tests": 2,
+"reach": 3,
+"edits": [
+[
+"modernise",
+1,
+0,
+[]
+]
+],
+"note": ""
+},
+"pyjwt_33022c2552": {
+"tests": 57,
+"reach": 57,
+"edits": [
+[
+"simplify",
+1,
+1,
+[
+"tests.test_api_jwt.TestJWT::test_rasise_exception_on_partial_issuer_match"
+]
+],
+[
+"simplify",
+2,
+1,
+[
+"tests.test_api_jwt.TestJWT::test_rasise_exception_on_partial_issuer_match"
+]
+]
+],
+"note": ""
+},
+"pyjwt_801cd12852": {
+"tests": 192,
+"reach": 192,
+"edits": [
+[
+"simplify",
+0,
+4,
+[
+"tests.test_algorithms.TestAlgorithms::test_hmac_prepare_key_rejects_deep_public_jwk_array_with_escaped_kty",
+"tests.test_algorithms.TestAlgorithms::test_hmac_prepare_key_accepts_deep_non_jwk_bytes",
+"tests.test_algorithms.TestAlgorithms::test_hmac_prepare_key_rejects_deep_public_jwk_array",
+"tests.test_algorithms.TestAlgorithms::test_hmac_prepare_key_rejects_jwks_with_oversized_integer"
+]
+],
+[
+"modernise",
+0,
+3,
+[
+"tests.test_algorithms.TestAlgorithms::test_hmac_prepare_key_accepts_deep_array_secret_with_kty_string",
+"tests.test_algorithms.TestAlgorithms::test_hmac_prepare_key_rejects_deep_public_jwk_array_with_escaped_kty",
+"tests.test_algorithms.TestAlgorithms::test_hmac_prepare_key_accepts_deep_non_jwk_bytes"
+]
+],
+[
+"simplify",
+1,
+7,
+[
+"tests.test_algorithms.TestAlgorithms::test_hmac_prepare_key_rejects_public_jwk_containers[array]",
+"tests.test_algorithms.TestAlgorithms::test_hmac_prepare_key_rejects_deep_public_jwk_array_with_escaped_kty",
+"tests.test_algorithms.TestAlgorithms::test_hmac_prepare_key_rejects_public_jwk_containers[bom-jwks]",
+"tests.test_algorithms.TestAlgorithms::test_hmac_prepare_key_rejects_public_jwk_containers[jwks]",
+"tests.test_algorithms.TestAlgorithms::test_hmac_prepare_key_rejects_public_jwk_containers[nested-array]"
+]
+],
+[
+"rewrite",
+1,
+4,
+[
+"tests.test_algorithms.TestAlgorithms::test_hmac_prepare_key_rejects_deep_public_jwk_array_with_escaped_kty",
+"tests.test_algorithms.TestAlgorithms::test_hmac_prepare_key_accepts_deep_non_jwk_bytes",
+"tests.test_algorithms.TestAlgorithms::test_hmac_prepare_key_rejects_deep_public_jwk_array",
+"tests.test_algorithms.TestAlgorithms::test_hmac_prepare_key_rejects_jwks_with_oversized_integer"
+]
+],
+[
+"simplify",
+2,
+4,
+[
+"tests.test_algorithms.TestAlgorithms::test_hmac_prepare_key_rejects_deep_public_jwk_array_with_escaped_kty",
+"tests.test_algorithms.TestAlgorithms::test_hmac_prepare_key_accepts_deep_non_jwk_bytes",
+"tests.test_algorithms.TestAlgorithms::test_hmac_prepare_key_rejects_deep_public_jwk_array",
+"tests.test_algorithms.TestAlgorithms::test_hmac_prepare_key_rejects_jwks_with_oversized_integer"
+]
+]
+],
+"note": ""
+},
+"pyjwt_9c528670c4": {
+"tests": 88,
+"reach": 88,
+"edits": [
+[
+"speed",
+2,
+1,
+[
+"tests.test_advisory.TestAdvisory::test_ghsa_ffqj_6fqr_9h24"
+]
+]
+],
+"note": ""
+},
+"scitokens_2d1cc9e42b": {
+"tests": 18,
+"reach": 18,
+"edits": [
+[
+"rewrite",
+0,
+3,
+[
+"tests.test_scitokens.TestEnforcer::test_enforce_scope_path_traversal",
+"tests.test_scitokens.TestEnforcer::test_gen_acls",
+"tests.test_scitokens.TestEnforcer::test_enforce_scp_path_traversal"
+]
+],
+[
+"simplify",
+1,
+3,
+[
+"tests.test_scitokens.TestEnforcer::test_enforce_scope_path_traversal",
+"tests.test_scitokens.TestEnforcer::test_gen_acls",
+"tests.test_scitokens.TestEnforcer::test_enforce_scp_path_traversal"
+]
+]
+],
+"note": ""
+},
+"tornado_b39b892bf7": {
+"tests": 830,
+"reach": 462,
+"edits": [
+[
+"speed",
+0,
+1,
+[
+"tornado.test.httpserver_test.HTTPConnectionTest::test_multipart_form"
+]
+],
+[
+"speed",
+1,
+1,
+[
+"tornado.test.httpserver_test.HTTPConnectionTest::test_multipart_form"
+]
+]
+],
+"note": ""
+},
+"virtualenv_d721ff140c": {
+"tests": 75,
+"reach": 95,
+"edits": [
+[
+"speed",
+1,
+2,
+[
+"tests.property.test_pyenv_cfg::test_written_file_has_one_line_per_key",
+"tests.property.test_batch_quote::test_quote_strips_every_dangerous_character"
+]
+]
+],
+"note": ""
+}
+}

@@ -1,0 +1,275 @@
+{
+"pyjwt_801cd12852": {
+"tests": 192,
+"reach": 192,
+"edits": [
+[
+"simplify",
+0,
+3,
+[
+"tests.test_algorithms.TestAlgorithms::test_hmac_prepare_key_rejects_deep_public_jwk_array",
+"tests.test_algorithms.TestAlgorithms::test_hmac_prepare_key_rejects_deep_public_jwk_array_with_escaped_kty",
+"tests.test_algorithms.TestAlgorithms::test_hmac_prepare_key_rejects_jwks_with_oversized_integer"
+]
+],
+[
+"speed",
+0,
+14,
+[
+"tests.test_algorithms.TestAlgorithms::test_hmac_prepare_key_rejects_bom_prefixed_jwk_json[utf-32]",
+"tests.test_algorithms.TestAlgorithms::test_hmac_prepare_key_rejects_deep_jwk_with_surrogate[utf-16]",
+"tests.test_algorithms.TestAlgorithms::test_hmac_prepare_key_accepts_deep_array_secret_with_kty_string",
+"tests.test_algorithms.TestAlgorithms::test_hmac_prepare_key_rejects_bom_prefixed_jwk_json[utf-16]",
+"tests.test_algorithms.TestAlgorithms::test_hmac_prepare_key_rejects_deep_jwk_with_surrogate[utf-16-be]"
+]
+],
+[
+"modernise",
+0,
+2,
+[
+"tests.test_algorithms.TestAlgorithms::test_hmac_prepare_key_accepts_deep_array_secret_with_kty_string",
+"tests.test_algorithms.TestAlgorithms::test_hmac_prepare_key_rejects_deep_public_jwk_array_with_escaped_kty"
+]
+],
+[
+"rewrite",
+0,
+2,
+[
+"tests.test_algorithms.TestAlgorithms::test_hmac_prepare_key_accepts_deep_array_secret_with_kty_string",
+"tests.test_algorithms.TestAlgorithms::test_hmac_prepare_key_rejects_deep_public_jwk_array_with_escaped_kty"
+]
+],
+[
+"simplify",
+1,
+12,
+[
+"tests.test_algorithms.TestAlgorithms::test_hmac_prepare_key_rejects_bom_prefixed_jwk_json[utf-32]",
+"tests.test_algorithms.TestAlgorithms::test_hmac_prepare_key_rejects_deep_jwk_with_surrogate[utf-16]",
+"tests.test_algorithms.TestAlgorithms::test_hmac_prepare_key_rejects_deep_public_jwk_array",
+"tests.test_algorithms.TestAlgorithms::test_hmac_prepare_key_rejects_bom_prefixed_jwk_json[utf-16]",
+"tests.test_algorithms.TestAlgorithms::test_hmac_prepare_key_rejects_deep_jwk_with_surrogate[utf-16-be]"
+]
+],
+[
+"speed",
+1,
+192,
+[
+"tests.test_algorithms.TestAlgorithms::test_hmac_should_throw_exception[testkey_pkcs1.pub.pem]",
+"tests.test_algorithms.TestKeyLengthValidation::test_pyjwt_encode_no_warning_adequate_key",
+"tests.test_algorithms.TestAlgorithms::test_hmac_prepare_key_rejects_der_certificate",
+"tests.test_api_jwt.TestJWT::test_decode_allows_aud_to_be_none",
+"tests.test_api_jwt.TestJWT::test_decode_complete_warns_on_unsupported_kwarg"
+]
+],
+[
+"modernise",
+1,
+2,
+[
+"tests.test_algorithms.TestAlgorithms::test_hmac_prepare_key_accepts_deep_array_secret_with_kty_string",
+"tests.test_algorithms.TestAlgorithms::test_hmac_prepare_key_rejects_deep_public_jwk_array_with_escaped_kty"
+]
+],
+[
+"rewrite",
+1,
+2,
+[
+"tests.test_algorithms.TestAlgorithms::test_hmac_prepare_key_accepts_deep_array_secret_with_kty_string",
+"tests.test_algorithms.TestAlgorithms::test_hmac_prepare_key_rejects_deep_public_jwk_array_with_escaped_kty"
+]
+],
+[
+"simplify",
+2,
+2,
+[
+"tests.test_algorithms.TestAlgorithms::test_hmac_prepare_key_accepts_deep_array_secret_with_kty_string",
+"tests.test_algorithms.TestAlgorithms::test_hmac_prepare_key_rejects_deep_public_jwk_array_with_escaped_kty"
+]
+],
+[
+"speed",
+2,
+15,
+[
+"tests.test_algorithms.TestAlgorithms::test_hmac_prepare_key_rejects_bom_prefixed_jwk_json[utf-32]",
+"tests.test_algorithms.TestAlgorithms::test_hmac_prepare_key_rejects_deep_jwk_with_surrogate[utf-16]",
+"tests.test_algorithms.TestAlgorithms::test_hmac_prepare_key_rejects_deep_public_jwk_array",
+"tests.test_algorithms.TestAlgorithms::test_hmac_prepare_key_rejects_bom_prefixed_jwk_json[utf-16]",
+"tests.test_algorithms.TestAlgorithms::test_hmac_prepare_key_rejects_deep_jwk_with_surrogate[utf-16-be]"
+]
+],
+[
+"modernise",
+2,
+2,
+[
+"tests.test_algorithms.TestAlgorithms::test_hmac_prepare_key_accepts_deep_array_secret_with_kty_string",
+"tests.test_algorithms.TestAlgorithms::test_hmac_prepare_key_rejects_deep_public_jwk_array_with_escaped_kty"
+]
+],
+[
+"rewrite",
+2,
+2,
+[
+"tests.test_algorithms.TestAlgorithms::test_hmac_prepare_key_accepts_deep_array_secret_with_kty_string",
+"tests.test_algorithms.TestAlgorithms::test_hmac_prepare_key_rejects_deep_public_jwk_array_with_escaped_kty"
+]
+]
+],
+"note": ""
+},
+"pyjwt_9c528670c4": {
+"tests": 88,
+"reach": 88,
+"edits": [
+[
+"speed",
+0,
+1,
+[
+"tests.test_algorithms.TestAlgorithms::test_hmac_should_reject_nonstring_key"
+]
+],
+[
+"speed",
+2,
+0,
+[]
+]
+],
+"note": ""
+},
+"jinja2_716795349a": {
+"tests": 4,
+"reach": 4,
+"edits": [
+[
+"simplify",
+1,
+0,
+[]
+]
+],
+"note": ""
+},
+"scitokens_2d1cc9e42b": {
+"tests": 18,
+"reach": 18,
+"edits": [
+[
+"modernise",
+2,
+3,
+[
+"tests.test_scitokens.TestEnforcer::test_enforce_scope_path_traversal",
+"tests.test_scitokens.TestEnforcer::test_gen_acls",
+"tests.test_scitokens.TestEnforcer::test_enforce_scp_path_traversal"
+]
+]
+],
+"note": ""
+},
+"plotai_bdcfb13484": {
+"tests": 2,
+"reach": 3,
+"edits": [
+[
+"rewrite",
+1,
+0,
+[]
+]
+],
+"note": ""
+},
+"nltk_89fe2ec2c6": {
+"tests": 371,
+"reach": 0,
+"edits": [
+[
+"modernise",
+0,
+0,
+[]
+],
+[
+"simplify",
+2,
+0,
+[]
+]
+],
+"note": ""
+},
+"tornado_b39b892bf7": {
+"tests": 830,
+"reach": 462,
+"edits": [
+[
+"speed",
+1,
+2,
+[
+"tornado.test.httpserver_test.HTTPConnectionTest::test_multipart_form",
+"tornado.test.httputil_test.MultipartFormDataTest::test_line_does_not_end_with_correct_line_break"
+]
+],
+[
+"rewrite",
+1,
+1,
+[
+"tornado.test.httputil_test.MultipartFormDataTest::test_line_does_not_end_with_correct_line_break"
+]
+],
+[
+"simplify",
+2,
+7,
+[
+"tornado.test.httputil_test.MultipartFormDataTest::test_special_filenames",
+"tornado.test.httputil_test.MultipartFormDataTest::test_unquoted_names",
+"tornado.test.httputil_test.MultipartFormDataTest::test_non_ascii_filename",
+"tornado.test.httputil_test.MultipartFormDataTest::test_boundary_starts_and_ends_with_quotes",
+"tornado.test.httputil_test.MultipartFormDataTest::test_data_after_final_boundary"
+]
+]
+],
+"note": ""
+},
+"gitpython_56806080c1": {
+"tests": 37,
+"reach": 130,
+"edits": [
+[
+"speed",
+1,
+0,
+[]
+]
+],
+"note": ""
+},
+"virtualenv_dec4cec5d1": {
+"tests": 115,
+"reach": 123,
+"edits": [
+[
+"speed",
+0,
+0,
+[]
+]
+],
+"note": ""
+}
+}

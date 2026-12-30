@@ -1,0 +1,163 @@
+{
+"authlib_867e3f87b0": {
+"tests": 100,
+"reach": 100,
+"edits": [
+[
+"simplify",
+2,
+0,
+[]
+]
+],
+"note": ""
+},
+"authlib_95ad1f90ac": {
+"tests": 50,
+"reach": 50,
+"edits": [
+[
+"simplify",
+0,
+1,
+[
+"tests.core.test_common_security::test_insecure_transport[https://]"
+]
+],
+[
+"modernise",
+0,
+1,
+[
+"tests.core.test_common_security::test_insecure_transport[https://]"
+]
+],
+[
+"speed",
+1,
+1,
+[
+"tests.core.test_common_security::test_insecure_transport[https://]"
+]
+]
+],
+"note": ""
+},
+"black_4937fe6cf2": {
+"tests": 34,
+"reach": 34,
+"edits": [
+[
+"rewrite",
+0,
+1,
+[
+"tests.test_black.TestCaching::test_cache_file_path_ignores_python_cell_magic_separators"
+]
+],
+[
+"simplify",
+1,
+1,
+[
+"tests.test_black.TestCaching::test_cache_file_path_ignores_python_cell_magic_separators"
+]
+]
+],
+"note": ""
+},
+"pyjwt_801cd12852": {
+"tests": 192,
+"reach": 192,
+"edits": [
+[
+"simplify",
+0,
+1,
+[
+"tests.test_algorithms.TestAlgorithms::test_hmac_prepare_key_rejects_deep_public_jwk_array_with_escaped_kty"
+]
+],
+[
+"simplify",
+1,
+2,
+[
+"tests.test_algorithms.TestAlgorithms::test_hmac_prepare_key_rejects_deep_public_jwk_array",
+"tests.test_algorithms.TestAlgorithms::test_hmac_prepare_key_rejects_deep_public_jwk_array_with_escaped_kty"
+]
+],
+[
+"simplify",
+2,
+3,
+[
+"tests.test_algorithms.TestAlgorithms::test_hmac_prepare_key_rejects_deep_public_jwk_array",
+"tests.test_algorithms.TestAlgorithms::test_hmac_prepare_key_accepts_deep_non_jwk_bytes",
+"tests.test_algorithms.TestAlgorithms::test_hmac_prepare_key_rejects_deep_public_jwk_array_with_escaped_kty"
+]
+]
+],
+"note": ""
+},
+"restrictedpython_3b47440070": {
+"tests": 16,
+"reach": 16,
+"edits": [
+[
+"speed",
+2,
+1,
+[
+"tests.test_Guards::test_Guards__safer_getattr__1f"
+]
+]
+],
+"note": ""
+},
+"virtualenv_d721ff140c": {
+"tests": 75,
+"reach": 95,
+"edits": [
+[
+"simplify",
+0,
+2,
+[
+"tests.property.test_batch_quote::test_quote_keeps_percent_literal_and_balanced",
+"tests.property.test_pyenv_cfg::test_written_file_has_one_line_per_key"
+]
+],
+[
+"speed",
+2,
+3,
+[
+"tests.property.test_batch_quote::test_quote_strips_every_dangerous_character",
+"tests.property.test_pyenv_cfg::test_writing_then_reading_never_invents_keys",
+"tests.property.test_pyenv_cfg::test_written_file_has_one_line_per_key"
+]
+]
+],
+"note": ""
+},
+"virtualenv_dec4cec5d1": {
+"tests": 115,
+"reach": 123,
+"edits": [
+[
+"speed",
+0,
+0,
+[]
+],
+[
+"speed",
+1,
+0,
+[]
+]
+],
+"note": ""
+}
+}
