@@ -41,7 +41,7 @@ The gain of RCS-W over the combination is 0.13 [0.04, 0.27] and 0.13 [0.03, 0.26
 | `data/rating` | sheets of the two human raters and the agreement |
 | `data/logs` | outputs of the scripts that judged fixes and edits |
 | `analysis` | scripts that make the figures and tables |
-| `roihu` | kits for the runs of the open models on the Roihu supercomputer (CSC, Finland) |
+| `roihu` | kits for the runs of the open models on the Roihu supercomputer (CSC, Finland), and the logs of all jobs in `roihu/logs` |
 | `docs` | the project page, without external dependencies |
 
 `FROZEN*.sha256` files contain the hashes of rules and scripts at the time when they were fixed. The scripts contain the paths of the machine on which they ran (`/home/claude/...`), so adapt these before you run them again.
